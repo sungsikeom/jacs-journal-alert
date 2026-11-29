@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-28T11:50:03+09:00",
+  "checked_at": "2026-11-29T10:26:45+09:00",
   "journal_count": 12,
-  "new_count": 10,
+  "new_count": 1,
   "total_count": 30043,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
@@ -9,9 +9,22 @@
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-11-28",
+  "scope_end": "2026-11-29",
   "source_mode": "publisher-only",
   "articles": [
+    {
+      "doi": "10.1039/d6sc03350d",
+      "title": "An electronic equilibrium strategy to drive the design of reversible fluorescent probes for sulfur dioxide and formaldehyde",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-28T20:19:45Z",
+      "url": "https://doi.org/10.1039/d6sc03350d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
     {
       "doi": "10.1039/d6sc02570f",
       "title": "Recent progress in catalytic asymmetric synthesis of triarylmethanes",
@@ -22854,19 +22867,6 @@
       "sources": [
         "publisher"
       ]
-    },
-    {
-      "doi": "10.1039/d6sc03350d",
-      "title": "An electronic equilibrium strategy to drive the design of reversible fluorescent probes for sulfur dioxide and formaldehyde",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-09-22T18:40:31Z",
-      "url": "https://doi.org/10.1039/d6sc03350d",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1039/d6sc06787e",
@@ -361952,15 +361952,6 @@
     }
   ],
   "new_dois": [
-    "10.1039/d6sc02570f",
-    "10.1039/d6sc06524d",
-    "10.1039/d6sc05705e",
-    "10.1039/d6sc04398d",
-    "10.1039/d6sc06662c",
-    "10.1039/d6sc06676c",
-    "10.1039/d6sc06875h",
-    "10.1039/d6sc07072h",
-    "10.1039/d6sc07388c",
-    "10.1039/d6sc03347d"
+    "10.1039/d6sc03350d"
   ]
 }
