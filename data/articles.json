@@ -1,17 +1,810 @@
 {
-  "checked_at": "2026-12-01T18:27:12+09:00",
+  "checked_at": "2026-12-03T01:16:54+09:00",
   "journal_count": 12,
-  "new_count": 19,
-  "total_count": 30053,
+  "new_count": 51,
+  "total_count": 30070,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-01",
+  "scope_end": "2026-12-03",
   "source_mode": "publisher-only",
   "articles": [
+    {
+      "doi": "10.1039/d6sc07402b",
+      "title": "A spherical MOF with active noise suppression for ultrasensitive lateral flow immunoassay of C-peptide",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T16:08:05Z",
+      "url": "https://doi.org/10.1039/d6sc07402b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc04282a",
+      "title": "Hydrogen spillover as an interfacial strategy for nitrate electroreduction to ammonia",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T16:06:51Z",
+      "url": "https://doi.org/10.1039/d6sc04282a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc02309f",
+      "title": "Promoting effect of nickel-chromium hydroxide on nickel phosphide nanosheets for efficient hydrogen production coupled with sulfion degradation",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:59:37Z",
+      "url": "https://doi.org/10.1039/d6sc02309f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07933d",
+      "title": "One-Step Direct Synthesis of Spherical Nucleic Acids via an Ultrasound-Assisted Solution-Phase Reaction",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:15:29Z",
+      "url": "https://doi.org/10.1039/d6sc07933d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05535d",
+      "title": "Redox-state-dependent CO binding in MoFe nitrogenase: insights from EPR, IR, and QM/MM analysis",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:13:35Z",
+      "url": "https://doi.org/10.1039/d6sc05535d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05541a",
+      "title": "Non-dispersive second-order charge recombination at mesoporous TiO 2 /adsorbed molecules/electrolyte interfaces",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:13:23Z",
+      "url": "https://doi.org/10.1039/d6sc05541a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06597j",
+      "title": "Polymer-bridging energy transfer enables full-color erasable room-temperature phosphorescence with high stability in aqueous environments",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:13:22Z",
+      "url": "https://doi.org/10.1039/d6sc06597j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05829a",
+      "title": "Harnessing phosphine oxide interactions with HF and HBF 4 to enable the hydrofluorination of alkynes",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:13:22Z",
+      "url": "https://doi.org/10.1039/d6sc05829a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05491a",
+      "title": "Practical asymmetric hydrogenation of tetrasubstituted cyclic enamides for enantioenriched 3-amino-4-methylpiperidines",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:13:08Z",
+      "url": "https://doi.org/10.1039/d6sc05491a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06494a",
+      "title": "Phosphoric acid-etched boron nitride as a single-atom support for boosting CO 2 electroreduction at high current density",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:13:03Z",
+      "url": "https://doi.org/10.1039/d6sc06494a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06539b",
+      "title": "A photocatalytic approach to radical 2,2-(difluoro) and 2,2,3,3-(tetrafluoro)cyclopropanation",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:46Z",
+      "url": "https://doi.org/10.1039/d6sc06539b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06246f",
+      "title": "Modular synthesis of 3,3-diarylpropylamines via the photo- and copper-catalyzed 1,3-aminoarylation of cyclopropanes",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:46Z",
+      "url": "https://doi.org/10.1039/d6sc06246f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90236g",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:42Z",
+      "url": "https://doi.org/10.1039/d6sc90236g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06761a",
+      "title": "Ultrafast interphase exciton funneling in alternating-cation 2D perovskites through Förster-type energy transfer",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:32Z",
+      "url": "https://doi.org/10.1039/d6sc06761a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05550h",
+      "title": "Convergent synthesis of azabicyclo[4.1.1]octanes through the formal cycloaddition of bicyclobutanes with 2-azadienes",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:32Z",
+      "url": "https://doi.org/10.1039/d6sc05550h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05729b",
+      "title": "Programming photoactuation by modulating the degree of charge-separation in DASA-based liquid crystal elastomers",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:29Z",
+      "url": "https://doi.org/10.1039/d6sc05729b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06879k",
+      "title": "A Lewis-acidic anion enhances energy transfer from excited cationic photocatalysts to basic substrates",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:28Z",
+      "url": "https://doi.org/10.1039/d6sc06879k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06729h",
+      "title": "Diastereodivergent transformation of cationic alkenyl electrophiles: base-switchable aziridination of alkenyl aminosulfoxonium salts",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:28Z",
+      "url": "https://doi.org/10.1039/d6sc06729h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06590b",
+      "title": "Pushing the boundaries of Pt(0)-catalysed hydrophosphination to the synthesis of multidentate tertiary phosphines",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:28Z",
+      "url": "https://doi.org/10.1039/d6sc06590b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05790j",
+      "title": "Emerging applications of Zintl clusters in small molecule activation and catalysis",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:27Z",
+      "url": "https://doi.org/10.1039/d6sc05790j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06052h",
+      "title": "Enhancing electronic conductivity and solvent accessible porosity via oxidative deinsertion in a vanadium catecholate framework",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:25Z",
+      "url": "https://doi.org/10.1039/d6sc06052h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90234k",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:24Z",
+      "url": "https://doi.org/10.1039/d6sc90234k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05970h",
+      "title": "RedoxDB and RedEx: closing the DFT-experiment domain gap in redox potential prediction with transfer learning",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:23Z",
+      "url": "https://doi.org/10.1039/d6sc05970h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90224c",
+      "title": "A focus on radical alkylation of carbohydrates en route to saturated aryl C -glycoside bioisosteres",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:22Z",
+      "url": "https://doi.org/10.1039/d6sc90224c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc04283j",
+      "title": "Accelerating the discovery of nanoporous gas separation materials via Coulomb-enhanced classical density functional theory",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:22Z",
+      "url": "https://doi.org/10.1039/d6sc04283j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90225a",
+      "title": "Correction: Equilibrium-driven decarbonylative multi-deuteration enables access to highly deuterated carbon frameworks",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:17Z",
+      "url": "https://doi.org/10.1039/d6sc90225a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06148f",
+      "title": "Chiral coronene diimide assemblies with strong chiroptical properties in solution and thin-films",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:13Z",
+      "url": "https://doi.org/10.1039/d6sc06148f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc04703c",
+      "title": "Toward resolving the RuO 2 /IrO 2 oxygen evolution activity puzzle: critical roles of spin polarization and exchange–correlation functional accuracy",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:11Z",
+      "url": "https://doi.org/10.1039/d6sc04703c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06226a",
+      "title": "3-SF 5 -bicyclo[1.1.1]pentyl alcohol: practical synthesis and use as a precursor for 3-SF 5 -bicyclo[1.1.1]pentyl ethers (esters)",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:09Z",
+      "url": "https://doi.org/10.1039/d6sc06226a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05772a",
+      "title": "Exploring the excited state mechanisms of a viscosity-sensitive zeromethine merocyanine dye emitter",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:09Z",
+      "url": "https://doi.org/10.1039/d6sc05772a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06161c",
+      "title": "Regioisomeric engineering of carbazole–naphthalimide donor–acceptor systems enables efficient triplet generation and room temperature phosphorescence in molecular and nanoaggregated states",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:55Z",
+      "url": "https://doi.org/10.1039/d6sc06161c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc04701g",
+      "title": "Quantifying U–H covalency in a series of uranyl borohydrides using 1 H NMR spectroscopy",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:54Z",
+      "url": "https://doi.org/10.1039/d6sc04701g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06038b",
+      "title": "Thermally activated delayed fluorescence in neutral and cationic stages of aza-nanographene decorated with 6.6.6 defects",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:53Z",
+      "url": "https://doi.org/10.1039/d6sc06038b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc03354g",
+      "title": "When carbonyls beat aromaticity: an additive framework for predicting tautomeric preferences",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:53Z",
+      "url": "https://doi.org/10.1039/d6sc03354g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06571f",
+      "title": "Facile synthesis of closed-loop recyclable and crystalline stereoregular poly(ether- alt -ester)s from bio-based commodity chemicals",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:39Z",
+      "url": "https://doi.org/10.1039/d6sc06571f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06546e",
+      "title": "Functionalization of strong C(sp 3 )–H bonds in the presence of weak C(sp 3 )–H bonds enables the block-selective modification of thermoplastic elastomers",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:19Z",
+      "url": "https://doi.org/10.1039/d6sc06546e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05649k",
+      "title": "Synthesis of silylated polycyclic aromatic hydrocarbons by lithium-mediated mechanochemical Birch reductive silylation",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:15Z",
+      "url": "https://doi.org/10.1039/d6sc05649k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07015a",
+      "title": "Synthesis and structure of the mercury hydride compound, [Tism Pr i Benz ]HgH: a complete series of congeneric terminal hydride compounds of zinc, cadmium and mercury",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:11Z",
+      "url": "https://doi.org/10.1039/d6sc07015a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90235a",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:10Z",
+      "url": "https://doi.org/10.1039/d6sc90235a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc04298h",
+      "title": "Strain-induced suppression of thermochromism in divalent cobalt molybdate thin films",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:00Z",
+      "url": "https://doi.org/10.1039/d6sc04298h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06418c",
+      "title": "Persistent functionalized triarylmethyl radicals: when spin meets chirality",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:10:57Z",
+      "url": "https://doi.org/10.1039/d6sc06418c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06852a",
+      "title": "Exploiting inosine as a distinctive cleavage site for deriving a highly specific RNA-cleaving DNAzyme",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:10:47Z",
+      "url": "https://doi.org/10.1039/d6sc06852a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06476k",
+      "title": "α-CF 3 radical chemistry: from generation to application in organic synthesis",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:10:42Z",
+      "url": "https://doi.org/10.1039/d6sc06476k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06909f",
+      "title": "Photoswitchable Pyrenyl-Dichromenes as Multifunctional Molecular Platforms for Chemical Artificial Intelligence",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T12:06:16Z",
+      "url": "https://doi.org/10.1039/d6sc06909f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07314j",
+      "title": "Rational design and activity origin analysis of high-entropy perovskite oxides for the oxygen evolution reaction via an integrated strategy",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T11:11:28Z",
+      "url": "https://doi.org/10.1039/d6sc07314j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07283f",
+      "title": "Direct Electrochemical Reductive Amination of Aliphatic and Aromatic Carbonyl Substrates using Zinc Cathode",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T10:10:57Z",
+      "url": "https://doi.org/10.1039/d6sc07283f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07497a",
+      "title": "Vulcanized Polystyrene Molecular Brushes as Versatile Active Fillers for Polymer Gel Electrolytes",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T09:16:13Z",
+      "url": "https://doi.org/10.1039/d6sc07497a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06417e",
+      "title": "Printed electrochemical and optical sensors on textiles: limitations and opportunities",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T09:16:07Z",
+      "url": "https://doi.org/10.1039/d6sc06417e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07282h",
+      "title": "A Dinucleating β-Thio-δ-Diiminate Ligand Enables Metal-Dependent CO 2 Reactivity in Homo- and Heterobimetallic Zn and Cu Complexes",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T08:16:07Z",
+      "url": "https://doi.org/10.1039/d6sc07282h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07149j",
+      "title": "Organic Triplet Excited States of Gold(I) Complexes with Carbo[ n ]helicene-ethynylene ( n = 4–9) Ligands: Exciton Localization and Chiroptical Properties",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T07:11:18Z",
+      "url": "https://doi.org/10.1039/d6sc07149j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc04167a",
+      "title": "Air-stable sodium dimethylglyoxime as a cathode presodiation additive for high-energy-density sodium-ion batteries",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T00:52:31Z",
+      "url": "https://doi.org/10.1039/d6sc04167a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06692e",
+      "title": "Heme sequestration and signaling in molecular condensates",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T21:29:18Z",
+      "url": "https://doi.org/10.1039/d6sc06692e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc08009j",
+      "title": "Metal Complexes Targeting Amyloidogenic Proteins in Neurodegeneration: Shared Mechanisms and Therapeutic Opportunities",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T16:07:25Z",
+      "url": "https://doi.org/10.1039/d6sc08009j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06737a",
+      "title": "A multiple-performance record-breaking deep-ultraviolet nonlinear optical crystal assembled from non-π-conjugated cyclic modules",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T16:07:24Z",
+      "url": "https://doi.org/10.1039/d6sc06737a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07495b",
+      "title": "Unraveling the impact of interlayer charge separation on photocatalytic O 2 evolution in layered oxyiodides",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T14:05:57Z",
+      "url": "https://doi.org/10.1039/d6sc07495b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06310a",
+      "title": "Switching Nonradiative Relaxation Pathways in Amino Maleimides through Structure and Solvent",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T13:07:27Z",
+      "url": "https://doi.org/10.1039/d6sc06310a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06644e",
+      "title": "Bisallylation-Double Cyclization Entry to 1-Azaspirocyclic Systems and Conformation-Guided Total Synthesis of Cephalotaxine-Type Alkaloids",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T13:06:04Z",
+      "url": "https://doi.org/10.1039/d6sc06644e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05469b",
+      "title": "Enzymatic H2AK119Ub Nucleosome Reconstruction Reveals DNA-Anchoring Role of USP16 BUZ Domain Essential for Nucleosomal Deubiquitination",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T12:15:43Z",
+      "url": "https://doi.org/10.1039/d6sc05469b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06414k",
+      "title": "Reductive sulfinyl Smiles–Truce rearrangement of α-bromoamides to α-aryl quaternary centers",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T12:14:27Z",
+      "url": "https://doi.org/10.1039/d6sc06414k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07371a",
+      "title": "Photophysics of organic radical anions in solution: from sub-picosecond to nanosecond excited-state lifetimes",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T10:12:11Z",
+      "url": "https://doi.org/10.1039/d6sc07371a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc06542b",
+      "title": "Generative models in industrial drug discovery: perspectives from REINVENT",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-01T10:08:10Z",
+      "url": "https://doi.org/10.1039/d6sc06542b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
     {
       "doi": "10.1039/d6sc06818a",
       "title": "Cross-scale fluorescence imaging links H 2 O 2 to BACE1/GSK-3β-associated Aβ and tau pathology in brain iron overload",
@@ -1604,19 +2397,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc04283j",
-      "title": "Accelerating the discovery of nanoporous gas separation materials via Coulomb-enhanced classical density functional theory",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-21T18:13:15Z",
-      "url": "https://doi.org/10.1039/d6sc04283j",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc00169f",
       "title": "Lipids and lipid nanoparticles functionalized with randomized poly(ethylene glycol) (rPEG) for mRNA delivery",
       "journal": "Chemical Science",
@@ -1624,19 +2404,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-11-21T07:38:43Z",
       "url": "https://doi.org/10.1039/d6sc00169f",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc07402b",
-      "title": "Spherical MOF with Active Noise Suppression for Ultrasensitive Lateral Flow Immunoassay of C-Peptide",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-21T07:15:46Z",
-      "url": "https://doi.org/10.1039/d6sc07402b",
       "sources": [
         "crossref-fallback"
       ],
@@ -1663,19 +2430,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-11-21T03:22:43Z",
       "url": "https://doi.org/10.1039/d5sc10108e",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc04282a",
-      "title": "Hydrogen spillover as an interfacial strategy for nitrate electroreduction to ammonia",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-20T21:42:19Z",
-      "url": "https://doi.org/10.1039/d6sc04282a",
       "sources": [
         "crossref-fallback"
       ],
@@ -1728,19 +2482,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-11-20T15:16:47Z",
       "url": "https://doi.org/10.1039/d6sc06699b",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06414k",
-      "title": "Reductive Sulfinyl Smiles-Truce Rearrangement of α-Bromoamides to α-Aryl Quaternary Centers",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-20T15:16:47Z",
-      "url": "https://doi.org/10.1039/d6sc06414k",
       "sources": [
         "crossref-fallback"
       ],
@@ -1877,19 +2618,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc06542b",
-      "title": "Generative models in industrial drug discovery: perspectives from REINVENT",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-19T15:23:39Z",
-      "url": "https://doi.org/10.1039/d6sc06542b",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc02838a",
       "title": "Why CO 2 capture via supercapacitive swing adsorption needs a theory, not just tweaks",
       "journal": "Chemical Science",
@@ -1923,19 +2651,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-11-19T10:16:43Z",
       "url": "https://doi.org/10.1039/d6sc07259c",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06571f",
-      "title": "Facile synthesis of closed-loop recyclable and crystalline stereoregular poly(ether- alt -ester)s from bio-based commodity chemicals",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-19T02:34:31Z",
-      "url": "https://doi.org/10.1039/d6sc06571f",
       "sources": [
         "crossref-fallback"
       ],
@@ -2421,19 +3136,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc90225a",
-      "title": "Correction: Equilibrium-driven decarbonylative multi-deuteration enables access to highly deuterated carbon frameworks",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-17T10:21:48Z",
-      "url": "https://doi.org/10.1039/d6sc90225a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc06834k",
       "title": "Super-resolution gated-phosphorus-rhodamines for glioblastoma accurate diagnosis",
       "journal": "Chemical Science",
@@ -2649,19 +3351,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-11-16T11:23:33Z",
       "url": "https://doi.org/10.1039/d6sc05787j",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc90224c",
-      "title": "A focus on radical alkylation of carbohydrates en route to saturated aryl C -glycoside bioisosteres",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-16T11:22:48Z",
-      "url": "https://doi.org/10.1039/d6sc90224c",
       "sources": [
         "crossref-fallback"
       ],
@@ -3021,19 +3710,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-11-12T09:32:26Z",
       "url": "https://doi.org/10.1039/d6sc06544a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc07314j",
-      "title": "Rational Design and Activity Origin Analysis of High-Entropy Perovskite Oxides for the Oxygen Evolution Reaction via Integrated Strategy",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-12T09:29:26Z",
-      "url": "https://doi.org/10.1039/d6sc07314j",
       "sources": [
         "crossref-fallback"
       ],
@@ -3945,19 +4621,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc02309f",
-      "title": "Promoting effect of nickel-chromium hydroxide on nickel phosphide nanosheets for efficient hydrogen production coupled with sulfion degradation",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-04T02:48:08Z",
-      "url": "https://doi.org/10.1039/d6sc02309f",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1002/jcc.70521",
       "title": "LTVAE : Hybrid LSTM –Transformer VAE Architecture for Molecular SMILES Representation",
       "journal": "Journal of Computational Chemistry",
@@ -4260,19 +4923,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-11-02T10:30:22Z",
       "url": "https://doi.org/10.1039/d6sc03126a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc05649k",
-      "title": "Synthesis of silylated polycyclic aromatic hydrocarbons by lithium-mediated mechanochemical Birch reductive silylation",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-02T10:27:59Z",
-      "url": "https://doi.org/10.1039/d6sc05649k",
       "sources": [
         "crossref-fallback"
       ],
@@ -5120,19 +5770,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc05790j",
-      "title": "Emerging applications of Zintl clusters in small molecule activation and catalysis",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-26T15:33:47Z",
-      "url": "https://doi.org/10.1039/d6sc05790j",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc06998c",
       "title": "Complementary anion chemistry enabling coordination pre-organization towards a robust disordered interphase for long-life aqueous Zn batteries",
       "journal": "Chemical Science",
@@ -5275,19 +5912,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc06052h",
-      "title": "Enhancing electronic conductivity and solvent accessible porosity via oxidative deinsertion in a vanadium catecholate framework",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-23T07:38:34Z",
-      "url": "https://doi.org/10.1039/d6sc06052h",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc00941g",
       "title": "Redox- and protonation-driven Baird and Clar aromaticity in asymmetric multicyclic octaphyrins",
       "journal": "Chemical Science",
@@ -5339,19 +5963,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc06418c",
-      "title": "Persistent functionalized triarylmethyl radicals: when spin meets chirality",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-22T11:43:19Z",
-      "url": "https://doi.org/10.1039/d6sc06418c",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc05931g",
       "title": "A siderophore-independent lanthipeptide carrier enables Trojan-horse delivery of antibacterial cargoes into Gram-negative bacteria",
       "journal": "Chemical Science",
@@ -5365,19 +5976,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc06692e",
-      "title": "Heme sequestration and signaling in molecular condensates",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-22T09:41:03Z",
-      "url": "https://doi.org/10.1039/d6sc06692e",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc06722k",
       "title": "Anion-specific fluorescence enhancement via counterion modulation in biphenyl-based porous cage salts",
       "journal": "Chemical Science",
@@ -5385,32 +5983,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-10-22T09:40:42Z",
       "url": "https://doi.org/10.1039/d6sc06722k",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06879k",
-      "title": "A Lewis-acidic anion enhances energy transfer from excited cationic photocatalysts to basic substrates",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-22T08:40:46Z",
-      "url": "https://doi.org/10.1039/d6sc06879k",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06729h",
-      "title": "Diastereodivergent transformation of cationic alkenyl electrophiles: base-switchable aziridination of alkenyl aminosulfoxonium salts",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-22T07:41:30Z",
-      "url": "https://doi.org/10.1039/d6sc06729h",
       "sources": [
         "crossref-fallback"
       ],
@@ -5440,32 +6012,6 @@
       "sources": [
         "crossref-fallback"
       ]
-    },
-    {
-      "doi": "10.1039/d6sc05772a",
-      "title": "Exploring the excited state mechanisms of a viscosity-sensitive zeromethine merocyanine dye emitter",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-21T15:57:14Z",
-      "url": "https://doi.org/10.1039/d6sc05772a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc05970h",
-      "title": "RedoxDB and RedEx: closing the DFT-experiment domain gap in redox potential prediction with transfer learning",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-21T15:56:02Z",
-      "url": "https://doi.org/10.1039/d6sc05970h",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1039/d6sc90204a",
@@ -5923,19 +6469,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc03354g",
-      "title": "When carbonyls beat aromaticity: an additive framework for predicting tautomeric preferences",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-21T09:45:28Z",
-      "url": "https://doi.org/10.1039/d6sc03354g",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc06429a",
       "title": "Stereodivergent Csp 3 –Csp 3 bond construction via Lewis base/iridium cooperative catalysis: a modular synthesis of tertiary fluoride-containing stereodiads",
       "journal": "Chemical Science",
@@ -5943,19 +6476,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-10-21T08:41:46Z",
       "url": "https://doi.org/10.1039/d6sc06429a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc05550h",
-      "title": "Convergent synthesis of azabicyclo[4.1.1]octanes through the formal cycloaddition of bicyclobutanes with 2-azadienes",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-21T07:42:31Z",
-      "url": "https://doi.org/10.1039/d6sc05550h",
       "sources": [
         "crossref-fallback"
       ],
@@ -5986,71 +6506,6 @@
       ]
     },
     {
-      "doi": "10.1039/d6sc07015a",
-      "title": "Synthesis and structure of the mercury hydride compound, [Tism Pr i Benz ]HgH: a complete series of congeneric terminal hydride compounds of zinc, cadmium and mercury",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-20T22:40:25Z",
-      "url": "https://doi.org/10.1039/d6sc07015a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc04703c",
-      "title": "Toward resolving the RuO 2 /IrO 2 oxygen evolution activity puzzle: critical roles of spin polarization and exchange–correlation functional accuracy",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-20T16:44:25Z",
-      "url": "https://doi.org/10.1039/d6sc04703c",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06852a",
-      "title": "Exploiting inosine as a distinctive cleavage site for deriving a highly specific RNA-cleaving DNAzyme",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-20T15:47:07Z",
-      "url": "https://doi.org/10.1039/d6sc06852a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc05541a",
-      "title": "Non-dispersive second-order charge recombination at mesoporous TiO 2 /adsorbed molecules/electrolyte interfaces",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-20T15:40:21Z",
-      "url": "https://doi.org/10.1039/d6sc05541a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06590b",
-      "title": "Pushing the boundaries of Pt(0)-catalysed hydrophosphination to the synthesis of multidentate tertiary phosphines",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-20T12:49:05Z",
-      "url": "https://doi.org/10.1039/d6sc06590b",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc06724g",
       "title": "Molecular solar thermal energy storage in nitrone–oxaziridine pairs with widely tunable thermal half-lives",
       "journal": "Chemical Science",
@@ -6058,32 +6513,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-10-20T11:43:54Z",
       "url": "https://doi.org/10.1039/d6sc06724g",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc05491a",
-      "title": "Practical asymmetric hydrogenation of tetrasubstituted cyclic enamides for enantioenriched 3-amino-4-methylpiperidines",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-20T11:41:58Z",
-      "url": "https://doi.org/10.1039/d6sc05491a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06226a",
-      "title": "3-SF 5 -bicyclo[1.1.1]pentyl alcohol: practical synthesis and use as a precursor for 3-SF 5 -bicyclo[1.1.1]pentyl ethers (esters)",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-20T09:39:19Z",
-      "url": "https://doi.org/10.1039/d6sc06226a",
       "sources": [
         "crossref-fallback"
       ],
@@ -6128,19 +6557,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc06148f",
-      "title": "Chiral coronene diimide assemblies with strong chiroptical properties in solution and thin-films",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-19T15:43:01Z",
-      "url": "https://doi.org/10.1039/d6sc06148f",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc06370e",
       "title": "Cyanobacterial conversion of CO 2 to bio-based diols and downstream valorization: biological basis, upgrading strategies, and applications",
       "journal": "Chemical Science",
@@ -6148,58 +6564,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-10-19T12:46:14Z",
       "url": "https://doi.org/10.1039/d6sc06370e",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06761a",
-      "title": "Ultrafast interphase exciton funneling in alternating-cation 2D perovskites through Förster-type energy transfer",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-19T11:42:56Z",
-      "url": "https://doi.org/10.1039/d6sc06761a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06038b",
-      "title": "Thermally activated delayed fluorescence in neutral and cationic stages of aza-nanographene decorated with 6.6.6 defects",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-19T10:50:34Z",
-      "url": "https://doi.org/10.1039/d6sc06038b",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06494a",
-      "title": "Phosphoric acid-etched boron nitride as a single-atom support for boosting CO 2 electroreduction at high current density",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-19T09:48:42Z",
-      "url": "https://doi.org/10.1039/d6sc06494a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06161c",
-      "title": "Regioisomeric engineering of carbazole–naphthalimide donor–acceptor systems enables efficient triplet generation and room temperature phosphorescence in molecular and nanoaggregated states",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-19T09:47:09Z",
-      "url": "https://doi.org/10.1039/d6sc06161c",
       "sources": [
         "crossref-fallback"
       ],
@@ -6238,45 +6602,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-10-16T16:00:47Z",
       "url": "https://doi.org/10.1039/d6sc04251a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06539b",
-      "title": "A photocatalytic approach to radical 2,2-(difluoro) and 2,2,3,3-(tetrafluoro)cyclopropanation",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-16T15:43:57Z",
-      "url": "https://doi.org/10.1039/d6sc06539b",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc04298h",
-      "title": "Strain-induced suppression of thermochromism in divalent cobalt molybdate thin films",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-16T11:56:41Z",
-      "url": "https://doi.org/10.1039/d6sc04298h",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc04701g",
-      "title": "Quantifying U–H covalency in a series of uranyl borohydrides using 1 H NMR spectroscopy",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-16T07:50:51Z",
-      "url": "https://doi.org/10.1039/d6sc04701g",
       "sources": [
         "crossref-fallback"
       ],
@@ -6686,84 +7011,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc05829a",
-      "title": "Harnessing phosphine oxide interactions with HF and HBF 4 to enable the hydrofluorination of alkynes",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-15T13:50:18Z",
-      "url": "https://doi.org/10.1039/d6sc05829a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06597j",
-      "title": "Polymer-bridging energy transfer enables full-color erasable room-temperature phosphorescence with high stability in aqueous environments",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-15T11:50:43Z",
-      "url": "https://doi.org/10.1039/d6sc06597j",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc05535d",
-      "title": "Redox-state-dependent CO binding in MoFe nitrogenase: insights from EPR, IR, and QM/MM analysis",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-15T10:54:37Z",
-      "url": "https://doi.org/10.1039/d6sc05535d",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06546e",
-      "title": "Functionalization of strong C(sp 3 )–H bonds in the presence of weak C(sp 3 )–H bonds enables the block-selective modification of thermoplastic elastomers",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-15T08:45:06Z",
-      "url": "https://doi.org/10.1039/d6sc06546e",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06246f",
-      "title": "Modular synthesis of 3,3-diarylpropylamines via the photo- and copper-catalyzed 1,3-aminoarylation of cyclopropanes",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-15T07:50:29Z",
-      "url": "https://doi.org/10.1039/d6sc06246f",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06476k",
-      "title": "α-CF 3 radical chemistry: from generation to application in organic synthesis",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-15T07:46:51Z",
-      "url": "https://doi.org/10.1039/d6sc06476k",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc05637g",
       "title": "Genomic signatures highlight stress-response evasion and translational tuning as key drivers of Escherichia coli adaptation to fluorinated tryptophans",
       "journal": "Chemical Science",
@@ -6787,19 +7034,6 @@
       "sources": [
         "crossref-fallback"
       ]
-    },
-    {
-      "doi": "10.1039/d6sc05729b",
-      "title": "Programming photoactuation by modulating the degree of charge-separation in DASA-based liquid crystal elastomers",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-14T15:50:54Z",
-      "url": "https://doi.org/10.1039/d6sc05729b",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1038/s41467-026-78775-4",
@@ -16952,19 +17186,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-09-29T14:23:36Z",
       "url": "https://doi.org/10.1039/d6sc02631a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc04167a",
-      "title": "Air-stable sodium dimethylglyoxime as a cathode presodiation additive for high-energy-density sodium-ion batteries",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-09-29T01:07:11Z",
-      "url": "https://doi.org/10.1039/d6sc04167a",
       "sources": [
         "crossref-fallback"
       ],
@@ -362079,24 +362300,56 @@
     }
   ],
   "new_dois": [
-    "10.1039/d6sc06818a",
-    "10.1039/d6sc04449b",
-    "10.1039/d6sc03415b",
-    "10.1039/d6sc07730g",
-    "10.1039/d6sc04425e",
-    "10.1039/d6sc03088b",
-    "10.1039/d6sc07237b",
-    "10.1039/d6sc07578a",
-    "10.1039/d6sc07360c",
-    "10.1039/d6sc07466a",
-    "10.1039/d6sc07639d",
-    "10.1039/d6sc07255k",
-    "10.1039/d6sc05273h",
-    "10.1039/d6sc07797h",
-    "10.1039/d6sc07607f",
-    "10.1039/d6sc07353k",
-    "10.1039/d6sc07077a",
-    "10.1039/d6sc07152j",
-    "10.1039/d6sc06765d"
+    "10.1039/d6sc07402b",
+    "10.1039/d6sc04282a",
+    "10.1039/d6sc02309f",
+    "10.1039/d6sc07933d",
+    "10.1039/d6sc05535d",
+    "10.1039/d6sc05541a",
+    "10.1039/d6sc06597j",
+    "10.1039/d6sc05829a",
+    "10.1039/d6sc05491a",
+    "10.1039/d6sc06494a",
+    "10.1039/d6sc06539b",
+    "10.1039/d6sc06246f",
+    "10.1039/d6sc90236g",
+    "10.1039/d6sc06761a",
+    "10.1039/d6sc05550h",
+    "10.1039/d6sc05729b",
+    "10.1039/d6sc06879k",
+    "10.1039/d6sc06729h",
+    "10.1039/d6sc06590b",
+    "10.1039/d6sc05790j",
+    "10.1039/d6sc06052h",
+    "10.1039/d6sc90234k",
+    "10.1039/d6sc05970h",
+    "10.1039/d6sc90224c",
+    "10.1039/d6sc04283j",
+    "10.1039/d6sc90225a",
+    "10.1039/d6sc06148f",
+    "10.1039/d6sc04703c",
+    "10.1039/d6sc06226a",
+    "10.1039/d6sc05772a",
+    "10.1039/d6sc06161c",
+    "10.1039/d6sc04701g",
+    "10.1039/d6sc06038b",
+    "10.1039/d6sc03354g",
+    "10.1039/d6sc06571f",
+    "10.1039/d6sc06546e",
+    "10.1039/d6sc05649k",
+    "10.1039/d6sc07015a",
+    "10.1039/d6sc90235a",
+    "10.1039/d6sc04298h",
+    "10.1039/d6sc06418c",
+    "10.1039/d6sc06852a",
+    "10.1039/d6sc06476k",
+    "10.1039/d6sc06909f",
+    "10.1039/d6sc07314j",
+    "10.1039/d6sc07283f",
+    "10.1039/d6sc07497a",
+    "10.1039/d6sc06417e",
+    "10.1039/d6sc07282h",
+    "10.1039/d6sc07149j",
+    "10.1039/d6sc04167a"
   ]
 }
