@@ -1,25 +1,64 @@
 {
-  "checked_at": "2026-12-05T11:32:49+09:00",
+  "checked_at": "2026-12-06T10:48:57+09:00",
   "journal_count": 12,
-  "new_count": 15,
-  "total_count": 30089,
+  "new_count": 8,
+  "total_count": 30090,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-05",
+  "scope_end": "2026-12-06",
   "source_mode": "publisher-only",
   "articles": [
     {
-      "doi": "10.1039/d6sc04758k",
-      "title": "Catalytic C–S bond cleavage of simple sulfides with productive retention of thiol fragments",
+      "doi": "10.1039/d6sc04282a",
+      "title": "Hydrogen spillover as an interfacial strategy for nitrate electroreduction to ammonia",
       "journal": "Chemical Science",
       "journal_short": "Chem. Sci.",
       "published_date": "2026-01-01",
-      "indexed_at": "2026-12-04T23:49:49Z",
-      "url": "https://doi.org/10.1039/d6sc04758k",
+      "indexed_at": "2026-12-05T17:39:28Z",
+      "url": "https://doi.org/10.1039/d6sc04282a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc03942a",
+      "title": "Engineering asymmetric solvation structures for synergistically boosted quasi-solid thermocells",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-05T13:58:27Z",
+      "url": "https://doi.org/10.1039/d6sc03942a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc02479c",
+      "title": "Photoinduced interface reconstruction of Cu 2 O sub-nanocluster-oxygen-rich TiO 2+ x heterostructures enabling efficient nitrate-to-ammonia electrosynthesis at industrial current densities",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-05T11:49:46Z",
+      "url": "https://doi.org/10.1039/d6sc02479c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc08023e",
+      "title": "Ring-size-dependent conformational lock in cyclic ethers mediating a critical weak-solvation state for durable high-voltage Li metal batteries",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-05T11:02:54Z",
+      "url": "https://doi.org/10.1039/d6sc08023e",
       "sources": [
         "crossref-fallback"
       ],
@@ -31,8 +70,84 @@
       "journal": "Chemical Science",
       "journal_short": "Chem. Sci.",
       "published_date": "2026-01-01",
-      "indexed_at": "2026-12-04T17:56:35Z",
+      "indexed_at": "2026-12-05T05:27:53Z",
       "url": "https://doi.org/10.1039/d6sc00831c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc03678c",
+      "title": "Structural engineering in MOFs and COFs for challenging CO 2 adsorption",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-05T04:45:12Z",
+      "url": "https://doi.org/10.1039/d6sc03678c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc03065c",
+      "title": "Purely organic room-temperature phosphorescence sensitizers for OLEDs",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-05T02:54:30Z",
+      "url": "https://doi.org/10.1039/d6sc03065c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc04167a",
+      "title": "Air-stable sodium dimethylglyoxime as a cathode presodiation additive for high-energy-density sodium-ion batteries",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-05T02:52:15Z",
+      "url": "https://doi.org/10.1039/d6sc04167a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1002/jcc.70587",
+      "title": "Efficient Multipolar Electrostatics Prediction in RNA via Multi‐Output Gaussian Process Regression",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-04",
+      "indexed_at": "2026-12-05T10:03:52Z",
+      "url": "https://doi.org/10.1002/jcc.70587",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70594",
+      "title": "Spin‐Resolved Reaction‐Network Exploration in AutoMeKin With Minimum‐Energy‐Crossing‐Point Localization and an ⟨ S 2 ⟩ Single‐Reference Check",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-04",
+      "indexed_at": "2026-12-05T10:03:48Z",
+      "url": "https://doi.org/10.1002/jcc.70594",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
+    {
+      "doi": "10.1039/d6sc04758k",
+      "title": "Catalytic C–S bond cleavage of simple sulfides with productive retention of thiol fragments",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-04T23:49:49Z",
+      "url": "https://doi.org/10.1039/d6sc04758k",
       "sources": [
         "crossref-fallback"
       ],
@@ -50,18 +165,6 @@
         "crossref-fallback"
       ],
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1002/jcc.70587",
-      "title": "Efficient Multipolar Electrostatics Prediction in RNA via Multi‐Output Gaussian Process Regression",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-12-04",
-      "indexed_at": "2026-12-04T15:05:27Z",
-      "url": "https://doi.org/10.1002/jcc.70587",
-      "sources": [
-        "crossref-fallback"
-      ]
     },
     {
       "doi": "10.1039/d6sc08005g",
@@ -129,18 +232,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1002/jcc.70594",
-      "title": "Spin‐Resolved Reaction‐Network Exploration in AutoMeKin With Minimum‐Energy‐Crossing‐Point Localization and an ⟨ S 2 ⟩ Single‐Reference Check",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-12-04",
-      "indexed_at": "2026-12-04T11:05:43Z",
-      "url": "https://doi.org/10.1002/jcc.70594",
-      "sources": [
-        "crossref-fallback"
-      ]
-    },
-    {
       "doi": "10.1039/d6sc07730g",
       "title": "Shared chemistry and complementarity between water microdroplets and arc plasmas in prebiotic chemistry on early Earth",
       "journal": "Chemical Science",
@@ -180,19 +271,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc04282a",
-      "title": "Hydrogen spillover as an interfacial strategy for nitrate electroreduction to ammonia",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-12-04T08:36:23Z",
-      "url": "https://doi.org/10.1039/d6sc04282a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc01888b",
       "title": "Residual metal single-atom catalysis: enhanced photocatalytic hydrogen production via ligand-modulated d-orbital splitting",
       "journal": "Chemical Science",
@@ -211,7 +289,7 @@
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-12-03",
-      "indexed_at": "2026-12-04T15:06:54Z",
+      "indexed_at": "2026-12-05T10:03:51Z",
       "url": "https://doi.org/10.1002/jcc.70506",
       "sources": [
         "crossref-fallback"
@@ -223,7 +301,7 @@
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-12-03",
-      "indexed_at": "2026-12-04T15:06:02Z",
+      "indexed_at": "2026-12-05T10:03:50Z",
       "url": "https://doi.org/10.1002/jcc.70519",
       "sources": [
         "crossref-fallback"
@@ -1140,19 +1218,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc04167a",
-      "title": "Air-stable sodium dimethylglyoxime as a cathode presodiation additive for high-energy-density sodium-ion batteries",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-12-02T00:52:31Z",
-      "url": "https://doi.org/10.1039/d6sc04167a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc06692e",
       "title": "Heme sequestration and signaling in molecular condensates",
       "journal": "Chemical Science",
@@ -1517,24 +1582,12 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1002/jcc.70585",
-      "title": "Negative Fragmentation Approach to Investigate the Backbone Hydrogen‐Bond Energies for Protein Secondary Structures",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-11-29",
-      "indexed_at": "2026-12-04T15:06:55Z",
-      "url": "https://doi.org/10.1002/jcc.70585",
-      "sources": [
-        "crossref-fallback"
-      ]
-    },
-    {
       "doi": "10.1002/jcc.70588",
       "title": "State‐Resolved Valence‐to‐Core X‐ray Emission Spectroscopy of Microsolvated Na + Clusters: Probing Local Hydration and Metal–Ligand Interactions",
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-11-29",
-      "indexed_at": "2026-11-30T15:52:48Z",
+      "indexed_at": "2026-12-05T10:03:56Z",
       "url": "https://doi.org/10.1002/jcc.70588",
       "sources": [
         "crossref-fallback"
@@ -1546,8 +1599,20 @@
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-11-29",
-      "indexed_at": "2026-11-30T05:05:19Z",
+      "indexed_at": "2026-12-05T10:03:50Z",
       "url": "https://doi.org/10.1002/jcc.70597",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70585",
+      "title": "Negative Fragmentation Approach to Investigate the Backbone Hydrogen‐Bond Energies for Protein Secondary Structures",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-11-29",
+      "indexed_at": "2026-12-05T10:03:49Z",
+      "url": "https://doi.org/10.1002/jcc.70585",
       "sources": [
         "crossref-fallback"
       ]
@@ -1852,12 +1917,24 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
+      "doi": "10.1002/jcc.70592",
+      "title": "Benchmark Study of Density Functional Methods for Closed‐Shell Pd ( II ) Elementary Steps Relevant to Carbonylation Chemistry",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-11-25",
+      "indexed_at": "2026-12-05T10:03:52Z",
+      "url": "https://doi.org/10.1002/jcc.70592",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
+    {
       "doi": "10.1002/jcc.70586",
       "title": "Hardware‐Assisted Sample‐Based Quantum Diagonalization for Molecular Potential‐Energy Curves",
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-11-25",
-      "indexed_at": "2026-12-04T15:08:29Z",
+      "indexed_at": "2026-12-05T10:03:49Z",
       "url": "https://doi.org/10.1002/jcc.70586",
       "sources": [
         "crossref-fallback"
@@ -2358,18 +2435,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1002/jcc.70592",
-      "title": "Benchmark Study of Density Functional Methods for Closed‐Shell Pd ( II ) Elementary Steps Relevant to Carbonylation Chemistry",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-11-25",
-      "indexed_at": "2026-11-25T09:21:28Z",
-      "url": "https://doi.org/10.1002/jcc.70592",
-      "sources": [
-        "crossref-fallback"
-      ]
-    },
-    {
       "doi": "10.1039/d6sc07102c",
       "title": "Stannylene ambiphilicity enables formation of a trimetallic complex",
       "journal": "Chemical Science",
@@ -2401,7 +2466,7 @@
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-11-24",
-      "indexed_at": "2026-12-04T15:08:06Z",
+      "indexed_at": "2026-12-05T10:03:50Z",
       "url": "https://doi.org/10.1002/jcc.70581",
       "sources": [
         "crossref-fallback"
@@ -2603,25 +2668,25 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1002/jcc.70590",
-      "title": "Deep Learning Structural Ensembles as Proxies for Protein Flexibility",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T07:12:00Z",
-      "url": "https://doi.org/10.1002/jcc.70590",
-      "sources": [
-        "crossref-fallback"
-      ]
-    },
-    {
       "doi": "10.1002/jcc.70558",
       "title": "L‐ SVECV ‐f12: DLPNO ‐ CCSD (T) Composite Method for Accurate Barrier Heights and Rate Constants of Atmospheric Reactions",
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T05:13:39Z",
+      "indexed_at": "2026-12-05T10:03:52Z",
       "url": "https://doi.org/10.1002/jcc.70558",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70590",
+      "title": "Deep Learning Structural Ensembles as Proxies for Protein Flexibility",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-11-23",
+      "indexed_at": "2026-12-05T10:03:51Z",
+      "url": "https://doi.org/10.1002/jcc.70590",
       "sources": [
         "crossref-fallback"
       ]
@@ -2996,7 +3061,7 @@
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-11-18",
-      "indexed_at": "2026-11-19T04:18:28Z",
+      "indexed_at": "2026-12-05T10:03:50Z",
       "url": "https://doi.org/10.1002/jcc.70523",
       "sources": [
         "crossref-fallback"
@@ -3372,7 +3437,7 @@
       "journal": "Journal of Computational Chemistry",
       "journal_short": "J. Comput. Chem.",
       "published_date": "2026-11-17",
-      "indexed_at": "2026-11-18T09:19:16Z",
+      "indexed_at": "2026-12-05T10:03:49Z",
       "url": "https://doi.org/10.1002/jcc.70541",
       "sources": [
         "crossref-fallback"
@@ -3490,19 +3555,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-11-17T05:11:11Z",
       "url": "https://doi.org/10.1039/d6sc03244c",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc03678c",
-      "title": "Structural engineering in MOFs and COFs for challenging CO 2 adsorption",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-11-17T03:54:04Z",
-      "url": "https://doi.org/10.1039/d6sc03678c",
       "sources": [
         "crossref-fallback"
       ],
@@ -6890,19 +6942,6 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
-      "doi": "10.1039/d6sc03065c",
-      "title": "Purely organic room-temperature phosphorescence sensitizers for OLEDs",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-16T00:55:28Z",
-      "url": "https://doi.org/10.1039/d6sc03065c",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1039/d6sc05359a",
       "title": "Excited state distortions reverse the decay lifetime trend in Fe( ii ) phenanthroline complexes",
       "journal": "Chemical Science",
@@ -7892,19 +7931,6 @@
       "sources": [
         "publisher"
       ]
-    },
-    {
-      "doi": "10.1039/d6sc03942a",
-      "title": "Engineering asymmetric solvation structures for synergistically boosted quasi-solid thermocells",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-13T20:35:09Z",
-      "url": "https://doi.org/10.1039/d6sc03942a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1039/d6sc01111j",
@@ -10595,19 +10621,6 @@
       "sources": [
         "publisher"
       ]
-    },
-    {
-      "doi": "10.1039/d6sc02479c",
-      "title": "Photoinduced interface reconstruction of Cu 2 O sub-nanocluster-oxygen-rich TiO 2+ x heterostructures enabling efficient nitrate-to-ammonia electrosynthesis at industrial current densities",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-08T21:16:50Z",
-      "url": "https://doi.org/10.1039/d6sc02479c",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1126/science.aem9877",
@@ -362543,20 +362556,13 @@
     }
   ],
   "new_dois": [
-    "10.1039/d6sc04758k",
-    "10.1039/d6sc00831c",
-    "10.1039/d6sc06593g",
-    "10.1002/jcc.70587",
-    "10.1039/d6sc08005g",
-    "10.1039/d6sc02927b",
-    "10.1039/d6sc06699b",
-    "10.1039/d6sc06018h",
-    "10.1039/d6sc07158a",
-    "10.1002/jcc.70594",
-    "10.1039/d6sc07730g",
-    "10.1039/d6sc07426j",
-    "10.1039/d6sc01349j",
     "10.1039/d6sc04282a",
-    "10.1039/d6sc01888b"
+    "10.1039/d6sc03942a",
+    "10.1039/d6sc02479c",
+    "10.1039/d6sc08023e",
+    "10.1039/d6sc00831c",
+    "10.1039/d6sc03678c",
+    "10.1039/d6sc03065c",
+    "10.1039/d6sc04167a"
   ]
 }
