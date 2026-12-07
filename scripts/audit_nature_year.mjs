@@ -25,6 +25,7 @@ const DOI_PREFIX = "10.1038/" + config.prefix;
 const PAGE_SIZE = 20;
 const merge = process.argv.includes("--merge");
 const daily = process.argv.includes("--daily");
+const overlapOnly = process.argv.includes("--overlap-only");
 
 function normalizeDoi(value) {
   const text = String(value || "");
@@ -120,11 +121,11 @@ async function run() {
   const existing = await existingArticles();
   const previous = JSON.parse(await fs.readFile(OUTPUT,"utf8"));
   const lastAudit = Date.parse(previous.last_full_audit_at || "");
-  const full = !daily || !Number.isFinite(lastAudit) || Date.now()-lastAudit>=7*86400000 || previous.official_total_year!==year;
+  const full = !overlapOnly && (!daily || !Number.isFinite(lastAudit) || Date.now()-lastAudit>=7*86400000 || previous.official_total_year!==year);
   const stopState = {last_success_date:[previous.collected_at,process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0]};
   const baseline = new Set(existing.map(a=>String(a.doi).toLowerCase()));
   const yearDois = new Set(existing.filter(a=>String(a.published_date).startsWith(year+"-")).map(a=>String(a.doi).toLowerCase()));
-  console.log("MODE: "+(full?"full-year audit":"incremental with three overlap pages"));
+  console.log("MODE: "+(full?"full-year audit":overlapOnly?"targeted overlap recheck; not a full-year audit":"incremental with three overlap pages"));
   if (!existing.length) throw new Error("Existing inventory is empty; audit stopped.");
   const chrome = path.join(process.env.ProgramFiles || "C:\\Program Files", "Google", "Chrome", "Application", "chrome.exe");
   const context = await chromium.launchPersistentContext(PROFILE, {
@@ -153,7 +154,15 @@ async function run() {
     let stoppedEarly = false;
     for (let n = 1; n <= totalPages; n++) {
       if (n > 1) await openPage(page, n);
-      const expected = Math.min(PAGE_SIZE, officialTotal - (n - 1) * PAGE_SIZE);
+      let expected = Math.min(PAGE_SIZE, officialTotal - (n - 1) * PAGE_SIZE);
+      if (n === totalPages) {
+        const currentTotal = await readOfficialTotal(page);
+        if (currentTotal !== officialTotal) {
+          console.warn("Live official count changed: "+officialTotal+" -> "+currentTotal+"; full audit cannot be certified against the original snapshot.");
+          expected = Math.min(PAGE_SIZE, currentTotal - (n-1)*PAGE_SIZE);
+          if(expected<1) throw Error("Page no longer exists in current result set.");
+        }
+      }
       let rows = await stablePageRows(page, expected);
       function validateYear(batch) {
         for (const row of batch) if (!row.published_date.startsWith(year + "-"))
@@ -185,7 +194,19 @@ async function run() {
       completedPages=n;
       console.log(n + "/" + totalPages + " page | unique=" + collected.size + " | overlap="+repeated.length);
       if(n%25===0) await checkpoint("in-progress; not merged");
-      if (!full && !overlaps.size) { const d = JournalStopPolicy.advance(stopState,rows,baseline,SCOPE_START); console.log("POLICY: new="+d.fresh+", newest="+d.newest+", zero_streak="+d.streak); if(d.stop && n<totalPages){if(yearDois.size===officialTotal){stoppedEarly=true;break;} console.log("Official total mismatch: continuing full scan (local union="+yearDois.size+", official="+officialTotal+")");} }
+      if (!full && !repeated.length) {
+        const d = JournalStopPolicy.advance(stopState,rows,baseline,SCOPE_START);
+        console.log("POLICY: new="+d.fresh+", newest="+d.newest+", zero_streak="+d.streak);
+        if(d.stop && n<totalPages){
+          if(overlapOnly || (!overlaps.size && yearDois.size===officialTotal)){
+            stoppedEarly=true;break;
+          }
+          console.log("Official total or overlap mismatch: continuing full scan (local union="+yearDois.size+", official="+officialTotal+")");
+        }
+      } else if (!full) {
+        stopState.zero_streak=0;
+        console.log("POLICY: overlapping page; clean-page streak reset.");
+      }
       else if(full) {
         const fresh=rows.filter(a=>!baseline.has(a.doi)).length;
         console.log("AUDIT PAGE: new="+fresh+", newest="+rows.map(a=>a.published_date).sort().at(-1));
@@ -196,7 +217,8 @@ async function run() {
     // neighborhoods around observed overlaps before declaring a full audit.
     await openPage(page,1);
     const finalTotal=await readOfficialTotal(page);
-    if(finalTotal!==officialTotal) throw Error("Official count changed during scan: "+officialTotal+" -> "+finalTotal+"; inventory unchanged.");
+    if(finalTotal!==officialTotal && !(overlapOnly && stoppedEarly)) throw Error("Official count changed during scan: "+officialTotal+" -> "+finalTotal+"; inventory unchanged.");
+    if(finalTotal!==officialTotal) console.warn("Live count changed: "+officialTotal+" -> "+finalTotal+"; targeted recovery only, not a full audit.");
     if(!stoppedEarly && collected.size<officialTotal && overlaps.size) {
       const revisit=[...new Set([...overlaps].flatMap(n=>[n-1,n,n+1]))].filter(n=>n>=1&&n<=totalPages).sort((a,b)=>a-b);
       for(const n of revisit) {
@@ -214,12 +236,13 @@ async function run() {
       if(await readOfficialTotal(page)!==officialTotal)throw Error("Official count changed during revisit; inventory unchanged.");
     }
     if (!stoppedEarly && collected.size !== officialTotal) throw new Error("Official count mismatch: unique="+collected.size+", official="+officialTotal+"; inventory unchanged.");
-    if(overlaps.size) console.log("Overlap reconciliation: "+collected.size+" unique DOI(s); stable official total="+officialTotal+".");
+    if(overlaps.size) console.log("Overlap reconciliation: "+collected.size+" unique DOI(s); initial official total="+officialTotal+".");
     await checkpoint("scan completed; not yet merged");
     const known = new Map(existing.map(a => [String(a.doi).toLowerCase(), a]));
     const missing = [...collected.values()].filter(a => !known.has(a.doi));
     const localOnly = stoppedEarly ? [] : existing.filter(a => String(a.published_date).startsWith(year + "-") && !collected.has(String(a.doi).toLowerCase()));
-    console.log((stoppedEarly ? "INCREMENTAL (local-only not checked): official=" : "AUDIT: official=") + officialTotal + ", local year=" + existing.filter(a => String(a.published_date).startsWith(year + "-")).length + ", missing=" + missing.length + ", local-only=" + (stoppedEarly ? "not checked" : localOnly.length));
+    console.log((stoppedEarly ? "INCREMENTAL (local-only not checked): official=" : "AUDIT: official=") + finalTotal + ", local year=" + existing.filter(a => String(a.published_date).startsWith(year + "-")).length + ", missing=" + missing.length + ", local-only=" + (stoppedEarly ? "not checked" : localOnly.length));
+    console.log("Local union year count="+yearDois.size+", official year count="+finalTotal+", count gap="+(finalTotal-yearDois.size));
     for (const row of missing) console.log("MISSING " + row.published_date + " " + row.doi + " " + row.title);
     for (const row of localOnly) console.log("LOCAL_ONLY " + row.published_date + " " + row.doi);
     if (merge) {
@@ -228,7 +251,8 @@ async function run() {
       const articles = [...known.values()].sort((a,b) => b.published_date.localeCompare(a.published_date) || b.doi.localeCompare(a.doi));
       const payload = JSON.parse(await fs.readFile(OUTPUT, "utf8"));
       if(payload.collected_at!==previous.collected_at) throw Error("Inventory changed during scan; refusing overwrite.");
-      Object.assign(payload, { collected_at: new Date().toISOString(), official_total: officialTotal, official_total_year: year, collection_mode: stoppedEarly ? "date-plus-3-pages" : "full-year-audit", stopped_on_known_doi: false, ...(!stoppedEarly ? {last_full_audit_at:new Date().toISOString()} : {}), article_count: articles.length, articles });
+      Object.assign(payload, { collected_at: new Date().toISOString(), official_total: finalTotal, official_total_year: year, collection_mode: stoppedEarly ? (overlapOnly ? "targeted-overlap-recovery" : "date-plus-3-pages") : "full-year-audit", stopped_on_known_doi: false, ...(!stoppedEarly ? {last_full_audit_at:new Date().toISOString()} : {}), article_count: articles.length, articles });
+      if (stoppedEarly && overlapOnly) console.warn("Targeted recheck complete; full-year audit remains pending.");
       const temp = OUTPUT + ".audit.tmp";
       await fs.writeFile(temp, JSON.stringify(payload, null, 2) + "\n", "utf8");
       await fs.rename(temp, OUTPUT);
