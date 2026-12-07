@@ -8,13 +8,15 @@
     "collect:science": "node scripts/receive_science_collection.mjs",
     "collect:nature": "node scripts/receive_publisher_collection.mjs nature",
     "collect:nature-main": "node scripts/collect_nature_main.mjs",
-    "collect:nature-machine-intelligence": "node scripts/collect_nature_machine_intelligence.mjs",
-    "collect:nature-chemistry": "node scripts/receive_publisher_collection.mjs nature-chemistry",
+    "collect:nature-machine-intelligence": "node scripts/audit_nature_year.mjs nature-machine-intelligence --merge",
+    "collect:nature-chemistry": "node scripts/audit_nature_year.mjs nature-chemistry --merge",
     "collect:jctc": "node scripts/receive_publisher_collection.mjs jctc",
     "collect:jcim": "node scripts/receive_publisher_collection.mjs jcim",
     "collect:jpcl": "node scripts/receive_publisher_collection.mjs jpcl",
     "collect:jcc": "node scripts/receive_publisher_collection.mjs jcc",
-    "collect:angew": "node scripts/receive_publisher_collection.mjs angew"
+    "collect:angew": "node scripts/receive_publisher_collection.mjs angew",
+    "collect:nature-machine-intelligence:legacy": "node scripts/collect_nature_machine_intelligence.mjs",
+    "collect:nature-chemistry:legacy": "node scripts/receive_publisher_collection.mjs nature-chemistry"
   },
   "dependencies": {
     "playwright-core": "^1.54.2"
