@@ -117,6 +117,12 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     return true;
   }
 
+  if (message?.type === "jacs-error") {
+    fetch(`${RECEIVER}/error`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(message.payload)})
+      .then(async r=>{if(!r.ok)throw Error("JACS error endpoint HTTP "+r.status);sendResponse({ok:true,payload:await r.json()});})
+      .catch(e=>sendResponse({ok:false,error:e.message}));
+    return true;
+  }
   if (message?.type === "cancel") {
     fetch(`${RECEIVER}/cancel`, { method: "POST" })
       .then((response) => {

@@ -1,6 +1,6 @@
 const STATE_KEY = "jacsCollectorState";
 const CUTOFF = "2025-01-01";
-const COLLECTOR_BUILD = "2.1.0";
+const COLLECTOR_BUILD = "2.1.2";
 const BACKFILL_URL = "https://pubs.acs.org/jacsat/search-results?sort=Date+-+Newest+First&f_JournalID=1000059&f_ContentType=Journal+Articles&fl_SiteID=1000113&qb=%7B%22q%22%3A%22%22%7D&rg_PublicationDate=2025-01-01%20TO%202026-01-01&page=1#jacs-auto";
 const ARTICLE_FILTER = 'input.chkSelect[data-redirect-url*="f_ContentType=Journal+Articles"]';
 const ARTICLE_ITEMS = ".sr-list";
@@ -281,11 +281,22 @@ async function finish(state, reason) {
   setPanel(`완료: ${result.article_count}편 저장`, false);
 }
 
+let activePage = false;
+
+async function reportJacsError(error) {
+  setPanel(`오류: ${error.message}`, false);
+  await sendMessage({type:"jacs-error",payload:{page:new URL(location.href).searchParams.get("page"),message:error.message}}).catch(console.warn);
+}
+
 async function processCurrentPage() {
   const state = await loadState();
-  if (!state?.running) return;
+  if (!state?.running || activePage) return;
+  activePage = true;
   const pageNumber = new URL(location.href).searchParams.get("page") || "?";
   setPanel(`진단: ${pageNumber}페이지 진입 · 누적 ${state.articles.length}편`, true);
+  const currentUrl = new URL(location.href);
+  if (state.mode==="incremental" && [...currentUrl.searchParams.keys()].some(k=>/publication|date|from|to|range/i.test(k))) throw Error("Unexpected publication date filter: "+currentUrl.search);
+  if (state.mode==="incremental" && currentUrl.searchParams.get("sort")!=="Date - Newest First") throw Error("Unexpected search sorting.");
 
   if (!location.search.includes("f_ContentType=Journal+Articles") && !location.search.includes("f_ContentType=Journal%20Articles")) {
     const filter = document.querySelector(ARTICLE_FILTER);
@@ -295,7 +306,8 @@ async function processCurrentPage() {
     }
     setPanel(`진단: ${pageNumber}페이지 · 필터 클릭`, true);
     filter.click();
-    setTimeout(() => processCurrentPage().catch((error) => setPanel(`오류: ${error.message}`, false)), 4000);
+    activePage = false;
+    setTimeout(() => processCurrentPage().catch(reportJacsError), 4000);
     return;
   }
 
@@ -323,11 +335,14 @@ async function processCurrentPage() {
       await finish(state, "all-ranges");
       return;
     }
+    if(state.mode==="incremental") throw Error(`Page ${pageNumber}: stable article results unavailable; DOI links=${doiLinks}; title=${title}`);
+    activePage=false;
     setPanel(`진단: ${pageNumber}페이지 · 논문 블록 0개 · DOI 링크 ${doiLinks}개 · ${title} · 10초 후 재시도`, true);
     setTimeout(() => processCurrentPage().catch((retryError) => setPanel(`오류: ${retryError.message}`, false)), 10000);
     return;
   }
 
+  if(state.mode==="incremental" && pageNumber==="1" && state.newest_existing_date && rows.map(r=>r.published_date).sort().at(-1)<state.newest_existing_date) throw Error("First page older than newest existing DOI; check date filter and search ordering.");
   const known = new Set(state.known_dois);
   const collected = new Set(state.articles.map((article) => article.doi));
   const newRows = rows.filter(row => row.published_date >= CUTOFF && !known.has(row.doi) && !collected.has(row.doi));
@@ -360,13 +375,22 @@ async function processCurrentPage() {
   state.pages += 1;
   state.page_stats = [...(state.page_stats || []), pageStat];
   await saveState(state);
-  await sendMessage({ type: "progress", payload: pageStat });
+  await sendMessage({ type: "progress", payload: {...pageStat, articles: newRows} });
   setPanel(`${pageNumber}페이지 · 카드 ${pageStat.visible_cards} · DOI ${pageStat.unique_dois} · 신규 ${pageStat.new_dois} · 중복 ${pageStat.duplicate_dois} · 누적 ${state.articles.length}편`, true);
   if (stopReason) {
     await finish(state, stopReason);
     return;
   }
 
+  if (state.mode === "incremental") {
+    if (state.pages >= 1000) throw Error("Page limit reached before verified boundary.");
+    const nextUrl = new URL(location.href);
+    nextUrl.searchParams.set("page",String(Number(pageNumber)+1));
+    nextUrl.hash="jacs-auto";
+    setPanel(`진단: ${pageNumber}페이지 완료 · 다음 페이지로 이동`,true);
+    setTimeout(()=>location.replace(nextUrl.toString()),5000);
+    return;
+  }
   const next = document.querySelector("button.sr-nav-next, a.sr-nav-next");
   if (!next) {
     if (state.mode === "incremental") throw new Error("Next control missing before verified boundary.");
@@ -378,7 +402,8 @@ async function processCurrentPage() {
   setTimeout(() => {
     next.scrollIntoView({ block: "center" });
     next.click();
-    setTimeout(() => processCurrentPage().catch((error) => setPanel(`오류: ${error.message}`, false)), 4000);
+    activePage=false;
+    setTimeout(() => processCurrentPage().catch(reportJacsError), 4000);
   }, delay);
 }
 
@@ -391,6 +416,7 @@ async function startCollection() {
     mode: baseline.force_baseline || !baseline.known_dois.length ? "baseline" : "incremental",
     known_dois: baseline.known_dois,
     last_success_date: baseline.last_success_date,
+    newest_existing_date: baseline.newest_existing_date,
     articles: [],
     pages: 0,
     ranges: [],
@@ -413,6 +439,7 @@ async function startCollection() {
       cleaned = true;
     }
   }
+  if(startUrl.searchParams.get("sort")!=="Date - Newest First"){startUrl.searchParams.set("sort","Date - Newest First");cleaned=true;}
   if (cleaned || startUrl.searchParams.get("page") !== "1") {
     startUrl.searchParams.set("page", "1");
     startUrl.hash = "jacs-auto";
@@ -435,9 +462,8 @@ function installPanel() {
 
 installPanel();
 loadState().then((state) => {
-  if (state?.running) {
-    processCurrentPage().catch((error) => setPanel(`오류: ${error.message}`, false));
-  } else if (location.hash === "#jacs-auto") {
-    startCollection().catch((error) => setPanel(`오류: ${error.message}`, false));
-  }
-});
+  const first=Number(new URL(location.href).searchParams.get("page")||"1")===1;
+  const auto=location.hash==="#jacs-auto";
+  if(auto && (first && state?.mode!=="baseline" || !state?.running)) return startCollection();
+  if(state?.running) return processCurrentPage();
+}).catch(reportJacsError);

@@ -11,11 +11,13 @@ const PAGE_STATS_OUTPUT = path.join(ROOT, "diagnostics", "jacs-page-stats.json")
 const CUTOFF = "2025-01-01";
 const PORT = 47821;
 const PROFILE_DIR = process.env.ACS_CHROME_PROFILE_DIR || "Profile 1";
-const START_PAGE = Math.max(1, Number(process.env.JACS_START_PAGE || 1));
+const START_PAGE = 1; // A verified incremental scan must start at the newest results.
 const OPEN_BROWSER = process.env.JACS_OPEN_BROWSER !== "0";
 const IDLE_TIMEOUT_MS = Number(process.env.PUBLISHER_IDLE_TIMEOUT_MS || 180_000);
-const URL = `https://pubs.acs.org/jacsat/search-results?sort=Date+-+Newest+First&f_JournalID=1000059&f_ContentType=Journal+Articles&fl_SiteID=1000113&qb=%7B%22q%22%3A%22%22%7D&rg_PublicationDate=2025-01-01%20TO%202026-01-01&page=${START_PAGE}#jacs-auto`;
+const URL = `https://pubs.acs.org/jacsat/search-results?sort=Date+-+Newest+First&f_JournalID=1000059&f_ContentType=Journal+Articles&fl_SiteID=1000113&qb=%7B%22q%22%3A%22%22%7D&page=${START_PAGE}#jacs-auto`;
 let lastActivityAt = Date.now();
+const checkpointPath = path.join(ROOT,"diagnostics",`jacs-candidates-${Date.now()}.json`);
+const pending = new Map();
 
 function normalizeDoi(value) {
   const match = String(value || "").toLowerCase().match(/10\.1021\/jacs\.[^?#/]+/);
@@ -70,7 +72,9 @@ const server = http.createServer(async (request, response) => {
       const forceBaseline = existingPayload.scope_start !== CUTOFF || existingPayload.backfill_complete !== true;
       await fs.mkdir(path.dirname(PAGE_STATS_OUTPUT), { recursive: true });
       await fs.writeFile(PAGE_STATS_OUTPUT, "[]\n", "utf8");
+      console.log(`JACS BASELINE: ${existing.length} DOI(s); mode=${forceBaseline ? "baseline" : "incremental"}`);
       json(response, 200, {
+        newest_existing_date: existing.map(a=>String(a.published_date || "")).sort().at(-1) || null,
         known_dois: forceBaseline ? [] : existing.map((item) => normalizeDoi(item.doi)).filter(Boolean),
         force_baseline: forceBaseline,
         last_success_date: [existingPayload.collected_at, process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0] || null,
@@ -78,7 +82,15 @@ const server = http.createServer(async (request, response) => {
       return;
     }
     if (request.method === "POST" && request.url === "/heartbeat") {
-      const pageStat = await readBody(request);
+      const body = await readBody(request);
+      const {articles: candidates = [], ...pageStat} = body;
+      for (const item of candidates) {
+        const doi=normalizeDoi(item.doi);
+        if (doi && item.title && /^\d{4}-\d{2}-\d{2}$/.test(item.published_date) && item.published_date >= CUTOFF) pending.set(doi,{...item,doi});
+      }
+      const tmp=checkpointPath+".tmp";
+      await fs.writeFile(tmp,JSON.stringify({status:"unverified candidates; not merged",articles:[...pending.values()]},null,2)+"\n","utf8");
+      await fs.rename(tmp,checkpointPath);
       let pageStats = [];
       try {
         pageStats = JSON.parse(await fs.readFile(PAGE_STATS_OUTPUT, "utf8"));
@@ -91,6 +103,16 @@ const server = http.createServer(async (request, response) => {
       await fs.writeFile(PAGE_STATS_OUTPUT, `${JSON.stringify(pageStats, null, 2)}\n`, "utf8");
       console.log(`JACS page ${pageStat.page}: cards ${pageStat.visible_cards}, unique DOI ${pageStat.unique_dois}, new ${pageStat.new_dois}, duplicates ${pageStat.duplicate_dois}, total ${pageStat.total_after_page}, zero streak ${pageStat.zero_streak ?? "-"}, newest ${pageStat.latest_date ?? "-"}`);
       json(response, 200, { ok: true });
+      return;
+    }
+    if (request.method === "POST" && request.url === "/error") {
+      const detail = await readBody(request);
+      console.error(`JACS PAGE ERROR: ${detail.page || "?"} | ${detail.message || "unknown"}`);
+      console.error(`Unverified candidate file: ${checkpointPath}`);
+      json(response, 200, {ok:true});
+      clearInterval(idleTimer);
+      process.exitCode=1;
+      setTimeout(()=>server.close(),250);
       return;
     }
     if (request.method === "POST" && request.url === "/cancel") {
@@ -133,6 +155,7 @@ const server = http.createServer(async (request, response) => {
       const temporary = `${OUTPUT}.tmp`;
       await fs.writeFile(temporary, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
       await fs.rename(temporary, OUTPUT);
+      console.log(`JACS COMPLETE: reason=${body.reason}, previous=${existing.length}, total=${articles.length}, net change=${articles.length-existing.length}`);
       json(response, 200, { article_count: articles.length });
       clearInterval(idleTimer);
       setTimeout(() => server.close(), 1000);
@@ -140,6 +163,7 @@ const server = http.createServer(async (request, response) => {
     }
     json(response, 404, { error: "Not found" });
   } catch (error) {
+    console.error(`JACS RECEIVER ERROR: ${error.message}`);
     json(response, 400, { error: error.message });
   }
 });
@@ -160,6 +184,7 @@ server.listen(PORT, "127.0.0.1", () => {
 
 const idleTimer = setInterval(() => {
   if (Date.now() - lastActivityAt < IDLE_TIMEOUT_MS) return;
+  console.error(`Unverified candidate file: ${checkpointPath}`);
   console.warn(`JACS collector received no data for ${Math.round(IDLE_TIMEOUT_MS / 1000)} seconds; preserving the existing inventory; collection failed.`);
   clearInterval(idleTimer);
   server.close();
