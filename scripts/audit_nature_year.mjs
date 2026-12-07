@@ -4,6 +4,7 @@ import path from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
+import "../extension/stop-policy.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const year = String(new Date().getFullYear());
@@ -23,6 +24,7 @@ const SCOPE_START = year + "-01-01";
 const DOI_PREFIX = "10.1038/" + config.prefix;
 const PAGE_SIZE = 20;
 const merge = process.argv.includes("--merge");
+const daily = process.argv.includes("--daily");
 
 function normalizeDoi(value) {
   const text = String(value || "");
@@ -101,6 +103,11 @@ async function openPage(page, pageNumber) {
 
 async function run() {
   const existing = await existingArticles();
+  const previous = JSON.parse(await fs.readFile(OUTPUT,"utf8"));
+  const lastAudit = Date.parse(previous.last_full_audit_at || "");
+  const full = !daily || !Number.isFinite(lastAudit) || Date.now()-lastAudit>=7*86400000 || previous.official_total_year!==year;
+  const stopState = {last_success_date:previous.collected_at};
+  const baseline = new Set(existing.map(a=>String(a.doi).toLowerCase()));
   if (!existing.length) throw new Error("Existing inventory is empty; audit stopped.");
   const chrome = path.join(process.env.ProgramFiles || "C:\\Program Files", "Google", "Chrome", "Application", "chrome.exe");
   const context = await chromium.launchPersistentContext(PROFILE, {
@@ -116,6 +123,7 @@ async function run() {
     if (!Number.isInteger(officialTotal) || officialTotal < 1) throw new Error("Official year count unavailable; inventory unchanged.");
     const totalPages = Math.ceil(officialTotal / PAGE_SIZE);
     console.log(config.label + ": official " + year + " count=" + officialTotal + ", pages=" + totalPages);
+    let stoppedEarly = false;
     for (let n = 1; n <= totalPages; n++) {
       if (n > 1) await openPage(page, n);
       const rows = await stablePageRows(page, Math.min(PAGE_SIZE, officialTotal - (n - 1) * PAGE_SIZE));
@@ -125,13 +133,14 @@ async function run() {
         collected.set(row.doi, row);
       }
       console.log(n + "/" + totalPages + " page | unique=" + collected.size);
+      if (!full) { const d = JournalStopPolicy.advance(stopState,rows,baseline,SCOPE_START); console.log("POLICY: new="+d.fresh+", newest="+d.newest+", zero_streak="+d.streak); if(d.stop && n<totalPages){stoppedEarly=true;break;} }
       if (n < totalPages) await page.waitForTimeout(3000);
     }
-    if (collected.size !== officialTotal) throw new Error("Official count mismatch; inventory unchanged.");
+    if (!stoppedEarly && collected.size !== officialTotal) throw new Error("Official count mismatch; inventory unchanged.");
     const known = new Map(existing.map(a => [String(a.doi).toLowerCase(), a]));
     const missing = [...collected.values()].filter(a => !known.has(a.doi));
-    const localOnly = existing.filter(a => String(a.published_date).startsWith(year + "-") && !collected.has(String(a.doi).toLowerCase()));
-    console.log("AUDIT: official=" + officialTotal + ", local year=" + existing.filter(a => String(a.published_date).startsWith(year + "-")).length + ", missing=" + missing.length + ", local-only=" + localOnly.length);
+    const localOnly = stoppedEarly ? [] : existing.filter(a => String(a.published_date).startsWith(year + "-") && !collected.has(String(a.doi).toLowerCase()));
+    console.log((stoppedEarly ? "INCREMENTAL (local-only not checked): official=" : "AUDIT: official=") + officialTotal + ", local year=" + existing.filter(a => String(a.published_date).startsWith(year + "-")).length + ", missing=" + missing.length + ", local-only=" + localOnly.length);
     for (const row of missing) console.log("MISSING " + row.published_date + " " + row.doi + " " + row.title);
     for (const row of localOnly) console.log("LOCAL_ONLY " + row.published_date + " " + row.doi);
     if (merge) {
@@ -139,7 +148,8 @@ async function run() {
       for (const row of collected.values()) known.set(row.doi, row);
       const articles = [...known.values()].sort((a,b) => b.published_date.localeCompare(a.published_date) || b.doi.localeCompare(a.doi));
       const payload = JSON.parse(await fs.readFile(OUTPUT, "utf8"));
-      Object.assign(payload, { collected_at: new Date().toISOString(), official_total: officialTotal, official_total_year: year, collection_mode: "full-year-audit", stopped_on_known_doi: false, article_count: articles.length, articles });
+      if(payload.collected_at!==previous.collected_at) throw Error("Inventory changed during scan; refusing overwrite.");
+      Object.assign(payload, { collected_at: new Date().toISOString(), official_total: officialTotal, official_total_year: year, collection_mode: stoppedEarly ? "date-plus-3-pages" : "full-year-audit", stopped_on_known_doi: false, ...(!stoppedEarly ? {last_full_audit_at:new Date().toISOString()} : {}), article_count: articles.length, articles });
       const temp = OUTPUT + ".audit.tmp";
       await fs.writeFile(temp, JSON.stringify(payload, null, 2) + "\n", "utf8");
       await fs.rename(temp, OUTPUT);

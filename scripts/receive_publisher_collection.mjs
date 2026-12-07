@@ -134,7 +134,8 @@ const server = http.createServer(async (request, response) => {
         await persistSession();
         console.log(`[${key}] Baseline: ${existing.length} existing DOI(s), ${sessionByDoi.size} checkpoint DOI(s), mode=${mode}`);
       }
-      respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean), checkpoint_count: sessionByDoi.size });
+      const payload = await fs.readFile(output, "utf8").then(JSON.parse).catch(e => {if(e.code==="ENOENT") return {}; throw e;});
+      respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean), checkpoint_count: sessionByDoi.size, last_success_date: payload.collected_at || null });
       return;
     }
     if (request.method === "POST" && request.url === "/batch") {
@@ -149,6 +150,7 @@ const server = http.createServer(async (request, response) => {
       }
       await persistSession();
       batchNumber += 1;
+      if (body.policy) console.log(`[${key}] POLICY: new=${body.policy.fresh}, newest=${body.policy.newest}, zero_streak=${body.policy.streak}`);
       console.log(`[${key}] Batch ${batchNumber}: received=${incoming.length}, added=${sessionByDoi.size - before}, checkpoint=${sessionByDoi.size}`);
       respond(response, 200, { article_count: sessionByDoi.size, received_count: incoming.length, added_count: sessionByDoi.size - before });
       return;

@@ -1,4 +1,4 @@
-const SCIENCE_STATE_KEY = "scienceCollectorState";
+const SCIENCE_STATE_KEY = "scienceCollectorStateV21";
 const SCIENCE_CUTOFF = "2026-01-01";
 
 function normalizeScienceDoi(value) {
@@ -111,7 +111,6 @@ async function waitForScienceRows() {
     previous = rows.length;
     await new Promise((resolve) => setTimeout(resolve, 1000));
   }
-  if (best.length) return best;
   throw new Error("Research Articles 섹션 또는 논문 카드를 읽지 못했습니다.");
 }
 
@@ -137,11 +136,10 @@ async function processScienceIssue() {
 
   const known = new Set(state.known_dois);
   const collected = new Set(state.articles.map((article) => article.doi));
-  let foundKnown = false;
+  const decision = state.mode === "incremental" ? JournalStopPolicy.advance(state, rows, known, SCIENCE_CUTOFF) : null;
   for (const row of rows) {
     if (!row.published_date) throw new Error(`발행일을 읽지 못했습니다: ${row.doi}`);
     if (row.published_date < SCIENCE_CUTOFF) continue;
-    if (state.mode === "incremental" && known.has(row.doi)) foundKnown = true;
     if (!collected.has(row.doi)) {
       state.articles.push(row);
       collected.add(row.doi);
@@ -153,14 +151,9 @@ async function processScienceIssue() {
   const previous = previousIssueLink();
   sciencePanel(`${state.issues}개 호 · 이번 호 ${rows.length}편 · 누적 ${state.articles.length}편 · ${issueDate}`, true);
 
-  if (foundKnown) {
-    await finishScience(state, "known-doi");
-    return;
-  }
-  if (rows.length < 20) {
-    await finishScience(state, "short-page");
-    return;
-  }
+  await scienceMessage({type:"science-progress",payload:{issues:state.issues,date:issueDate,new_dois:decision?.fresh,zero_streak:decision?.streak}});
+  if (decision?.stop) { await finishScience(state,"date-plus-3-pages"); return; }
+  if (!previous && state.mode === "incremental" && issueDate >= SCIENCE_CUTOFF) throw new Error("Previous issue missing before verified boundary.");
   if (issueDate < SCIENCE_CUTOFF || !previous) {
     await finishScience(state, issueDate < SCIENCE_CUTOFF ? "cutoff" : "last-issue");
     return;
@@ -175,6 +168,7 @@ async function startScienceCollection() {
     running: true,
     mode: baseline.known_dois.length ? "incremental" : "baseline",
     known_dois: baseline.known_dois,
+    last_success_date: baseline.last_success_date,
     articles: [],
     issues: 0,
     visited: [],

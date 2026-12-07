@@ -2,6 +2,10 @@ $ErrorActionPreference = "Stop"
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $LogPath = Join-Path $RepoRoot "diagnostics\official-publisher-update.log"
 Set-Location $RepoRoot
+foreach ($name in @("ACS_CHROME_PROFILE_DIR", "SCIENCE_CHROME_PROFILE_DIR", "PUBLISHER_CHROME_PROFILE_DIR")) {
+    if (-not [Environment]::GetEnvironmentVariable($name)) { [Environment]::SetEnvironmentVariable($name, "Default") }
+}
+$Failures = [System.Collections.Generic.List[string]]::new()
 
 function Invoke-Collector {
     param(
@@ -25,6 +29,10 @@ function Invoke-Collector {
             throw "$Label collector failed with exit code $LASTEXITCODE."
         }
     }
+    catch {
+        $Failures.Add("$Label : $($_.Exception.Message)")
+        Write-Warning "$Label FAILED: $($_.Exception.Message)"
+    }
     finally {
         if ($null -eq $previousIdleTimeout) {
             Remove-Item Env:PUBLISHER_IDLE_TIMEOUT_MS -ErrorAction SilentlyContinue
@@ -40,6 +48,7 @@ Start-Transcript -Path $LogPath -Append
 try {
     Write-Host "[1/15] Updating the local repository"
     git pull --ff-only
+    if ($LASTEXITCODE -ne 0) { throw "Git pull failed." }
 
     Write-Host "[2/15] JACS"
     Invoke-Collector -Label "JACS" -Script "scripts/receive_acs_collection.mjs"
@@ -48,16 +57,16 @@ try {
     Invoke-Collector -Label "Science Research Articles" -Script "scripts/receive_science_collection.mjs"
 
     Write-Host "[4/15] Nature Communications"
-    Invoke-Collector -Label "Nature Communications" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("nature")
+    Invoke-Collector -Label "Nature Communications" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature", "--merge", "--daily")
 
     Write-Host "[5/15] Nature"
-    Invoke-Collector -Label "Nature" -Script "scripts/collect_nature_main.mjs"
+    Invoke-Collector -Label "Nature" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-main", "--merge", "--daily")
 
     Write-Host "[6/15] Nature Machine Intelligence"
-    Invoke-Collector -Label "Nature Machine Intelligence" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-machine-intelligence", "--merge")
+    Invoke-Collector -Label "Nature Machine Intelligence" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-machine-intelligence", "--merge", "--daily")
 
     Write-Host "[7/15] Nature Chemistry"
-    Invoke-Collector -Label "Nature Chemistry" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-chemistry", "--merge")
+    Invoke-Collector -Label "Nature Chemistry" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-chemistry", "--merge", "--daily")
 
     Write-Host "[8/15] JCTC"
     Invoke-Collector -Label "JCTC" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jctc")
@@ -99,12 +108,16 @@ try {
         data/articles.json data/seen_dois.json
     if (git diff --cached --quiet) {
         Write-Host "No publisher metadata changes were found."
+        if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
         exit 0
     }
 
     $Date = Get-Date -Format "yyyy-MM-dd"
     git commit -m "Update official publisher inventories ($Date)"
+    if ($LASTEXITCODE -ne 0) { throw "Git commit failed." }
     git push
+    if ($LASTEXITCODE -ne 0) { throw "Git push failed; local commit retained." }
+    if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
 }
 finally {
     Stop-Transcript

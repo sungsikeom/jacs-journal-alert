@@ -1,6 +1,6 @@
 const PUBLISHER_STATE_KEY = "publisherCollectorState";
 const PUBLISHER_CUTOFF = "2026-01-01";
-const PUBLISHER_BUILD = "2.0.2";
+const PUBLISHER_BUILD = "2.1.0";
 const PUBLISHER_MAX_PAGES = 1000;
 const ACS_SEARCH_KEYS = new Set(["jctc", "jcim", "jpcl"]);
 const NATURE_KEYS = new Set(["nature", "nature-main", "nature-machine-intelligence", "nature-chemistry"]);
@@ -212,8 +212,7 @@ async function waitPublisherRows() {
     previous = rows.length;
     await new Promise((resolve) => setTimeout(resolve, 1000));
   }
-  if (best.length) return best;
-  throw new Error("공식 검색 결과를 읽지 못했습니다.");
+  throw new Error("공식 검색 결과를 안정적으로 읽지 못했습니다.");
 }
 
 function nextPublisherPage() {
@@ -316,21 +315,26 @@ async function processPublisherPage() {
   if (!latestState?.running || latestState.run_id !== state.run_id) return;
   const known = new Set(state.known_dois);
   let reason = null;
+  const guarded = state.mode === "incremental" && publisherConfig.key !== "chemical-science";
+  const cutoff = publisherConfig.cutoff || PUBLISHER_CUTOFF;
+  const decision = guarded ? JournalStopPolicy.advance(state, rows, known, cutoff) : null;
+  if (decision?.stop) reason = "date-plus-3-pages";
+  else if (decision?.cutoff) reason = "cutoff";
   const pageRows = [];
   for (const row of rows) {
     if (!row.published_date) throw new Error(`발행일을 읽지 못했습니다: ${row.doi}`);
-    if (row.published_date < (publisherConfig.cutoff || PUBLISHER_CUTOFF)) { reason = "cutoff"; break; }
-    if (state.mode === "incremental" && known.has(row.doi)) { reason = "known-doi"; break; }
-    pageRows.push(row);
+    if (row.published_date < cutoff) { if (!guarded) reason="cutoff"; continue; }
+    if (!guarded && state.mode === "incremental" && known.has(row.doi)) { reason="known-doi"; break; }
+    if (!guarded || !known.has(row.doi)) pageRows.push(row);
   }
-  if (!reason && NATURE_KEYS.has(publisherConfig.key) && pageRows.length !== rows.length) {
+  if (!guarded && !reason && NATURE_KEYS.has(publisherConfig.key) && pageRows.length !== rows.length) {
     throw new Error(`Nature 페이지 검증 실패: 감지 ${rows.length}편, 전송 ${pageRows.length}편`);
   }
-  const batch = await publisherMessage({ type: "publisher-batch", payload: { articles: pageRows } });
-  if (!reason && NATURE_KEYS.has(publisherConfig.key) && batch.received_count !== rows.length) {
+  const batch = await publisherMessage({ type: "publisher-batch", payload: { articles: pageRows, policy: decision } });
+  if (!guarded && !reason && NATURE_KEYS.has(publisherConfig.key) && batch.received_count !== rows.length) {
     throw new Error(`Nature 전송 검증 실패: ${rows.length}편 대신 ${batch.received_count}편 전송`);
   }
-  if (!reason && NATURE_KEYS.has(publisherConfig.key) && batch.added_count === 0) {
+  if (!guarded && !reason && NATURE_KEYS.has(publisherConfig.key) && batch.added_count === 0) {
     throw new Error("Nature 페이지의 20편이 모두 이전 페이지와 중복됩니다. 페이지 이동을 확인하세요.");
   }
   state.article_count = batch.article_count;
@@ -361,9 +365,9 @@ async function processPublisherPage() {
       const issue = Number(location.pathname.match(/^\/sc\/issue\/\d+\/(\d+)/i)?.[1] || 0);
       if (issue <= 1) return finishPublisher(state, "last-issue");
     }
-  } else if (NATURE_KEYS.has(publisherConfig.key) && !nextPublisherPage()) return finishPublisher(state, "last-page");
-  else if (!ACS_SEARCH_KEYS.has(publisherConfig.key) && rows.length < 20) return finishPublisher(state, "short-page");
-  if (!NATURE_KEYS.has(publisherConfig.key) && publisherConfig.key !== "chemical-science" && !ACS_SEARCH_KEYS.has(publisherConfig.key) && !nextPublisherPage()) return finishPublisher(state, "last-page");
+  } else if (!guarded && NATURE_KEYS.has(publisherConfig.key) && !nextPublisherPage()) return finishPublisher(state, "last-page");
+  else if (!guarded && !ACS_SEARCH_KEYS.has(publisherConfig.key) && rows.length < 20) return finishPublisher(state, "short-page");
+  if (!NATURE_KEYS.has(publisherConfig.key) && publisherConfig.key !== "chemical-science" && !ACS_SEARCH_KEYS.has(publisherConfig.key) && !nextPublisherPage()) { if (guarded) throw new Error("Next control missing before verified boundary."); return finishPublisher(state, "last-page"); }
   setTimeout(() => {
     loadPublisherState().then((latest) => {
       if (!latest?.running || latest.run_id !== state.run_id) return;
@@ -393,6 +397,7 @@ async function startPublisherCollection() {
     key: publisherConfig.key,
     mode: baseline.known_dois.length ? "incremental" : "baseline",
     known_dois: baseline.known_dois,
+    last_success_date: baseline.last_success_date,
     article_count: 0,
     pages: 0,
     processing_url: null,
@@ -406,7 +411,7 @@ async function startPublisherCollection() {
 if (publisherConfig) {
   publisherPanel(`준비됨 · 현재 페이지 ${readPublisherPage().length}편`);
   loadPublisherState().then((state) => {
-    if (state?.running && state.key === publisherConfig.key) processPublisherPage().catch((error) => publisherPanel(`오류: ${error.message}`));
+    if (state?.running && state.key === publisherConfig.key && state.collector_build === PUBLISHER_BUILD) processPublisherPage().catch((error) => publisherPanel(`오류: ${error.message}`));
     else if (location.hash === "#publisher-auto") startPublisherCollection().catch((error) => publisherPanel(`오류: ${error.message}`));
   });
 }

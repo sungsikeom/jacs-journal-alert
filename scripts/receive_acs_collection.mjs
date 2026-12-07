@@ -73,6 +73,7 @@ const server = http.createServer(async (request, response) => {
       json(response, 200, {
         known_dois: forceBaseline ? [] : existing.map((item) => normalizeDoi(item.doi)).filter(Boolean),
         force_baseline: forceBaseline,
+        last_success_date: existingPayload.collected_at || null,
       });
       return;
     }
@@ -123,7 +124,7 @@ const server = http.createServer(async (request, response) => {
         source: "ACS JACS search results collected by the local Chrome extension",
         collected_at: new Date().toISOString(),
         scope_start: CUTOFF,
-        scope_end: "2026-01-01",
+        scope_end: new Date().toISOString().slice(0,10),
         backfill_complete: true,
         article_count: articles.length,
         articles,
@@ -158,11 +159,11 @@ server.listen(PORT, "127.0.0.1", () => {
 
 const idleTimer = setInterval(() => {
   if (Date.now() - lastActivityAt < IDLE_TIMEOUT_MS) return;
-  console.warn(`JACS collector received no data for ${Math.round(IDLE_TIMEOUT_MS / 1000)} seconds; preserving the existing inventory and continuing.`);
+  console.warn(`JACS collector received no data for ${Math.round(IDLE_TIMEOUT_MS / 1000)} seconds; preserving the existing inventory; collection failed.`);
   clearInterval(idleTimer);
   server.close();
   server.closeAllConnections?.();
-  setTimeout(() => process.exit(0), 1000);
+  setTimeout(() => process.exit(1), 1000);
 }, 15_000);
 
 server.on("error", (error) => {

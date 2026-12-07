@@ -143,6 +143,13 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     return true;
   }
 
+  if (message?.type === "science-progress") {
+    armCollectorCleanup(sender).catch(console.warn);
+    fetch(`${SCIENCE_RECEIVER}/heartbeat`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(message.payload)})
+      .then(r=>{if(!r.ok)throw Error("Science heartbeat HTTP "+r.status);return r.json();})
+      .then(payload=>sendResponse({ok:true,payload})).catch(e=>sendResponse({ok:false,error:e.message}));
+    return true;
+  }
   if (message?.type === "science-complete") {
     fetch(`${SCIENCE_RECEIVER}/complete`, {
       method: "POST",

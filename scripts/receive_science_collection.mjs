@@ -59,9 +59,11 @@ const server = http.createServer(async (request, response) => {
     }
     if (request.method === "GET" && request.url === "/baseline") {
       const existing = await existingArticles();
-      respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean) });
+      const payload = await fs.readFile(OUTPUT, "utf8").then(JSON.parse).catch(e => {if(e.code==="ENOENT") return {}; throw e;});
+      respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean), last_success_date: payload.collected_at || null });
       return;
     }
+    if (request.method === "POST" && request.url === "/heartbeat") { console.log("Science issue: "+JSON.stringify(await bodyJson(request))); respond(response,200,{ok:true}); return; }
     if (request.method === "POST" && request.url === "/complete") {
       const body = await bodyJson(request);
       const incoming = Array.isArray(body.articles) ? body.articles : [];
@@ -93,6 +95,8 @@ const server = http.createServer(async (request, response) => {
       await fs.writeFile(temporary, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
       await fs.rename(temporary, OUTPUT);
       respond(response, 200, { article_count: articles.length });
+      clearInterval(idleTimer);
+      console.log(`Science COMPLETE: reason=${body.reason}, previous=${existing.length}, total=${articles.length}`);
       setTimeout(() => server.close(), 1000);
       return;
     }
@@ -112,11 +116,11 @@ server.listen(PORT, "127.0.0.1", () => {
 
 const idleTimer = setInterval(() => {
   if (Date.now() - lastActivityAt < IDLE_TIMEOUT_MS) return;
-  console.warn(`Science collector received no data for ${Math.round(IDLE_TIMEOUT_MS / 1000)} seconds; preserving the existing inventory and continuing.`);
+  console.warn(`Science collector received no data for ${Math.round(IDLE_TIMEOUT_MS / 1000)} seconds; preserving the existing inventory; collection failed.`);
   clearInterval(idleTimer);
   server.close();
   server.closeAllConnections?.();
-  setTimeout(() => process.exit(0), 1000);
+  setTimeout(() => process.exit(1), 1000);
 }, 15_000);
 
 server.on("error", (error) => {

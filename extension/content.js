@@ -1,6 +1,6 @@
 const STATE_KEY = "jacsCollectorState";
 const CUTOFF = "2025-01-01";
-const COLLECTOR_BUILD = "1.5.4";
+const COLLECTOR_BUILD = "2.1.0";
 const BACKFILL_URL = "https://pubs.acs.org/jacsat/search-results?sort=Date+-+Newest+First&f_JournalID=1000059&f_ContentType=Journal+Articles&fl_SiteID=1000113&qb=%7B%22q%22%3A%22%22%7D&rg_PublicationDate=2025-01-01%20TO%202026-01-01&page=1#jacs-auto";
 const ARTICLE_FILTER = 'input.chkSelect[data-redirect-url*="f_ContentType=Journal+Articles"]';
 const ARTICLE_ITEMS = ".sr-list";
@@ -114,7 +114,6 @@ async function waitForRows() {
     previousCount = rows.length;
     await new Promise((resolve) => setTimeout(resolve, 2000));
   }
-  if (bestRows.length > 0) return bestRows;
   throw new Error("페이지의 논문 결과가 완전히 로드되지 않았습니다.");
 }
 
@@ -306,7 +305,7 @@ async function processCurrentPage() {
   } catch (error) {
     const doiLinks = document.querySelectorAll('a[href*="/doi/"], a[href*="doi.org/"]').length;
     const title = document.title.slice(0, 50);
-    if (doiLinks === 0 && /search results/i.test(document.title)) {
+    if (state.mode === "baseline" && doiLinks === 0 && /search results/i.test(document.title)) {
       if (state.mode === "baseline" && state.ranges && state.rangeIndex < state.ranges.length - 1) {
         if (state.lastRangeTransition && Date.now() - state.lastRangeTransition < 15000) {
           setPanel(`진단: 날짜 범위 전환 대기 중 · ${state.rangeIndex + 1}/${state.ranges.length}`, true);
@@ -330,7 +329,7 @@ async function processCurrentPage() {
 
   const known = new Set(state.known_dois);
   const collected = new Set(state.articles.map((article) => article.doi));
-  const newRows = rows.filter((row) => !collected.has(row.doi));
+  const newRows = rows.filter(row => row.published_date >= CUTOFF && !known.has(row.doi) && !collected.has(row.doi));
   const duplicateRows = rows.filter((row) => collected.has(row.doi));
   const pageStat = {
     page: pageNumber,
@@ -342,16 +341,15 @@ async function processCurrentPage() {
     total_after_page: state.articles.length + newRows.length,
   };
   let stopReason = null;
+  if (state.mode === "incremental") {
+    const d = JournalStopPolicy.advance(state, rows, known, CUTOFF);
+    Object.assign(pageStat, {latest_date:d.newest, zero_streak:d.streak, baseline_new_dois:d.fresh});
+    if (d.stop) stopReason = "date-plus-3-pages";
+    else if (d.cutoff) stopReason = "cutoff";
+  }
   for (const row of rows) {
     if (!row.published_date) throw new Error(`날짜를 읽지 못했습니다: ${row.doi}`);
-    if (row.published_date < CUTOFF) {
-      stopReason = "cutoff";
-      break;
-    }
-    if (state.mode === "incremental" && known.has(row.doi)) {
-      stopReason = "known-doi";
-      break;
-    }
+    if (row.published_date < CUTOFF) continue;
     if (!collected.has(row.doi)) {
       state.articles.push(row);
       collected.add(row.doi);
@@ -370,6 +368,7 @@ async function processCurrentPage() {
 
   const next = document.querySelector("button.sr-nav-next, a.sr-nav-next");
   if (!next) {
+    if (state.mode === "incremental") throw new Error("Next control missing before verified boundary.");
     await finishRangeOrCollection(state, "last-page");
     return;
   }
@@ -390,6 +389,7 @@ async function startCollection() {
     collector_build: COLLECTOR_BUILD,
     mode: baseline.force_baseline || !baseline.known_dois.length ? "baseline" : "incremental",
     known_dois: baseline.known_dois,
+    last_success_date: baseline.last_success_date,
     articles: [],
     pages: 0,
     ranges: [],
