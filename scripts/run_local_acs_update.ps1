@@ -54,10 +54,10 @@ try {
     Invoke-Collector -Label "Nature" -Script "scripts/collect_nature_main.mjs"
 
     Write-Host "[6/15] Nature Machine Intelligence"
-    Invoke-Collector -Label "Nature Machine Intelligence" -Script "scripts/collect_nature_machine_intelligence.mjs"
+    Invoke-Collector -Label "Nature Machine Intelligence" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-machine-intelligence", "--merge")
 
     Write-Host "[7/15] Nature Chemistry"
-    Invoke-Collector -Label "Nature Chemistry" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("nature-chemistry")
+    Invoke-Collector -Label "Nature Chemistry" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-chemistry", "--merge")
 
     Write-Host "[8/15] JCTC"
     Invoke-Collector -Label "JCTC" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jctc")
