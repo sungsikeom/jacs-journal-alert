@@ -42,10 +42,29 @@ $results = @()
 function Read-Inventory($file) {
     Get-Content (Join-Path "data" $file) -Raw -Encoding UTF8 | ConvertFrom-Json -ErrorAction Stop
 }
+# Windows PowerShell 5.1 transcripts do not reliably capture native process output.
+# Explicitly stream both stdout and stderr to a per-collector log and the console.
+function Invoke-LoggedNative {
+    param([string]$Program, [string[]]$Arguments)
+    $previousPreference = $ErrorActionPreference
+    $script:CollectorTail = @()
+    try {
+        $ErrorActionPreference = "Continue"
+        & $Program @Arguments 2>&1 | ForEach-Object {
+            $line = $_.ToString()
+            Add-Content -LiteralPath $script:CollectorLog -Value $line -Encoding UTF8 -ErrorAction Stop
+            Write-Host $line
+            $script:CollectorTail = @($script:CollectorTail + $line | Select-Object -Last 8)
+        }
+        $script:CollectorExitCode = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $previousPreference
+    }
+}
 function Invoke-Visible($key) {
-    if ($key -eq "acs") { & node scripts/receive_acs_collection.mjs }
-    elseif ($key -eq "science") { & node scripts/receive_science_collection.mjs }
-    else { & node scripts/receive_publisher_collection.mjs $key }
+    if ($key -eq "acs") { Invoke-LoggedNative node @("scripts/receive_acs_collection.mjs") }
+    elseif ($key -eq "science") { Invoke-LoggedNative node @("scripts/receive_science_collection.mjs") }
+    else { Invoke-LoggedNative node @("scripts/receive_publisher_collection.mjs", $key) }
 }
 Start-Transcript -Path $log
 try {
@@ -56,27 +75,30 @@ try {
         $note = ""
         $before = $null
         $after = $null
+        $script:CollectorLog = "diagnostics/recheck-$stamp-$key.native.log"
+        $script:CollectorTail = @()
+        $script:CollectorExitCode = $null
         Write-Host "===== $key ====="
         try {
             $before = Read-Inventory $j.File
             if ($j.Type -eq "acs") {
                 $mode = "headless"
-                & node scripts/collect_acs_headless.mjs $key --merge
-                $code = $LASTEXITCODE
+                Invoke-LoggedNative node @("scripts/collect_acs_headless.mjs", $key, "--merge")
+                $code = $script:CollectorExitCode
                 if ($code -ne 0 -and -not $NoVisibleFallback) {
                     Write-Warning "Headless not verified; using existing visible collector."
                     $mode = "visible-fallback"
                     Invoke-Visible $key
-                    $code = $LASTEXITCODE
+                    $code = $script:CollectorExitCode
                 }
             } elseif ($j.Type -eq "nature") {
                 $mode = "headless"
-                & node scripts/audit_nature_year.mjs $key --merge --daily
-                $code = $LASTEXITCODE
+                Invoke-LoggedNative node @("scripts/audit_nature_year.mjs", $key, "--merge", "--daily")
+                $code = $script:CollectorExitCode
             } elseif ($j.Type -eq "rsc") {
                 $mode = "crossref-supplement"
-                & py -3 scripts/audit_rsc_crossref.py
-                $code = $LASTEXITCODE
+                Invoke-LoggedNative py @("-3", "scripts/audit_rsc_crossref.py")
+                $code = $script:CollectorExitCode
                 if ($code -eq 0) {
                     $status = "SUPPLEMENT_ONLY"
                     $note = "RSC official date-plus-three-page filter not validated; Crossref comparison only."
@@ -84,7 +106,7 @@ try {
             } else {
                 $mode = "visible"
                 Invoke-Visible $key
-                $code = $LASTEXITCODE
+                $code = $script:CollectorExitCode
             }
             if ($code -ne 0) { throw "Collector exit $code." }
             $after = Read-Inventory $j.File
@@ -99,9 +121,13 @@ try {
         } catch {
             $status = "FAILED"
             $note = $_.Exception.Message
+            if ($script:CollectorTail.Count) {
+                $note += " | Last output: " + ($script:CollectorTail -join " | ")
+            }
+            try { $after = Read-Inventory $j.File } catch { $after = $null }
             Write-Warning "$key : $note"
         }
-        $results += [PSCustomObject]@{Journal=$key; Status=$status; Mode=$mode; Before=$before.article_count; After=$after.article_count; CollectedAt=$after.collected_at; Note=$note}
+        $results += [PSCustomObject]@{Journal=$key; Status=$status; Mode=$mode; Before=$before.article_count; After=$after.article_count; CollectedAt=$after.collected_at; Note=$note; NativeLog=$script:CollectorLog}
         $results | ConvertTo-Json -Depth 4 | Set-Content $report -Encoding UTF8
     }
     $results | Format-Table Journal,Status,Mode,Before,After -AutoSize
