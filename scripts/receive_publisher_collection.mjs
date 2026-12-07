@@ -46,6 +46,7 @@ const scopeStart = config.scopeStart || CUTOFF;
 const sessionPath = path.join(ROOT, "diagnostics", `${key}-publisher-session.json`);
 const sessionByDoi = new Map();
 let sessionMode = "baseline";
+let batchNumber = 0;
 let lastActivityAt = Date.now();
 
 function normalizeDoi(value) {
@@ -122,9 +123,16 @@ const server = http.createServer(async (request, response) => {
     if (request.method === "GET" && requestUrl.pathname === "/baseline") {
       const existing = forceBaseline ? [] : await existingArticles();
       if (requestUrl.searchParams.get("reset") === "1") {
-        sessionByDoi.clear();
-        sessionMode = existing.length ? "incremental" : "baseline";
+        const mode = existing.length ? "incremental" : "baseline";
+        // ACS recovery starts at page one and rechecks the full gap.
+        // Preserve previously checkpointed DOI rows, deduplicating on replay.
+        const preserve = !forceBaseline && mode === "incremental" &&
+          sessionMode === "incremental" && ["jctc", "jcim", "jpcl"].includes(key);
+        if (!preserve) sessionByDoi.clear();
+        sessionMode = mode;
+        batchNumber = 0;
         await persistSession();
+        console.log(`[${key}] Baseline: ${existing.length} existing DOI(s), ${sessionByDoi.size} checkpoint DOI(s), mode=${mode}`);
       }
       respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean), checkpoint_count: sessionByDoi.size });
       return;
@@ -140,6 +148,8 @@ const server = http.createServer(async (request, response) => {
         sessionByDoi.set(doi, { doi, title: String(item.title || doi).replace(/\s+/g, " ").trim(), published_date: publishedDate, url: `https://doi.org/${doi}` });
       }
       await persistSession();
+      batchNumber += 1;
+      console.log(`[${key}] Batch ${batchNumber}: received=${incoming.length}, added=${sessionByDoi.size - before}, checkpoint=${sessionByDoi.size}`);
       respond(response, 200, { article_count: sessionByDoi.size, received_count: incoming.length, added_count: sessionByDoi.size - before });
       return;
     }
@@ -163,12 +173,18 @@ const server = http.createServer(async (request, response) => {
       await fs.rename(temporary, output);
       sessionByDoi.clear();
       await fs.unlink(sessionPath).catch((error) => { if (error.code !== "ENOENT") throw error; });
+      console.log(`[${key}] COMPLETE: reason=${body.reason || "unspecified"}, previous=${existing.length}, total=${articles.length}, net change=${articles.length - existing.length}`);
+      clearInterval(idleTimer);
       respond(response, 200, { article_count: articles.length });
-      setTimeout(() => server.close(), 5000);
+      setTimeout(() => {
+        server.close();
+        server.closeIdleConnections?.();
+      }, 1000);
       return;
     }
     respond(response, 404, { error: "Not found" });
   } catch (error) {
+    console.error(`[${key}] Request failed: ${request.method} ${request.url}: ${error.message}`);
     respond(response, 400, { error: error.message });
   }
 });
@@ -183,14 +199,16 @@ server.listen(PORT, "127.0.0.1", () => {
 
 const idleTimer = setInterval(() => {
   if (Date.now() - lastActivityAt < IDLE_TIMEOUT_MS) return;
-  console.warn(`${key} collector received no data for ${Math.round(IDLE_TIMEOUT_MS / 1000)} seconds; preserving the existing inventory and continuing.`);
+  console.error(`[${key}] TIMEOUT: no data for ${Math.round(IDLE_TIMEOUT_MS / 1000)} seconds. Inventory unchanged; ${sessionByDoi.size} checkpoint DOI(s) retained.`);
+  process.exitCode = 1;
   clearInterval(idleTimer);
   server.close();
   server.closeAllConnections?.();
-  setTimeout(() => process.exit(0), 1000);
+  setTimeout(() => process.exit(1), 1000);
 }, 15_000);
 
 server.on("error", (error) => {
   console.error(error.message);
+  clearInterval(idleTimer);
   process.exitCode = 1;
 });
