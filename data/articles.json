@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-06T10:48:57+09:00",
+  "checked_at": "2026-12-07T10:57:17+09:00",
   "journal_count": 12,
-  "new_count": 8,
+  "new_count": 1,
   "total_count": 30090,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
@@ -9,9 +9,22 @@
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-06",
+  "scope_end": "2026-12-07",
   "source_mode": "publisher-only",
   "articles": [
+    {
+      "doi": "10.1039/d6sc02381a",
+      "title": "Photo- and thermo-responsive complementary metal coordination for the construction of supramolecular polymers",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-06T11:28:53Z",
+      "url": "https://doi.org/10.1039/d6sc02381a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
     {
       "doi": "10.1039/d6sc04282a",
       "title": "Hydrogen spillover as an interfacial strategy for nitrate electroreduction to ammonia",
@@ -6847,19 +6860,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-10-20T11:43:54Z",
       "url": "https://doi.org/10.1039/d6sc06724g",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc02381a",
-      "title": "Photo- and thermo-responsive complementary metal coordination for the construction of supramolecular polymers",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-20T01:00:19Z",
-      "url": "https://doi.org/10.1039/d6sc02381a",
       "sources": [
         "crossref-fallback"
       ],
@@ -362556,13 +362556,6 @@
     }
   ],
   "new_dois": [
-    "10.1039/d6sc04282a",
-    "10.1039/d6sc03942a",
-    "10.1039/d6sc02479c",
-    "10.1039/d6sc08023e",
-    "10.1039/d6sc00831c",
-    "10.1039/d6sc03678c",
-    "10.1039/d6sc03065c",
-    "10.1039/d6sc04167a"
+    "10.1039/d6sc02381a"
   ]
 }
