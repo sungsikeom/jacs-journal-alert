@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-07T16:27:53+09:00",
+  "checked_at": "2026-12-07T18:16:37+09:00",
   "journal_count": 12,
-  "new_count": 1,
-  "total_count": 30090,
+  "new_count": 3,
+  "total_count": 30092,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -12,6 +12,32 @@
   "scope_end": "2026-12-07",
   "source_mode": "publisher-only",
   "articles": [
+    {
+      "doi": "10.1039/d6sc07041h",
+      "title": "Propagation of stereochemical information controls conformational organization in sequence-defined oligourethanes",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-07T09:05:04Z",
+      "url": "https://doi.org/10.1039/d6sc07041h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc07387e",
+      "title": "An intramolecular conjugation-breaking linker for high-performance narrowband emitters with sterically hindered architectures and superimposed absorption characteristics",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-07T09:01:22Z",
+      "url": "https://doi.org/10.1039/d6sc07387e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
     {
       "doi": "10.1039/d6sc02381a",
       "title": "Photo- and thermo-responsive complementary metal coordination for the construction of supramolecular polymers",
@@ -362556,6 +362582,8 @@
     }
   ],
   "new_dois": [
+    "10.1039/d6sc07041h",
+    "10.1039/d6sc07387e",
     "10.1039/d6sc02381a"
   ]
 }
