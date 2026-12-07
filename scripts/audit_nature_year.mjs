@@ -106,7 +106,7 @@ async function run() {
   const previous = JSON.parse(await fs.readFile(OUTPUT,"utf8"));
   const lastAudit = Date.parse(previous.last_full_audit_at || "");
   const full = !daily || !Number.isFinite(lastAudit) || Date.now()-lastAudit>=7*86400000 || previous.official_total_year!==year;
-  const stopState = {last_success_date:previous.collected_at};
+  const stopState = {last_success_date:[previous.collected_at,process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0]};
   const baseline = new Set(existing.map(a=>String(a.doi).toLowerCase()));
   const yearDois = new Set(existing.filter(a=>String(a.published_date).startsWith(year+"-")).map(a=>String(a.doi).toLowerCase()));
   console.log("MODE: "+(full?"full-year audit":"incremental with three overlap pages"));

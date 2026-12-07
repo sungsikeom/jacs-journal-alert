@@ -18,7 +18,12 @@
     "collect:nature-machine-intelligence:legacy": "node scripts/collect_nature_machine_intelligence.mjs",
     "collect:nature-chemistry:legacy": "node scripts/receive_publisher_collection.mjs nature-chemistry",
     "collect:nature:legacy": "node scripts/receive_publisher_collection.mjs nature",
-    "collect:nature-main:legacy": "node scripts/collect_nature_main.mjs"
+    "collect:nature-main:legacy": "node scripts/collect_nature_main.mjs",
+    "collect:acs:headless": "node scripts/collect_acs_headless.mjs acs --merge",
+    "collect:jctc:headless": "node scripts/collect_acs_headless.mjs jctc --merge",
+    "collect:jcim:headless": "node scripts/collect_acs_headless.mjs jcim --merge",
+    "collect:jpcl:headless": "node scripts/collect_acs_headless.mjs jpcl --merge",
+    "collect:chemical-science": "node scripts/receive_publisher_collection.mjs chemical-science"
   },
   "dependencies": {
     "playwright-core": "^1.54.2"

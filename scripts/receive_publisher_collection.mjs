@@ -135,7 +135,7 @@ const server = http.createServer(async (request, response) => {
         console.log(`[${key}] Baseline: ${existing.length} existing DOI(s), ${sessionByDoi.size} checkpoint DOI(s), mode=${mode}`);
       }
       const payload = await fs.readFile(output, "utf8").then(JSON.parse).catch(e => {if(e.code==="ENOENT") return {}; throw e;});
-      respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean), checkpoint_count: sessionByDoi.size, last_success_date: payload.collected_at || null });
+      respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean), checkpoint_count: sessionByDoi.size, last_success_date: [payload.collected_at, process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0] || null });
       return;
     }
     if (request.method === "POST" && request.url === "/batch") {

@@ -73,7 +73,7 @@ const server = http.createServer(async (request, response) => {
       json(response, 200, {
         known_dois: forceBaseline ? [] : existing.map((item) => normalizeDoi(item.doi)).filter(Boolean),
         force_baseline: forceBaseline,
-        last_success_date: existingPayload.collected_at || null,
+        last_success_date: [existingPayload.collected_at, process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0] || null,
       });
       return;
     }

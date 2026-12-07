@@ -60,7 +60,7 @@ const server = http.createServer(async (request, response) => {
     if (request.method === "GET" && request.url === "/baseline") {
       const existing = await existingArticles();
       const payload = await fs.readFile(OUTPUT, "utf8").then(JSON.parse).catch(e => {if(e.code==="ENOENT") return {}; throw e;});
-      respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean), last_success_date: payload.collected_at || null });
+      respond(response, 200, { known_dois: existing.map((item) => normalizeDoi(item.doi)).filter(Boolean), last_success_date: [payload.collected_at, process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0] || null });
       return;
     }
     if (request.method === "POST" && request.url === "/heartbeat") { console.log("Science issue: "+JSON.stringify(await bodyJson(request))); respond(response,200,{ok:true}); return; }

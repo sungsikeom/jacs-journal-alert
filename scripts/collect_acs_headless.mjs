@@ -92,7 +92,7 @@ async function main(){
   if(!Array.isArray(previous.articles)||!previous.articles.length)throw Error("Missing baseline.");
   const known=new Map(previous.articles.map(a=>[String(a.doi).toLowerCase(),a]));
   const baseline=new Set(known.keys());
-  const boundary=process.env.JOURNAL_RECHECK_SINCE||previous.collected_at;
+  const boundary=[previous.collected_at,process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0];
   const state={last_success_date:boundary};
   const profile=await fs.mkdtemp(path.join(os.tmpdir(),"journal-pulse-acs-"));
   let context;
