@@ -1,6 +1,6 @@
 const PUBLISHER_STATE_KEY = "publisherCollectorState";
 const PUBLISHER_CUTOFF = "2026-01-01";
-const PUBLISHER_BUILD = "2.1.0";
+const PUBLISHER_BUILD = "2.1.1";
 const PUBLISHER_MAX_PAGES = 1000;
 const ACS_SEARCH_KEYS = new Set(["jctc", "jcim", "jpcl"]);
 const NATURE_KEYS = new Set(["nature", "nature-main", "nature-machine-intelligence", "nature-chemistry"]);
@@ -285,6 +285,8 @@ async function finishPublisher(state, reason) {
   publisherPanel(`완료 · ${result.article_count}편 저장`);
 }
 
+let activePublisherDocumentRun = null;
+
 async function processPublisherPage() {
   const state = await loadPublisherState();
   if (!state?.running || state.key !== publisherConfig.key) return;
@@ -296,7 +298,10 @@ async function processPublisherPage() {
     await savePublisherState(state);
   }
   const pageUrl = location.href.split("#")[0];
-  if (state.processing_url === pageUrl && Date.now() - Number(state.processing_started || 0) < 120000) return;
+  // A persisted processing marker is not a live lock after reload or Ctrl+C.
+  // Only suppress concurrent processing within the current document/run.
+  if (activePublisherDocumentRun === state.run_id) return;
+  activePublisherDocumentRun = state.run_id;
   if (state.last_processed_url === pageUrl) {
     publisherPanel("현재 페이지는 저장됨 · 다음 페이지로 복구 중", true);
     setTimeout(() => {
@@ -390,6 +395,7 @@ async function startPublisherCollection() {
   if (publisherConfig.key === "chemical-science" && !(/^\/sc\/issue\/\d+\/\d+/i.test(location.pathname) || /latest-articles|advance-articles/i.test(location.pathname))) {
     throw new Error("Chemical Science 최신 논문 또는 Volume/Issue 주소에서 시작하세요.");
   }
+  publisherPanel("로컬 수신기 연결 중", true);
   const baseline = await publisherMessage({ type: "publisher-baseline", reset: true });
   const state = {
     running: true,
@@ -412,7 +418,17 @@ async function startPublisherCollection() {
 if (publisherConfig) {
   publisherPanel(`준비됨 · 현재 페이지 ${readPublisherPage().length}편`);
   loadPublisherState().then((state) => {
-    if (state?.running && state.key === publisherConfig.key && state.collector_build === PUBLISHER_BUILD) processPublisherPage().catch((error) => publisherPanel(`오류: ${error.message}`));
-    else if (location.hash === "#publisher-auto") startPublisherCollection().catch((error) => publisherPanel(`오류: ${error.message}`));
-  });
+    const url = new URL(location.href);
+    const firstPage = (ACS_SEARCH_KEYS.has(publisherConfig.key) || NATURE_KEYS.has(publisherConfig.key))
+      ? Number(url.searchParams.get("page") || "1") === 1
+      : ["jcc","angew"].includes(publisherConfig.key)
+        ? Number(url.searchParams.get("startPage") || "0") === 0
+        : /latest-articles|advance-articles/i.test(location.pathname);
+    const auto = location.hash === "#publisher-auto";
+    const resume = state?.running && state.key === publisherConfig.key && state.collector_build === PUBLISHER_BUILD;
+    // A newly opened first page must establish a baseline with the new receiver.
+    // Do not silently resume a previous aborted run's state.
+    if (auto && (firstPage || !resume)) return startPublisherCollection();
+    if (resume) return processPublisherPage();
+  }).catch(error => publisherPanel(`오류: ${error.message}`));
 }
