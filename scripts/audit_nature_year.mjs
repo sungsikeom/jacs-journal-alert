@@ -97,8 +97,23 @@ async function openPage(page, pageNumber) {
   if (config.type) url.searchParams.set("type", config.type);
   url.searchParams.set("sort", "PubDate");
   url.searchParams.set("page", String(pageNumber));
-  await page.goto(url.toString(), { waitUntil: "domcontentloaded", timeout: 120_000 });
+  const response = await page.goto(url.toString(), { waitUntil: "domcontentloaded", timeout: 120_000 });
+  if (!response?.ok()) throw Error("Publisher HTTP " + response?.status() + " on page " + pageNumber);
+  const actual = new URL(page.url());
+  if (actual.origin !== url.origin || actual.pathname !== url.pathname ||
+      actual.searchParams.get("year") !== year ||
+      Number(actual.searchParams.get("page") || "1") !== pageNumber ||
+      (config.type && actual.searchParams.get("type") !== config.type))
+    throw Error("Unexpected search filter or page redirect: " + page.url());
   await page.locator("li.app-article-list-row__item").first().waitFor({ state: "attached", timeout: 120_000 });
+}
+
+async function readOfficialTotal(page) {
+  const bodyText = await page.locator("body").innerText();
+  const match = bodyText.match(new RegExp("\\b" + year + "\\s*\\(([\\d,]+)\\)"));
+  const total = Number(String(match?.[1] || "").replace(/,/g, ""));
+  if (!Number.isInteger(total) || total < 1) throw Error("Official year count unavailable; inventory unchanged.");
+  return total;
 }
 
 async function run() {
@@ -115,31 +130,92 @@ async function run() {
   const context = await chromium.launchPersistentContext(PROFILE, {
     executablePath: chrome, headless: true, viewport: { width: 1400, height: 1000 },
   });
+  const collected = new Map();
+  const firstSeen = new Map();
+  const overlaps = new Set();
+  const diagnosticPath = path.join(ROOT, "diagnostics", key + "-nature-audit-" + Date.now() + ".json");
+  let completedPages = 0;
+  let officialTotal = null;
+  async function checkpoint(status) {
+    await fs.mkdir(path.dirname(diagnosticPath), {recursive:true});
+    const temp = diagnosticPath + ".tmp";
+    await fs.writeFile(temp, JSON.stringify({status, year, officialTotal, completedPages,
+      overlapPages:[...overlaps], uniqueScanned:collected.size,
+      candidates:[...collected.values()].filter(a=>!baseline.has(a.doi))},null,2)+"\n","utf8");
+    await fs.rename(temp,diagnosticPath);
+  }
   try {
     const page = context.pages()[0] || await context.newPage();
-    const collected = new Map();
     await openPage(page, 1);
-    const bodyText = await page.locator("body").innerText();
-    const totalMatch = bodyText.match(new RegExp("\\b" + year + "\\s*\\(([\\d,]+)\\)"));
-    const officialTotal = Number(String(totalMatch?.[1] || "").replace(/,/g, ""));
-    if (!Number.isInteger(officialTotal) || officialTotal < 1) throw new Error("Official year count unavailable; inventory unchanged.");
+    officialTotal = await readOfficialTotal(page);
     const totalPages = Math.ceil(officialTotal / PAGE_SIZE);
     console.log(config.label + ": official " + year + " count=" + officialTotal + ", pages=" + totalPages);
     let stoppedEarly = false;
     for (let n = 1; n <= totalPages; n++) {
       if (n > 1) await openPage(page, n);
-      const rows = await stablePageRows(page, Math.min(PAGE_SIZE, officialTotal - (n - 1) * PAGE_SIZE));
+      const expected = Math.min(PAGE_SIZE, officialTotal - (n - 1) * PAGE_SIZE);
+      let rows = await stablePageRows(page, expected);
+      function validateYear(batch) {
+        for (const row of batch) if (!row.published_date.startsWith(year + "-"))
+          throw Error("Unexpected publication year: page="+n+", DOI="+row.doi+", date="+row.published_date+", expected="+year);
+      }
+      validateYear(rows);
+      const repeated = rows.filter(row=>collected.has(row.doi));
+      if (repeated.length) {
+        overlaps.add(n);
+        for (const row of repeated) {
+          const first = firstSeen.get(row.doi);
+          if(first) overlaps.add(first);
+          console.warn("PAGE OVERLAP: DOI="+row.doi+", first="+first+", current="+n+", date="+row.published_date);
+        }
+        // Re-read the same result page once. Keep distinct, validated records from
+        // both reads, but do not use an overlapping page as a clean stop candidate.
+        await page.waitForTimeout(3000);
+        await openPage(page,n);
+        const retry = await stablePageRows(page,expected);
+        validateYear(retry);
+        rows = [...new Map([...rows,...retry].map(row=>[row.doi,row])).values()];
+        stopState.zero_streak=0;
+      }
       for (const row of rows) {
-        if (!row.published_date.startsWith(year + "-") || collected.has(row.doi))
-          throw new Error("Unexpected year or duplicate across pages: " + row.doi + "; inventory unchanged.");
+        if (!firstSeen.has(row.doi)) firstSeen.set(row.doi,n);
         collected.set(row.doi, row);
         yearDois.add(row.doi);
       }
-      console.log(n + "/" + totalPages + " page | unique=" + collected.size);
-      if (!full) { const d = JournalStopPolicy.advance(stopState,rows,baseline,SCOPE_START); console.log("POLICY: new="+d.fresh+", newest="+d.newest+", zero_streak="+d.streak); if(d.stop && n<totalPages){if(yearDois.size===officialTotal){stoppedEarly=true;break;} console.log("Official total mismatch: continuing full scan (local union="+yearDois.size+", official="+officialTotal+")");} }
+      completedPages=n;
+      console.log(n + "/" + totalPages + " page | unique=" + collected.size + " | overlap="+repeated.length);
+      if(n%25===0) await checkpoint("in-progress; not merged");
+      if (!full && !overlaps.size) { const d = JournalStopPolicy.advance(stopState,rows,baseline,SCOPE_START); console.log("POLICY: new="+d.fresh+", newest="+d.newest+", zero_streak="+d.streak); if(d.stop && n<totalPages){if(yearDois.size===officialTotal){stoppedEarly=true;break;} console.log("Official total mismatch: continuing full scan (local union="+yearDois.size+", official="+officialTotal+")");} }
+      else if(full) {
+        const fresh=rows.filter(a=>!baseline.has(a.doi)).length;
+        console.log("AUDIT PAGE: new="+fresh+", newest="+rows.map(a=>a.published_date).sort().at(-1));
+      }
       if (n < totalPages) await page.waitForTimeout(3000);
     }
-    if (!stoppedEarly && collected.size !== officialTotal) throw new Error("Official count mismatch; inventory unchanged.");
+    // The list may move while we paginate. Verify the total again, and revisit
+    // neighborhoods around observed overlaps before declaring a full audit.
+    await openPage(page,1);
+    const finalTotal=await readOfficialTotal(page);
+    if(finalTotal!==officialTotal) throw Error("Official count changed during scan: "+officialTotal+" -> "+finalTotal+"; inventory unchanged.");
+    if(!stoppedEarly && collected.size<officialTotal && overlaps.size) {
+      const revisit=[...new Set([...overlaps].flatMap(n=>[n-1,n,n+1]))].filter(n=>n>=1&&n<=totalPages).sort((a,b)=>a-b);
+      for(const n of revisit) {
+        await openPage(page,n);
+        const rows=await stablePageRows(page,Math.min(PAGE_SIZE,officialTotal-(n-1)*PAGE_SIZE));
+        for(const row of rows) {
+          if(!row.published_date.startsWith(year+"-"))throw Error("Unexpected publication year on revisit: "+row.doi+" "+row.published_date);
+          collected.set(row.doi,row);
+        }
+        console.log("REVISIT "+n+" | unique="+collected.size);
+        if(collected.size>=officialTotal)break;
+        await page.waitForTimeout(3000);
+      }
+      await openPage(page,1);
+      if(await readOfficialTotal(page)!==officialTotal)throw Error("Official count changed during revisit; inventory unchanged.");
+    }
+    if (!stoppedEarly && collected.size !== officialTotal) throw new Error("Official count mismatch: unique="+collected.size+", official="+officialTotal+"; inventory unchanged.");
+    if(overlaps.size) console.log("Overlap reconciliation: "+collected.size+" unique DOI(s); stable official total="+officialTotal+".");
+    await checkpoint("scan completed; not yet merged");
     const known = new Map(existing.map(a => [String(a.doi).toLowerCase(), a]));
     const missing = [...collected.values()].filter(a => !known.has(a.doi));
     const localOnly = stoppedEarly ? [] : existing.filter(a => String(a.published_date).startsWith(year + "-") && !collected.has(String(a.doi).toLowerCase()));
@@ -158,6 +234,10 @@ async function run() {
       await fs.rename(temp, OUTPUT);
       console.log("MERGED: " + articles.length + " articles, including previous years.");
     } else console.log("READ-ONLY: inventory unchanged.");
+  } catch(error) {
+    await checkpoint("failed; inventory unchanged").catch(e=>console.error("Checkpoint failed: "+e.message));
+    console.error("Diagnostic candidates: "+diagnosticPath);
+    throw error;
   } finally { await context.close(); }
 }
 run().catch(error => { console.error(error.stack || error.message); process.exitCode = 1; });
