@@ -102,16 +102,17 @@ async function waitForIssueRows() {
 
 async function waitForRows() {
   await new Promise((resolve) => setTimeout(resolve, 15000));
-  let previousCount = -1;
+  let previousSignature = "";
   let stableReads = 0;
   let bestRows = [];
   for (let attempt = 0; attempt < 15; attempt += 1) {
     const rows = readPage();
     if (rows.length > bestRows.length) bestRows = rows;
-    if (rows.length > 0 && rows.length === previousCount) stableReads += 1;
+    const signature = rows.every(r=>r.title && r.title!==r.doi && r.published_date) ? rows.map(r=>r.doi+"|"+r.title+"|"+r.published_date).join("\n") : "";
+    if (signature && signature === previousSignature) stableReads += 1;
     else stableReads = 0;
-    if (rows.length > 0 && stableReads >= 3) return rows;
-    previousCount = rows.length;
+    if (signature && stableReads >= 3) return rows;
+    previousSignature = signature;
     await new Promise((resolve) => setTimeout(resolve, 2000));
   }
   throw new Error("페이지의 논문 결과가 완전히 로드되지 않았습니다.");
@@ -350,7 +351,7 @@ async function processCurrentPage() {
   for (const row of rows) {
     if (!row.published_date) throw new Error(`날짜를 읽지 못했습니다: ${row.doi}`);
     if (row.published_date < CUTOFF) continue;
-    if (!collected.has(row.doi)) {
+    if (!collected.has(row.doi) && (state.mode !== "incremental" || !known.has(row.doi))) {
       state.articles.push(row);
       collected.add(row.doi);
     }

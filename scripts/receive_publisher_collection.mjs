@@ -159,6 +159,7 @@ const server = http.createServer(async (request, response) => {
       const body = await requestJson(request);
       const incoming = [...sessionByDoi.values()];
       const mode = body.mode || sessionMode;
+      if (mode === "incremental" && key !== "chemical-science" && !["date-plus-3-pages","cutoff"].includes(body.reason)) throw Error("Unverified incremental completion; reload Chrome extension 2.1.0.");
       const existing = mode === "incremental" ? await existingArticles() : [];
       const byDoi = new Map();
       for (const item of [...existing, ...incoming]) {

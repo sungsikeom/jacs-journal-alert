@@ -207,9 +207,10 @@ async function waitPublisherRows() {
       await new Promise((resolve) => setTimeout(resolve, 1500));
       continue;
     }
-    stable = rows.length > 0 && rows.length === previous ? stable + 1 : 0;
-    if (stable >= 2) return rows;
-    previous = rows.length;
+    const signature = rows.every(r=>r.title && r.title!==r.doi && r.published_date) ? rows.map(r=>r.doi+"|"+r.title+"|"+r.published_date).sort().join("\n") : "";
+    stable = signature && signature === previousSignature ? stable + 1 : 0;
+    if (signature && stable >= 2) return rows;
+    previousSignature = signature;
     await new Promise((resolve) => setTimeout(resolve, 1000));
   }
   throw new Error("공식 검색 결과를 안정적으로 읽지 못했습니다.");

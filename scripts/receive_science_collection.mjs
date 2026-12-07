@@ -66,6 +66,7 @@ const server = http.createServer(async (request, response) => {
     if (request.method === "POST" && request.url === "/heartbeat") { console.log("Science issue: "+JSON.stringify(await bodyJson(request))); respond(response,200,{ok:true}); return; }
     if (request.method === "POST" && request.url === "/complete") {
       const body = await bodyJson(request);
+      if (body.mode === "incremental" && !["date-plus-3-pages","cutoff"].includes(body.reason)) throw Error("Unverified incremental completion; reload Chrome extension 2.1.0.");
       const incoming = Array.isArray(body.articles) ? body.articles : [];
       const existing = body.mode === "incremental" ? await existingArticles() : [];
       const byDoi = new Map();

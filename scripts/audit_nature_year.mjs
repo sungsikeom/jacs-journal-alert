@@ -108,6 +108,8 @@ async function run() {
   const full = !daily || !Number.isFinite(lastAudit) || Date.now()-lastAudit>=7*86400000 || previous.official_total_year!==year;
   const stopState = {last_success_date:previous.collected_at};
   const baseline = new Set(existing.map(a=>String(a.doi).toLowerCase()));
+  const yearDois = new Set(existing.filter(a=>String(a.published_date).startsWith(year+"-")).map(a=>String(a.doi).toLowerCase()));
+  console.log("MODE: "+(full?"full-year audit":"incremental with three overlap pages"));
   if (!existing.length) throw new Error("Existing inventory is empty; audit stopped.");
   const chrome = path.join(process.env.ProgramFiles || "C:\\Program Files", "Google", "Chrome", "Application", "chrome.exe");
   const context = await chromium.launchPersistentContext(PROFILE, {
@@ -131,16 +133,17 @@ async function run() {
         if (!row.published_date.startsWith(year + "-") || collected.has(row.doi))
           throw new Error("Unexpected year or duplicate across pages: " + row.doi + "; inventory unchanged.");
         collected.set(row.doi, row);
+        yearDois.add(row.doi);
       }
       console.log(n + "/" + totalPages + " page | unique=" + collected.size);
-      if (!full) { const d = JournalStopPolicy.advance(stopState,rows,baseline,SCOPE_START); console.log("POLICY: new="+d.fresh+", newest="+d.newest+", zero_streak="+d.streak); if(d.stop && n<totalPages){stoppedEarly=true;break;} }
+      if (!full) { const d = JournalStopPolicy.advance(stopState,rows,baseline,SCOPE_START); console.log("POLICY: new="+d.fresh+", newest="+d.newest+", zero_streak="+d.streak); if(d.stop && n<totalPages){if(yearDois.size===officialTotal){stoppedEarly=true;break;} console.log("Official total mismatch: continuing full scan (local union="+yearDois.size+", official="+officialTotal+")");} }
       if (n < totalPages) await page.waitForTimeout(3000);
     }
     if (!stoppedEarly && collected.size !== officialTotal) throw new Error("Official count mismatch; inventory unchanged.");
     const known = new Map(existing.map(a => [String(a.doi).toLowerCase(), a]));
     const missing = [...collected.values()].filter(a => !known.has(a.doi));
     const localOnly = stoppedEarly ? [] : existing.filter(a => String(a.published_date).startsWith(year + "-") && !collected.has(String(a.doi).toLowerCase()));
-    console.log((stoppedEarly ? "INCREMENTAL (local-only not checked): official=" : "AUDIT: official=") + officialTotal + ", local year=" + existing.filter(a => String(a.published_date).startsWith(year + "-")).length + ", missing=" + missing.length + ", local-only=" + localOnly.length);
+    console.log((stoppedEarly ? "INCREMENTAL (local-only not checked): official=" : "AUDIT: official=") + officialTotal + ", local year=" + existing.filter(a => String(a.published_date).startsWith(year + "-")).length + ", missing=" + missing.length + ", local-only=" + (stoppedEarly ? "not checked" : localOnly.length));
     for (const row of missing) console.log("MISSING " + row.published_date + " " + row.doi + " " + row.title);
     for (const row of localOnly) console.log("LOCAL_ONLY " + row.published_date + " " + row.doi);
     if (merge) {

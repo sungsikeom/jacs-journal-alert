@@ -89,7 +89,7 @@ const server = http.createServer(async (request, response) => {
       pageStats.push(pageStat);
       await fs.mkdir(path.dirname(PAGE_STATS_OUTPUT), { recursive: true });
       await fs.writeFile(PAGE_STATS_OUTPUT, `${JSON.stringify(pageStats, null, 2)}\n`, "utf8");
-      console.log(`JACS page ${pageStat.page}: cards ${pageStat.visible_cards}, unique DOI ${pageStat.unique_dois}, new ${pageStat.new_dois}, duplicates ${pageStat.duplicate_dois}, total ${pageStat.total_after_page}`);
+      console.log(`JACS page ${pageStat.page}: cards ${pageStat.visible_cards}, unique DOI ${pageStat.unique_dois}, new ${pageStat.new_dois}, duplicates ${pageStat.duplicate_dois}, total ${pageStat.total_after_page}, zero streak ${pageStat.zero_streak ?? "-"}, newest ${pageStat.latest_date ?? "-"}`);
       json(response, 200, { ok: true });
       return;
     }
@@ -101,6 +101,7 @@ const server = http.createServer(async (request, response) => {
     }
     if (request.method === "POST" && request.url === "/complete") {
       const body = await readBody(request);
+      if (body.mode === "incremental" && !["date-plus-3-pages","cutoff"].includes(body.reason)) throw Error("Unverified incremental completion; reload Chrome extension 2.1.0.");
       const incoming = Array.isArray(body.articles) ? body.articles : [];
       const existing = await loadExisting();
       const byDoi = new Map();
