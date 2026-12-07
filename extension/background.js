@@ -4,34 +4,59 @@ const PUBLISHER_RECEIVER = "http://127.0.0.1:47823";
 const COLLECTOR_ALARM_PREFIX = "collector-tab:";
 const COLLECTOR_TIMEOUT_MINUTES = 10;
 
-// Extension reloads can leave alarms associated with tab IDs that Chrome later reuses.
-// Clear those stale alarms before tracking a new collector run.
-chrome.alarms.clearAll();
-
-function automatedCollectorTabId(sender) {
-  const tabId = sender?.tab?.id;
-  const url = sender?.tab?.url || sender?.url || "";
-  if (!Number.isInteger(tabId)) return null;
-  if (!/#(?:jacs|science|publisher)-auto$/.test(url)) return null;
-  return tabId;
-}
+// Track automated tabs across publisher pagination and service-worker suspension.
+// The publisher can drop the #...-auto fragment after the first page.
+const collectorKey = tabId => `collector-tab-state:${tabId}`;
 
 function collectorAlarmName(tabId) {
   return `${COLLECTOR_ALARM_PREFIX}${tabId}`;
 }
 
-function armCollectorCleanup(sender) {
-  const tabId = automatedCollectorTabId(sender);
-  if (tabId === null) return;
-  chrome.alarms.create(collectorAlarmName(tabId), { delayInMinutes: COLLECTOR_TIMEOUT_MINUTES });
+function parseCollectorUrl(value) {
+  try { return new URL(value); } catch { return null; }
+}
+
+function hasAutoMarker(url) {
+  return /#(?:jacs|science|publisher)-auto$/.test(url?.hash || "");
+}
+
+async function armCollectorCleanup(sender) {
+  const tabId = sender?.tab?.id;
+  const url = parseCollectorUrl(sender?.url || sender?.tab?.url);
+  if (!Number.isInteger(tabId) || !url) return;
+  const key = collectorKey(tabId);
+  const previous = (await chrome.storage.session.get(key))[key];
+  if (!hasAutoMarker(url) && previous?.origin !== url.origin) return;
+  await chrome.storage.session.set({ [key]: { origin: url.origin, pathname: url.pathname } });
+  await chrome.alarms.create(collectorAlarmName(tabId), { delayInMinutes: COLLECTOR_TIMEOUT_MINUTES });
+}
+
+async function closeTrackedTab(tabId, expectedUrl = null) {
+  const key = collectorKey(tabId);
+  const state = (await chrome.storage.session.get(key))[key];
+  if (!state) return;
+  await chrome.alarms.clear(collectorAlarmName(tabId));
+  try {
+    const tab = await chrome.tabs.get(tabId);
+    const current = parseCollectorUrl(tab.url);
+    // Do not close a tab the user has navigated elsewhere.
+    if (current && current.origin === state.origin &&
+        (expectedUrl ? current.href === expectedUrl.href : current.pathname === state.pathname)) {
+      await chrome.tabs.remove(tabId);
+    }
+  } catch {
+    // The tab may already have been closed.
+  } finally {
+    await chrome.storage.session.remove(key);
+  }
 }
 
 function closeCollectorTab(sender) {
-  const tabId = automatedCollectorTabId(sender);
-  if (tabId === null) return;
-  chrome.alarms.clear(collectorAlarmName(tabId));
+  const tabId = sender?.tab?.id;
+  const url = parseCollectorUrl(sender?.url || sender?.tab?.url);
+  if (!Number.isInteger(tabId) || !url) return;
   setTimeout(() => {
-    chrome.tabs.remove(tabId, () => void chrome.runtime.lastError);
+    closeTrackedTab(tabId, url).catch(console.warn);
   }, 750);
 }
 
@@ -39,17 +64,18 @@ chrome.alarms.onAlarm.addListener((alarm) => {
   if (!alarm.name.startsWith(COLLECTOR_ALARM_PREFIX)) return;
   const tabId = Number(alarm.name.slice(COLLECTOR_ALARM_PREFIX.length));
   if (!Number.isInteger(tabId)) return;
-  chrome.tabs.remove(tabId, () => void chrome.runtime.lastError);
+  closeTrackedTab(tabId).catch(console.warn);
 });
 
 chrome.tabs.onRemoved.addListener((tabId) => {
   chrome.alarms.clear(collectorAlarmName(tabId));
+  chrome.storage.session.remove(collectorKey(tabId)).catch(console.warn);
 });
 
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (message?.type === "baseline") {
-    armCollectorCleanup(sender);
-    fetch(`${RECEIVER}/baseline`)
+    armCollectorCleanup(sender).catch(console.warn)
+      .then(() => fetch(`${RECEIVER}/baseline`))
       .then((response) => {
         if (!response.ok) throw new Error(`Local receiver returned HTTP ${response.status}`);
         return response.json();
@@ -76,7 +102,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
 
   if (message?.type === "progress") {
-    armCollectorCleanup(sender);
+    armCollectorCleanup(sender).catch(console.warn);
     fetch(`${RECEIVER}/heartbeat`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -106,8 +132,8 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
 
   if (message?.type === "science-baseline") {
-    armCollectorCleanup(sender);
-    fetch(`${SCIENCE_RECEIVER}/baseline`)
+    armCollectorCleanup(sender).catch(console.warn)
+      .then(() => fetch(`${SCIENCE_RECEIVER}/baseline`))
       .then((response) => {
         if (!response.ok) throw new Error(`Local receiver returned HTTP ${response.status}`);
         return response.json();
@@ -134,8 +160,8 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
 
   if (message?.type === "publisher-baseline") {
-    armCollectorCleanup(sender);
-    fetch(`${PUBLISHER_RECEIVER}/baseline${message.reset ? "?reset=1" : ""}`)
+    armCollectorCleanup(sender).catch(console.warn)
+      .then(() => fetch(`${PUBLISHER_RECEIVER}/baseline${message.reset ? "?reset=1" : ""}`))
       .then((response) => {
         if (!response.ok) throw new Error(`Local receiver returned HTTP ${response.status}`);
         return response.json();
@@ -162,7 +188,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
 
   if (message?.type === "publisher-batch") {
-    armCollectorCleanup(sender);
+    armCollectorCleanup(sender).catch(console.warn);
     fetch(`${PUBLISHER_RECEIVER}/batch`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
