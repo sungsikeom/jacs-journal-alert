@@ -1,9 +1,951 @@
 {
   "source": "ACS JCIM Article search results",
-  "collected_at": "2026-10-14T20:14:08.763Z",
+  "collected_at": "2026-12-07T06:08:10.367Z",
   "scope_start": "2026-01-01",
-  "article_count": 957,
+  "article_count": 1115,
   "articles": [
+    {
+      "doi": "10.1021/acs.jcim.6c03043",
+      "title": "Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03043"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02959",
+      "title": "AlloyAgent: An Auditable Agent for Composition Design and Atomistic Simulations of Alloys",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02959"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02464",
+      "title": "The Heisenberg Fingerprint: Quantum-Informed Molecular Similarity from Neural Network Potential Hidden States",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02464"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02836",
+      "title": "Accelerating Ultra-Large Virtual Screening with Computational Hot Spot Mapping",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02836"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02646",
+      "title": "GlycoSenseFormer: A Hierarchical SE(3)-Equivariant Model for Carbohydrate NMR Chemical Shift Prediction",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02646"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02113",
+      "title": "Beyond Shape: Cohesive Nanoclustering of Digalactosyl Lipids Drives Spontaneous Curvature in Photosynthetic Membranes",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02113"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02828",
+      "title": "Discovery of Structured mRNA Regions Amenable to Small-Molecule Targeting: A Focused Analysis of Human BNIP1",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02828"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02483",
+      "title": "BCover: An Electronic Structure-Based Scoring Suite for Reaction-Aware Covalent Docking",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02483"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03828",
+      "title": "Reply to “Comment on Hybrid Graph–Machine Learning Framework for Accurate and Interpretable Band Gap Prediction”",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03828"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02758",
+      "title": "Simulated Annealing for Reduced-Particle Representations of Large Multi-Domain Protein Dynamics",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02758"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01528",
+      "title": "Blood–Brain Barrier Exclusion (BBBX) Score: Designing Drugs That Do Not Enter the Brain",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01528"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02843",
+      "title": "MolForge: Building Reproducible Molecular Data Sets at Speed and Scale",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02843"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03361",
+      "title": "Allostery in Protein–Nucleic Acid Complexes: Computational Approaches and Opportunities for Drug Discovery",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03361"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03270",
+      "title": "Catalytic Mechanism of Russell’s Viper Venom Factor V Activator (RVV-V): A Hemostatic Troublemaker",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03270"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03191",
+      "title": "Data Splits Define the Prediction Task: A Perspective on Protein–Protein Binding ΔΔG Model Evaluation",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03191"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02707",
+      "title": "Evaluation of Custom REINVENT Priors Trained on Synthetically Accessible Chemical Spaces for Generative Molecular Design",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02707"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01713",
+      "title": "Full-Length Structural Modeling of Mitofusins with AlphaFold Reveals a Novel Cross-Type Dimerization and Insights into Oligomerization",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01713"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02176",
+      "title": "Deciphering Antigen–Antibody Interactions via Geometric Graph Representations and Transfer Learning",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02176"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02103",
+      "title": "Reaction Yield Prediction under Distribution Shift via Structured Chemistry-Aware Representation and Conditional Fusion",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02103"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03486",
+      "title": "PHCNet: Context-Aware Prediction of Peptide and Protein Half-Life",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03486"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03056",
+      "title": "Overcoming the Limitations of ESP Fitting with Distributed Charges and SAPT Training─Application to Water",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03056"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02776",
+      "title": "A Minimal Hamiltonian Predicts Genome Architecture across Resolutions and Cell Types",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02776"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02986",
+      "title": "ModBinddG as a Physics-Based Oracle: Training Drug Discovery AI Models with Little or No Experimental Data",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02986"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02739",
+      "title": "Conformer Handling in Machine-Learned 31P NMR Prediction: How Many, How Weighted, and When It Matters",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02739"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02035",
+      "title": "A Multiplexed Sampling Strategy for Generating Diverse Protein Conformations with Generative Deep Networks: A General Framework Illustrated with Aβ42",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02035"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03128",
+      "title": "miRNA–mRNA Binding Prediction Model Using Unknown and Experimentally Nondetected Interaction Data",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03128"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02767",
+      "title": "LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02767"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02215",
+      "title": "RMG-Py v4: 17 Years of Open-Source Reaction Mechanism Generation",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02215"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03614",
+      "title": "Chemical Language Models for Prediction of Radiolytic Transformation Products from Molecular Structure",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03614"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03396",
+      "title": "Multiscale Topological Transcriptomic Analysis for Alzheimer’s Disease Drug Repurposing",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03396"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03221",
+      "title": "Atom-Wise Allocation of Message-Passing Scale for Molecular Property Prediction",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03221"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02291",
+      "title": "Allosteric Control and Glycan Shielding Adaptations in the SARS-CoV-2 Spike from Early to Peak Virulence",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02291"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02132",
+      "title": "MolCodon: A Codon-Based Molecular Language for Interpretable Structural Representation and Similarity Search",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02132"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03192",
+      "title": "Comment on “Hybrid Graph–Machine Learning Framework for Accurate and Interpretable Band Gap Prediction”",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03192"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02968",
+      "title": "Shake It Off: Abl Kinase Regulatory Domain Dynamics Explain Conformational Changes upon Activation",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02968"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02673",
+      "title": "DeepChem-DEL: An Open-Source Framework for Reproducible DEL Modeling and Benchmarking",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02673"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03622",
+      "title": "Predicting Mutation-Induced Alterations in Protein Solubility Using an Attention-Guided Multimodal Learning Method",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03622"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03049",
+      "title": "Prospective Execution of a Generative Peptide Design Workflow at the Keap1–Nrf2 Interface",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03049"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03036",
+      "title": "PolymerFFKit: Bridging Polymer Chemistry and Simulation-Ready Inputs through Traceable Force-Field and Topology Generation",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03036"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02995",
+      "title": "ezABFE: An Easy-to-Use Workflow for Absolute Binding Free Energy Calculations",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02995"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02916",
+      "title": "TH-CADD: An Integrated High-Performance Computing Platform for Large-Scale Computer-Aided Drug Discovery",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02916"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02793",
+      "title": "Artificial Intelligence for Generating Drug-like Molecules: A Taxonomy of Methods and Evaluation Strategies",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02793"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02429",
+      "title": "BALLROOM A and S–A Benchmark Created Automatically from Structurally Resolved Pockets with Homogeneously Measured Affinities/Series",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02429"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02123",
+      "title": "ScentOR: Semantic-Only Heterogeneous Knowledge Distillation for Odorant Receptor Deorphanization",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02123"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03241",
+      "title": "An Integrated Coarse-Grained Simulation and Graph-Transformer Framework for the Discovery of Self-Assembling Cyclic Peptides",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03241"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03068",
+      "title": "Co-Folding Models Localize Enzyme Active Sites but Fail to Accurately Predict Enzyme–Substrate Complex Structures",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03068"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03066",
+      "title": "Benchmark-Optimized Pipeline Identifies Experimentally Validated Antifreeze Peptides in Antarctic Krill",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03066"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03060",
+      "title": "HiFiPL-Bench: A Fidelity-First and Bias-Aware Benchmark for Diagnosing Protein–Ligand Scoring Functions",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03060"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02114",
+      "title": "FlowBack-Adjoint: Physics-Aware and Energy-Guided Conditional Flow-Matching for Protein Backmapping",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02114"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03293",
+      "title": "Martini 3 Coarse-Grained Models for Steroid Hormones",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03293"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02225",
+      "title": "Classical Structural Priors Improve Neural Molecular Representations in Molecule Language Models",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02225"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02076",
+      "title": "From Molecular Structure to Human Pharmacokinetics: Clearance Prediction Drives Exposure Error in a Hybrid ML–PBPK Workflow",
+      "published_date": "2026-11-14",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02076"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01918",
+      "title": "Non-B DNA Finder: A Unified Computational Framework for High-Throughput Detection and Contextual Analysis of Noncanonical DNA Structures in Diverse Genomes",
+      "published_date": "2026-11-14",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01918"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03597",
+      "title": "Beyond Organic Molecules: MetalLipoDB, a Lipophilicity Data Set for Metal Complexes and Machine Learning Benchmarks",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03597"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03159",
+      "title": "Scramblases and Insertases Facilitate Transmembrane Translocation of Amphiphilic Peptides",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03159"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02867",
+      "title": "VorRel-Net: Topology-Driven Multirelational Learning with Voronoi Contact Area for Protein–Ligand Interaction Site Prediction",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02867"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02788",
+      "title": "CadreAI: Agentic AI for Semantically Decoupled Protein–Drug Design and Optimization",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02788"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02622",
+      "title": "Multiscale Drug–Cell Interaction Modeling via Hybrid Graph Architectures and Knowledge-Aware Fusion for Drug Synergy Prediction",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02622"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02462",
+      "title": "Alchemy: Bounded Enumeration and Interactive Exploration of Small-Molecule Radical Reaction Networks",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02462"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02396",
+      "title": "Critical Assessments of Computational Hit-finding Experiments Challenge #4: Targeting the Tyrosine Kinase Binding Domain of the E3 Ligase Casitas B-Lineage Lymphoma Proto-Oncogene B, an Immuno-Oncology Target",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02396"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02159",
+      "title": "Learning from SILCS FragMaps: Combining Physics-Based Energies with Artificial Intelligence for Rapid Drug Permeability Prediction",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02159"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02013",
+      "title": "Molecular Insights into the Allosteric Regulation of Pyruvate Kinase in Streptococcus pneumoniae",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02013"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03953",
+      "title": "Correction to “Validating and Correcting Graph Neural Network Attention for Drug-Induced Liver Injury Prediction”",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03953"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03343",
+      "title": "CROWN: Curated Repository of Well-Resolved Noncovalent Interactions",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03343"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03172",
+      "title": "Ceci n’est pas le benzène: The Treachery of Chemical Representations in Machine Learning for Drug Discovery",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03172"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03105",
+      "title": "FUSED: A Functional Representation for Joint Structural and Elemental Analysis of Protein–Ligand Binding Sites",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03105"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03062",
+      "title": "PertiNet: Interaction-Aware Multimodal Modeling of Protein–Protein Interactions",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03062"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02873",
+      "title": "Inverse Design of Potential Dicyanamide Anion Based Ionic Liquids with High Nernst–Einstein Conductivity",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02873"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02507",
+      "title": "CPPainter: Painting Cell-Penetrating Peptides for Identification and Generation through Reinforcement Learning",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02507"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02288",
+      "title": "FamGeo-DDG: A Mutation-Centered Local Geometric-Semantic Framework for Protein–Protein ΔΔG Prediction",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02288"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02127",
+      "title": "Molecular Determinants of Contaminant Association with PET Nanoplastics Revealed by Atomistic Simulations",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02127"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03454",
+      "title": "A Cheminformatics Analysis of Substituents in Bioactive Molecules and Their Bioisosteric Replacement Network",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03454"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03384",
+      "title": "Evaluating MSA-Derived Evolutionary Information in Enzyme Recommendation for Biocatalytic Reactions",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03384"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03063",
+      "title": "Thermodynamically Guided CRISPR Spacer Optimization: Strategy-Dependent Off-Target Trade-Offs",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03063"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02823",
+      "title": "Leveraging Contrastive Learning for Conditional and Robust TCR Sequence Generation",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02823"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01688",
+      "title": "SynthStrategy: Extracting and Formalizing Latent Strategic Insights from LLMs in Organic Chemistry",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01688"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03207",
+      "title": "Expert-Augmented Deep Learning Approach for Synthesis Route Evaluation",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03207"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03090",
+      "title": "Proteome-Wide Identification and Membrane Positioning of Single-Pass Membrane Proteins Using AlphaFold Models",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03090"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02852",
+      "title": "FusioBERT: A Task-Adapted Peptide Language Modeling Framework for Anti-Fusarium Peptide Discovery",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02852"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02555",
+      "title": "Deep-Learning Predictions of Biomolecular Structures: Persistent Limitations and New Horizons Extended by Explicit Ion Addition",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02555"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02049",
+      "title": "Surrogate Machine Learning Models for ADME Prediction: From Synthetic Labels to Experimental Data",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02049"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01629",
+      "title": "Large-Scale and Systematic Prediction of ADMET Properties through Heterogeneous Network and Kernel-Based Deep Learning",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01629"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02822",
+      "title": "An Antisymmetric Framework with Cross-Modal Information Decoupling for Predicting Missense Mutation-Induced Changes in Protein–Ligand Binding Affinity",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02822"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02494",
+      "title": "BFEE3: An AI-Assisted, Feature-Rich, and Streamlined Platform for Absolute Binding Free Energy Calculations",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02494"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02386",
+      "title": "Structural Insights into the Coaggregation Mechanism of TTR and TDP",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02386"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01742",
+      "title": "Membrane Lipid Composition and Asymmetry Modulate Translocation Versus Leakage of the Model Amphipathic Peptide MAP",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01742"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01706",
+      "title": "In Silico Design of Dimerization Interfaces in Drosophila melanogaster Glutathione Transferase",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01706"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02337",
+      "title": "Property-Defining Feature Extraction in Porous Crystalline Materials Using Attention-Guided Cooperative Game Theory",
+      "published_date": "2026-11-08",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02337"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02891",
+      "title": "MERIT: Mechanism-Driven Model Predicts Drug Outcomes and Nominates Indications for Failed Drugs",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02891"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02790",
+      "title": "Computational Compound Prioritization Strategy Incorporating Docking Variability and Interaction Energies Identifies Putative LRH-1 Binders",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02790"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02933",
+      "title": "A Three-Level Noise Floor for Cyclodextrin Binding Constants and What It Permits for Descriptor-Based Prediction",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02933"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02345",
+      "title": "Multiscale Molecular Simulations Reveal the Structural Pathway of Histatin 1 Self-Association",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02345"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02298",
+      "title": "XTQSPRKinetic: A Mixture-of-Experts Framework for Reaction-Space Clustering and Property Learning from SMILES",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02298"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02583",
+      "title": "How Molecular Packing Controls Electronic Structure in π-Stacked Radical Dimers: A DFT and Descriptor-Based Machine-Learning Study",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02583"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02428",
+      "title": "Computational Mapping of Cholesterol-Binding Landscapes in TRPV6",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02428"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02365",
+      "title": "PriMPT: Prior-Informed Multiscale Paired-Token Representation Learning for CRISPR/Cas9 Off-Target Cleavage Activity Prediction",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02365"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02340",
+      "title": "Long-Timescale Molecular Dynamics Reveal a Coordination-Biased Conformational Selection Mechanism for Sorcin Activation",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02340"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01669",
+      "title": "HyperDFI: Cross-View Hypergraph-Graph Contrastive Learning for Drug-Food Interaction Prediction",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01669"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03837",
+      "title": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03837"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03187",
+      "title": "BlindDDG: A Blind Evaluation-Based Method for Protein Mutation Stability Prediction",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03187"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01643",
+      "title": "Predicting Chemical Roles from Database Descriptions Using Natural Language Processing",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01643"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02430",
+      "title": "Benchmarking Machine Learning Models for Viral Nanobody Epitope Prediction",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02430"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01840",
+      "title": "Aligning Molecules and Fragments in a Shared Embedding Space for Property-Aware Fragment Selection",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01840"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01453",
+      "title": "An Integrated Ligand- and Structure-Based Virtual Screening and Experimental Strategy for the Prediction of Chemically Diverse GLP-1R Agonists",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01453"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03141",
+      "title": "Virtual Screening, Hit Expansion, and Resynthesis: A Case Study in EphA2 Hit Validation",
+      "published_date": "2026-11-01",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03141"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c00380",
+      "title": "Efficiently Finding Activity Cliffs with BitBIRCH",
+      "published_date": "2026-11-01",
+      "url": "https://doi.org/10.1021/acs.jcim.6c00380"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02577",
+      "title": "Deciphering the Filamentous Organization of Human Liver Phosphofructokinase-1 through Highly-Coarse-Grained Modeling",
+      "published_date": "2026-10-31",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02577"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03598",
+      "title": "Predicting CYP450 Induction and PXR Activation with Machine Learning Approaches: Challenges and Opportunities",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03598"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02897",
+      "title": "RAVEN: Frozen Random Graph Reservoirs with Physics-Informed Interaction Fingerprints for Protein–Ligand Binding Affinity Prediction",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02897"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02558",
+      "title": "Instance-Wise Contrastive Graph Neural Network Enables the Discovery of Novel Aedes aegypti Larvicidal Compounds",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02558"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02548",
+      "title": "Large Language Model-Driven Knowledge Graph Construction for Photoresist Materials",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02548"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02532",
+      "title": "Reinforcement Learning for Aligning Structure-Based Molecular Generation toward Make-on-Demand Chemical Spaces",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02532"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02522",
+      "title": "Enabling Computational Exploration of an Expanding Academic Chemistry Space",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02522"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02416",
+      "title": "Spatially Resolved Transcriptomic Correlation Improves the Prediction of Anticancer Drug Candidates",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02416"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02144",
+      "title": "DeepMolVir: Learning Virtual Virus Representations for Sequence-Aware Virus–Inhibitor Activity Prediction",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02144"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02712",
+      "title": "Rule-Defined Multitopology PEG Ligand Library for Virtual Screening",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02712"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02679",
+      "title": "The Delta-ML IR Spectroscopist: Structured Delta-Learning between Harmonic DFT Infrared Spectra",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02679"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02203",
+      "title": "An Informatics Approach to Recommender Systems for PFAS Molecule Replacement",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02203"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02183",
+      "title": "Machine Learning Predictions of Experimental Mössbauer Properties of Fe-Containing Molecular Complexes and Protein Models",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02183"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01812",
+      "title": "Modeling the Soil Dissipation Kinetics of Small Molecules",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01812"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01321",
+      "title": "QRxVision: Multimodal QR Encoding and Computer Vision for Domain-Specific Drug Discovery",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01321"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01200",
+      "title": "Benchmarking and Experimental Validation of Machine Learning Strategies for Enzyme Engineering",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01200"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02975",
+      "title": "C-MAGE: Automated Extraction and Organization Engine for Molecular Representations in Chemical Documents",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02975"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02817",
+      "title": "LESS-PseU: A Language Model-Enhanced Semistacking Framework for RNA Pseudouridine Site Prediction",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02817"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02717",
+      "title": "DBNAMP: A Chemically Curated Database of Noncanonical Antimicrobial Peptides with Standardized Molecular Representations",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02717"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02699",
+      "title": "Geometry-Aware Molecular Representation Learning for Approximating NORMAN-Predicted Retention Time Indices in Nontargeted Screening",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02699"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02525",
+      "title": "Modulating Transthyretin Fibril Stability with D-Retro-Inverso Peptides",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02525"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02394",
+      "title": "Design Trade-Offs between Target Binding and Self-Association Revealed by De Novo SARS-CoV-2 Binders",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02394"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02141",
+      "title": "Antimicrobial Peptide Databases and Prediction Tools: Toward a Standard Evaluation Framework",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02141"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01153",
+      "title": "Sustainable Design of Deep Eutectic Solvent Viscosity: A Structure–Property Machine Learning Framework with Structure-Disjoint Validation",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01153"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03114",
+      "title": "Systematic Profiling of Encoder Architectures and Multimodal Embeddings in Protein Foundation Models Reveals Data Set-Driven Separability Regimes in Prediction of Allosteric and Orthosteric Binding Sites",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03114"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02915",
+      "title": "Small-Molecule 1H and 13C NMR: From Chemical-Shift Prediction to Automated Structure Elucidation",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02915"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02847",
+      "title": "Evaluating Drug–Drug Interactions by Constructing Advanced Machine Learning Models of ABC Transporter Inhibitors",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02847"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02185",
+      "title": "Insights into Composition-Induced Structural Shifts in Lipid Nanoparticles",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02185"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02093",
+      "title": "DockBind: A Quality-Controlled Data Set of Modeled Protein–Ligand Complexes Associated with Affinity Data",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02093"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01046",
+      "title": "Pharmacophore-Conditioned Diffusion Model for Ligand-Based De Novo Drug Design",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01046"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02366",
+      "title": "AI-Driven Discovery Pipeline Identifies Carvedilol as a Novel Partial Agonist of THRβ",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02366"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01879",
+      "title": "From Random Splits to Unseen Solvents: Quantum-Chemistry-Derived Surface Descriptors Improve Solubility Prediction",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01879"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01844",
+      "title": "HEIWA: Hybrid Explicit–Implicit Water Attention Affects Force Field Accuracy in Structure-Based Protein Language Model ESM3",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01844"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02489",
+      "title": "AlphaFold3 Pseudo-Ensembles Capture β-Sheet Organization and Structural Diversity of Short Amyloidogenic Peptides",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02489"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02197",
+      "title": "Drugging Pockets at the Surface of c-MYC Oncoproteins Revealed by Well-Tempered Metadynamics",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02197"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02468",
+      "title": "Efficient and Accurate Ligand Strain Calculations in Solution with the AIMNet2 Neural Network Potential",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02468"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02413",
+      "title": "GLH2Syn: Global–Local Dual-View Heterogeneous Hypergraph Learning for Drug Synergy Prediction",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02413"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02297",
+      "title": "Structure Prototype Learning for Federated Molecular Property Prediction under Scaffold Heterogeneity",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02297"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02169",
+      "title": "Benchmarking Protein–Ligand Cofolding Models: Correct Ligand Placement Is Decoupled From Accurate Protein Conformation",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02169"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02423",
+      "title": "A Multimodal Geometric Learning Framework for Interpretable Peptide Toxicity Prediction",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02423"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01938",
+      "title": "Synergy-Guided Molecular Redesign of Predicted P-Glycoprotein Substrates toward Synthetically Feasible Non-Substrates",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01938"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c00178",
+      "title": "Reducing Data Requirements for Sequence–Property Prediction in Copolymer Compatibilizers via Deep Neural Network Tuning",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/acs.jcim.6c00178"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03208",
+      "title": "Interpretive Limits of Cross-Split AUPRC Differences in Deep Learning-Based Antibiotic Screening",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03208"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02792",
+      "title": "Kinase Inhibitors can Change Protonation or Tautomeric State upon Binding",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02792"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02504",
+      "title": "Ga3+ Replacing of Fe3+ as a “Trojan Horse” Antimicrobial Strategy: Modeling the Process within Bacterial Catalase–Peroxidase KatG",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02504"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01050",
+      "title": "An Integrated Computational-Experimental Workflow for Fungal Peroxygenase Discovery and Enzyme–Substrate Prediction",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01050"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02502",
+      "title": "UCEC: A Knowledge Graph-Assisted Machine Learning for Molecular-Mechanism-Interpretable Natural Product-Disease Association Prioritization",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02502"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01975",
+      "title": "Cross-Modal Semantic Alignment for Cold-Start Drug–Target Interaction Prediction",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01975"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01542",
+      "title": "Building a Physically Interpretable Compressed Chemical Space via Grid-Based Optimization",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01542"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c01373",
+      "title": "Subpocket-Aware Fragment-Based Docking Pipeline for Kinase Ligand Design: Methodology and a PKA Case Study",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/acs.jcim.6c01373"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c00645",
+      "title": "CASyM: Chemotype Annotation through Synthesis Mapping",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/acs.jcim.6c00645"
+    },
     {
       "doi": "10.1021/acs.jcim.6c02602",
       "title": "scikit-fingerprints: A Python Library for Scikit-Learn-Compatible Molecular Fingerprints and Chemoinformatics",
@@ -21,6 +963,12 @@
       "title": "TMC-LewisGen: Automated Generation of Lewis-like Structures for Transition–Metal Complexes",
       "published_date": "2026-10-14",
       "url": "https://doi.org/10.1021/acs.jcim.6c02278"
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02262",
+      "title": "Integrating Gaussian Accelerated Molecular Dynamics, β-Variational Autoencoders, and Markov State Models Reveals the Activation Landscape of FGFR3 Kinase",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02262"
     },
     {
       "doi": "10.1021/acs.jcim.6c01714",

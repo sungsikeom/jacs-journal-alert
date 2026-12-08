@@ -1,9 +1,1089 @@
 {
   "source": "ACS JCTC Article search results",
-  "collected_at": "2026-10-14T20:10:52.548Z",
+  "collected_at": "2026-12-07T05:54:07.009Z",
   "scope_start": "2026-01-01",
-  "article_count": 772,
+  "article_count": 953,
   "articles": [
+    {
+      "doi": "10.1021/acs.jctc.6c01843",
+      "title": "A Fast Summation Method for the DFT-D3 Dispersion Correction",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01843"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02206",
+      "title": "Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02206"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02205",
+      "title": "Reconstructing Electronic Property Distributions from the Coarse-Grained Resolution with Conditional Flow Matching",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02205"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01864",
+      "title": "Into the Mirror: Assessing Force Field Compatibility across Nucleic Acid Chirality",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01864"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02055",
+      "title": "Spin-Adapted Neural-Network Backflow for Symmetry-Preserving Simulations of Strongly Correlated Electrons",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02055"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02040",
+      "title": "Many-Body Machine-Learned Potential for the Hydrated Proton at CCSD(T) Accuracy with Fast Analytical Gradient",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02040"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01917",
+      "title": "Scalable Prediction of Complex Surface Reconstructions under Reaction Conditions via Variable-Lattice Harmony-Search-Based Global Optimization",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01917"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01914",
+      "title": "Conservation-Resolved Error Decomposition: A Benchmark Axis for Electronic-Structure Methods and Machine-Learned Interatomic Potentials",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01914"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01831",
+      "title": "A Smooth, Flexible, Nonspherical Boundary Potential for QM/MM Applications in Multicomponent Solvents",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01831"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01768",
+      "title": "Integrative Ensemble Modeling Reveals RNA Conformations Targetable by Small Molecules",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01768"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01703",
+      "title": "A Transferable Explicit Electron Force Field for Molecular, Ionic, and Superionic Water",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01703"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01951",
+      "title": "Physically Guided Large Language Model for Autonomous Exploration of Charge Transport in Molecular Junctions",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01951"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02238",
+      "title": "Low-Latency Light-Allocation Pairwise Interaction Solver (LASP-PIS) for Generalized Machine Learning Potentials",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02238"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01579",
+      "title": "A Harmonic Approach to the Spin Dynamics of Solution-Phase Lanthanide Complexes",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01579"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01508",
+      "title": "Benchmarking Mixed-Reference Spin-Flip TDDFT for Capturing Photochemical Electrocyclic Reactions",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01508"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01842",
+      "title": "Mapping the Space of Exchange–Correlation Functionals from Kohn–Sham Wave Function Overlaps",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01842"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01657",
+      "title": "Implementation of SPICA/pSPICA Coarse-Grained Models in GENESIS for Large-Scale Molecular Dynamics Simulations",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01657"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01806",
+      "title": "Third-Order Algebraic Diagrammatic Construction Renormalized by Particle–Particle Ladders",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01806"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01566",
+      "title": "Transfer Learning of Equivariant Interatomic Potentials across Numerical Fidelity Levels in Periodic DFT",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01566"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01524",
+      "title": "Excited-State Properties Beyond the Excitation Energy from Orbital-Optimized Density Functional Calculations I: Dipole Moments of Rydberg States",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01524"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01489",
+      "title": "From Local Structure to Thermodynamics and Transport of Water with Machine Learning Force Fields",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01489"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01211",
+      "title": "Benchmarking Quantum Trial Wave Functions for Phaseless Auxiliary-Field Quantum Monte Carlo",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01211"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01872",
+      "title": "Adsorption Free Energy of a Mobile Physisorbed Molecular Catalyst from Well-Tempered Metadynamics and from the Harmonic Approximation",
+      "published_date": "2026-11-29",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01872"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01643",
+      "title": "Analytical TD-DFT Nonadiabatic Couplings with State-Specific Solvent Polarization: The Vertical Excitation Model",
+      "published_date": "2026-11-29",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01643"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02151",
+      "title": "Kernel-Level Constant-Potential Molecular Dynamics in GROMACS",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02151"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01886",
+      "title": "A Thole-Type Drude Water Model for Molecular Hyperpolarizabilities",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01886"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02049",
+      "title": "Double-Hybrid Multiconfigurational Pair-Density Functional Theory",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02049"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01941",
+      "title": "Rapid Assessment of Protein Self-Association Using Coarse-Grained Molecular Dynamics in Implicit Solvent",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01941"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01486",
+      "title": "Resolving Spin-Phonon Relaxation Pathways in Molecular Qubits via Regularized Regression",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01486"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01303",
+      "title": "Vibronic Anatomy of Reverse Intersystem Crossing through Singularity-Free Second-Order Nonradiative Rate Formulation",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01303"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01835",
+      "title": "Decoding Raman Spectra of Biological Systems Using Molecular Dynamics",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01835"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01727",
+      "title": "Restoring the Uniform Density Limit in Perdew–Zunger Self-Interaction Correction",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01727"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01527",
+      "title": "Predicting the Effect of Amino Acid Mutations on Protein Stability Using MELD-Accelerated Molecular Dynamics Simulations",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01527"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01729",
+      "title": "Quintet Mixed-Reference Spin-Flip Response with a Dressed Kernel for Four-Orbital Strong Correlation",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01729"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01487",
+      "title": "Constrained Multipole Moment Density Functional Theory for the Charge-Transfer and Polarization Contributions in Non-Covalent Complexes",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01487"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01447",
+      "title": "Linear-Scaling Systematic Molecular Fragmentation Approach for Excited-State Computations",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01447"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01429",
+      "title": "Quantum-Accelerated Self-Consistent Field: A Hybrid Algorithm",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01429"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01392",
+      "title": "Diffusion Quantum Monte Carlo Benchmark of Density Functional Approximations for Thickness-Dependent Interlayer Bonding in Arsenene",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01392"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01942",
+      "title": "Predicting the Molecular Hyperpolarizabilities of Embedded Water Molecules Using Machine-Learning Approaches",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01942"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01905",
+      "title": "From Density to Boundary and Back: A Fully Differentiable, Self-Consistent Isodensity Cavity",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01905"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01827",
+      "title": "An Uncertainty-Aware Hierarchical Reinforcement Learning Framework for the Conditional Generation of Optoelectronic Molecules",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01827"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01714",
+      "title": "Rule-Based Machine Learning for Interpretable Kinetic Modeling",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01714"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01333",
+      "title": "HCI-Guided Neural-Network Quantum States for the Electronic Structure of a Strongly Correlated U2 Molecule",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01333"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01319",
+      "title": "Efficient Targeting of Arbitrary Excited States with Quantum Inverse Power Iteration through Filtering Polynomials",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01319"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01133",
+      "title": "All-Electron Dynamical Bethe-Salpeter Equation for Extended Systems with Atom-Centered Orbital Basis",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01133"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01125",
+      "title": "Compact and Accurate Quantum-Centric Excited-State Simulations via Perturbative Configuration Selection: Closed- and Open-Shell Molecular Benchmarks",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01125"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01830",
+      "title": "The Analytic Gradient of the QM-EFP Exchange-Repulsion Energy",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01830"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01732",
+      "title": "Nuclear-Electronic Orbital Subsystem Density Functional Theory",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01732"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01653",
+      "title": "Kylin-PBC: A Gaussian-Type Orbital Program for Periodic Density Functional Theory with Low-Scaling Exact Exchange",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01653"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01610",
+      "title": "AdaptiveNet: Accurate Electron Density Prediction with Adaptive Global Charge Equilibration for Accelerating Large-Scale DFT Calculations",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01610"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02043",
+      "title": "When Do Machine-Learned Exchange–Correlation Improvements Inherit into Density-Functional Tight Binding?",
+      "published_date": "2026-11-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02043"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02031",
+      "title": "Correlation-Consistent Gaussian Basis Sets for Copper Solids from Material-Constrained Atomic Optimization",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02031"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01861",
+      "title": "EnsemblePAE: A PAE-Guided Structure-Based Model for Efficient Sampling of Protein Conformational Ensembles from AlphaFold Predictions",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01861"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01563",
+      "title": "Predictive RNA-Ligand Binding Free Energy Perturbation through Preparatory Simulations and Polarizable Force Fields",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01563"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01482",
+      "title": "ExFiT: Ensemble-Based Excited-State Character Fingerprinting across Temperatures",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01482"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02314",
+      "title": "Correction to “Automated Refinement of Property-Specific Polarizable Gaussian Multipole Water Models Using Bayesian Black-Box Optimization”",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02314"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01628",
+      "title": "Nonadiabatic Forward-Flux Sampling of Rare Molecular Gas-Phase Ammonia Photodissociation",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01628"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01546",
+      "title": "Quantum Computing-Enabled Ab Initio Molecular Dynamics Simulations",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01546"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01412",
+      "title": "Randomized Subsystem Descent for Fermion-to-Qubit Mapping",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01412"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01229",
+      "title": "RxnNet: An AI Framework for Reaction Mechanism Discovery─A Case Study in Mass Spectrometry",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01229"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00948",
+      "title": "GPU-Accelerated Full Configuration Interaction for 1.7 Trillion Determinants",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00948"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01822",
+      "title": "From Relativistic Contraction to Chemical Specificity in Molecular Electron Density",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01822"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01538",
+      "title": "AQUATICS: A Theoretical Framework for Force Field Quantum Dynamics in Explicit Environments",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01538"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01216",
+      "title": "LIG-PROSPECT: Sequence-Transferable Machine Learning Prediction of Flavin-Dependent Photoenzyme Spectral Properties",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01216"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01924",
+      "title": "Accelerating Periodic Coupled Cluster and Algebraic Diagrammatic Construction Theories With Frozen Natural Orbitals",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01924"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01875",
+      "title": "Water Transfer Alchemical Transfer Approach to Model Water Displacement in Relative Binding Free Energy Calculations",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01875"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01311",
+      "title": "Dispersionless Range-Separated Hybrid Meta-GGA Functional",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01311"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01672",
+      "title": "Force Calculation at the Complete Active Space Configuration Interaction Level Based on the Neural Network Quantum State Approach",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01672"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01630",
+      "title": "Theory of Localized Surface Plasmon Resonance at Electrochemical Interfaces",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01630"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01506",
+      "title": "Ab Initio Conical Intersection Dynamics from Coarse-Grained Electronic Quantum Geometry",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01506"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01052",
+      "title": "Correlation Length-Scale Control in High-Precision Born–Oppenheimer Calculations of He+2",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01052"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00213",
+      "title": "Potential Energy Surfaces in Multilayered Form: Deep Learning Based Regression of Analytical Hierarchical Tree Structures Using Unstructured Clouds of Data-Points",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00213"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01510",
+      "title": "Thermodynamics of Metal–Hydroxide Interactions",
+      "published_date": "2026-11-15",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01510"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01711",
+      "title": "MemBack: An Equivariant Graph Neural Network for Backmapping Lipid Membranes",
+      "published_date": "2026-11-14",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01711"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01241",
+      "title": "Beyond the Exchange Picture of Singlet–Triplet Gaps",
+      "published_date": "2026-11-14",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01241"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00944",
+      "title": "Functional and Density-Driven Errors in Density Functional Theory: Quantum Monte Carlo Benchmarks for Solids",
+      "published_date": "2026-11-14",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00944"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02281",
+      "title": "Correction to “Protein-Based Determination of Model Redox Potentials for the High-Potential and Low-Potential Redox Transition of [4Fe-4S]-Cys4 Clusters Using Continuum Electrostatics”",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02281"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01676",
+      "title": "Assessing the Bethe–Salpeter Equation within the GW Approximation (GW/BSE) for Excitation Energies of BODIPY and Aza-BODIPY Derivatives",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01676"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01291",
+      "title": "FMO-xTB: Fragment Molecular Orbital Method with GFN1-xTB for Large-Scale Quantum-Mechanical Simulations",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01291"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01071",
+      "title": "Accurate Flexible-Monomer Force Fields from First Principles. I. Automatic Development of Three-Body Nonadditive Contribution",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01071"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00986",
+      "title": "TDDFT Gradients and Nonadiabatic Couplings with Minimal Auxiliary Basis Set Approximation for Fewest-Switches Surface Hopping Dynamics",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00986"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01891",
+      "title": "Benchmarking Nonpolarizable Mg2+ Parameters Reveals Trade-Offs in RNA Conformational Sampling",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01891"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01851",
+      "title": "Grand-Canonical Path Reweighting for Constant-Potential Langevin Dynamics",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01851"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01796",
+      "title": "GPU-Accelerated Large-Scale Nonadiabatic Excited State Molecular Dynamics",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01796"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01786",
+      "title": "Periodic Trends in Radical-Mediated Exchange Coupling and Magnetic Anisotropy in Ln2N2 Complexes",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01786"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01770",
+      "title": "Local, Non-Redundant Molecular Coordinates from Disjoint Primitive Families: Symmetry-Adapted Construction and Applications",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01770"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01736",
+      "title": "Regularized Frozen Natural Orbital Approach to CASPT2: Extension to Restricted Active Space Wave Functions, Different Multiplicities and Assessment of Correlation Effects",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01736"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01594",
+      "title": "Multireference QM/MM Nonadiabatic Dynamics with Quantum Nuclei in Explicit Environment: Implementation in COBRAMM and Application to the Sub-100 fs Energy Transfer in NADH",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01594"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01578",
+      "title": "Algebraic Diagrammatic Construction of the Multichannel Dyson Equation",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01578"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01427",
+      "title": "AnhDis: A Scheme for Anharmonic Nuclear Ensembles and Absorption Spectra",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01427"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00858",
+      "title": "Multilayer Multistate Reaction Coordinate Model for Nonadiabatic Dynamics in Open Quantum Systems",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00858"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01789",
+      "title": "A Systematic Benchmark of Multifidelity Training Strategies for Reactive Machine Learning Potentials",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01789"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01649",
+      "title": "Relativistic Dirac–Coulomb–Breit Four-Component Multireference Perturbation Theory within the Small Tensor Product Distributed Active Space Framework",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01649"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01621",
+      "title": "A Charge-Consistent Long-Range Machine-Learned Interatomic Potential Compatible with Quantum Linear System Algorithms",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01621"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01515",
+      "title": "Surface Evaporation Protocol for Solution-Processed Bulk-Heterojunction Films via Coarse-Grained Simulations",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01515"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01477",
+      "title": "Transferable Machine Learning of Electronic Hamiltonians with Superposition-of-Atomic-Potentials Features",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01477"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00971",
+      "title": "Reduction of Finite-Size Effects for Second-Order Møller–Plesset Perturbation Theory with Singularity Subtraction",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00971"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01644",
+      "title": "Approaching Coupled Cluster Accuracy with Positive Semidefinite Vertex Corrected Self-Energies",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01644"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01615",
+      "title": "SPINKS (Spin Inversion Kinetics Suite): A Fully Automated Python–ORCA Framework for End-to-End Computation of Spin-Crossing Probabilities, Microcanonical, and Canonical Reaction Rate Constants",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01615"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02044",
+      "title": "Reweighting Free Energy Profiles with Universal Machine Learning Interatomic Potentials for Fast Consensus Building",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02044"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01848",
+      "title": "Low-Scaling Equation-of-Motion Coupled Cluster Method for Open-Shell Systems: I. IP-EOM-DLPNO-CCSD",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01848"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01808",
+      "title": "FermiLink: An Agent Harness for Multidomain Scientific Simulations",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01808"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01749",
+      "title": "Can Phaseless Auxiliary-Field Quantum Monte Carlo with Broken Symmetry Trials Describe Iron–Sulfur Clusters?",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01749"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01634",
+      "title": "Consistency, Cancellation, and Experiment in Quasi-Harmonic Thermochemistry",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01634"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01085",
+      "title": "Sequence Model-Based Prediction and QM/MM Assessment of CYP2C19 Variant Effects on Mephenytoin Oxidation",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01085"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00712",
+      "title": "Equivariant Interatomic Potentials without Tensor Products",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00712"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01598",
+      "title": "Alchemical Transfer Free Energy Perturbation Simulations Reveal Entropic Mechanism Governing the Binding of a Charged Peptide to a Protein Target",
+      "published_date": "2026-11-08",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01598"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01595",
+      "title": "Nucleophilicity from a Conceptual DFT Viewpoint: A Four-State Ensemble-Inspired Model",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01595"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01493",
+      "title": "Exploring Chemical Concepts and Reactivity from Conceptual Density Functional Theory in Excited States via the ΔSCF Approach",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01493"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01354",
+      "title": "Intra- and Intermolecular Interactions in Cellobiose: Benchmarking Accelerated Computational Methods for Cellulose",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01354"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01293",
+      "title": "Rigid Molecule Packing Similarity Index Based on Dual Quaternions",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01293"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01245",
+      "title": "Real-Time Multidimensional Spectroscopy for Organic Molecules in Cavities: Dark-State Dynamics and Optical Signatures",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01245"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00889",
+      "title": "A Computational Framework for the Determination of the Binding Affinity of Peripheral Proteins to Homogeneous Membranes",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00889"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01750",
+      "title": "Systematic Improvement of Trial States in Phaseless Auxiliary-Field Quantum Monte Carlo",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01750"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01829",
+      "title": "Smoothed Truncated Coulomb Potential for Periodic Gaussian-Basis Hartree–Fock Exchange",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01829"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01678",
+      "title": "DEGAUSS-3p: A Three-Site Water Model from Soft Gaussian-Charge Electrostatics and a Rare-Gas-Informed Double-Exponential Potential",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01678"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01648",
+      "title": "The Stress Localization Function─A Stress-Derived Real-Space Descriptor for Chemical Bonding Analysis",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01648"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01596",
+      "title": "AdaptivePy: A Unified Python Framework for Adaptive Sampling in Molecular Dynamics",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01596"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01490",
+      "title": "Systematic Correction of Kohn–Sham-Derived Excitation Energies via a Quantum Monte Carlo Approach",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01490"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01461",
+      "title": "A Two-Bead-Per-Amino Acid Coarse-Grained MD Model with Hydrogen Bonding (2BPA-HB) to Probe DNAJB6b-Mediated Suppression of Polyglutamine Aggregation in Huntington’s Disease",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01461"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01455",
+      "title": "A Machine Learning Approach for Computationally Efficient Prediction of State-to-State Transition Cross Sections for Molecular Collision Processes",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01455"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01098",
+      "title": "Free Energy Landscape Perturbation for Estimating Mutation-Induced Population Shifts from Reference Molecular Dynamics Ensembles",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01098"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01636",
+      "title": "Capturing Transient Polaron Formation Dynamics: A Time-Dependent Polaron Transformation Approach",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01636"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01611",
+      "title": "Adaptive Substructure Sampling for Molecules with Flexible Alkyl Substituents",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01611"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01328",
+      "title": "Approximating Hartree–Fock Theory via an Efficiently Local Reformulation",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01328"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01453",
+      "title": "Quantum Control of Molecular Photodissociation Reactions with Intense Laser Fields",
+      "published_date": "2026-11-01",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01453"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02133",
+      "title": "Correction to “Thermodynamic Perturbation Theory for Charged Branched Polymers”",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02133"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01499",
+      "title": "Algorithm for Locating SCF Solutions Reveals Conceptual Limitations of the Broken-Symmetry Approach Applied to the Oxygen-Evolving Complex",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01499"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01496",
+      "title": "A Machine-Learned Symbolic Committor for a Chemical Reaction: Isomerization in Retinal and p-Coumaric Acid",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01496"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01420",
+      "title": "Global Potential Energy Surface Exploration Using Generative Stochastic Surface Walking (Gen-SSW)",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01420"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01410",
+      "title": "A Quantum-HPC Hybrid Workflow for Reaction-Center Electronic Dynamics: Application to a Cytochrome P450-Inspired Iron-Complex Model",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01410"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01254",
+      "title": "An Efficient Neural Network Architecture for Molecular Vibrational States: From Rigid Molecules to Molecular Complexes",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01254"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01846",
+      "title": "Data-Driven Approach for Predicting Long-Time Anomalous Transport from Short Trajectories",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01846"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01692",
+      "title": "Paired-Isotopologue Hessian Benchmarking for Second-Order Validation of Machine-Learned Water Potentials",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01692"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01210",
+      "title": "Unraveling the Ultrafast Photodynamics of Molecular Photoswitches in β-Adrenergic Receptors by First-Principles Nonadiabatic Dynamics Simulations",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01210"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01423",
+      "title": "Multipolar Polarizabilities in Materials: Ab Initio Calculations with Wannier Functions",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01423"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01397",
+      "title": "Multistate-Averaged Kohn–Sham ΔSCF Method for Excitation Energies, Transition Properties, and Absorption Spectra and Its Relation to Ensemble Density Functional Theory",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01397"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01320",
+      "title": "Limitations of Fixed-Point-Charge Force Fields for Metal Coordination Modes in Proteins: A Multilevel Study of Ca2+ in Integrin αVβ3",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01320"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01285",
+      "title": "Many-Body Second-Order Green’s Function Theory for Ab Initio Molecular Quantum Electrodynamics",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01285"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01274",
+      "title": "LipidMem-BigSMILES (LiMBS): A Standardized Representation Language for Lipid Membrane Systems",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01274"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02070",
+      "title": "Periodic Electron Density Overlap Descriptors for Crystal Band Gap Prediction",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c02070"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01464",
+      "title": "Chemical Similarity Enables a Unified Free-Energy Framework for f-Block Solvation Thermodynamics",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01464"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01331",
+      "title": "FIREX: Fast-Ion Replica EXchange Enables Rapid Sampling of Mg2+ Pairing with Nucleic Acids",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01331"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01321",
+      "title": "Quantitative Pathway-Resolved Kinetics from Neural Network-Guided Weighted Ensemble Simulations",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01321"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01212",
+      "title": "Automated Framework for Molecular Multipole Calculations: Benchmarking DFT Methods and Dataset Generation for Azole-Based Materials",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01212"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01145",
+      "title": "Enabling Structure-Only Initialization and Out-of-Distribution Generalization in GNN-Based Molecular Dynamics Simulators",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01145"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01315",
+      "title": "P3MaZe: a Mass-Zero Constrained-Dynamics Formulation of Particle–Mesh Electrostatics",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01315"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01498",
+      "title": "Δ-HGPR: A Hierarchical Gaussian Process Framework for Active-Learning Δ-Potentials",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01498"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01384",
+      "title": "Cavity Quantum Electrodynamic Nuclear–Electronic Orbital Complete Active Space Configuration Interaction",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01384"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01270",
+      "title": "Can DFT-Trained Neural Network Potentials Reproduce Structure, Solvation, and Water-Exchange Properties in Aqueous Magnesium Solutions?",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01270"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00939",
+      "title": "Investigation of Magnetic Properties in Exchange Coupled Radical-Nickelocene Complexes by Adopting a Generalized Spin Hamiltonian",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00939"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01847",
+      "title": "Electron Spin Decoherence due to Hindered Rotation in Donor-Bridge-Acceptor Linked Molecules",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01847"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01706",
+      "title": "Mixed Quantum/Classical Theory for Fine-Structure Inelastic Transitions in the Scattering of 2Π Molecule with Structureless Target",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01706"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01383",
+      "title": "Augmented Roothaan-Hall Hessian Applied to Spin-Restricted Open-Shell Density Functional Theory",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01383"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01326",
+      "title": "SPectroscopy Informed Configurational Enhanced Sampling (SPICES)",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01326"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01816",
+      "title": "Performance of Neuroevolution Potentials for the Ionic Liquid [Emim][Ac]: A Systematic Benchmark of Four Density Functionals",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01816"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01541",
+      "title": "Predicting Ternary Complex Stability through Binding Free-Energy Calculations in the Geometric Route",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01541"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01494",
+      "title": "DeepHartree: A Poisson-Coupled Neural Field for One-Shot Density Functional Theory",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01494"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01260",
+      "title": "A High-Performance Mesoscale Molecular Dynamics Framework for Polar Ordering in Dipolar Liquid Crystals",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01260"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01159",
+      "title": "An Always-Accepting Algorithm for Transition Path Sampling",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01159"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01007",
+      "title": "Accelerating Lead Optimization Away from Anti-Targets: Navigating the Structural Complexity of Promiscuous ADMET Proteins",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01007"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01588",
+      "title": "MARS: Machine-Learned Force Field Framework for Automated Conformational Sampling, Vibrational Spectroscopy, and Microsolvation",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01588"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01556",
+      "title": "Mapping Collective Electron-Density Rearrangements at Oil–Water Interfaces Using Optimal Transport",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01556"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01533",
+      "title": "Uncertainty Quantification for Free Energy Calculations by Generalized Hierarchical Bayesian Inference",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01533"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01592",
+      "title": "Force Fields and Simulation Engines: Lessons Learned from Porting Amber ff14SB and ff19SB to GROMACS",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01592"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01451",
+      "title": "Differentiable OPLS Force-Field Parameterization for Ionic Electrolytes and High-Throughput Application to Lithium-Ion Batteries",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01451"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01398",
+      "title": "Reconstructing All-Electron Densities and Static Structure Factors from General Pseudopotentials",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01398"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01350",
+      "title": "Correlating Metal-Water Interactions and Double-Layer Capacitance at Gold and Silver: Revisit of Single-Crystal Experiments Using a Unified Theoretical Model",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01350"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00696",
+      "title": "Incorporating Anharmonicity of Selected Modes into Fermi’s Golden Rule Rate Calculations for Large Molecular Systems",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00696"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01519",
+      "title": "Localized and Delocalized Nonadiabatic Vibronic Models Unravel Chiroptical Trends and Design Principles in Symmetric π Conjugated Macrocycles",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01519"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01004",
+      "title": "Data-Driven Complete Basis Set Limit Estimates from a Minimal Auxiliary Basis",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01004"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01476",
+      "title": "Multiplicative Error Analysis: A Scale-Invariant View of TDDFT Two-Photon Absorption Benchmarks",
+      "published_date": "2026-10-18",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01476"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01605",
+      "title": "Efficient Nonequilibrium Electron Dynamics from First-Principles: Leveraging Koopmans Spectral Functionals and Wannier Localization",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01605"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01550",
+      "title": "Bulk Boundary Condition for Semi-Infinite Surfaces in Density Functional Theory",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01550"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01448",
+      "title": "Reconstructing Finite-Temperature Velocity Autocorrelation Functions from Short Molecular Dynamics Trajectories",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01448"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01369",
+      "title": "Spin Manifolds in the [Fe4S4(SCH3)4]2– Cluster from Localized Active Space State Interaction Singles and Pair-Density Functional Theory",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01369"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01283",
+      "title": "Accurate Two-Time Correlation from a Pseudomode-Based Variational Approach with the Multiple Davydov D1 Density Operator",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01283"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01815",
+      "title": "Direct Sampling of Nuclear-Quantum Chemical Equilibria by Path-Integral Reaction Ensemble Monte Carlo",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01815"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01471",
+      "title": "A New Family of Nonempirical Range-Separated Functionals: RSX-r2SCAN, RSX-r2SCAN0, and RSX-r2SCAN-QIDH",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01471"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01341",
+      "title": "Elucidating Lithium-Ion Dynamics in Highly Concentrated Electrolytes with Markov State Models",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01341"
+    },
     {
       "doi": "10.1021/acs.jctc.6c01277",
       "title": "Quantifying the Spin–Optical Properties of Bent π-Carbene Molecular Qubits",
@@ -21,6 +1101,12 @@
       "title": "Machine Learning the Nonradiative Decay Modes in Photochemical Processes",
       "published_date": "2026-10-14",
       "url": "https://doi.org/10.1021/acs.jctc.6c00940"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00811",
+      "title": "Why Interfacial Electric Fields May Appear Weaker: An Electron-Density-Based Study of the Flat Air–Water Interface",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/acs.jctc.6c00811"
     },
     {
       "doi": "10.1021/acs.jctc.6c01330",

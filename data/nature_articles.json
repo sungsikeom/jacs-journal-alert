@@ -1,21 +1,1311 @@
 {
   "source": "Nature Research Articles · 2026 filter",
-  "collected_at": "2026-10-14T20:07:22.048Z",
+  "collected_at": "2026-12-07T06:19:17.540Z",
   "scope_start": "2026-01-01",
-  "official_total": 1059,
-  "collection_mode": "incremental",
-  "stopped_on_known_doi": true,
-  "article_count": 1059,
+  "official_total": 1274,
+  "collection_mode": "full-year-audit",
+  "stopped_on_known_doi": false,
+  "article_count": 1274,
   "articles": [
     {
+      "doi": "10.1038/s41586-026-11500-9",
+      "title": "Photochemical isomerization of alkyl pyridines",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1038/s41586-026-11500-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11393-8",
+      "title": "Evidence for a charged vortex lattice in an exciton superfluid",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11393-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11392-9",
+      "title": "Prion strain evolution across a species barrier viewed at molecular scale",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11392-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11379-6",
+      "title": "PARP inhibitors induce centromeric DNA rearrangements",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11379-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11370-1",
+      "title": "A general framework for modelling realistic protein evolution in time",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11370-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11365-y",
+      "title": "Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11365-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11363-0",
+      "title": "Activation of sleep’s ultradian oscillator by melatonin",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11363-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11360-3",
+      "title": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11360-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11359-w",
+      "title": "Stable microbial states in an unstable Arctic landscape",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11359-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11358-x",
+      "title": "Fungal–bacterial cooperation secures plant growth under nitrogen limitation",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11358-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11357-y",
+      "title": "Condensate dynamics drive adaptive METTL3 inhibitor resistance",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11357-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11356-z",
+      "title": "Expanding the lexicon of composite elements in the gene regulatory code",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11356-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11355-0",
+      "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11355-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11347-0",
+      "title": "Biotic facilitation drives forest expansion in a Congo Basin rainforest–savanna mosaic",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11347-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11346-1",
+      "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11346-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11343-4",
+      "title": "Topologically selective deconstruction of polymers",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11343-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11340-7",
+      "title": "A cortical basis for perception of internal gut sensations",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11340-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11334-5",
+      "title": "Global inequalities in clinical trial participation",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11334-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11329-2",
+      "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11329-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11323-8",
+      "title": "The strong but breakable biomechanical design of the avian eggshell",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11323-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11316-7",
+      "title": "Consequences of molecularly induced reactive astrogliosis in vivo",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11316-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11310-z",
+      "title": "Generation and measurement of rarefaction shock waves in dense vapours",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11310-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11291-z",
+      "title": "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11291-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11286-w",
+      "title": "Dopamine reward transients calibrate movement timing via next-trial updates",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11286-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11261-5",
+      "title": "Pangenome filtering and Asgard contributions to eukaryotes",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11261-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11260-6",
+      "title": "Reply to: Pangenome filtering and Asgard contributions to eukaryotes",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11260-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11193-0",
+      "title": "The dynamic genomic prehistory of glacial western Europe",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11193-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11486-4",
+      "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1038/s41586-026-11486-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11465-9",
+      "title": "An in situ redox-converted molecule for all-perovskite tandem solar cells",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11465-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11354-1",
+      "title": "Disturbances and climate drive tree elevational shifts",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11354-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11353-2",
+      "title": "Quantum-enhanced sensing with 500 photons via Fock-space confocal focusing",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11353-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11345-2",
+      "title": "Rare-variant genetic architecture of height in over 1.4 million individuals",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11345-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11341-6",
+      "title": "Middle–Late Pleistocene Denisovans and unresolved Homo in southern China",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11341-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11339-0",
+      "title": "An enduring climatic burden from past peatland drainage",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11339-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11338-1",
+      "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11338-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11326-5",
+      "title": "Engineering signalling centres to trigger human trunk morphogenesis in vitro",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11326-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11318-5",
+      "title": "Context-dependent response of endothelial cells to PIK3CA mutation",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11318-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11315-8",
+      "title": "A gut–brain sensory-motor circuit regulates sugar ingestion in Drosophila",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11315-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11313-w",
+      "title": "Sustainable cement production via a liquid-phase pathway",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11313-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11311-y",
+      "title": "Transcription from megabase-scale heterochromatin generates neural barcodes",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11311-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11309-6",
+      "title": "Coherent parity oscillations in coupled minimal Kitaev chains",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11309-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11304-x",
+      "title": "Enzymatic living polymerization for polysaccharide synthesis",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11304-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11301-0",
+      "title": "Heterogeneity co-evolves with architecture to determine colon cancer outcome",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11301-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11288-8",
+      "title": "Unconventional resistivity reduction in NbP semimetal nanoribbons",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11288-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11287-9",
+      "title": "Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11287-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11279-9",
+      "title": "Submillimetre hot-electron transport in manganese-doped quantum dot solids",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11279-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11275-z",
+      "title": "Single-cell variant-to-enhancer-to-gene map for coronary artery disease",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11275-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11196-x",
+      "title": "Structural basis of RNA-guided DNA integration by type I CAST systems",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11196-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11151-w",
+      "title": "An extremophile transgene improves drought resistance and yield in cereals",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1038/s41586-026-11151-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11458-8",
+      "title": "Architecture of the poxvirus early-transcription machinery and portal complex",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1038/s41586-026-11458-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11449-9",
+      "title": "Hexa-substituted benzene synthesis with non-classical carbocations",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1038/s41586-026-11449-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11448-w",
+      "title": "Continuous N-to-C Peptide Synthesis",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1038/s41586-026-11448-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11445-z",
+      "title": "Calcium catalysed nucleophilic fluorination",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1038/s41586-026-11445-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11427-1",
+      "title": "Band-Edge-Extended Heterointerfaces for Perovskite Solar Cells and Tandems",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11427-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11333-6",
+      "title": "Ferroptosis in cancer cells triggers PGE2 production for tumour immune escape",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11333-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11332-7",
+      "title": "Structural and regulatory evolution across the genus Hordeum",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11332-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11330-9",
+      "title": "Designing dislocation-driven polar vortex networks in twisted perovskites",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11330-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11325-6",
+      "title": "Global patterns and drivers of bee richness and endemism on islands",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11325-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11322-9",
+      "title": "Bogong moths navigate with a light-dependent geomagnetic inclination compass",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11322-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11305-w",
+      "title": "Hypothalamic volume and cell-type changes in ageing and Alzheimer’s disease",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11305-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11300-1",
+      "title": "Transient contacts between filaments impart its elasticity to branched actin",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11300-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11299-5",
+      "title": "Fully integrated perovskite active polaritonic circuits",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11299-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11298-6",
+      "title": "Tropical land-use intensification restructures biodiversity",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11298-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11297-7",
+      "title": "Injury-induced signalling coordinates immunity and cannibalism in locusts",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11297-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11295-9",
+      "title": "Evidence for p-wave magnetism in electronic band structure of metallic EuSi",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11295-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11294-w",
+      "title": "Quantum resistance paradox of low-dimensional superfluids",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11294-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11292-y",
+      "title": "Host–microbe interactions in engineered immunocompetent human gut tissues",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11292-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11289-7",
+      "title": "Observation of tunable superradiant frequency combs",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11289-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11284-y",
+      "title": "Widespread deciduousness reveals diverse Amazonian phenological strategies",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11284-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11283-z",
+      "title": "Closest relatives of poxviruses prevail in human and animal guts worldwide",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11283-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11271-3",
+      "title": "Evidence for late Middle Pleistocene Homo erectus in mainland East Asia",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11271-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11270-4",
+      "title": "Conservation of the tumour microenvironment across organs and species",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11270-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11268-y",
+      "title": "Analogue simulation of massive relativistic quantum fields in 2 + 1 dimensions",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11268-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11254-4",
+      "title": "Flat-band-induced integer doping and phase transition in monolayer graphene",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11254-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11251-7",
+      "title": "A glucose-powered artificial neuroimmune axis for metabolic control",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11251-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11247-3",
+      "title": "Quantum position verification with remote untrusted devices",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11247-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11235-7",
+      "title": "TransA-MERFISH reveals divergent post-retinal direction-selective circuits",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11235-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11221-z",
+      "title": "An inspiral of a star inside a common envelope with its giant companion",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11221-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11155-6",
+      "title": "Rainforest adaptation in late Homo erectus from southern China",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s41586-026-11155-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11399-2",
+      "title": "Architecture of a portal complex embedded in the poxvirus core",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1038/s41586-026-11399-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11391-w",
+      "title": "Efficient catalyst-controlled C–H arylation of arenes",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11391-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11324-7",
+      "title": "NRF2 is a mechanosensitive checkpoint for NLRP3 inflammasome activation",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11324-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11308-7",
+      "title": "Bistable regulation of adipocyte heterogeneity governs thermogenesis",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11308-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11285-x",
+      "title": "Human land use drives microplastic abundance in terrestrial wildlife",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11285-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11282-0",
+      "title": "Non-halogen aqueous electrolytes for four-electron iodine conversion",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11282-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11280-2",
+      "title": "Hadean mantle depletion and 3.95-Gyr subduction implied by North China rocks",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11280-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11278-w",
+      "title": "Flexible rubber blades for tidal turbines",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11278-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11277-x",
+      "title": "Metasurface waveguides for all-day augmented reality glasses",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11277-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11276-y",
+      "title": "The molecular basis of replication fork restart via repriming by PRIMPOL",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11276-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11272-2",
+      "title": "Low-power 2D CFETs using single-crystal high-κ dielectrics",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11272-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11269-x",
+      "title": "Evolutionary dynamics in the years preceding acute myeloid leukaemia",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11269-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11265-1",
+      "title": "Severe drought and warming increase the extinction risk of cacti",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11265-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11264-2",
+      "title": "Suppression of epithelial proliferation and tumorigenesis by IgA",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11264-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11262-4",
+      "title": "Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11262-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11259-z",
+      "title": "A plant RNA-binding protein senses 2′,3′-cNMP produced by insect effectors",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11259-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11258-0",
+      "title": "Glycosylation and importins liquefy the FG barrier in live nuclear pores",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11258-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11256-2",
+      "title": "UNC13A splice correction rescues synaptic dysfunction induced by TDP-43 loss",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11256-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11249-1",
+      "title": "Mitochondrial protein import defects enhance tumour immunogenicity",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11249-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11241-9",
+      "title": "Independent interferometric observable confirms black hole shadow in M87*",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11241-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11240-w",
+      "title": "Transient nuclear softening for zygotic gene activation in mice",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11240-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11237-5",
+      "title": "Validation of clinical and preclinical obesity across global cohorts",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11237-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11232-w",
+      "title": "Bureaucratic incentives shaped effectiveness of the one-child policy in China",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11232-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11230-y",
+      "title": "Epigenetic heterogeneity in breast tumours informs diagnosis and prognosis",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11230-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11204-0",
+      "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11204-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11191-2",
+      "title": "Scale-rich network-based metamaterials",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s41586-026-11191-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11233-9",
+      "title": "In Vivo CRISPR Base Editing of ANGPTL3 for Durable Lipid Lowering",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1038/s41586-026-11233-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11351-4",
+      "title": "Hydrogen Derivatives Enable Cost-Effective Carbon Neutrality in China",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1038/s41586-026-11351-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11336-3",
+      "title": "Opportunistically Detecting Signs of Hypertension on a Consumer Smartwatch",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1038/s41586-026-11336-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11368-9",
+      "title": "Carbon radical generation by irreversible metal-to-ligand charge transfer",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11368-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11274-0",
+      "title": "Twist-angle-dependent quantum phase diagrams in moiré bilayer MoTe2",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11274-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11248-2",
+      "title": "Nectin-4 mediates rubella virus entry in airway and placental cells",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11248-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11245-5",
+      "title": "Hard X-ray attosecond metrology",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11245-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11243-7",
+      "title": "Synergy in viral–bacterial co-infection expedites algal bloom demise",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11243-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11238-4",
+      "title": "Towards observing interstitial hydrogen in solution in metal lattices",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11238-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11236-6",
+      "title": "Transcriptomic convergence and the female protective effect in autism",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11236-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11234-8",
+      "title": "A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11234-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11229-5",
+      "title": "The neural basis of flavour–nutrient learning",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11229-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11228-6",
+      "title": "An AI-native experimental laboratory for autonomous biomolecular operations",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11228-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11226-8",
+      "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11226-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11225-9",
+      "title": "Observation of prethermal dynamical phase transitions and resonant melting",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11225-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11224-w",
+      "title": "Venousization enables angiogenesis in the absence of VEGFR signalling",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11224-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11220-0",
+      "title": "Microbiome-wide PheWAS links gut microbial SNVs to health and exposures",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11220-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11218-8",
+      "title": "A two-dimensional reticular triaxial molecularly woven fabric",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11218-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11217-9",
+      "title": "Aggression experience and observation drive shared behavioural and neural changes",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11217-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11213-z",
+      "title": "Imaging exoplanets below the telescope stability limit",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11213-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11212-0",
+      "title": "Comprehensive mapping of essential-gene interactions in M. tuberculosis",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11212-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11210-2",
+      "title": "An open structure-guided RNA foundation model for generalizable prediction",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11210-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11209-9",
+      "title": "Ecological and social cues orchestrate concerted courtship in Drosophila",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11209-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11200-4",
+      "title": "Cancer-selective gene circuits via intrinsic ribosomal frameshifting",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11200-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11198-9",
+      "title": "Tracing the spread of Celtic languages using ancient genomics",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11198-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11187-y",
+      "title": "A conserved flowering-time module underlies double-season cropping",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11187-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11177-0",
+      "title": "Decoding the regulatory programs governing glioblastoma plasticity",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11177-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11156-5",
+      "title": "The deep Earth origin of the Great Unconformity",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11156-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11148-5",
+      "title": "Multimodal X-ray imaging reveals hierarchical fibre mechanics",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-11148-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-10956-z",
+      "title": "In vivo CAR-T double knockout screen maps synergistic antitumour gene pairs",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41586-026-10956-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11348-z",
+      "title": "Switchable chlorine atom transfer radical reactions",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11348-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11335-4",
+      "title": "Back-to-monomer depolymerization of silicones by deoxygenative chlorination",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11335-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11227-7",
+      "title": "Time-reversal-symmetry-breaking spin injection from a compensated magnet",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11227-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11223-x",
+      "title": "Delayed electron–hole recombination in a pseudo-direct semiconductor",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11223-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11222-y",
+      "title": "Monolithically and in situ integrated PbS infrared imagers",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11222-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11219-7",
+      "title": "T and B cells recognize splicing-derived neutrophil neoantigens in lupus",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11219-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11214-y",
+      "title": "Subcycle videography of Landau–Zener–Majorana transitions in graphene",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11214-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11211-1",
+      "title": "Clostridium perfringens Delta toxin targets CD9 to drive NEC and brain injury",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11211-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11208-w",
+      "title": "Tumour assembloids recapitulate tumour–CAF–T cell crosstalk in renal cancer",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11208-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11206-y",
+      "title": "Alzheimer’s disease genetics converges on microglial and neuronal dysregulation",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11206-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11203-1",
+      "title": "Emotion regulation capacity lacks a shared neural signature",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11203-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11202-2",
+      "title": "Narrow carbon pentaheptite nanoribbon as a covalent metal",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11202-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11201-3",
+      "title": "Presynaptic homeostasis mediated by exocytosis of a SNARE protein",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11201-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11199-8",
+      "title": "Spatial and sectoral water demand assessment for the African continent",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11199-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11197-w",
+      "title": "SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11197-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11195-y",
+      "title": "Connectome simulations identify a central pattern generator for fly walking",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11195-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11190-3",
+      "title": "Perinatal elimination of genetically aberrant human cortical neurons",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11190-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11182-3",
+      "title": "MCT1-dependent mitochondrial lactate import sustains cardiac metabolism",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11182-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11181-4",
+      "title": "Diet at disease onset determines tissue inflammatory memory",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11181-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11180-5",
+      "title": "Stone and water governed early human settlement of the desert",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11180-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11178-z",
+      "title": "Pharmacological inhibition of METTL1 as a therapy against solid and blood cancers",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11178-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11173-4",
+      "title": "Genetic variants shape single-cell chromatin accessibility and disease risk",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11173-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11170-7",
+      "title": "Eukaryotes’ closest relatives are internally simple syntrophic peptidotrophic archaea",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11170-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11147-6",
+      "title": "A single-molecule spin–photon interface",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-11147-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-10721-2",
+      "title": "Rare and common genetic variants shape single-cell immune gene expression",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-10721-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-10438-2",
+      "title": "Tandem repeat variation shapes immune cell type-specific gene expression",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-026-10438-2"
+    },
+    {
+      "doi": "10.1038/s41586-025-09064-1",
+      "title": "Tracing the spread of Germanic languages using ancient genomics",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1038/s41586-025-09064-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11328-3",
+      "title": "ctDNA clearance and outcomes for resectable lung cancer from NeoCOAST-2",
+      "published_date": "2026-10-25",
+      "url": "https://doi.org/10.1038/s41586-026-11328-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11312-x",
+      "title": "Current-driven molecular machine with rotation-enhanced conductance",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1038/s41586-026-11312-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11317-6",
+      "title": "De novo design of enantioselective artificial metalloenzyme photocatalysts",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11317-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11207-x",
+      "title": "A single archaeon couples long-chain fatty acid oxidation to methanogenesis",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11207-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11205-z",
+      "title": "Programmable design of functional proteins from natural language",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11205-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11194-z",
+      "title": "Drought and disease trigger novel interactions among top predators",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11194-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11192-1",
+      "title": "Enzyme-embedded polyesters for accelerated biodegradation in the deep sea",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11192-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11188-x",
+      "title": "WEE1 opposes APC/CCDH1 activity to promote S phase entry",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11188-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11186-z",
+      "title": "CD51 delineates functionally distinct astrocyte subtypes in neural circuits",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11186-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11185-0",
+      "title": "Additive manufacturing of ultralong and architected single crystals",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11185-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11184-1",
+      "title": "Structural basis for protocadherin-1 recognition by New World hantaviruses",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11184-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11183-2",
+      "title": "Zeolite-catalysed olefin carbonylation based on tuning spatial confinement",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11183-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11179-y",
+      "title": "An environmentally regulated dichotomy in cell lineages of the root",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11179-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11175-2",
+      "title": "Functional architecture of the human insula",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11175-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11172-5",
+      "title": "Octupole-driven spin torque switching of antiferromagnetic tunnel junctions",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11172-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11168-1",
+      "title": "Amazon carbon emissions driven by human actions amplified by droughts",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11168-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11165-4",
+      "title": "Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11165-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11161-8",
+      "title": "The anatomy of a personal health agent",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11161-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11152-9",
+      "title": "Cold activates a BH2 metabolic network promoting longevity and proteostasis",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11152-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11145-8",
+      "title": "The contribution of salt marshes to wave attenuation during extreme storms",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11145-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11132-z",
+      "title": "The proteome of Middle Pleistocene Xujiayao and common Denisovan morphology",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11132-z"
+    },
+    {
+      "doi": "10.1038/s41586-026-11128-9",
+      "title": "Touch-sensing digital pixel fibre enables interactive garment GUI",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-11128-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-10733-y",
+      "title": "GRP75-dependent SIMPA mediates inter-organellar quality control",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1038/s41586-026-10733-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11293-x",
+      "title": "Cortex-wide imaging in naturally behaving mice with 1-gram wireless mesoscopes",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1038/s41586-026-11293-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11263-3",
+      "title": "Nearly half of reef-building corals face elevated relative risk of extinction",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1038/s41586-026-11263-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11242-8",
+      "title": "Catalytic transfer of carbon atoms enables spirofusion of C–C σ-bonds",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11242-8"
+    },
+    {
+      "doi": "10.1038/s41586-026-11239-3",
+      "title": "Structural basis of ligand recognition and gating in mosquito IRs",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11239-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11176-1",
+      "title": "Engineered TYK2 dependence enables myeloid-selective IL-10 receptor agonism",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11176-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11174-3",
+      "title": "Targeted stimulation of motor cortex ensembles drives learned movements",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11174-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11171-6",
+      "title": "Capillary-selective vasodilation through myosin inhibition halts ischaemic cascades",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11171-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11167-2",
+      "title": "Computational design of metalloproteases",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11167-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11166-3",
+      "title": "Interhemispheric monsoon dynamics over the past 450,000 years",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11166-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11164-5",
+      "title": "Modelling mouse embryogenesis from chemically induced totipotent stem cells",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11164-5"
+    },
+    {
+      "doi": "10.1038/s41586-026-11163-6",
+      "title": "Wave coarsening drives time crystallization in mechatronic metamaterials",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11163-6"
+    },
+    {
+      "doi": "10.1038/s41586-026-11162-7",
+      "title": "Artificial intelligence-enabled clinical phenotyping of human brown fat",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11162-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11159-2",
+      "title": "Sexual dimorphism in epidermal stem cell dynamics",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11159-2"
+    },
+    {
+      "doi": "10.1038/s41586-026-11158-3",
+      "title": "Early tetrapod neck mobility modelled using an extant analogue",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11158-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11157-4",
+      "title": "Global conservation area coverage substantially exceeds current estimates",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11157-4"
+    },
+    {
+      "doi": "10.1038/s41586-026-11154-7",
+      "title": "Educational intervention can rewire village social networks",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11154-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11150-x",
+      "title": "Divergent genomic evolution in astrocytomas and oligodendrogliomas",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11150-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11143-w",
+      "title": "De novo design of cysteine proteases",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11143-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11141-y",
+      "title": "Intrinsic physicochemical activity at microplastic–water interfaces",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11141-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11138-7",
+      "title": "Evidence for multi-Li+ clustering in lithium-ion battery electrolytes",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11138-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-11136-9",
+      "title": "Rh3+ stabilized in KRh@MFI catalyses regioselective hydroformylation",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11136-9"
+    },
+    {
+      "doi": "10.1038/s41586-026-11126-x",
+      "title": "Advancing subseasonal forecasting with machine learning",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11126-x"
+    },
+    {
+      "doi": "10.1038/s41586-026-11120-3",
+      "title": "Hidden reaction pathways inform additive engineering for perovskite LEDs",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11120-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11119-w",
+      "title": "A microexon regulatory code reveals autism-linked genetic variation",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11119-w"
+    },
+    {
+      "doi": "10.1038/s41586-026-11117-y",
+      "title": "Parity-dependent coupling of molecular spin chains to a superconductor",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11117-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11115-0",
+      "title": "Evaluating space-based methane detection through a one-year blind test",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11115-0"
+    },
+    {
+      "doi": "10.1038/s41586-026-11112-3",
+      "title": "Elp1 is required for myeloid differentiation and brain repopulation",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11112-3"
+    },
+    {
+      "doi": "10.1038/s41586-026-11109-y",
+      "title": "Clasping folds enable superior elastic strength of graphene films",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11109-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11065-7",
+      "title": "Competing mechanisms toughen bcc binary and medium-entropy alloys at 20 K",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-11065-7"
+    },
+    {
+      "doi": "10.1038/s41586-026-10972-z",
+      "title": "Jurassic flightless bird reveals early ecological diversity of avialans",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s41586-026-10972-z"
+    },
+    {
       "doi": "10.1038/s41586-026-11257-1",
-      "title": "Atomic-scale spin sensing of a 2D d-wave altermagnet via helical tunneling",
+      "title": "Atomic-scale spin sensing of a 2D d-wave altermagnet via helical tunnelling",
       "published_date": "2026-10-13",
       "url": "https://doi.org/10.1038/s41586-026-11257-1"
     },
     {
       "doi": "10.1038/s41586-026-11255-3",
-      "title": "Selective, Catalytic Oxidation of Polyethylene Surfaces",
+      "title": "Selective catalytic oxidation of polyethylene surfaces",
       "published_date": "2026-10-13",
       "url": "https://doi.org/10.1038/s41586-026-11255-3"
     },
@@ -495,7 +1785,7 @@
     },
     {
       "doi": "10.1038/s41586-026-11123-0",
-      "title": "Mechanisms of Transcriptional Regulation by Salicylic Acid Receptors",
+      "title": "Mechanisms of transcriptional regulation by salicylic acid receptors",
       "published_date": "2026-09-16",
       "url": "https://doi.org/10.1038/s41586-026-11123-0"
     },
@@ -651,7 +1941,7 @@
     },
     {
       "doi": "10.1038/s41586-026-11124-z",
-      "title": "Encoded and non-genetic protein variants expand human functional proteome",
+      "title": "Encoded and non-genetic protein variants expand the human functional proteome",
       "published_date": "2026-09-14",
       "url": "https://doi.org/10.1038/s41586-026-11124-z"
     },
@@ -1113,13 +2403,13 @@
     },
     {
       "doi": "10.1038/s41586-026-11006-4",
-      "title": "Positional isomerisation of pyridine via nitrogen transposition",
+      "title": "Positional isomerization of pyridine through nitrogen transposition",
       "published_date": "2026-08-17",
       "url": "https://doi.org/10.1038/s41586-026-11006-4"
     },
     {
       "doi": "10.1038/s41586-026-10994-7",
-      "title": "Lead carboxylates passivation for meter-scale perovskite solar modules",
+      "title": "Lead carboxylates passivation for metre-scale perovskite solar modules",
       "published_date": "2026-08-12",
       "url": "https://doi.org/10.1038/s41586-026-10994-7"
     },
@@ -1275,7 +2565,7 @@
     },
     {
       "doi": "10.1038/s41586-026-10953-2",
-      "title": "Operational Tropical Cyclone Forecasting with AI",
+      "title": "Operational tropical cyclone forecasting with AI",
       "published_date": "2026-08-06",
       "url": "https://doi.org/10.1038/s41586-026-10953-2"
     },
@@ -1431,7 +2721,7 @@
     },
     {
       "doi": "10.1038/s41586-026-10939-0",
-      "title": "Somatic mutations reveal the ontogeny of microglia in human aging",
+      "title": "Somatic mutations reveal the ontogeny of microglia in human ageing",
       "published_date": "2026-07-30",
       "url": "https://doi.org/10.1038/s41586-026-10939-0"
     },
@@ -1587,7 +2877,7 @@
     },
     {
       "doi": "10.1038/s41586-026-10931-8",
-      "title": "Entangled dual-site migration via boracycle rearrangement",
+      "title": "Entangled dual-site migration through boracycle rearrangement",
       "published_date": "2026-07-28",
       "url": "https://doi.org/10.1038/s41586-026-10931-8"
     },
@@ -1599,7 +2889,7 @@
     },
     {
       "doi": "10.1038/s41586-026-10929-2",
-      "title": "Phase-homogeneous mixed halide perovskites for stable tandem photovoltaics",
+      "title": "Phase-homogeneous mixed-halide perovskites for stable tandem photovoltaics",
       "published_date": "2026-07-27",
       "url": "https://doi.org/10.1038/s41586-026-10929-2"
     },
@@ -1611,7 +2901,7 @@
     },
     {
       "doi": "10.1038/s41586-026-10913-w",
-      "title": "RNA synthesis and substrate analog inhibition in the CCHFV polymerase",
+      "title": "RNA synthesis and substrate analogue inhibition in the CCHFV polymerase",
       "published_date": "2026-07-22",
       "url": "https://doi.org/10.1038/s41586-026-10913-w"
     },
@@ -2223,7 +3513,7 @@
     },
     {
       "doi": "10.1038/s41586-026-10702-5",
-      "title": "Detection of anisotropic cosmic structures on a gigaparsec scale",
+      "title": "RETRACTED ARTICLE: Detection of anisotropic cosmic structures on a gigaparsec scale",
       "published_date": "2026-06-24",
       "url": "https://doi.org/10.1038/s41586-026-10702-5"
     },
@@ -6361,5 +7651,7 @@
       "published_date": "2026-01-05",
       "url": "https://doi.org/10.1038/s41586-025-09901-3"
     }
-  ]
+  ],
+  "official_total_year": "2026",
+  "last_full_audit_at": "2026-12-07T06:19:17.540Z"
 }

@@ -1,12 +1,114 @@
 {
   "source": "Nature Machine Intelligence Research Articles · 2026 filter",
-  "collected_at": "2026-10-14T20:07:27.041Z",
+  "collected_at": "2026-12-07T06:11:56.072Z",
   "scope_start": "2026-01-01",
-  "official_total": 92,
-  "collection_mode": "incremental",
-  "stopped_on_known_doi": true,
-  "article_count": 92,
+  "official_total": 109,
+  "collection_mode": "full-year-audit",
+  "stopped_on_known_doi": false,
+  "article_count": 109,
   "articles": [
+    {
+      "doi": "10.1038/s42256-026-01338-1",
+      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1038/s42256-026-01338-1"
+    },
+    {
+      "doi": "10.1038/s42256-026-01340-7",
+      "title": "Interpretable attribution of decision-relevant uncertainty in AI",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s42256-026-01340-7"
+    },
+    {
+      "doi": "10.1038/s42256-026-01345-2",
+      "title": "Multi-large language model systems exhibit robust semantic collapse",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1038/s42256-026-01345-2"
+    },
+    {
+      "doi": "10.1038/s42256-026-01329-2",
+      "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1038/s42256-026-01329-2"
+    },
+    {
+      "doi": "10.1038/s42256-026-01321-w",
+      "title": "A long-context generative foundation model for versatile RNA design",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1038/s42256-026-01321-w"
+    },
+    {
+      "doi": "10.1038/s42256-026-01320-x",
+      "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1038/s42256-026-01320-x"
+    },
+    {
+      "doi": "10.1038/s42256-026-01334-5",
+      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1038/s42256-026-01334-5"
+    },
+    {
+      "doi": "10.1038/s42256-026-01332-7",
+      "title": "A measurement noise scaling law for cellular representation learning",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1038/s42256-026-01332-7"
+    },
+    {
+      "doi": "10.1038/s42256-026-01327-4",
+      "title": "Interpretable distance-resolved graph learning for cancer gene priority screening",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1038/s42256-026-01327-4"
+    },
+    {
+      "doi": "10.1038/s42256-026-01335-4",
+      "title": "Tensegrity continuum robots enable task-adaptive morphologies for cooperative behaviours",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1038/s42256-026-01335-4"
+    },
+    {
+      "doi": "10.1038/s42256-026-01328-3",
+      "title": "Multimodal cell foundation models require synergistic integration beyond alignment",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1038/s42256-026-01328-3"
+    },
+    {
+      "doi": "10.1038/s42256-026-01336-3",
+      "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1038/s42256-026-01336-3"
+    },
+    {
+      "doi": "10.1038/s42256-026-01322-9",
+      "title": "Foundation model for particle collision data analysis",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1038/s42256-026-01322-9"
+    },
+    {
+      "doi": "10.1038/s42256-026-01326-5",
+      "title": "Efficient equivariant framework for universal charge density prediction",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1038/s42256-026-01326-5"
+    },
+    {
+      "doi": "10.1038/s42256-026-01316-7",
+      "title": "Lagrangian–Eulerian learning of flow field and trajectories with TrajectoryFlowNet",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1038/s42256-026-01316-7"
+    },
+    {
+      "doi": "10.1038/s42256-026-01311-y",
+      "title": "Reusability report: multi-sample omics network inference operates in distinct robustness regimes defined by prior knowledge and data availability",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1038/s42256-026-01311-y"
+    },
+    {
+      "doi": "10.1038/s42256-026-01325-6",
+      "title": "Large-scale iontronic skins with neural-hierarchical processing architecture",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1038/s42256-026-01325-6"
+    },
     {
       "doi": "10.1038/s42256-026-01310-z",
       "title": "An all-in-one foundation model for multimodal medical image restoration and enhancement",
@@ -559,5 +661,7 @@
       "published_date": "2026-01-14",
       "url": "https://doi.org/10.1038/s42256-025-01152-1"
     }
-  ]
+  ],
+  "official_total_year": "2026",
+  "last_full_audit_at": "2026-12-07T06:11:56.072Z"
 }

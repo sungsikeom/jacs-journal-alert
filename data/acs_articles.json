@@ -1,11 +1,4295 @@
 {
   "source": "ACS JACS search results collected by the local Chrome extension",
-  "collected_at": "2026-10-14T20:00:41.101Z",
+  "collected_at": "2026-12-07T07:23:16.132Z",
   "scope_start": "2025-01-01",
-  "scope_end": "2026-01-01",
+  "scope_end": "2026-12-07",
   "backfill_complete": true,
-  "article_count": 7987,
+  "article_count": 8707,
   "articles": [
+    {
+      "doi": "10.1021/jacs.6c21540",
+      "title": "Aqueous Microenvironments Redistribute Furanic Brown Carbon Triplet States While Sustaining Photosensitization",
+      "published_date": "2026-12-07",
+      "url": "https://doi.org/10.1021/jacs.6c21540"
+    },
+    {
+      "doi": "10.1021/jacs.6c19998",
+      "title": "Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon",
+      "published_date": "2026-12-07",
+      "url": "https://doi.org/10.1021/jacs.6c19998"
+    },
+    {
+      "doi": "10.1021/jacs.6c17707",
+      "title": "Heme and Related Iron Porphyrin Derivatives Mediate the Electroreduction of Carbon Dioxide",
+      "published_date": "2026-12-07",
+      "url": "https://doi.org/10.1021/jacs.6c17707"
+    },
+    {
+      "doi": "10.1021/jacs.6c13225",
+      "title": "Improving the Nonlinear Optics by Constructing Spatial Donor–Acceptor–Donor Mediated Host–Guest Charge-Transfer States within Thiophene-Based Covalent Organic Frameworks",
+      "published_date": "2026-12-07",
+      "url": "https://doi.org/10.1021/jacs.6c13225"
+    },
+    {
+      "doi": "10.1021/jacs.6c21646",
+      "title": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1021/jacs.6c21646"
+    },
+    {
+      "doi": "10.1021/jacs.6c20174",
+      "title": "Eutectic-Directed Valence-Discriminative Solvation Control Enables High-Performance N-Type Thermocells",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/jacs.6c20174"
+    },
+    {
+      "doi": "10.1021/jacs.6c19502",
+      "title": "Hydration-Regulated Dimensional Modulation of Artificial Water Channels Enables Funnel-Like Geometry and Gated Transport",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/jacs.6c19502"
+    },
+    {
+      "doi": "10.1021/jacs.6c18929",
+      "title": "Cationic Selenuranes Enable Direct Linchpin Formation in Arenes",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/jacs.6c18929"
+    },
+    {
+      "doi": "10.1021/jacs.6c18680",
+      "title": "sp3-Rich Ultramicroporous Zirconium Metal–Organic Framework Enables Humidity-Robust Molecular Sieving of Propylene/Propane",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/jacs.6c18680"
+    },
+    {
+      "doi": "10.1021/jacs.6c17724",
+      "title": "Steatosis-Associated Hydroxylation Site Heterogeneity Revealed by Native-Preserving Isomer-Resolved Oxidized Lipid Profiling",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/jacs.6c17724"
+    },
+    {
+      "doi": "10.1021/jacs.6c17171",
+      "title": "Cobalt-Substitution-Induced Metamagnetic Tricriticality in a Layered van der Waals Magnet",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1021/jacs.6c17171"
+    },
+    {
+      "doi": "10.1021/jacs.6c22969",
+      "title": "Development of Catalytic Small-Molecule Extracellular Protein Degraders",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c22969"
+    },
+    {
+      "doi": "10.1021/jacs.6c22486",
+      "title": "Ion-Pairing-Induced Chirality Control in Dynamic Helical Pyrylium Salts: Molecular Design and Photophysical Properties",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c22486"
+    },
+    {
+      "doi": "10.1021/jacs.6c20883",
+      "title": "Crystals That Feel: Proximity-Triggered Nontactile Response in Organic Microcrystalline Fibrils",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c20883"
+    },
+    {
+      "doi": "10.1021/jacs.6c20567",
+      "title": "High-Entropy Sulfide Subnanosheets for Practical and Ultrastable Li–N2 Batteries",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c20567"
+    },
+    {
+      "doi": "10.1021/jacs.6c20116",
+      "title": "Ultrahigh Active-Site-Density L10-Platinum-Based High-Entropy Intermetallics for Durable High-Power Heavy-Duty Fuel Cells",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c20116"
+    },
+    {
+      "doi": "10.1021/jacs.6c19336",
+      "title": "The CsPbCl3 → CsCdCl3 Exchange in Perovskite Nanocrystals Proceeds through Cd:CsPbCl3–Pb:CsCdCl3 Core–Shell Intermediates",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c19336"
+    },
+    {
+      "doi": "10.1021/jacs.6c19245",
+      "title": "Crystal and Electronic Structure Regulation of High-Voltage O3-Type Na Layered Oxide Cathodes by Trivalent-Cation Cooperative Substitution",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c19245"
+    },
+    {
+      "doi": "10.1021/jacs.6c17346",
+      "title": "Identifying Material Dynamics of Nickel (Oxy)hydroxide with X-ray Absorption Spectroscopy during Electrochemical Alcohol and Aldehyde Oxidation Catalysis",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c17346"
+    },
+    {
+      "doi": "10.1021/jacs.6c16381",
+      "title": "Disentangling the Roles of Orbital Overlap and Energy Matching in MF62– and MCl62– Covalency (M = Ti, Zr, Hf)",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c16381"
+    },
+    {
+      "doi": "10.1021/jacs.6c16281",
+      "title": "Resolving Hidden Molecular Orientation and Order in Macroscopically Similar Carbazole Monolayers for Perovskite Solar Cells",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c16281"
+    },
+    {
+      "doi": "10.1021/jacs.6c15787",
+      "title": "Chemical Recycling of Polyurethanes Using Acyl Triazabicyclodecene",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c15787"
+    },
+    {
+      "doi": "10.1021/jacs.6c15449",
+      "title": "Biocatalytic Asymmetric Radical Dearomatization of Electrophilic Heterocyclic and Non-Heterocyclic Arenes",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c15449"
+    },
+    {
+      "doi": "10.1021/jacs.6c14583",
+      "title": "Cooperative Gate Opening in a Flexible Vanadium Phosphonate Framework for Catalytic Monooxygenase Activity",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c14583"
+    },
+    {
+      "doi": "10.1021/jacs.6c14194",
+      "title": "Macromolecular Nucleoside Prodrugs Prepared via Engineered Polymerase-Catalyzed Polymerization of Nucleoside Analogues",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c14194"
+    },
+    {
+      "doi": "10.1021/jacs.6c12607",
+      "title": "Overcoming Barriers for Ilmenite Reduction to TiFe through Defect Engineering",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c12607"
+    },
+    {
+      "doi": "10.1021/jacs.6c11973",
+      "title": "Entropy-Regulated Supramolecular Polymerization from Multiarmed Peptide Amphiphiles Featuring Gradient Architectures",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1021/jacs.6c11973"
+    },
+    {
+      "doi": "10.1021/jacs.6c23045",
+      "title": "Silanol-Mediated Formation of Cu@InOx Core–Shell Structure on Silicalite-1 Zeolite for Efficient CO2 Hydrogenation to Methanol",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c23045"
+    },
+    {
+      "doi": "10.1021/jacs.6c21008",
+      "title": "Dual Catalytic Enantioconvergent Carbamoylation of Racemic α-Bromo Oxygenated Counterparts",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c21008"
+    },
+    {
+      "doi": "10.1021/jacs.6c19593",
+      "title": "Single-Bubble Imaging Reveals Reaction-Coupled Interfacial Transport at Gas–Water Interfaces",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c19593"
+    },
+    {
+      "doi": "10.1021/jacs.6c19497",
+      "title": "Decoupling Catalytic Sites in Space: Tailored Tandem Dehydrogenative Coupling of Ethanol into Aromatic Alcohols as Potential Jet-Fuel Precursors",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c19497"
+    },
+    {
+      "doi": "10.1021/jacs.6c18505",
+      "title": "Use of Substrate Analogs and X-ray Spectroscopy Reveals an All Ferrous C-Cluster in CO Dehydrogenase",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c18505"
+    },
+    {
+      "doi": "10.1021/jacs.6c18186",
+      "title": "Cross-Linked Columnar Liquid Crystalline Polymers with a Polarization Memory Effect",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c18186"
+    },
+    {
+      "doi": "10.1021/jacs.6c17454",
+      "title": "Heterogeneous–Homogeneous Dehydrogenation–Cyclization Cascades Mediated by Lewis Acid–Base Site Pairs on ZrO2-Based Catalysts",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c17454"
+    },
+    {
+      "doi": "10.1021/jacs.6c17309",
+      "title": "Reduction-Potential Engineering Enables Phase-Selective Synthesis of Rh–Bi Intermetallics for Durable Acidic CO2 Electroreduction",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c17309"
+    },
+    {
+      "doi": "10.1021/jacs.6c17282",
+      "title": "DNA Scaffold Reconfiguration-Enabled Imaging Reveals Spatial Redistribution of VEGFA-VEGFR Complexes at Super-Resolution",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c17282"
+    },
+    {
+      "doi": "10.1021/jacs.6c15860",
+      "title": "Mapping Bulk Depolarization of the Room-Temperature Organic Ferroelectric Azangulene",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c15860"
+    },
+    {
+      "doi": "10.1021/jacs.6c13483",
+      "title": "Homoleptic Uranium Arenocenes: Metal–Arene Architectures beyond Classical Actinide Sandwich Chemistry",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c13483"
+    },
+    {
+      "doi": "10.1021/jacs.6c12032",
+      "title": "Direct Experimental Evidence for Covalency-Modulated Spin Relaxation",
+      "published_date": "2026-12-03",
+      "url": "https://doi.org/10.1021/jacs.6c12032"
+    },
+    {
+      "doi": "10.1021/jacs.6c21268",
+      "title": "Pathway-Engineered Cooperative Assembly of Cage-Node Covalent Organic Frameworks by Coupling Cage Closure and Framework Propagation",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c21268"
+    },
+    {
+      "doi": "10.1021/jacs.6c20752",
+      "title": "Stereoconservative Heteroatomic Nucleophilic Substitution",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c20752"
+    },
+    {
+      "doi": "10.1021/jacs.6c20478",
+      "title": "A Versatile Cytochrome P450 Monooxygenase Enables Programmable Steroidal Hydroxylations and Concise Chemoenzymatic Synthesis of Cardiotonic Steroids",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c20478"
+    },
+    {
+      "doi": "10.1021/jacs.6c19126",
+      "title": "Identification of a Covalent Cyclic Peptide Inhibitor of Protein Disulfide Isomerase by Phage Display",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c19126"
+    },
+    {
+      "doi": "10.1021/jacs.6c19043",
+      "title": "Regioselective Thianthrenation of Electron-Deficient Alkenes Enables Divergent Synthesis via Cooperatively Activated Alkenyl Thianthrenium Salts",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c19043"
+    },
+    {
+      "doi": "10.1021/jacs.6c18652",
+      "title": "Thermodynamically Regulated Amplicon Compression for Sensitive Detection of Trace Fragmented DNA",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c18652"
+    },
+    {
+      "doi": "10.1021/jacs.6c18502",
+      "title": "Pendant Mechanophores Reveal the Molecular Basis for Deformation-Activated Mechanochemistry in Glassy Polymers",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c18502"
+    },
+    {
+      "doi": "10.1021/jacs.6c18359",
+      "title": "Charge-Driven One-Step Integration of 4D DLP Printing with Nano-Coacervate Reservoirs for Customizable, Autonomous Logic-Gated, Full-Lifecycle Platform",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c18359"
+    },
+    {
+      "doi": "10.1021/jacs.6c18210",
+      "title": "Reversible Lattice Oxygen Redox below 4.0 V in Earth-Abundant Sodium Cathodes",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c18210"
+    },
+    {
+      "doi": "10.1021/jacs.6c16627",
+      "title": "Direct Evidence for Silicon–Polyol–Metal Cocomplexation in Aqueous Solution",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c16627"
+    },
+    {
+      "doi": "10.1021/jacs.6c16564",
+      "title": "Reaction-Coordinate-Dependent Non-Markovian Friction Governs Protein-Folding Dynamics",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c16564"
+    },
+    {
+      "doi": "10.1021/jacs.6c15967",
+      "title": "Redox-Active Ligands Enable Fast Electrocatalytic Reductive Proton-Coupled Electron Transfer",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c15967"
+    },
+    {
+      "doi": "10.1021/jacs.6c14631",
+      "title": "Triangulene-Based Diradicals as a Blueprint for Molecular Quantum Platforms with Optical Addressability and Long Spin Coherence Times",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c14631"
+    },
+    {
+      "doi": "10.1021/jacs.6c13778",
+      "title": "Intranodal Proton Hopping in Nearly Defect-Free UiO-66: Evidence from Operando Nuclear Magnetic Resonance and Machine Learning-Accelerated Enhanced Sampling",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c13778"
+    },
+    {
+      "doi": "10.1021/jacs.6c13458",
+      "title": "Enantioselective Anti-Michael Hydroarylation of Unsaturated Carbonyl Compounds",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c13458"
+    },
+    {
+      "doi": "10.1021/jacs.6c12757",
+      "title": "Lagged Conversion Reaction to Upgrade Cycling Stability of Fluoride Cathodes Using a Prelithiation Strategy",
+      "published_date": "2026-12-02",
+      "url": "https://doi.org/10.1021/jacs.6c12757"
+    },
+    {
+      "doi": "10.1021/jacs.6c22472",
+      "title": "Auxiliary Supply of *O Intermediates Enables Dynamic Lattice Oxygen Regeneration for Durable Oxygen Evolution",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c22472"
+    },
+    {
+      "doi": "10.1021/jacs.6c20863",
+      "title": "Halogen-Bond-Driven Formation of 2D Hybrid Lead Halides with Enhanced Out-of-Plane Carrier Transport",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c20863"
+    },
+    {
+      "doi": "10.1021/jacs.6c20544",
+      "title": "Concerted Photochemical and Mechanical Activation of Ferrocene: A Photomechanophore Paradigm",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c20544"
+    },
+    {
+      "doi": "10.1021/jacs.6c19991",
+      "title": "Double Donor-π-Acceptor Structured Covalent Organic Frameworks Enable Sacrificial-Agent-Free H2O2 Photosynthesis and Continuous Water Treatment",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c19991"
+    },
+    {
+      "doi": "10.1021/jacs.6c19929",
+      "title": "Tuning Forward and Reverse Intersystem Crossing via Reorganization Energy in Asymmetric Heteroatom Systems",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c19929"
+    },
+    {
+      "doi": "10.1021/jacs.6c19766",
+      "title": "Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c19766"
+    },
+    {
+      "doi": "10.1021/jacs.6c18311",
+      "title": "NMR-Measured Per-Residue Electrostatic Potentials Reveal the Importance of Arginine–Lysine Balance on the Conformational Ensemble of Disordered Histone H3 Tails in Nucleosome Core Particles",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c18311"
+    },
+    {
+      "doi": "10.1021/jacs.6c17854",
+      "title": "Metabolically-Selective Super-Resolution Imaging Reveals Bacterial Capsular Polysaccharide Dynamics During Antimicrobial Tolerance-To-Resistance Evolution",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c17854"
+    },
+    {
+      "doi": "10.1021/jacs.6c17491",
+      "title": "Electrocatalytic Upcycling of Waste Polylactic Acid Plastics to Value-Added Pyruvic Acid",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c17491"
+    },
+    {
+      "doi": "10.1021/jacs.6c15344",
+      "title": "Photoaquation of Inert, Strongly Chelated [Co(en)3]3+ via 3T1g Excited-State Bond Elongation",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c15344"
+    },
+    {
+      "doi": "10.1021/jacs.6c15273",
+      "title": "Bacterial Biosynthesis of Azetidinium Betaines",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c15273"
+    },
+    {
+      "doi": "10.1021/jacs.6c12074",
+      "title": "Tuning Photochemical Reactivity through Wavelength-Dependent Excited-State Dynamics",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c12074"
+    },
+    {
+      "doi": "10.1021/jacs.6c11531",
+      "title": "Guest-Responsive Local Structural Flexibility Drives CO2/CH4 Adsorption Selectivity in SIFSIX-3-Zn",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c11531"
+    },
+    {
+      "doi": "10.1021/jacs.6c04780",
+      "title": "Silver Triple-Walled Nanoframes with Multiple Face-to-Face Nanogaps for Surface-Enhanced Raman Scattering Based Lateral Flow Assay",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1021/jacs.6c04780"
+    },
+    {
+      "doi": "10.1021/jacs.6c22745",
+      "title": "Cluster-Slab Dynamics for Robust Ni Catalysts in the Carbon Dioxide Dry Reforming of Methane",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c22745"
+    },
+    {
+      "doi": "10.1021/jacs.6c21258",
+      "title": "Synergistic Coordination and Covalent Bonding Enable Single-Crystal 3D Hybrid Frameworks",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c21258"
+    },
+    {
+      "doi": "10.1021/jacs.6c20273",
+      "title": "Fully Conjugated Catenated Ladder Exhibiting Topological Chirality",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c20273"
+    },
+    {
+      "doi": "10.1021/jacs.6c19469",
+      "title": "A Continuum of O–O Redox States in Pressure-Stabilized Sodium Polyoxides",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c19469"
+    },
+    {
+      "doi": "10.1021/jacs.6c19372",
+      "title": "Steering the Dynamic Structure of Triple-Atom Catalysts for an Efficient CO2 Reduction Reaction in Strongly Acidic Media",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c19372"
+    },
+    {
+      "doi": "10.1021/jacs.6c18420",
+      "title": "Synthesis of Internally 11C-Labeled Heterocycles from [11C]Cyanide",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c18420"
+    },
+    {
+      "doi": "10.1021/jacs.6c18293",
+      "title": "Pressure-Gradient-Controlled Interlayer Magnetism in a van der Waals Magnet",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c18293"
+    },
+    {
+      "doi": "10.1021/jacs.6c17155",
+      "title": "Photo-Curtin-Hammett Treatment of Dynamic Covalent Imine Formation/Scission",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c17155"
+    },
+    {
+      "doi": "10.1021/jacs.6c17129",
+      "title": "Isomerization of Polyenes to Conjugated Carbenes Using Bimetallic Complexes",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c17129"
+    },
+    {
+      "doi": "10.1021/jacs.6c16621",
+      "title": "Design Principles towards High-Performance Living 3D Photoanodes Employing Cyanobacteria and Redox Polymers",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c16621"
+    },
+    {
+      "doi": "10.1021/jacs.6c14449",
+      "title": "Adaptive Metal Coordination and On-Demand Demetalation under Thermodynamic and Kinetic Control in Photochromic Molecular and Extended Metal–Organic Framework Platforms",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c14449"
+    },
+    {
+      "doi": "10.1021/jacs.6c10646",
+      "title": "Rescaled Electrolyte Charge Density Provides a Descriptor of Electrocatalytic Carbon Dioxide Reduction in Ionic Liquid Electrolytes",
+      "published_date": "2026-11-30",
+      "url": "https://doi.org/10.1021/jacs.6c10646"
+    },
+    {
+      "doi": "10.1021/jacs.6c21691",
+      "title": "Dynamically Controlled Mechanochemical Reactions in Strained Anti-Bredt Alkenes: Role of Inverted Carbon Geometries",
+      "published_date": "2026-11-29",
+      "url": "https://doi.org/10.1021/jacs.6c21691"
+    },
+    {
+      "doi": "10.1021/jacs.6c21176",
+      "title": "Boronic Acids as Radical Precursors for Carbon Nanotube Functionalization",
+      "published_date": "2026-11-29",
+      "url": "https://doi.org/10.1021/jacs.6c21176"
+    },
+    {
+      "doi": "10.1021/jacs.6c21098",
+      "title": "Secondary Structures of Mass-Selected Protein Ions Revealed by Far-UV Circular Dichroism Spectroscopy",
+      "published_date": "2026-11-29",
+      "url": "https://doi.org/10.1021/jacs.6c21098"
+    },
+    {
+      "doi": "10.1021/jacs.6c12325",
+      "title": "The M-FLEX Platform for Modular Access to Diverse Nucleoside Analog Modifications and Configurations",
+      "published_date": "2026-11-29",
+      "url": "https://doi.org/10.1021/jacs.6c12325"
+    },
+    {
+      "doi": "10.1021/jacs.6c22074",
+      "title": "Dissolved-Oxygen-Initiated Three-Stage Oxidation of MXenes with Sigmoidal Kinetics and Oxygen Scavenging for Long-Term Chemical Stabilization",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/jacs.6c22074"
+    },
+    {
+      "doi": "10.1021/jacs.6c19623",
+      "title": "Co-Catalyzed Enantioselective Allylation of 3-Chlorooxindoles with 1,3-Dienes for the Construction of Oxindole Vicinal All-Carbon Quaternary Centers",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/jacs.6c19623"
+    },
+    {
+      "doi": "10.1021/jacs.6c19078",
+      "title": "Electric-Field Modulation of Stereoelectronic Conformations in Single-Molecule Junctions",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/jacs.6c19078"
+    },
+    {
+      "doi": "10.1021/jacs.6c19048",
+      "title": "Electrolysis of Sulfur Waste to Capture and Store CO2",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/jacs.6c19048"
+    },
+    {
+      "doi": "10.1021/jacs.6c16842",
+      "title": "Synthetic-Natural Cells Community: Mineralized Coacervate Protocell-Photosynthetic Microorganism Hybrid Networks for Chemical and Metabolic Cascades",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/jacs.6c16842"
+    },
+    {
+      "doi": "10.1021/jacs.6c16599",
+      "title": "Anion-Displacement Polar Order in Incommensurate Antiferroelectrics for Ultrahigh Efficiency Capacitive Storage",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/jacs.6c16599"
+    },
+    {
+      "doi": "10.1021/jacs.6c16261",
+      "title": "AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/jacs.6c16261"
+    },
+    {
+      "doi": "10.1021/jacs.6c15471",
+      "title": "Facile Aryl Radical Generation via ART Process Enables Diverse 1,2-Aryl Heteroatom Functionalization of Alkenes",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1021/jacs.6c15471"
+    },
+    {
+      "doi": "10.1021/jacs.6c20466",
+      "title": "Oxygen-Stabilized Barium Manganese Nitride Framework Enables Low-Temperature Ammonia Decomposition",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/jacs.6c20466"
+    },
+    {
+      "doi": "10.1021/jacs.6c18977",
+      "title": "From Localized Mn Defect to Oxygen Loss: The Interplay of Jahn–Teller and Pseudo–Jahn–Teller Distortions",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/jacs.6c18977"
+    },
+    {
+      "doi": "10.1021/jacs.6c18862",
+      "title": "Regioswitchable and Enantioselective Dialkylation of Alkenes: Modular Access to Chiral β- and γ-Amino Esters",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/jacs.6c18862"
+    },
+    {
+      "doi": "10.1021/jacs.6c18216",
+      "title": "Nucleotide-Resolved Conformational Analysis of Nascent RNA Chains within the Bacterial Transcription Elongation Complex by MAS-DNP Solid-State NMR",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/jacs.6c18216"
+    },
+    {
+      "doi": "10.1021/jacs.6c14662",
+      "title": "Chemoselective On-Resin Synthesis of Imide and Thiosuccinimide Functionalized Peptides: Enabling Tunable Retro-Thia-Michael Bioconjugations",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/jacs.6c14662"
+    },
+    {
+      "doi": "10.1021/jacs.6c12919",
+      "title": "Antibody-Guided Photocatalytic Cross-Linking Enables Targeted Protein Structure Elucidation",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1021/jacs.6c12919"
+    },
+    {
+      "doi": "10.1021/jacs.6c22804",
+      "title": "Stepwise Assembly of a Lavandulyl Moiety on Flavonoids Enabled by a 2″-Prenyltransferase",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c22804"
+    },
+    {
+      "doi": "10.1021/jacs.6c22197",
+      "title": "Rh2C3− Cluster-Driven Nitrogen Activation: Trapping a High-Energy Intermediate",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c22197"
+    },
+    {
+      "doi": "10.1021/jacs.6c20962",
+      "title": "Electron-Deficient β-Diketone Ligand Enabled Ni-Catalyzed Remote Dicarbofunctionalization of Alkenes",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c20962"
+    },
+    {
+      "doi": "10.1021/jacs.6c20304",
+      "title": "Immobilizing Ionomers by Strong Hydrogen Bonds for Highly Stable Industrial Water Electrolysis at 3.0 A/cm2",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c20304"
+    },
+    {
+      "doi": "10.1021/jacs.6c19223",
+      "title": "Strengthening Metal–Oxygen Bonds via Ionicity–Covalency Asymmetric Connection: 4f Electronic Configuration Effect",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c19223"
+    },
+    {
+      "doi": "10.1021/jacs.6c18933",
+      "title": "Electrochemical Allylic Carboxylation of Unactivated Alkenes with CO2",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c18933"
+    },
+    {
+      "doi": "10.1021/jacs.6c18121",
+      "title": "Redox-Window-Guided Metal Node Editing of Copper Metal–Organic Frameworks for Recyclable Heterogeneous Cu(I) Catalysis",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c18121"
+    },
+    {
+      "doi": "10.1021/jacs.6c17054",
+      "title": "Synthetic Control of Quantum Phases in Organic Conductors: Molecular-Level Disorder Engineering and Pressure-Induced Superconductivity",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c17054"
+    },
+    {
+      "doi": "10.1021/jacs.6c16950",
+      "title": "Single-Atom Cerium Unlocks Efficient Hydrogen Spillover within Nonreducible Zeolites through a Proton–Electron Relay",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c16950"
+    },
+    {
+      "doi": "10.1021/jacs.6c16743",
+      "title": "Ligand-Controlled Chemodivergent β-Methylene C(sp3)–H Heteroarylation of Aliphatic Acids",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c16743"
+    },
+    {
+      "doi": "10.1021/jacs.6c16501",
+      "title": "Hydrogen-Bond Network-Assisted Ethylene and Hydrogen Photosynthesis from Methane over Isolated Ir Active Sites under Ambient Conditions",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c16501"
+    },
+    {
+      "doi": "10.1021/jacs.6c15122",
+      "title": "Departing Pathways in Aza-Diarylethene Photoswitching: Elucidating the Role of the Central Ring Allows Reprogramming of the Photoresponse",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c15122"
+    },
+    {
+      "doi": "10.1021/jacs.6c14769",
+      "title": "Revisiting the Biosynthetic Cyclization of Indole Sesquiterpene Alkaloids: Proposal of a Spiro-Indolenine Pathway and Synthesis of Prelecanindole",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c14769"
+    },
+    {
+      "doi": "10.1021/jacs.6c14605",
+      "title": "Cation Pinning toward High-Concentration Formic Acid Fuel Cells",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c14605"
+    },
+    {
+      "doi": "10.1021/jacs.6c13165",
+      "title": "A Bioinspired Thiolate-Bridged Diiron System for Functionally Replicating Hydrazine Dehydrogenase and Its Efficient Electrocatalytic Hydrazine Oxidation",
+      "published_date": "2026-11-26",
+      "url": "https://doi.org/10.1021/jacs.6c13165"
+    },
+    {
+      "doi": "10.1021/jacs.6c23125",
+      "title": "Asymmetric Partial Hydrogenation of Quinazolines: Overcoming Catalyst Poisoning by a Robust yet Active Solo-Coordination-Vacant Ir(III) Pincer Catalyst",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c23125"
+    },
+    {
+      "doi": "10.1021/jacs.6c20847",
+      "title": "Photoinduced Eosin Y Self-Disproportionation Enables Reactivity beyond Direct Excited-State Electron Transfer",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c20847"
+    },
+    {
+      "doi": "10.1021/jacs.6c18155",
+      "title": "A Bowl-Shaped B,N-Tetraquinane Organic Super-Reductant",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c18155"
+    },
+    {
+      "doi": "10.1021/jacs.6c18119",
+      "title": "Subambient Synthesis of Freestanding Monolayer Cubic ZrO2 Crystals with High Dielectric Permittivity",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c18119"
+    },
+    {
+      "doi": "10.1021/jacs.6c17965",
+      "title": "Bioinspired Ångström-Scale Coupling of Reductive Centers in Covalent Organic Frameworks Drives Efficient Photocatalytic Oxygen Reduction",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c17965"
+    },
+    {
+      "doi": "10.1021/jacs.6c17527",
+      "title": "Local Molecular Motions Encode Time-Resolved Infrared Spectra of Proteins",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c17527"
+    },
+    {
+      "doi": "10.1021/jacs.6c17386",
+      "title": "Dynamic Li+/Na+-Exchanging Interphase Stabilizes High-Voltage Ni-Rich Cathodes for 557 Wh kg–1 Lithium Batteries",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c17386"
+    },
+    {
+      "doi": "10.1021/jacs.6c15601",
+      "title": "In Situ High-Pressure NMR Reveals Pressure-Defect Generation in Aluminum Acetylacetonate toward Integrated Optical Response",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c15601"
+    },
+    {
+      "doi": "10.1021/jacs.6c15441",
+      "title": "Large 77Se NMR Signal Enhancements in Solutions by Overhauser Dynamic Nuclear Polarization at 9.4 T for Real-Time Reaction Monitoring",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c15441"
+    },
+    {
+      "doi": "10.1021/jacs.6c14903",
+      "title": "Negative-Charge-Transfer Ligand Holes Enhance Ferromagnetism and Topological Transport in van der Waals Magnets",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c14903"
+    },
+    {
+      "doi": "10.1021/jacs.6c14545",
+      "title": "A Cu-Modified Layered Thiostannate for Selective Pb Capture from Strongly Acidic Media",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c14545"
+    },
+    {
+      "doi": "10.1021/jacs.6c13797",
+      "title": "Micelle-Driven MOF Degradation for Enhanced Cargo Release in Micromotors",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c13797"
+    },
+    {
+      "doi": "10.1021/jacs.6c10351",
+      "title": "Cross-Linked Halide Networks for Lithium Superionic Conduction",
+      "published_date": "2026-11-25",
+      "url": "https://doi.org/10.1021/jacs.6c10351"
+    },
+    {
+      "doi": "10.1021/jacs.6c20756",
+      "title": "Enantioconvergent N-Alkylation of Indoles with Alcohols Promoted by an Axially Chiral Iridacycle",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c20756"
+    },
+    {
+      "doi": "10.1021/jacs.6c20688",
+      "title": "Nanoscale Flexibility Enables Low-Enthalpy Cooperative Water Sorption",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c20688"
+    },
+    {
+      "doi": "10.1021/jacs.6c20294",
+      "title": "Entropy Engineering Accelerates High-Temperature Oxygen Evolution Reaction Rate via Spin Manipulation",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c20294"
+    },
+    {
+      "doi": "10.1021/jacs.6c19713",
+      "title": "Hypoxia-Driven, Self-Accelerating Immolative Photosensitizer Enabling Effective and Safe Photodynamic Therapy",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c19713"
+    },
+    {
+      "doi": "10.1021/jacs.6c19550",
+      "title": "Catalytic Enantiodivergent Neophyl Rearrangement",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c19550"
+    },
+    {
+      "doi": "10.1021/jacs.6c17112",
+      "title": "Chemical Programming of Stacking Order and Superconductivity Dimensionality in NbSe2–xTex Polytypic Heterostructures",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c17112"
+    },
+    {
+      "doi": "10.1021/jacs.6c17075",
+      "title": "Experimental and Computational Identification of Wide-Gap Quaternary Oxychalcogenides BaZn2OS2 and SrZn2OSe2",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c17075"
+    },
+    {
+      "doi": "10.1021/jacs.6c16797",
+      "title": "Radical Ring-Opening Polymerization of endo-Cyclic Monomers for Regioregularity Control in Vinyl Polymers",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c16797"
+    },
+    {
+      "doi": "10.1021/jacs.6c16183",
+      "title": "Direct-to-Biology Bifunctional Screening Reveals Noncanonical Mechanisms of Targeted Protein Degradation",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c16183"
+    },
+    {
+      "doi": "10.1021/jacs.6c15955",
+      "title": "A Unique Conformationally Assisted [2+2] Configuration in Cycloparaphenylenes Enables Efficient Laser Devices",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c15955"
+    },
+    {
+      "doi": "10.1021/jacs.6c15732",
+      "title": "Elusive *CH–*CHO Coupling Pathway for High-Performance CO2 Electroreduction to n-Propanol",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c15732"
+    },
+    {
+      "doi": "10.1021/jacs.6c15658",
+      "title": "Resolving Chlorine Sites in Pharmaceuticals by Integrated Site-Resolved Zeeman-Perturbed NQR, Solid-State NMR, and Electron Diffraction Crystallography",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c15658"
+    },
+    {
+      "doi": "10.1021/jacs.6c14309",
+      "title": "NMR Reveals Coupled Ligand and Protein Conformational Equilibria That Modulate the Affinity of MDM2-Inhibitory Peptoids",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c14309"
+    },
+    {
+      "doi": "10.1021/jacs.6c14218",
+      "title": "G:C:G:C-Flanked i-Motifs Are Thermodynamically Favored and Their Sequences Highly Enriched in the Human Genome",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c14218"
+    },
+    {
+      "doi": "10.1021/jacs.6c13451",
+      "title": "Halogenated Triazole-Based Metal–Organic Framework Achieves Ultra-Selective CO2 Capture under Humid Conditions",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c13451"
+    },
+    {
+      "doi": "10.1021/jacs.6c13111",
+      "title": "An Allosteric CLR N-Terminal Swing-Out Mechanism for RAMP-Mediated Adrenomedullin Receptor Selectivity",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1021/jacs.6c13111"
+    },
+    {
+      "doi": "10.1021/jacs.6c21628",
+      "title": "Supramolecular Hexaphyrin Cage: Cooperative Guest Binding and Reversible Aromaticity Switching by Proton-Coupled Electron Transfer",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c21628"
+    },
+    {
+      "doi": "10.1021/jacs.6c20759",
+      "title": "Conjugation Relay Beyond Local Coordination Rebalances Oxygen Intermediate Binding at Paired Cobalt Sites",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c20759"
+    },
+    {
+      "doi": "10.1021/jacs.6c19599",
+      "title": "Highly Crystalline Triptycene-Based Covalent Organic Frameworks",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c19599"
+    },
+    {
+      "doi": "10.1021/jacs.6c19432",
+      "title": "Autonomous AI-Robotics Design of High-Entropy Catalysts for the Urea Oxidation Reaction",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c19432"
+    },
+    {
+      "doi": "10.1021/jacs.6c19159",
+      "title": "Enantioselective Radical Difunctionalization of Bicyclo[1.1.0]butanes via Carbonyl Catalysis: Access to Multisubstituted Cyclobutanes",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c19159"
+    },
+    {
+      "doi": "10.1021/jacs.6c18784",
+      "title": "Turnovers Drive Supported Metal Nanoparticle Catalyst Surface Reconstruction to Kinetically Trapped Metastable Structures",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c18784"
+    },
+    {
+      "doi": "10.1021/jacs.6c18427",
+      "title": "Hexafluoroisopropanol-Regulated Interfacial Engineering for Rapid Electrochemical Hydrogen Storage of Pyridine",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c18427"
+    },
+    {
+      "doi": "10.1021/jacs.6c18413",
+      "title": "Discovery of a Linked Fragment That Creates a Potent Half-Site Binder and Functional Antagonist of a Riboswitch RNA",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c18413"
+    },
+    {
+      "doi": "10.1021/jacs.6c17049",
+      "title": "Cross-Coupling of Aryl Halides and Alkenyl Boronic Esters Mediated by Radical Oxalatoborates",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c17049"
+    },
+    {
+      "doi": "10.1021/jacs.6c16240",
+      "title": "Is Adsorbed CO a Favorable Intermediate in Urea Electrochemical Synthesis on Copper Surfaces?",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c16240"
+    },
+    {
+      "doi": "10.1021/jacs.6c16222",
+      "title": "Charge-Transfer Dynamics in Ternary Organic Photovoltaic Materials Containing Nonfullerene Acceptors: Role of Reaction Temperature",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c16222"
+    },
+    {
+      "doi": "10.1021/jacs.6c14541",
+      "title": "Structural Insights into Erm-Mediated rRNA Methylation Underlying Antibiotic Resistance",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c14541"
+    },
+    {
+      "doi": "10.1021/jacs.6c13957",
+      "title": "Coverage Effects in Heterogeneous Catalysis: From Fundamental Understanding to Predictive Modeling",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c13957"
+    },
+    {
+      "doi": "10.1021/jacs.6c12939",
+      "title": "Data-Driven Electrolyte Design by Electrotopological State Descriptors for Na-Ion Batteries with Minimal Solid-Electrolyte Interphase Dissolution",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c12939"
+    },
+    {
+      "doi": "10.1021/jacs.6c12753",
+      "title": "Structural Evolution Accompanies Selectivity Changes during the Electrocatalytic Reduction of CO2 on a Vicinal Cu(310) Pre-Catalyst",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c12753"
+    },
+    {
+      "doi": "10.1021/jacs.6c11961",
+      "title": "Phosphate-Mediated Proton Shuttling Governs Nitrate Electroreduction Selectivity on Copper",
+      "published_date": "2026-11-23",
+      "url": "https://doi.org/10.1021/jacs.6c11961"
+    },
+    {
+      "doi": "10.1021/jacs.6c22378",
+      "title": "Elucidation of the Final Step in the Biosynthesis of Bacillithiol Reveals tRNA-Dependent Ligation of Cysteine",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c22378"
+    },
+    {
+      "doi": "10.1021/jacs.6c19983",
+      "title": "Electrothermal Coupling Strategy Enables Catalytic Unsaturated Acid Production through Highly Selective Oxidation on Modified Heteropolyacids",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c19983"
+    },
+    {
+      "doi": "10.1021/jacs.6c19181",
+      "title": "Dopant-Free Octahedral-Distorted Spinel Cobalt Oxide for High-Performance Proton Exchange Membrane Water Electrolysis",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c19181"
+    },
+    {
+      "doi": "10.1021/jacs.6c18660",
+      "title": "Hydroxamate Reticular Chemistry beyond Metals: Single-Crystalline Two- and Three-Dimensional Boron–Hydroxamate Covalent Organic Frameworks",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c18660"
+    },
+    {
+      "doi": "10.1021/jacs.6c18344",
+      "title": "Exceptionally Strong Helix Induction Translates a Fast Negative Photochromic Response into Rapidly Self-Erasing Structural Color",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c18344"
+    },
+    {
+      "doi": "10.1021/jacs.6c18120",
+      "title": "Ligand Curvature Controls the Size of Self-Assembled Twisted Metallacycles",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c18120"
+    },
+    {
+      "doi": "10.1021/jacs.6c18112",
+      "title": "Water-Soluble Pd12 Multicomponent Cage Enables Selective Separation of 1,4-Dibromonaphthalene from 1,5-Dibromonaphthalene and Regioselective Bromination of Naphthalene",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c18112"
+    },
+    {
+      "doi": "10.1021/jacs.6c17762",
+      "title": "Tuning the Reversible E–Z Photoisomerization of a Stilbene-like Ligand via Lanthanide Complexation",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c17762"
+    },
+    {
+      "doi": "10.1021/jacs.6c17690",
+      "title": "A Cryptic Cytochrome P450 Radical Cyclase Catalyzes Naphthalene-Ring Closure in Rifamycin Biosynthesis",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c17690"
+    },
+    {
+      "doi": "10.1021/jacs.6c17420",
+      "title": "From “KGeP” to the Protonated P4-like Anion (HGe3P)2– and the Endohedral Zintl Cluster [Mn@Ge10P2]3–",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c17420"
+    },
+    {
+      "doi": "10.1021/jacs.6c16715",
+      "title": "Cascade Synthesis of Alternating Thiolactone–Episulfide Copolymers via Multi-Site Single-Unit Monomer Insertion",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c16715"
+    },
+    {
+      "doi": "10.1021/jacs.6c16351",
+      "title": "Cu Aerogel Doped with Dual-Functional AgNi Sites Enables Selective CO2 Electroreduction to Ethanol via Boosted *CO and *OH Generation",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c16351"
+    },
+    {
+      "doi": "10.1021/jacs.6c13215",
+      "title": "Photoaffinity Capture of Unit-Resolved Ubiquitin–Decoder Contacts Underlying Topology-Selective Recognition of Heterotypic Chains",
+      "published_date": "2026-11-21",
+      "url": "https://doi.org/10.1021/jacs.6c13215"
+    },
+    {
+      "doi": "10.1021/jacs.6c22192",
+      "title": "Concerted Ligand-to-Metal Charge Transfer Absorption and Localized Photoluminescence in an Fe(III) Photosensitizer",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c22192"
+    },
+    {
+      "doi": "10.1021/jacs.6c21804",
+      "title": "Taming Metal–Electrolyte Interface via Two-Dimensional Organic Metal Chalcogenide Colloids for Anode-Free Sodium Metal Batteries",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c21804"
+    },
+    {
+      "doi": "10.1021/jacs.6c21499",
+      "title": "Supramolecular Regulation of the Enzymatic Dephosphorylation of Twin Phosphotyrosine Peptides",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c21499"
+    },
+    {
+      "doi": "10.1021/jacs.6c20563",
+      "title": "Radical Molecular-Junction Covalent Organic Framework for Asymmetric Iodide Conversion: 100,000 Cycles in Zn-Iodine Batteries",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c20563"
+    },
+    {
+      "doi": "10.1021/jacs.6c19717",
+      "title": "Spatiotemporally Decoupled Cascade Photocatalysis on Dual S-Scheme Heterostructure with Interfacial Polarization Fields and Proton Shuttle Channels",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c19717"
+    },
+    {
+      "doi": "10.1021/jacs.6c19368",
+      "title": "Symmetry-Breaking Charge Localization Controls Radiationless Decay in a Multibranched Charge-Transfer State",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c19368"
+    },
+    {
+      "doi": "10.1021/jacs.6c19016",
+      "title": "Cathode Surface Reconfiguration via Solvent Chemistry for Durable All-Solid-State Lithium Batteries",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c19016"
+    },
+    {
+      "doi": "10.1021/jacs.6c18778",
+      "title": "Phototunable Solid–Liquid Interfacial Energy via Ion–Electron Coupling",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c18778"
+    },
+    {
+      "doi": "10.1021/jacs.6c17652",
+      "title": "Transition-Metal-Mediated Discharge Intermediates Set Anionic-Redox Potentials and Voltage Hysteresis in Li-Rich Cathodes",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c17652"
+    },
+    {
+      "doi": "10.1021/jacs.6c17503",
+      "title": "Extraframework Cations Promoted Ultratrace Acetylene Capture by Coordinatively Unsaturated Nickel Sites in FAU Zeolites",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c17503"
+    },
+    {
+      "doi": "10.1021/jacs.6c17222",
+      "title": "Aryl Palladium Acetates as Highly Active Species in Intermolecular Heck Reactions of Hindered Olefins",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c17222"
+    },
+    {
+      "doi": "10.1021/jacs.6c16846",
+      "title": "In Situ STEM Imaging of Colloidal Crystals Based on Programmable Atom Equivalents",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c16846"
+    },
+    {
+      "doi": "10.1021/jacs.6c16756",
+      "title": "Accessing Alkyl Linkers for Macrocyclic Peptide Synthesis via Nickel-Mediated Doubly DeAminative Macrocyclization",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c16756"
+    },
+    {
+      "doi": "10.1021/jacs.6c15152",
+      "title": "Composition-Driven Discovery of Multimetallic Catalysts Using Features Inspired by the Virtual Crystal Approximation",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c15152"
+    },
+    {
+      "doi": "10.1021/jacs.6c15087",
+      "title": "Electrothermal Mapping: A Methodology for Decoupling Redox, Protonation, and Denaturation Dynamics of Cytochrome c",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c15087"
+    },
+    {
+      "doi": "10.1021/jacs.6c12232",
+      "title": "Discerning between Excimer and Singlet Fission Sites Using Modulated Magnetic Field Photoluminescence",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1021/jacs.6c12232"
+    },
+    {
+      "doi": "10.1021/jacs.6c23399",
+      "title": "News Spotlights, powered by C&EN",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c23399"
+    },
+    {
+      "doi": "10.1021/jacs.6c20282",
+      "title": "1,8-Azulenedicarboxylic Imides: Excited-State Properties and Catalytic Activity of a Nonalternant π-System",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c20282"
+    },
+    {
+      "doi": "10.1021/jacs.6c20155",
+      "title": "Piezocatalytic Sulfonation Enables Nongenetic Competition Therapy for Colorectal Cancer",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c20155"
+    },
+    {
+      "doi": "10.1021/jacs.6c19425",
+      "title": "Palladium-Catalyzed Enantioselective Oxidative Remote (4 + 1)-Cyclization of 1,6-Enynes",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c19425"
+    },
+    {
+      "doi": "10.1021/jacs.6c18690",
+      "title": "Enhancing Grignard Reactions via Anion Borrowing in Deep Eutectic/Organic Biphasic Media",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c18690"
+    },
+    {
+      "doi": "10.1021/jacs.6c18309",
+      "title": "8-Oxoguanine Is the Major Product of the Reaction of Guanine Radical Cations with •NO2: A Spin-Orchestrated, Anisotropic Reaction Landscape and Its Biological Implications",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c18309"
+    },
+    {
+      "doi": "10.1021/jacs.6c17661",
+      "title": "A Unified Asymmetric Approach to Tetracyclic Diterpenoids via Ring Reconstruction Strategy",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c17661"
+    },
+    {
+      "doi": "10.1021/jacs.6c17196",
+      "title": "A Three-Motif-Based One-Dimensional Covalent Organic Framework as an Efficient Cathode Material for Stable Rechargeable Sodium-Ion Batteries",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c17196"
+    },
+    {
+      "doi": "10.1021/jacs.6c16320",
+      "title": "Defect-Mediated On–Off Growth in Tautomeric Crystallization: The Curious Case of Theophylline Monohydrate",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c16320"
+    },
+    {
+      "doi": "10.1021/jacs.6c14643",
+      "title": "Atomically Confined Structural Self-Compensation at Grain Boundaries in Ba-Based Layered Proton Conductors",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c14643"
+    },
+    {
+      "doi": "10.1021/jacs.6c13768",
+      "title": "Terahertz Stimulation Enhances Nanopore Capture Rate via Mitigating Voltage-Induced Water Compression",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c13768"
+    },
+    {
+      "doi": "10.1021/jacs.6c12725",
+      "title": "Multiscale Modeling of Virus Capsid Self-Assembly Reveals How Small Molecule Antivirals Can Redirect Assembly Pathways and Products",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c12725"
+    },
+    {
+      "doi": "10.1021/jacs.6c12382",
+      "title": "Directed Attachment of Catalysts into the Extended Environments of Soft Photoelectrodes for Hydrogen Evolution",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c12382"
+    },
+    {
+      "doi": "10.1021/jacs.6c09318",
+      "title": "Awakening Latent Diradicals to Enhance Antiferromagnetic Coupling between Localized Organic Spin Centers",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c09318"
+    },
+    {
+      "doi": "10.1021/jacs.6c08830",
+      "title": "In Situ Polymerized Main/Side-Chain Bifluorinated Cross-Linked Polyether Electrolytes for High-Voltage Lithium Metal Batteries",
+      "published_date": "2026-11-19",
+      "url": "https://doi.org/10.1021/jacs.6c08830"
+    },
+    {
+      "doi": "10.1021/jacs.6c20657",
+      "title": "A Tailor-Made Guanidine Ionizable Lipid as a Bifunctional mRNA Carrier and Nitric Oxide Production Inhibitor",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c20657"
+    },
+    {
+      "doi": "10.1021/jacs.6c18953",
+      "title": "Co-Catalyzed Diboration of Glycals and Selective Functionalization for the Synthesis of Diverse C-Glycosides",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c18953"
+    },
+    {
+      "doi": "10.1021/jacs.6c18843",
+      "title": "De Novo Design of Single–Crystalline Peptide Frameworks Enables Structure–Encoded Molecular Recognition",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c18843"
+    },
+    {
+      "doi": "10.1021/jacs.6c18265",
+      "title": "Asymmetric NIR-II Voltage-Sensitive Dyes Enable Through-Skull Single-Cell Voltage Recordings of Neurons",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c18265"
+    },
+    {
+      "doi": "10.1021/jacs.6c17976",
+      "title": "Molecular Origins of Lithium-Ion Transport in the Anionic Metal–Organic Framework SU-102",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c17976"
+    },
+    {
+      "doi": "10.1021/jacs.6c17832",
+      "title": "Stereodivergent γ-Propargylation of α,β-Unsaturated Aldehydes",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c17832"
+    },
+    {
+      "doi": "10.1021/jacs.6c17182",
+      "title": "Elucidation of a ThiF-Like Enzyme-Mediated Biosynthetic Pathway for Scalemic N-Acyl Amides with Antiangiogenic Activity",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c17182"
+    },
+    {
+      "doi": "10.1021/jacs.6c16970",
+      "title": "Resolving Ultrafast Electronic and Chiral Structural Dynamics That Govern Circularly Polarized Luminescence from Eu(III) Antenna Complexes",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c16970"
+    },
+    {
+      "doi": "10.1021/jacs.6c16761",
+      "title": "Probing Electron-Spin Redistribution in Trimetallic FeMoFe Complexes",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c16761"
+    },
+    {
+      "doi": "10.1021/jacs.6c15195",
+      "title": "Cooperative Heterogeneous–Homogeneous Catalysis Enables Aprotic H2O2 Synthesis and Tandem Organic Oxidations",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c15195"
+    },
+    {
+      "doi": "10.1021/jacs.6c14994",
+      "title": "High-Throughput Screening of Photocatalytic Metal–Organic Frameworks for CO2 Reduction Using Relational Data Extraction and Hierarchical Machine Learning",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c14994"
+    },
+    {
+      "doi": "10.1021/jacs.6c14336",
+      "title": "A Ferrielectric Quasi-Racemic Crystal from an Enantiopolar Racemate",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c14336"
+    },
+    {
+      "doi": "10.1021/jacs.6c14137",
+      "title": "The Overprediction Problem: Aligning Computational Crystal Structure Prediction with Experimental Reality for Two Sulfa Drugs",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c14137"
+    },
+    {
+      "doi": "10.1021/jacs.6c13883",
+      "title": "Mesoporous Defect-Assisted Ce-Doped Cu-SSZ-13 Enabling Low-Temperature NH3–SCR via Enhanced Oxygen Transfer",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c13883"
+    },
+    {
+      "doi": "10.1021/jacs.6c13261",
+      "title": "Mn(I)-Catalyzed Three-Component Synthesis of β-Functionalized Nitriles at Room Temperature",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c13261"
+    },
+    {
+      "doi": "10.1021/jacs.6c10482",
+      "title": "Atomic-Scale Mechanisms of Sequential Phase Transformation in Hydrogen-Driven Iron Oxide Reduction",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c10482"
+    },
+    {
+      "doi": "10.1021/jacs.6c10027",
+      "title": "N–Atom Transfer Reactivity of Terminal Cobalt Nitrides",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c10027"
+    },
+    {
+      "doi": "10.1021/jacs.6c06587",
+      "title": "De Novo Folding Mechanisms of Lasso Peptides",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1021/jacs.6c06587"
+    },
+    {
+      "doi": "10.1021/jacs.6c21643",
+      "title": "Sequential Charge Transfer via Synergistic Au Species Boosts CO2 Photoreduction under Near-Infrared Irradiation",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c21643"
+    },
+    {
+      "doi": "10.1021/jacs.6c20335",
+      "title": "Macrocycle 2D COF Single Crystal",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c20335"
+    },
+    {
+      "doi": "10.1021/jacs.6c20265",
+      "title": "Correction to “Extending Asymmetric π-Conjugation of Vinylene-Linked Covalent Organic Frameworks with Remodeled Redox Active Sites for H2O2 Photosynthesis and Aerobic Oxidations”",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c20265"
+    },
+    {
+      "doi": "10.1021/jacs.6c19674",
+      "title": "Multitime Scale Operando Kinetic Decoupling of Photogenerated Carriers",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c19674"
+    },
+    {
+      "doi": "10.1021/jacs.6c19241",
+      "title": "Spiroselenopyrans: Reversible Light- and Soft-Acid-Triggered Switching of Spirocyclic C–Se Bonds",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c19241"
+    },
+    {
+      "doi": "10.1021/jacs.6c17476",
+      "title": "Mechanisms of Ammonia Synthesis over Ru Low- and High-Index Surfaces Based on Density Functional Theory Calculations",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c17476"
+    },
+    {
+      "doi": "10.1021/jacs.6c17220",
+      "title": "Tailoring Spin-Crossover Transitions in Fe(HB(tz)3)2 via Cocrystallization for Low-Temperature Barocaloric Cooling",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c17220"
+    },
+    {
+      "doi": "10.1021/jacs.6c17201",
+      "title": "Sulfurization Breaking the Ferroelectric Polarization Bottleneck in PbTiO3",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c17201"
+    },
+    {
+      "doi": "10.1021/jacs.6c17132",
+      "title": "Photochemical Isomerization of Dilithiobutadienes to Dilithium Salts of Cyclobutadiene Dianions",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c17132"
+    },
+    {
+      "doi": "10.1021/jacs.6c16535",
+      "title": "Stereochemical Identity of a Single Fluorosugar Enables Noninvasive Dual-Biomarker Fingerprinting of Cancer",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c16535"
+    },
+    {
+      "doi": "10.1021/jacs.6c16339",
+      "title": "Self-Induced Spin Glass in Triangular-Lattice MnNCN Stabilized by High-Pressure Synthesis",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c16339"
+    },
+    {
+      "doi": "10.1021/jacs.6c15624",
+      "title": "Atomic Layer Ordering of 2D van der Waals Ion Channels Enables Ultrathin and Highly Selective Membranes",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c15624"
+    },
+    {
+      "doi": "10.1021/jacs.6c15301",
+      "title": "Single-Molecule Fluorescence Imaging Reveals the Kinetic Origin of Wettability-Controlled Photocatalytic Selectivity",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c15301"
+    },
+    {
+      "doi": "10.1021/jacs.6c14850",
+      "title": "Revealing Bulk-Phase Reactivity of Fe-Based Catalyst in the Reverse Water–Gas Shift Reaction",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c14850"
+    },
+    {
+      "doi": "10.1021/jacs.6c14381",
+      "title": "An Autonomous Off-Grid MOF Water Harvester for Extreme Arabian Desert Conditions",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c14381"
+    },
+    {
+      "doi": "10.1021/jacs.6c12282",
+      "title": "Small-Molecule Activation Reshapes the Catalytic Conformational Landscape during Ca2+ ATPase Turnover",
+      "published_date": "2026-11-17",
+      "url": "https://doi.org/10.1021/jacs.6c12282"
+    },
+    {
+      "doi": "10.1021/jacs.6c21270",
+      "title": "Thiol-ene Radical Polymerizations of Regio- and Stereo-Isomers of a CO2-Derived δ-Lactone Leading to High Molar Mass Polythioethers",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c21270"
+    },
+    {
+      "doi": "10.1021/jacs.6c20824",
+      "title": "Zeolite Crystallization via Seed-Mediated Chemical Vapor Deposition",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c20824"
+    },
+    {
+      "doi": "10.1021/jacs.6c20189",
+      "title": "Click-Functionalizable Tetrathiafulvalene-Tetrathiolate Diradicaloids as Modular NIR-II Fluorophores",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c20189"
+    },
+    {
+      "doi": "10.1021/jacs.6c19847",
+      "title": "Structural and Electronic Properties of Lead Halide Perovskite Thin-Film Surfaces",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c19847"
+    },
+    {
+      "doi": "10.1021/jacs.6c19805",
+      "title": "Proton-Coupled Electrostatic Regulation of Anion Electrosorption in Electric Double Layers",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c19805"
+    },
+    {
+      "doi": "10.1021/jacs.6c18918",
+      "title": "Regulating Functionalized MXene Crystal-Field Splitting toward Efficient Bifunctional Oxygen Electrocatalysis of Lithium–Oxygen Batteries",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c18918"
+    },
+    {
+      "doi": "10.1021/jacs.6c18725",
+      "title": "Antiaromaticity for Through-Space Molecular Thermoelectricity",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c18725"
+    },
+    {
+      "doi": "10.1021/jacs.6c18580",
+      "title": "Electronic Polarization of Covalent Organic Framework Membranes for Precise Antibiotic Purification",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c18580"
+    },
+    {
+      "doi": "10.1021/jacs.6c18490",
+      "title": "A Mirror-Image L-RNA Aptamer Targeting Hypoxia-Inducible Factor-1α Promoter G-Quadruplex Potentiates Tumor Radiotherapy In Vivo",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c18490"
+    },
+    {
+      "doi": "10.1021/jacs.6c18208",
+      "title": "Correlative Multidimensional Tracking and Modeling Reveals Mechanical Regulation of Nanoparticle Endocytosis",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c18208"
+    },
+    {
+      "doi": "10.1021/jacs.6c17994",
+      "title": "Metal-Centered Spin-State Switching Promotes Stereodivergent Synthesis of E- and Z-Allylamines",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c17994"
+    },
+    {
+      "doi": "10.1021/jacs.6c17451",
+      "title": "Hydration Shell Structure and Water-Mediated Binding of Closo-Dodecaborates Probed by Raman Hydration-Shell Spectroscopy",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c17451"
+    },
+    {
+      "doi": "10.1021/jacs.6c17148",
+      "title": "Secondary Solvation Shell Regulation for Fast-Charging Lithium Metal Batteries",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c17148"
+    },
+    {
+      "doi": "10.1021/jacs.6c17007",
+      "title": "Bandedge-State-Limited Single-Photon Emission from Volumetric Quantum Design of 2D Colloidal Quantum Wells",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c17007"
+    },
+    {
+      "doi": "10.1021/jacs.6c16632",
+      "title": "Chemical Control of Quorum Sensing Rewires Mixed Bacterial Communities",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c16632"
+    },
+    {
+      "doi": "10.1021/jacs.6c16398",
+      "title": "Guest-Mediated On-Surface Growth of 2D COF Heterobilayer for Synaptic Devices",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c16398"
+    },
+    {
+      "doi": "10.1021/jacs.6c15887",
+      "title": "Disrupting Hidden Antiaromaticity in N-Hydroxyphthalimide Reveals a Design Principle for Highly Reactive N-Oxyl Hydrogen Atom Transfer Mediators",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c15887"
+    },
+    {
+      "doi": "10.1021/jacs.6c15651",
+      "title": "Planar-Chiral Metal Clusters Direct Polarization-Responsive Supercrystals",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c15651"
+    },
+    {
+      "doi": "10.1021/jacs.6c15220",
+      "title": "Regio- and Diastereoselective Thiol-ene Click Reaction and Application for the Synthesis of Semicrystalline Polythioethers",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c15220"
+    },
+    {
+      "doi": "10.1021/jacs.6c15092",
+      "title": "Detecting Catalytically Competent Surface-Bound Hydrogen on Electrocatalysts with Weak Acids",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c15092"
+    },
+    {
+      "doi": "10.1021/jacs.6c14075",
+      "title": "Buried Interfacial Transport Governs Oxide-Protected Electrocatalysis",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c14075"
+    },
+    {
+      "doi": "10.1021/jacs.6c13664",
+      "title": "Highly Tunable Metal-Peptide Piezoelectrics for Tissue Regeneration",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c13664"
+    },
+    {
+      "doi": "10.1021/jacs.6c13285",
+      "title": "Liquid-Phase Deep Carbon Elongation from C1 to Crystalline Graphite",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c13285"
+    },
+    {
+      "doi": "10.1021/jacs.6c11940",
+      "title": "Expanding Chemical Space Enables Data–Driven Structure–Activity Relationships in Cage Catalysis",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1021/jacs.6c11940"
+    },
+    {
+      "doi": "10.1021/jacs.6c10873",
+      "title": "Colloidally Prepared Homogeneous Wide-Bandgap Perovskites for Efficient Tandem Solar Cells with Industrial Silicon",
+      "published_date": "2026-11-15",
+      "url": "https://doi.org/10.1021/jacs.6c10873"
+    },
+    {
+      "doi": "10.1021/jacs.6c20417",
+      "title": "Directional Nitrite Spillover Couples to Interfacial Hydrogen-Bond Networks for Ampere-Level Nitrate-to-Ammonia Electrosynthesis",
+      "published_date": "2026-11-14",
+      "url": "https://doi.org/10.1021/jacs.6c20417"
+    },
+    {
+      "doi": "10.1021/jacs.6c21875",
+      "title": "Late-Stage Fluorosulfurylation Using Sulfuryl Fluoride Bound within a Metal–Organic Framework",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c21875"
+    },
+    {
+      "doi": "10.1021/jacs.6c21779",
+      "title": "Redox-Responsive 2′-OH Acylation for Late-Stage RNA Conjugation",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c21779"
+    },
+    {
+      "doi": "10.1021/jacs.6c21612",
+      "title": "Synergistic Construction of Axial and Central Chirality via an Organocatalytic Three-Component Reaction Involving In Situ-Formed α-Functionalized Alcohols",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c21612"
+    },
+    {
+      "doi": "10.1021/jacs.6c20513",
+      "title": "Functional Cooperation between Pt Single Atoms and Nanoparticles on TiO2 for Photocatalytic Dehydrogenation and C–C Coupling",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c20513"
+    },
+    {
+      "doi": "10.1021/jacs.6c18958",
+      "title": "Bimolecular Homolytic Substitution Catalysis with a Europium Photocatalyst for Single Functional Group Cross-Coupling",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c18958"
+    },
+    {
+      "doi": "10.1021/jacs.6c18804",
+      "title": "Spiral-in-Shrink Assembly of Microarchitected Circularly Polarized Luminescent Networks",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c18804"
+    },
+    {
+      "doi": "10.1021/jacs.6c18715",
+      "title": "Spin Exchange Enables Two-Electron TEMPO Catholytes for Aqueous Organic Flow Batteries",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c18715"
+    },
+    {
+      "doi": "10.1021/jacs.6c18274",
+      "title": "Sequence-Regulated Adhesion of Poly(diethyl glycolide-alt-β-butyrolactone) Synthesized via Enantiomorphic Site-Assisted Stereospecific Alternating Copolymerization",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c18274"
+    },
+    {
+      "doi": "10.1021/jacs.6c18128",
+      "title": "Overturning the Thermal Instability Paradigm of Ether-Based Electrolytes via Multi-Anion-Driven Solvation Reconstruction",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c18128"
+    },
+    {
+      "doi": "10.1021/jacs.6c18007",
+      "title": "Inverse Design of Inorganic Compounds with Generative AI",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c18007"
+    },
+    {
+      "doi": "10.1021/jacs.6c17896",
+      "title": "Site-Selective and Deuterium-Programmable Electrochemical Synthesis of Deuterated Pharmaceuticals",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c17896"
+    },
+    {
+      "doi": "10.1021/jacs.6c17363",
+      "title": "From Sintering to Mineralization: A Liquid-Phase Growth Route for Ceramic Films",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c17363"
+    },
+    {
+      "doi": "10.1021/jacs.6c17044",
+      "title": "A Unified Reactivity Scale Predicts Nonenzymatic Phosphoryl Transfer and Nucleophilic Catalysis in Water",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c17044"
+    },
+    {
+      "doi": "10.1021/jacs.6c16437",
+      "title": "Unraveling the Intrinsic Interfacial Chemistry of Fluoroethylene Carbonate on Lithium Metal Anodes via a Solvent-Free Model System",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c16437"
+    },
+    {
+      "doi": "10.1021/jacs.6c16375",
+      "title": "Iron-Catalyzed Asymmetric Amino-Pyrazolation of Vinylarenes",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c16375"
+    },
+    {
+      "doi": "10.1021/jacs.6c16182",
+      "title": "Desymmetrization-Enabled Total Synthesis of Massadine",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c16182"
+    },
+    {
+      "doi": "10.1021/jacs.6c15115",
+      "title": "Artificial Intelligence-Assisted Ion-Association Design Decouples Linearity and Dynamic Range in Organic Electrochemical Synapses",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c15115"
+    },
+    {
+      "doi": "10.1021/jacs.6c13270",
+      "title": "Operando pH Measurements of OER within a Porous Oxygen-Evolving Electrode",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c13270"
+    },
+    {
+      "doi": "10.1021/jacs.6c12151",
+      "title": "From Chemical Complexity to Magnetic Tunability in High-Entropy Spinel Oxides",
+      "published_date": "2026-11-13",
+      "url": "https://doi.org/10.1021/jacs.6c12151"
+    },
+    {
+      "doi": "10.1021/jacs.6c20065",
+      "title": "Linker Steric Hindrance-Induced Defect Engineering Enables Oxygen Vacancy-Rich MOFs for Pollutant Degradation",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c20065"
+    },
+    {
+      "doi": "10.1021/jacs.6c20043",
+      "title": "Mapping the Slow Propagation of Disorder across a Photoreceptor’s Tertiary Structure with Time-Resolved Crystallography",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c20043"
+    },
+    {
+      "doi": "10.1021/jacs.6c19910",
+      "title": "Control of Charge Carrier Dynamics and Bandgap Renormalization in CdS Quantum Dot Hybrids by Interface Polarity",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c19910"
+    },
+    {
+      "doi": "10.1021/jacs.6c19835",
+      "title": "Synthesis and Characterization of the Proposed 1,4-Dihydropyridinate Intermediate with a Nickel-Pincer Nucleotide Cofactor Model Complex",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c19835"
+    },
+    {
+      "doi": "10.1021/jacs.6c18741",
+      "title": "Breaking the “Micro-Size Inversion” Paradox via a Surface-Chemistry-Driven Molecular Sieving Membrane for Ambient Lithium–Air Batteries",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c18741"
+    },
+    {
+      "doi": "10.1021/jacs.6c18729",
+      "title": "Interfacial Confinement Enables Conformal IrOx Nanofilms for Low-Ir-Loading PEM Water Electrolysis",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c18729"
+    },
+    {
+      "doi": "10.1021/jacs.6c18147",
+      "title": "Covalent Integration of Poly(α-lipoic acid) with Silicate Networks: Sustainable Hybrid Materials with Tunable Properties",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c18147"
+    },
+    {
+      "doi": "10.1021/jacs.6c17938",
+      "title": "Functional Specialization of Coordination Spheres Enables Site-Selective Aromatic C–H Isotope Exchange in Ni Single-Atom Catalysts",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c17938"
+    },
+    {
+      "doi": "10.1021/jacs.6c17841",
+      "title": "Specific Amino Acid Imaging of Protein Condensates in Live Cells by Stimulated Raman Scattering Microscopy",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c17841"
+    },
+    {
+      "doi": "10.1021/jacs.6c17635",
+      "title": "An N-Heterocyclic Imine-Supported Two-Coordinate 1,2-Bis(borinium) Dication",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c17635"
+    },
+    {
+      "doi": "10.1021/jacs.6c17616",
+      "title": "Role of (Co)substrate Coordination to Iron in Activating Its Two-Electron Reduction of Dioxygen: Mechanism of Pterin Activation in Tryptophan Hydroxylase",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c17616"
+    },
+    {
+      "doi": "10.1021/jacs.6c17602",
+      "title": "A Crystalline LaCl3 Reinforced Amorphous Oxyhalide Electrolyte for Thermally Stable All-Solid-State Batteries",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c17602"
+    },
+    {
+      "doi": "10.1021/jacs.6c17549",
+      "title": "Solvent/Anion Codepleted Solvation Engineering Enables Low-Coordination Electrolytes for High-Energy and Low-Temperature Sodium-Ion Pouch Cells",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c17549"
+    },
+    {
+      "doi": "10.1021/jacs.6c17367",
+      "title": "Photomediated Chromium-Catalyzed Regio-, Diastereo-, and Enantioselective Deoxygenative Coupling of Activated Allylic and Propargylic Alcohols with Aldehydes",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c17367"
+    },
+    {
+      "doi": "10.1021/jacs.6c16642",
+      "title": "Empowering HFIP as a Radical Trifluoromethylating Reagent by Photoelectrochemical Iron Catalysis",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c16642"
+    },
+    {
+      "doi": "10.1021/jacs.6c16409",
+      "title": "Electron-Catalyzed Supramolecular Assembly with High Efficiency, Robustness, and Versatility",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c16409"
+    },
+    {
+      "doi": "10.1021/jacs.6c16393",
+      "title": "A Double-Tethered Metallacyclobutadiene Catalyst for Cyclic Polymer Synthesis",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c16393"
+    },
+    {
+      "doi": "10.1021/jacs.6c16367",
+      "title": "Low-Temperature-Mediated Lamellar–Micelle Assembly of Wrinkled Mesoporous Carbon Nanospheres with Aligned Pores and High Interconnectivity",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c16367"
+    },
+    {
+      "doi": "10.1021/jacs.6c16282",
+      "title": "Ammonia-Driven Nanoscale Surface Restructuring of Copper Catalysts during Nitrate Reduction Reaction",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c16282"
+    },
+    {
+      "doi": "10.1021/jacs.6c16146",
+      "title": "Magnetic Resonance Silent Activatable Probe with Massive Signal Amplification for Rapid Detection of Inflammation-Associated Fibrogenesis",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c16146"
+    },
+    {
+      "doi": "10.1021/jacs.6c15956",
+      "title": "Hybrid Weakly Coordinated Solvents for Fast-Charging and Wide-Temperature Sodium-Ion Full Batteries",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c15956"
+    },
+    {
+      "doi": "10.1021/jacs.6c15743",
+      "title": "General Synthesis of Functionalized 1,3-Diamines from Azoarenes and Enoates via Electrochemical Annulation and N–N Bond Cleavage Followed by Chemical Reduction",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c15743"
+    },
+    {
+      "doi": "10.1021/jacs.6c15483",
+      "title": "A Single Water Molecule Drives a 20-Fold Acceleration in the Gas-Phase Reaction of Iodide with Ozone",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c15483"
+    },
+    {
+      "doi": "10.1021/jacs.6c15081",
+      "title": "Simultaneous Selective Recognition of Two Different Anions within a Hydrogen/Halogen-Bonding Cage",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c15081"
+    },
+    {
+      "doi": "10.1021/jacs.6c14836",
+      "title": "Anti-Dihydroxylation-Enabled Dual-Resolution Profiling and Imaging of Fatty Acid C═C Bond Isomers",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c14836"
+    },
+    {
+      "doi": "10.1021/jacs.6c14148",
+      "title": "Acetaldehyde-Mediated Direct Conversion of Air to Nitric Acid",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c14148"
+    },
+    {
+      "doi": "10.1021/jacs.6c14033",
+      "title": "Reprogramming ThDP-Dependent Enzyme for Intermolecular [3 + 2] Annulation via a Homoenolate Intermediate",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c14033"
+    },
+    {
+      "doi": "10.1021/jacs.6c13820",
+      "title": "Molecular Mechanophores Based on Stress-Enhanced Exciton Transition between Phosphorescent Probes and Polymer Matrix",
+      "published_date": "2026-11-12",
+      "url": "https://doi.org/10.1021/jacs.6c13820"
+    },
+    {
+      "doi": "10.1021/jacs.6c21586",
+      "title": "Mechanism-Guided Development of Thioacetylene Probes for Chemoproteomic Profiling of Cellular Protein Thiyl Radicals",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c21586"
+    },
+    {
+      "doi": "10.1021/jacs.6c19284",
+      "title": "Visible-Light-Driven Dearomatization via Electrocyclic Ring Expansion for Solar Energy Storage",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c19284"
+    },
+    {
+      "doi": "10.1021/jacs.6c18755",
+      "title": "Decyanation, Dioxygenation, and Oxidative Ring Contraction Catalyzed by the DUF4243 Oxidase OzmD Rely on Ferric Oxygen Activation",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c18755"
+    },
+    {
+      "doi": "10.1021/jacs.6c18030",
+      "title": "Conjugate Chiral Carbon Dots for Scalable Asymmetric Photocatalysis in Flow",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c18030"
+    },
+    {
+      "doi": "10.1021/jacs.6c17829",
+      "title": "Synergistic Interactions Enable Superior Oxygen Evolution Reaction Activity in Compositionally Complex Nanocrystal–Nanosheet Hybrids",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c17829"
+    },
+    {
+      "doi": "10.1021/jacs.6c17785",
+      "title": "Solvent Cage Suppresses Dynamically Induced Entropic Pathways to Provide High Selectivity in Intramolecular Fe-Oxo Radical Rebound Reactions",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c17785"
+    },
+    {
+      "doi": "10.1021/jacs.6c16335",
+      "title": "Enantioselective Three-Component Reductive Coupling of Aldehydes, Amines, and Alkynes via Ligand-Enabled Cobalt/Photoredox Dual Catalysis for Modular Synthesis of Allylic Amines",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c16335"
+    },
+    {
+      "doi": "10.1021/jacs.6c15671",
+      "title": "Optical Access to a Molecular Nuclear-Spin Register in Catalytically Relevant Palladium(I) Complexes",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c15671"
+    },
+    {
+      "doi": "10.1021/jacs.6c15075",
+      "title": "Zeolite-Confined Triatomic Cu Oxides at Silanol Nests as Hydrogen Transport Channels for H2 Production from Methanol Steam Reforming",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c15075"
+    },
+    {
+      "doi": "10.1021/jacs.6c14677",
+      "title": "A Molybdoenzyme Mediates Carbon–Sulfur Bond Making and Breaking in Ergothioneine Biosynthesis",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c14677"
+    },
+    {
+      "doi": "10.1021/jacs.6c14560",
+      "title": "An Experimental MOF-Polymer Latent Space for Composite Design",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c14560"
+    },
+    {
+      "doi": "10.1021/jacs.6c14547",
+      "title": "All-Visible Wavelength-Gated Multistate Photochromic AIEgen: High-Efficiency Photocyclizations in a Single Luminogenic System",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c14547"
+    },
+    {
+      "doi": "10.1021/jacs.6c14138",
+      "title": "Tailoring Three-Dimensional Porphyrin Hosts to Control Fullerene Recognition and Charge-Separation",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c14138"
+    },
+    {
+      "doi": "10.1021/jacs.6c14020",
+      "title": "Unifying Polar and Hydrophobic Models of Ice Recognition by Antifreeze Glycoproteins",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c14020"
+    },
+    {
+      "doi": "10.1021/jacs.6c12735",
+      "title": "Magneto-Optical Studies on the Orbital Angular Momenta and Spin–Orbit Coupling in the Excited Triplet States of Octahedral Mo6 Clusters: Magnetic Circular Dichroism and Magnetic Circularly Polarized Luminescence",
+      "published_date": "2026-11-11",
+      "url": "https://doi.org/10.1021/jacs.6c12735"
+    },
+    {
+      "doi": "10.1021/jacs.6c20679",
+      "title": "Design and Evolution of an Orthogonal HaloTag for Multiplexed Labeling in Cells",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c20679"
+    },
+    {
+      "doi": "10.1021/jacs.6c19944",
+      "title": "Dynamic Metal Encapsulation in a Pt/TiOx system Regulated by Pt-Assisted TiO2 Amorphization",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c19944"
+    },
+    {
+      "doi": "10.1021/jacs.6c19203",
+      "title": "Effect of Water on Elementary Reactions in Solid-Acid Catalyzed Reactions: Thermodynamics of Acid–Base Interactions in H-ZSM-5",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c19203"
+    },
+    {
+      "doi": "10.1021/jacs.6c18674",
+      "title": "Hydration-Dependent Working-Surface Chemistry in Photocatalytic Methane Coupling",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c18674"
+    },
+    {
+      "doi": "10.1021/jacs.6c17908",
+      "title": "Programming Oxygen Reduction Selectivity via Peroxo Basicity: Acid-Controlled 2e–/4e– Reduction Switching at a Dicobalt Platform",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c17908"
+    },
+    {
+      "doi": "10.1021/jacs.6c17674",
+      "title": "Unlocking Intrinsic Chirality in Luminescent Copper Clusters via Intramolecular Spatial Confinement",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c17674"
+    },
+    {
+      "doi": "10.1021/jacs.6c15586",
+      "title": "Tailoring Solid-State Reaction Pathways for Bulk Fluorination of Mn-Rich Rock-Salt Cathodes",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c15586"
+    },
+    {
+      "doi": "10.1021/jacs.6c14090",
+      "title": "Photoresponsive Mechanically Interlocked [an]Daisy Chain Network",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c14090"
+    },
+    {
+      "doi": "10.1021/jacs.6c13974",
+      "title": "Evolution of Interfacial States Induced by Hydronium–Water Ordering on Au(111)",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c13974"
+    },
+    {
+      "doi": "10.1021/jacs.6c12459",
+      "title": "Efficient Long-Wavelength Through-Space Charge-Transfer Thermally Activated Delayed Fluorescence in Conformationally Adaptive Emitters without Conformational Locking",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c12459"
+    },
+    {
+      "doi": "10.1021/jacs.6c12079",
+      "title": "Synthesis and Crystal Structure of Bulk Methanetetrol C(OH)4",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c12079"
+    },
+    {
+      "doi": "10.1021/jacs.6c11808",
+      "title": "Porphyrin-Driven Redox Tuning in Structurally Defined De Novo Heme Proteins",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c11808"
+    },
+    {
+      "doi": "10.1021/jacs.6c11743",
+      "title": "Dynamic Acidic Adsorbates Govern Fast Oxygen Incorporation in Ceria through Interfacial Electrostatics",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c11743"
+    },
+    {
+      "doi": "10.1021/jacs.6c11241",
+      "title": "Multiphase Inorganic-Rich Interphases with Integrated Li-Ion Capture-Transport Ability for High-Rate Lithium Metal Batteries",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c11241"
+    },
+    {
+      "doi": "10.1021/jacs.6c10680",
+      "title": "Dynamic Nonlinear Effects in the Asymmetric Kinetic Resolution Polymerization of Racemic Diazoacetates to One-Handed Helical Polycarbenes",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c10680"
+    },
+    {
+      "doi": "10.1021/jacs.6c10170",
+      "title": "Dye-Sensitization Enables Visible-Light-Driven N–N Bond Cleavage in a Dinuclear Rhenium Dinitrogen Complex",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c10170"
+    },
+    {
+      "doi": "10.1021/jacs.6c05190",
+      "title": "Electronic Dynamics in Long Linear and Cyclic Polyynes",
+      "published_date": "2026-11-10",
+      "url": "https://doi.org/10.1021/jacs.6c05190"
+    },
+    {
+      "doi": "10.1021/jacs.6c19996",
+      "title": "Dissecting the Influence of Molecular Charge on Hydrophobicity",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c19996"
+    },
+    {
+      "doi": "10.1021/jacs.6c19341",
+      "title": "The Catalytic Stereocontrolled Tetrahydropyranyl Protection",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c19341"
+    },
+    {
+      "doi": "10.1021/jacs.6c18981",
+      "title": "Confocal-Detection Electrochemiluminescence Microscopy for Three-Dimensional Imaging of Electrochemical Reaction Fields",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c18981"
+    },
+    {
+      "doi": "10.1021/jacs.6c17869",
+      "title": "Electrostatic Presolvation Enables Selectivity in Photoinduced Ligand Exchange",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c17869"
+    },
+    {
+      "doi": "10.1021/jacs.6c17608",
+      "title": "On-Resin P(V) Polyphosphorylation of Serine, Threonine, and Tyrosine",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c17608"
+    },
+    {
+      "doi": "10.1021/jacs.6c17241",
+      "title": "A Mixed Conducting Polymer with pH-Dependent Selectivity for the Oxygen Reduction Reaction",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c17241"
+    },
+    {
+      "doi": "10.1021/jacs.6c16532",
+      "title": "Ion-Pair Receptors Couple Cation Binding with Molecular Electron Storage for Room-Temperature Birch-Type Reduction",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c16532"
+    },
+    {
+      "doi": "10.1021/jacs.6c16299",
+      "title": "Quantized Photocatalysis Using Bandgap-Engineered Metal Halide Perovskite Nanocrystals",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c16299"
+    },
+    {
+      "doi": "10.1021/jacs.6c16178",
+      "title": "Molecular Origins of Solvent Effects in Cyclohexanol Dehydration on H-BEA Zeolite",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c16178"
+    },
+    {
+      "doi": "10.1021/jacs.6c15627",
+      "title": "X-Shaped Multichannel Conjugation Enabled by Excited-State Aromaticity",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c15627"
+    },
+    {
+      "doi": "10.1021/jacs.6c15384",
+      "title": "An Embedded Plasticization Strategy for Flexible Thermally Activated Delayed Fluorescence Polymers with High Luminance",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c15384"
+    },
+    {
+      "doi": "10.1021/jacs.6c15047",
+      "title": "Maximizing the Photocatalytic Performance of Covalent Organic Frameworks by Decoupling Charge Separation and Recombination via Guest π-Conjugation",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c15047"
+    },
+    {
+      "doi": "10.1021/jacs.6c14724",
+      "title": "Tunable Aza-BODIPY Photocatalysts for Near-Infrared Metallaphotoredox Atom Transfer Radical Polymerization",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c14724"
+    },
+    {
+      "doi": "10.1021/jacs.6c14723",
+      "title": "Effects of Chemically Activated L-Nucleotides on Nonenzymatic RNA Copying",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c14723"
+    },
+    {
+      "doi": "10.1021/jacs.6c13825",
+      "title": "Catalytic Interphases Enable Sulfur Redox Catalysis in All-Solid-State Lithium–Sulfur Batteries",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c13825"
+    },
+    {
+      "doi": "10.1021/jacs.6c13540",
+      "title": "Interfacial Electric Field Dynamically Confined Enzyme Self-Adaptation in Covalent Organic Framework Heterojunctions for Photoenzymatic Catalysis",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c13540"
+    },
+    {
+      "doi": "10.1021/jacs.6c12911",
+      "title": "Monomer Flexibility Enables the Regulation of Interlayer Stacking in Two-Dimensional Covalent Organic Frameworks",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c12911"
+    },
+    {
+      "doi": "10.1021/jacs.6c12410",
+      "title": "Cationic Ionomer Coatings Promote Anion Electroreduction: Nitrate Reduction as a Model Reaction",
+      "published_date": "2026-11-09",
+      "url": "https://doi.org/10.1021/jacs.6c12410"
+    },
+    {
+      "doi": "10.1021/jacs.6c19292",
+      "title": "Ambipolar Electrochemical Doping of CsPbBr3 Nanocrystals",
+      "published_date": "2026-11-08",
+      "url": "https://doi.org/10.1021/jacs.6c19292"
+    },
+    {
+      "doi": "10.1021/jacs.6c11578",
+      "title": "CHARMM-Compatible Molecular Mechanics Force Fields for Multiscale Modeling of HIV-1 Replication Inhibitors",
+      "published_date": "2026-11-08",
+      "url": "https://doi.org/10.1021/jacs.6c11578"
+    },
+    {
+      "doi": "10.1021/jacs.6c21052",
+      "title": "Cation-Effect-Driven Modulation of Interfacial Solvation Structures Enables Fast-Charging Lithium-Ion Batteries",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/jacs.6c21052"
+    },
+    {
+      "doi": "10.1021/jacs.6c17041",
+      "title": "Geometry-Induced Construction of Sub-Stoichiometric 3D Covalent Organic Frameworks for SO2 Capture",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/jacs.6c17041"
+    },
+    {
+      "doi": "10.1021/jacs.6c16353",
+      "title": "Asymmetric Total Syntheses of (+)-Asperterpenoids D and E with a Concurrent Synthesis of ent-(−)-Homoverrucosanol",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/jacs.6c16353"
+    },
+    {
+      "doi": "10.1021/jacs.6c15293",
+      "title": "Native Mass Spectrometry of Membrane Protein Lipid and Ligand Complexes Using de novo Designed WRAP Domains",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/jacs.6c15293"
+    },
+    {
+      "doi": "10.1021/jacs.6c14534",
+      "title": "Direct Synthesis and Electrochemical Deintercalation of Mg-Intercalated Graphullerite",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/jacs.6c14534"
+    },
+    {
+      "doi": "10.1021/jacs.6c13454",
+      "title": "The Structure of Oleate-Capped CdSe Nanocrystals Determined by DNP-Enhanced Dipolar Dephasing Solid-State NMR Spectroscopy",
+      "published_date": "2026-11-07",
+      "url": "https://doi.org/10.1021/jacs.6c13454"
+    },
+    {
+      "doi": "10.1021/jacs.6c20276",
+      "title": "From Accurate Quantum Chemistry to Converged Thermodynamics for Ion Pairing in Solution",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c20276"
+    },
+    {
+      "doi": "10.1021/jacs.6c20230",
+      "title": "Ultrastretchable, Tissue-Matched Piezoelectric Gel with Preferentially Oriented Molecular Ferroelectric Crystallization",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c20230"
+    },
+    {
+      "doi": "10.1021/jacs.6c17407",
+      "title": "Quantifying Hidden Metabolites in 31P NMR Spectra by Physics-Based Spectral Subtraction",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c17407"
+    },
+    {
+      "doi": "10.1021/jacs.6c16802",
+      "title": "Reorganization of Interfacial Water by Cu–Ru Interfaces for Efficient Nitrate-to-Ammonia Electrosynthesis",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c16802"
+    },
+    {
+      "doi": "10.1021/jacs.6c16713",
+      "title": "Mg(II)/H-Bonding Catalyst Design for Asymmetric Amination–Protonation Reaction",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c16713"
+    },
+    {
+      "doi": "10.1021/jacs.6c16304",
+      "title": "Highly Stereoselective Olefin Cyclopropanation via Enzyme-Catalyzed Reductive Activation of gem-Dibromoalkanes",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c16304"
+    },
+    {
+      "doi": "10.1021/jacs.6c15289",
+      "title": "Traceless Peptide Backbone Editing via Bioinspired Cysteine-to-Thiazole Conversion",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c15289"
+    },
+    {
+      "doi": "10.1021/jacs.6c15247",
+      "title": "Localized 4f Magnetism and Low-Lying 5d-Mediated Photoresponses in Layered TmI2",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c15247"
+    },
+    {
+      "doi": "10.1021/jacs.6c15198",
+      "title": "Electric Field Catalysis and the Metabolic Origin of Life",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c15198"
+    },
+    {
+      "doi": "10.1021/jacs.6c14894",
+      "title": "Site Sensitivity Resulting in Selective Hydroxylamine Electrosynthesis",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c14894"
+    },
+    {
+      "doi": "10.1021/jacs.6c14637",
+      "title": "Closed- vs Open-Shell: Unlocking Doublet Emission in Persistent Phosphorus-Containing Polycyclic Aromatic Hydrocarbon Radicals",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c14637"
+    },
+    {
+      "doi": "10.1021/jacs.6c13964",
+      "title": "Solvent-Directed Supramolecular Reconstruction Through Coupled Coordination-Bond Dynamics and Covalent-Bond Formation",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c13964"
+    },
+    {
+      "doi": "10.1021/jacs.6c12774",
+      "title": "Unveiling π-Radical Induced Regioselective Pathways in On-Surface Synthesis of Kekulene-Hexaone",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c12774"
+    },
+    {
+      "doi": "10.1021/jacs.6c12667",
+      "title": "Exciton Diffusion in Covalent Triazine Frameworks and its Role in Photocatalytic Redox Transformations",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c12667"
+    },
+    {
+      "doi": "10.1021/jacs.6c10960",
+      "title": "Machine Learning-Driven Electrolyte Additive Discovery for Ultrafast Charging of Sodium Metal Batteries",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c10960"
+    },
+    {
+      "doi": "10.1021/jacs.6c09157",
+      "title": "Reassessing AC/DC Selectivity and Efficiency in Sequential Electroreductions",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c09157"
+    },
+    {
+      "doi": "10.1021/jacs.6c08768",
+      "title": "De Novo Design of Catalytically Active Salen-Binding Proteins",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1021/jacs.6c08768"
+    },
+    {
+      "doi": "10.1021/jacs.6c20698",
+      "title": "Charge-to-Mass Ratio Regulation of Solvated Li+ Clusters for Ultrafast-Charging Lithium Battery Electrolytes",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c20698"
+    },
+    {
+      "doi": "10.1021/jacs.6c20504",
+      "title": "Orbital-Enabled Intrinsic Defect Healing via Charge Compensation toward Accelerated Sodium Storage in Mn-Rich Composite Phosphates",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c20504"
+    },
+    {
+      "doi": "10.1021/jacs.6c18562",
+      "title": "A Bioinspired Gold–Chalcogen Bonding Synergistic Catalysis Platform: Switchable Activation and Dynamic Functional Group Sampling",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c18562"
+    },
+    {
+      "doi": "10.1021/jacs.6c18201",
+      "title": "Interfacial Fueling with Physical Autocatalysis Programs Transient Crystallization and Nonconventional Fluorescence",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c18201"
+    },
+    {
+      "doi": "10.1021/jacs.6c17837",
+      "title": "Coexisting Liquid-, Glassy-, and Crystal-like Phonons in a Crystalline Solid",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c17837"
+    },
+    {
+      "doi": "10.1021/jacs.6c17329",
+      "title": "Pressure-Induced Structural Transformations and Superconductivity in Janus RhSeCl",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c17329"
+    },
+    {
+      "doi": "10.1021/jacs.6c16245",
+      "title": "Water-Cluster-Expanded Interpenetrated Covalent Organic Frameworks Create High-Affinity Coordination Microenvironments for Efficient Strontium Capture",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c16245"
+    },
+    {
+      "doi": "10.1021/jacs.6c15862",
+      "title": "Programmable Directional Assembly of Hydrogen-Bonded Lead Organic Chalcogenolates",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c15862"
+    },
+    {
+      "doi": "10.1021/jacs.6c15837",
+      "title": "A Predictive Betaine Organocatalyst Platform for Asymmetric 1,3-Dipolar Cycloadditions Enabled by Interaction-Aware Modeling",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c15837"
+    },
+    {
+      "doi": "10.1021/jacs.6c14215",
+      "title": "Orbital Discreteness Modulates Electron-Counting Adsorption Trends in Atomically Dispersed Catalysts",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c14215"
+    },
+    {
+      "doi": "10.1021/jacs.6c14010",
+      "title": "Reordering of Retinal Reactions Underlies Reversal of Proton-Pump Directionality",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c14010"
+    },
+    {
+      "doi": "10.1021/jacs.6c13750",
+      "title": "Inverse ZrOx–Ni Interfaces Enable Ambient-Pressure CO Hydrogenation to Long-Chain Hydrocarbons",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c13750"
+    },
+    {
+      "doi": "10.1021/jacs.6c13732",
+      "title": "Asymmetric Au(I)/Au(III) Catalysis with Chiral bis(P∧N) Ligands Deriving from Tröger’s Bases",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c13732"
+    },
+    {
+      "doi": "10.1021/jacs.6c12804",
+      "title": "Glycosaminoglycans Promote Amyloid-β Aggregation via Multivalent, pH-Dependent Interactions",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c12804"
+    },
+    {
+      "doi": "10.1021/jacs.6c12617",
+      "title": "A Cationic Ruthenium Olefin Metathesis Catalyst Supported on Weakly Coordinating Silica",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c12617"
+    },
+    {
+      "doi": "10.1021/jacs.6c12170",
+      "title": "Physicochemical Reaction Control Enables Molar-Mass-Selective Macromolecular Electrolysis",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c12170"
+    },
+    {
+      "doi": "10.1021/jacs.6c11232",
+      "title": "Geometry-Programmed Connectivity Enables Predictive Assembly of Diamond-Family Colloidal Crystals",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c11232"
+    },
+    {
+      "doi": "10.1021/jacs.6c10174",
+      "title": "Mechanically Tunable Quantum Transport in Graphene Nanoribbons with Antiaromatic Motifs",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c10174"
+    },
+    {
+      "doi": "10.1021/jacs.6c07878",
+      "title": "Chemically Fueled Amplification of Supramolecular Asymmetry with Double Chiroptical Inversion",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1021/jacs.6c07878"
+    },
+    {
+      "doi": "10.1021/jacs.6c21549",
+      "title": "Mechanically Robust Supramolecular Plastics through Distinct Ionic Association Modes",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c21549"
+    },
+    {
+      "doi": "10.1021/jacs.6c20694",
+      "title": "Chiral Metal–Organic Frameworks with Multiple and Highly Anisotropic Nonlinear Optical Effects",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c20694"
+    },
+    {
+      "doi": "10.1021/jacs.6c19914",
+      "title": "Adaptive Discovery of Uncharted Zeolitic Imidazolate Frameworks",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c19914"
+    },
+    {
+      "doi": "10.1021/jacs.6c18952",
+      "title": "Machine Learning Nonadiabatic Molecular Dynamics Reveals Key Influence of Topology of Oxygen Vacancies on Carrier Trapping and Recombination in SrTiO3",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c18952"
+    },
+    {
+      "doi": "10.1021/jacs.6c18941",
+      "title": "Molecular-to-Atomic Transcription Programs Single-Atom Interfaces for Molecular Recognition",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c18941"
+    },
+    {
+      "doi": "10.1021/jacs.6c18093",
+      "title": "Anionic Phase-Transfer Catalysis for Constructing Chiral Sulfur Centers via Asymmetric Sulfinimidation",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c18093"
+    },
+    {
+      "doi": "10.1021/jacs.6c17806",
+      "title": "Asymmetric Total Synthesis of 7-Isocyanoisocycloamphilect-14-ene and 7,15-Diisocyanoadociane",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c17806"
+    },
+    {
+      "doi": "10.1021/jacs.6c17545",
+      "title": "Metal-Free Synthesis of Unsymmetrical B–B Bond via Pyridyl-Directed m-Carborane Borylation",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c17545"
+    },
+    {
+      "doi": "10.1021/jacs.6c16936",
+      "title": "Porous Framework Assembly Creates Functional Tertiary Folds in Small Peptides",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c16936"
+    },
+    {
+      "doi": "10.1021/jacs.6c15991",
+      "title": "Iron-Catalyzed Alkylation of Unactivated Secondary and Tertiary Alkyl Halides by Olefins to Form Tertiary and Quaternary Carbons",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c15991"
+    },
+    {
+      "doi": "10.1021/jacs.6c15530",
+      "title": "Spin-Chirality-Driven Bulk Photovoltaic Effect in van der Waals Magnet CrSBr",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c15530"
+    },
+    {
+      "doi": "10.1021/jacs.6c15482",
+      "title": "Carbon Monoxide-Releasing Nanoreactors Transiently Modulate TLR4 Signaling to Resolve Inflammation",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c15482"
+    },
+    {
+      "doi": "10.1021/jacs.6c15459",
+      "title": "Resolving the Bubble Puzzle: Hydrogen Peroxide Formation Precedes Hydroxyl Radicals in Microbubbles and Is Governed by Solid–Water Interfaces",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c15459"
+    },
+    {
+      "doi": "10.1021/jacs.6c13716",
+      "title": "Competing Effects Modulate the Rate of Poly(A) RNA Deadenylation in a Biomolecular Condensate",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c13716"
+    },
+    {
+      "doi": "10.1021/jacs.6c13448",
+      "title": "Hierarchical Engineering of Atomically Precise Gold Nanoclusters from Alloying to Cluster-Assembled Frameworks",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c13448"
+    },
+    {
+      "doi": "10.1021/jacs.6c09857",
+      "title": "Revised Biosynthetic Pathway of Alnumycin Involves a Complex Interplay of Redox Reactions, Stereoisomerization, and an Atypical DUF6081 Isomerase",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c09857"
+    },
+    {
+      "doi": "10.1021/jacs.6c09496",
+      "title": "Nanoscale, Sub-Organellar Mapping of Lysophosphatidic Acid by Photoaffinity Labeling Reveals a Preference for ER Sheets",
+      "published_date": "2026-11-04",
+      "url": "https://doi.org/10.1021/jacs.6c09496"
+    },
+    {
+      "doi": "10.1021/jacs.6c20435",
+      "title": "The Oxygen Artifact in Visible-Light-Driven CO2 Reduction Catalyzed by Molecular Catalysts",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c20435"
+    },
+    {
+      "doi": "10.1021/jacs.6c19774",
+      "title": "Beyond Swelling: Electrochemical Doping Tunes the Balance between Ion Compensation and Exchange in a Hydrated Organic Mixed Ionic–Electronic Conductor",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c19774"
+    },
+    {
+      "doi": "10.1021/jacs.6c19015",
+      "title": "Assembly-Improved Dye-Quenching Efficiency Enables High-Contrast Activatable Nanoreporters with Multimodal Readouts",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c19015"
+    },
+    {
+      "doi": "10.1021/jacs.6c18595",
+      "title": "Harnessing Asymmetric Electrode Dissolution for Highly Reversible Fluorination of Trivalent Metals to Enable Long-Life F-Ion Batteries",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c18595"
+    },
+    {
+      "doi": "10.1021/jacs.6c18259",
+      "title": "Single-Carbon Atom Insertion into Phenols with Nitroalkanes",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c18259"
+    },
+    {
+      "doi": "10.1021/jacs.6c18095",
+      "title": "Carbonyl–Olefin Coupling Enabled by Photocatalytic Phosphine-Mediated Water Activation",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c18095"
+    },
+    {
+      "doi": "10.1021/jacs.6c17795",
+      "title": "Lysine Side-Chain-to-Backbone Macroamidine Formation Reveals Activation-First YcaO Catalysis",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c17795"
+    },
+    {
+      "doi": "10.1021/jacs.6c17763",
+      "title": "Modular Construction of Heterotetrahydroisoquinolines via Radical Cyclization",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c17763"
+    },
+    {
+      "doi": "10.1021/jacs.6c17438",
+      "title": "Interplay between Charge Separation and Singlet Down-Conversion in a Spiro Perylene Diimide–Nanographene Conjugate",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c17438"
+    },
+    {
+      "doi": "10.1021/jacs.6c16933",
+      "title": "Modular Access to Lasso Molecules Elucidates the Requirements for Stabilization of the Threaded Structure",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c16933"
+    },
+    {
+      "doi": "10.1021/jacs.6c16828",
+      "title": "Concise Synthesis of 9-Azahomocubanes",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c16828"
+    },
+    {
+      "doi": "10.1021/jacs.6c16690",
+      "title": "Cu Single-Atom Sites for Electrochemical Cross-Coupling Epoxidation of Alkenes",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c16690"
+    },
+    {
+      "doi": "10.1021/jacs.6c16623",
+      "title": "Synergistic Dual-Fuel-Driven Dissipative (Opto-)Electronic Crystals: Unraveling Spatiotemporal Multifunctionality Beyond Equilibrium",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c16623"
+    },
+    {
+      "doi": "10.1021/jacs.6c16249",
+      "title": "Self-Sensitized Shortwave Infrared Upconversion and Photon-Looping in Holmium-Doped Nanoparticles",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c16249"
+    },
+    {
+      "doi": "10.1021/jacs.6c15961",
+      "title": "Dual-Mode Exciton Coupling in Epitaxially Registered Organic–Inorganic 2D Heterocrystals",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c15961"
+    },
+    {
+      "doi": "10.1021/jacs.6c15941",
+      "title": "Charge-Transfer Engineering Controls Excited-State Dynamics and Supramolecular Assembly in Luminescent Au(I) Complexes",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c15941"
+    },
+    {
+      "doi": "10.1021/jacs.6c15739",
+      "title": "Catalytic Living Ring-Opening Metathesis Polymerization in Aqueous Media: A Route to Sustainable and Thermoresponsive Polymers",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c15739"
+    },
+    {
+      "doi": "10.1021/jacs.6c15158",
+      "title": "An Aqueous Phase Transition Electrolyte Retaining High Ionic Conductivity after Solidification for Low-Temperature Zinc–Iodine Batteries",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c15158"
+    },
+    {
+      "doi": "10.1021/jacs.6c15076",
+      "title": "The Dual Role of tert-Butanol toward Highly Selective Electrocatalytic Oxidative Cleavage of Lignin β-O-4 Cα-Cβ Bond to Aromatic Aldehydes",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c15076"
+    },
+    {
+      "doi": "10.1021/jacs.6c15068",
+      "title": "Measuring Proton Transport Diffusion in Silica Nanoparticles: Counterion Effects and Water-Regulated Transport Pathways",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c15068"
+    },
+    {
+      "doi": "10.1021/jacs.6c15016",
+      "title": "Single-Crystalline Layered Bimetallic Halide Superlattices with Sublattice-Directed Redox Catalysis for Overall CO2 Photoreduction",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c15016"
+    },
+    {
+      "doi": "10.1021/jacs.6c14369",
+      "title": "An Automated Flow Platform for the Rapid Synthesis and Degradation of Lipoic-Acid Based Copolymers",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c14369"
+    },
+    {
+      "doi": "10.1021/jacs.6c14170",
+      "title": "Atomic-Scale Unveiling of the True Active Phase of Mn Porphyrin Catalysts on Au(111) Using Electrochemical Scanning Tunneling Microscopy",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c14170"
+    },
+    {
+      "doi": "10.1021/jacs.6c14152",
+      "title": "Deciphering Hot-Carrier Effects on Multiple Elementary Steps in Ammonia Decomposition",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c14152"
+    },
+    {
+      "doi": "10.1021/jacs.6c13338",
+      "title": "Dynamics of Polypropylene Chains at a Model Catalytic Interface Revealed by Quasielastic Neutron Scattering: Can Interfacial Diffusivity Predict Reactivity in Chemical Recycling?",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c13338"
+    },
+    {
+      "doi": "10.1021/jacs.6c12992",
+      "title": "Solid-Phase Capture of Phage for Combinatorial Chemical Diversification of Peptide Libraries",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c12992"
+    },
+    {
+      "doi": "10.1021/jacs.6c12010",
+      "title": "Determining Interproton Distances from Severely Overlapped NMR Spectra Using Ultraselective Experiments",
+      "published_date": "2026-11-03",
+      "url": "https://doi.org/10.1021/jacs.6c12010"
+    },
+    {
+      "doi": "10.1021/jacs.6c22276",
+      "title": "Correction to “Redox-Dependent Intersite Coupling in Fe/Co/Se Clusters”",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c22276"
+    },
+    {
+      "doi": "10.1021/jacs.6c20617",
+      "title": "A Biodegradable Metal–Organic Framework/Oligomer Composite for Sustainable Gold Recovery and Circular Water Management",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c20617"
+    },
+    {
+      "doi": "10.1021/jacs.6c19634",
+      "title": "Intermediate Phase Selectivity in ZSM-5 Zeolite Synthesis and Framework Aluminum Distribution",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c19634"
+    },
+    {
+      "doi": "10.1021/jacs.6c19420",
+      "title": "Correction to “In Situ Transformable Photothermal Targeting Chimeras for Spatiotemporally Controllable Protein Degradation and Combination Immunotherapy for Cancer”",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c19420"
+    },
+    {
+      "doi": "10.1021/jacs.6c19283",
+      "title": "Gas–Water Interfacial Conversion of CO2-Derived Carbamates to Substituted Ureas",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c19283"
+    },
+    {
+      "doi": "10.1021/jacs.6c17613",
+      "title": "Role of Dynamics and Spin-State Crossover in Metal-Hydride Hydrogen Atom Transfer (MHAT) and Electron Transfer in Transmetalation during Co–Ni Multimetallic Catalyzed Alkene Hydroarylation",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c17613"
+    },
+    {
+      "doi": "10.1021/jacs.6c17605",
+      "title": "Small-Molecule Contacts to NMR-Invisible Aβ40 Oligomers Revealed by Pressure-Jump NMR and t1-Noise Suppression",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c17605"
+    },
+    {
+      "doi": "10.1021/jacs.6c17445",
+      "title": "Stacked-Ring Aromaticity Rewires Quantum Interference and Through-Space Transport",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c17445"
+    },
+    {
+      "doi": "10.1021/jacs.6c17339",
+      "title": "Interfacial Anion Activation for Durable Aqueous Zn-Ion Batteries",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c17339"
+    },
+    {
+      "doi": "10.1021/jacs.6c16883",
+      "title": "Stereodivergent Synthesis of γ-Functionalized Primary Alcohols via Relay-Synergistic Ir/Amine/Ni Catalysis",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c16883"
+    },
+    {
+      "doi": "10.1021/jacs.6c16747",
+      "title": "Engineering Synergistic Sites in a Cerium-Based Metal–Organic Framework for Photocatalytic CO2 Reduction",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c16747"
+    },
+    {
+      "doi": "10.1021/jacs.6c16503",
+      "title": "Quantum Sensing of Lithium Ions with Defect-Engineered Recognition Pockets in a TEMPO-Modified Covalent Organic Framework",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c16503"
+    },
+    {
+      "doi": "10.1021/jacs.6c16378",
+      "title": "Diffusion-Gating Enabled Ternary C2H4 Purification and Inverse C2H2/CO2 Separation in an Adaptive Hopf-Link Metal–Organic Framework",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c16378"
+    },
+    {
+      "doi": "10.1021/jacs.6c16054",
+      "title": "Facile Maleimide-Hydrazine Reaction to Form Stable Bonds in Dynamic Hydrazone-Cross-Linked Hydrogels",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c16054"
+    },
+    {
+      "doi": "10.1021/jacs.6c15844",
+      "title": "Role of Intermolecular Association in Monolayer-Level Assembly and Morphogenesis of Conjugated Polymers at the Air–Water Interface",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c15844"
+    },
+    {
+      "doi": "10.1021/jacs.6c15823",
+      "title": "Computational Quantum Chemistry-Based Atmospheric Isotope Fractionation Prediction Framework: Application in Sulfate Aerosol Formation Mechanisms",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c15823"
+    },
+    {
+      "doi": "10.1021/jacs.6c15718",
+      "title": "Electrolyte and Catalyst Cooperatively Control Proton Supply in Nitrate-to-Ammonia Electroreduction on CuRu at Positive Potentials",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c15718"
+    },
+    {
+      "doi": "10.1021/jacs.6c15594",
+      "title": "Topology-Directed Pore Space Compartmentalization and Densification in MOFs Enable Record Trace C3H6 Capture and C2H4 Purification",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c15594"
+    },
+    {
+      "doi": "10.1021/jacs.6c14918",
+      "title": "Supramolecular Polymer Nanoparticles for Polymer Toughening",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c14918"
+    },
+    {
+      "doi": "10.1021/jacs.6c14840",
+      "title": "Tumor-Specific Gene Editing Enhances Cancer Immunogenicity through Succinate Metabolism-Mediated MHC-I Reprogramming",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c14840"
+    },
+    {
+      "doi": "10.1021/jacs.6c14511",
+      "title": "Dual Activation and C–N Coupling of CO2 and N2 Mediated by Small Fen+ Clusters",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c14511"
+    },
+    {
+      "doi": "10.1021/jacs.6c13271",
+      "title": "Excited-State Branching in Optovin: Resolving the Photophysics of a Gene-Free Optopharmacological Tool",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c13271"
+    },
+    {
+      "doi": "10.1021/jacs.6c12556",
+      "title": "Tellurium–Oxygen Molecules Bridging MFI Zeolite Nanoplates into a b-Oriented Membrane for CO2 Separation",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c12556"
+    },
+    {
+      "doi": "10.1021/jacs.6c11464",
+      "title": "Split Intein Enables Ultralarge Dual-Phage Display for Drug Discovery",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c11464"
+    },
+    {
+      "doi": "10.1021/jacs.6c09277",
+      "title": "Embracing Phase Transitions to Rationalize the High Oxygen Evolution Reaction Activity of Nickel Selenides in Alkaline Electrolytes",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c09277"
+    },
+    {
+      "doi": "10.1021/jacs.6c04794",
+      "title": "Guest-Programmed Adaptive Redistribution in Heteroleptic Metal–Organic Cages",
+      "published_date": "2026-11-02",
+      "url": "https://doi.org/10.1021/jacs.6c04794"
+    },
+    {
+      "doi": "10.1021/jacs.6c18189",
+      "title": "A Stable Terminal Mercury Hydride and Its Reactivity To Form Mercury–Metal Bonds",
+      "published_date": "2026-11-01",
+      "url": "https://doi.org/10.1021/jacs.6c18189"
+    },
+    {
+      "doi": "10.1021/jacs.6c18163",
+      "title": "Synthesis of Medium-Sized Cyclic Ethers via Endo-Selective Pd(0)/B(C6F5)3-Catalyzed Hydroalkoxylation of Enynols and Enynediols",
+      "published_date": "2026-10-31",
+      "url": "https://doi.org/10.1021/jacs.6c18163"
+    },
+    {
+      "doi": "10.1021/jacs.6c17492",
+      "title": "Framework Deuteration Regulates Excited-State Dynamics and H2O2 Release in Covalent Organic Framework Photocatalysis",
+      "published_date": "2026-10-31",
+      "url": "https://doi.org/10.1021/jacs.6c17492"
+    },
+    {
+      "doi": "10.1021/jacs.6c17124",
+      "title": "Ligand Field Determines g-Tensor Anisotropy and Radicaloid Character of (L)RuV=O and (L)RuV=N Catalytic Intermediates",
+      "published_date": "2026-10-31",
+      "url": "https://doi.org/10.1021/jacs.6c17124"
+    },
+    {
+      "doi": "10.1021/jacs.6c16362",
+      "title": "Contact-Electro-Catalysis Enables Ambient Coupling of CO2 and NH3 for Urea",
+      "published_date": "2026-10-31",
+      "url": "https://doi.org/10.1021/jacs.6c16362"
+    },
+    {
+      "doi": "10.1021/jacs.6c14119",
+      "title": "Inverse-IMPRESSION: A Graph-Based Platform for Molecular Structure Elucidation from Experimental NMR Spectroscopic Properties",
+      "published_date": "2026-10-31",
+      "url": "https://doi.org/10.1021/jacs.6c14119"
+    },
+    {
+      "doi": "10.1021/jacs.6c19480",
+      "title": "Fast ON/OFF Emission Photoswitching of Turn-On Mode Fluorescent Diarylethenes",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c19480"
+    },
+    {
+      "doi": "10.1021/jacs.6c18762",
+      "title": "Cooperative Reactivity of Mangano–Germylene and Germylidyne Complexes Featuring a Ge≡Mn Triple Bond",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c18762"
+    },
+    {
+      "doi": "10.1021/jacs.6c18607",
+      "title": "Electron–Nuclear Hyperfine Coupling Enables Electron Paramagnetic Resonance Detection of Diamagnetic Cu(I) with Trityl Spin Probes",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c18607"
+    },
+    {
+      "doi": "10.1021/jacs.6c17218",
+      "title": "Total Synthesis of Damasterpenes II, IV, V, and VII",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c17218"
+    },
+    {
+      "doi": "10.1021/jacs.6c17061",
+      "title": "Copper-Catalyzed Diastereoselective and Enantioselective α-C–H Allenylation of Alkylamines",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c17061"
+    },
+    {
+      "doi": "10.1021/jacs.6c16991",
+      "title": "Tuning Superconductivity and Topological Bands in Ta–Nb–Hf–Zr–C Medium-Entropy Carbides by Valence Electron Concentration",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c16991"
+    },
+    {
+      "doi": "10.1021/jacs.6c16863",
+      "title": "Protein Scaffolds Modulate the Electronic Structure of a Common Ketyl Radical Intermediate in Thiamine Pyrophosphate-Dependent Radical Biocatalysis: Insights from EPR and ENDOR Spectroscopy",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c16863"
+    },
+    {
+      "doi": "10.1021/jacs.6c16293",
+      "title": "Machine Learning-Guided Precise Electrolyte Engineering Enables Stable Lithium Metal Pouch Cells Exceeding 350 Wh/kg at −40 °C",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c16293"
+    },
+    {
+      "doi": "10.1021/jacs.6c14844",
+      "title": "Acidity-Driven Spontaneous Degradation of Trifluoroacetic Acid at Droplet Air–Water Interfaces",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c14844"
+    },
+    {
+      "doi": "10.1021/jacs.6c14709",
+      "title": "Decoupled Proton and Oxygen Transport at Cathode Triple-Phase Interfaces via Noncovalently Cross-Linked Biomimetic Nanochannels",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c14709"
+    },
+    {
+      "doi": "10.1021/jacs.6c14240",
+      "title": "Redox-Active Spin Trapping for the Electrochemical Detection, Quantification, and Kinetic Analysis of Sulfate Radicals in Aqueous Media",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c14240"
+    },
+    {
+      "doi": "10.1021/jacs.6c13655",
+      "title": "Dual Regulation of Electronic Structure and Hydrogen Distribution through Co Single-Atom-Functionalized Supports for Efficient Ru-Catalyzed Ammonia Synthesis",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c13655"
+    },
+    {
+      "doi": "10.1021/jacs.6c13219",
+      "title": "Diazo DOC: A Diazomethane Sulfonyl Fluoride Surrogate for Diversity-Oriented Clicking and SuFEx-Driven Protein Labeling",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c13219"
+    },
+    {
+      "doi": "10.1021/jacs.6c12929",
+      "title": "Dynamic Site Heterogeneity in Nanoparticle Catalysis from Hierarchical Machine Learning",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c12929"
+    },
+    {
+      "doi": "10.1021/jacs.6c12519",
+      "title": "Fine-Tuning Universal Machine Learning Potentials Enables Efficient Computation of Li Electrode Potentials in Battery Electrolytes",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c12519"
+    },
+    {
+      "doi": "10.1021/jacs.6c08725",
+      "title": "Operando Imaging of Charge Transfer and Photoelectrochemical Water Oxidation at Defect-Rich Grain Boundaries",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c08725"
+    },
+    {
+      "doi": "10.1021/jacs.6c07816",
+      "title": "Arene-Perfluoroarene-Enabled Electrostatic Modulation in Organic Porous Photocatalysts for Ni/Photoredox C–N Coupling",
+      "published_date": "2026-10-30",
+      "url": "https://doi.org/10.1021/jacs.6c07816"
+    },
+    {
+      "doi": "10.1021/jacs.6c20486",
+      "title": "Majority Rule of Enantiomeric Excess in Chiral Halide Perovskites for Continuous Tuning of Chiroptical Properties",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c20486"
+    },
+    {
+      "doi": "10.1021/jacs.6c19531",
+      "title": "Regime-Switching Control of C–N Bond Evolution in Electrochemical Methylamine Oxidation",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c19531"
+    },
+    {
+      "doi": "10.1021/jacs.6c19262",
+      "title": "Programming MOF Topology through Twelve-Connected Linker Isomerism",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c19262"
+    },
+    {
+      "doi": "10.1021/jacs.6c19138",
+      "title": "Ordering Mixed-Q Topological Magnetism into Lattice via Moiré Engineering",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c19138"
+    },
+    {
+      "doi": "10.1021/jacs.6c17940",
+      "title": "Elusive Aluminyl Anion NHC Analogue Enables Isolation of Quasi-Linear and 2π-Aromatic Biradical B4 Fragments",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17940"
+    },
+    {
+      "doi": "10.1021/jacs.6c17888",
+      "title": "Dynamically and Reversibly Functionalized Self-Assembled Platelets via Noncovalent Interactions",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17888"
+    },
+    {
+      "doi": "10.1021/jacs.6c17833",
+      "title": "Tribovoltaic Effect-Driven Contact-Electro-Catalysis at a MoS2–Water Interface",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17833"
+    },
+    {
+      "doi": "10.1021/jacs.6c17732",
+      "title": "Hidden Structures and Unusual Fourth-Nearest-Neighbor Interactions Drive Atomic Ordering in Thermoelectric AgSbTe2",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17732"
+    },
+    {
+      "doi": "10.1021/jacs.6c17633",
+      "title": "Giant Magneto-Photoresponse in 2D Room-Temperature Magnetic Semiconductor Heterostructures",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17633"
+    },
+    {
+      "doi": "10.1021/jacs.6c17490",
+      "title": "From Localized Electrochemical Behavior to Interfacial Reaction Mechanisms: Evaluation of Corrosion Inhibitors for Active Pb-Containing Phases in Sanxingdui Embrittled Gold Masks",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17490"
+    },
+    {
+      "doi": "10.1021/jacs.6c17478",
+      "title": "Decentralized Biosynthesis of the Spiro-DKP Alkaloid Chevalinulin A Enabled by Nonclustered P450 and Intermolecular [4 + 2] Cyclase",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17478"
+    },
+    {
+      "doi": "10.1021/jacs.6c17411",
+      "title": "Operando Surface Dynamics Govern the pH-Universal Activity and Stability of Cobalt Phosphide for Hydrogen Evolution",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17411"
+    },
+    {
+      "doi": "10.1021/jacs.6c17261",
+      "title": "A Pyrrole–Pyridine-Embedded Buckybowl: Synthesis and Application for Rapid Sulfur Mustard Imaging",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17261"
+    },
+    {
+      "doi": "10.1021/jacs.6c17253",
+      "title": "Bioinspired Proton–Electron Dual Channels for Selective Photocatalytic Oxidation of Methane to Methanol",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17253"
+    },
+    {
+      "doi": "10.1021/jacs.6c17088",
+      "title": "Not Every Semicircle Is Interfacial: High-Frequency Shielding Artifacts in Three-Electrode Electrochemical Impedance Measurements",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c17088"
+    },
+    {
+      "doi": "10.1021/jacs.6c16744",
+      "title": "Unveiling the Role of Surface Oxygen Coverage on Product Selectivity in Ethylene Epoxidation over Silver Catalysts via Operando Raman Spectroscopy",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c16744"
+    },
+    {
+      "doi": "10.1021/jacs.6c16689",
+      "title": "Cooperative Photocarrier Utilization Enables Dual-Channel Alcohol Dehydrogenation for Benzimidazole Synthesis",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c16689"
+    },
+    {
+      "doi": "10.1021/jacs.6c16169",
+      "title": "Phenol-Driven Modulation Enables the Crystallization of Titanium Metal–Organic Frameworks",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c16169"
+    },
+    {
+      "doi": "10.1021/jacs.6c15915",
+      "title": "Asymmetric Total Synthesis of Neostenine, Neotuberostemonine, and the Putative Structure of Tuberostemonine L",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c15915"
+    },
+    {
+      "doi": "10.1021/jacs.6c15457",
+      "title": "An Air- and Moisture-Stable Fulvalene Radical Cation in a Reversible Three-State Redox Interconversion",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c15457"
+    },
+    {
+      "doi": "10.1021/jacs.6c15416",
+      "title": "Chemically Engineered Carbon Nanotubes Map Class-Selective Metabolite Enrichment from Human Plasma",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c15416"
+    },
+    {
+      "doi": "10.1021/jacs.6c14587",
+      "title": "Ultrasound-Driven Lysis of Tumor-Resident Bacteria Awakens Innate Immunity for Systemic Cancer Therapy",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c14587"
+    },
+    {
+      "doi": "10.1021/jacs.6c13752",
+      "title": "Redox-Active Esters as Versatile Precursors for the In Situ Construction of Covalent Au–C(sp3) Molecular Contacts",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c13752"
+    },
+    {
+      "doi": "10.1021/jacs.6c13125",
+      "title": "Interfacially Stitched Bilayer Anodes Enforce Surface-Confined Hydroxyl Radical Chemistry in Complex Wastewater",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c13125"
+    },
+    {
+      "doi": "10.1021/jacs.6c12304",
+      "title": "Investigation of Cu(II) Binding by Human Calprotectin Reveals an Unusual Fluxional Coordination Environment",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c12304"
+    },
+    {
+      "doi": "10.1021/jacs.6c11513",
+      "title": "Elucidation of the Azotobacter vinelandii FixABCX Energy Landscape Reveals a Conformationally Gated Flavin-Based Electron Bifurcation",
+      "published_date": "2026-10-29",
+      "url": "https://doi.org/10.1021/jacs.6c11513"
+    },
+    {
+      "doi": "10.1021/jacs.6c18889",
+      "title": "Establishing Oxime as a Bioresponsive Group on Naphthalene Diimide: Visual Bacterial Classification and NIR-II Photothermal Antibacterial",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c18889"
+    },
+    {
+      "doi": "10.1021/jacs.6c17884",
+      "title": "Direct Identification and Quantification of Peptide Biomarkers in 20% Human Serum Using a Solid-State Nanopore Platform and Machine Learning",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c17884"
+    },
+    {
+      "doi": "10.1021/jacs.6c17287",
+      "title": "Framework Bond Chemistry Governs Seed Activity through Molecular Precursor Regulation in SSZ-39 Crystallization",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c17287"
+    },
+    {
+      "doi": "10.1021/jacs.6c16390",
+      "title": "Solvation Cluster Engineering of Non-Fluorinated Ethers toward High-Energy Lithium Metal Batteries",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c16390"
+    },
+    {
+      "doi": "10.1021/jacs.6c16008",
+      "title": "High-Performance Salt-Lake Water Zinc Batteries Operated at −50 °C",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c16008"
+    },
+    {
+      "doi": "10.1021/jacs.6c15882",
+      "title": "Direct Photochemical Decarboxylation at Sulfur(IV) through an Unusual Inner-Sphere Redox Process",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c15882"
+    },
+    {
+      "doi": "10.1021/jacs.6c15613",
+      "title": "Dynamic Covalent Polymerization through Liquid–Liquid Phase Separation",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c15613"
+    },
+    {
+      "doi": "10.1021/jacs.6c15079",
+      "title": "Coupling Enzyme Activity to Host Survival via Genetic Code Expansion: An In Vivo Evolution System for Biocatalysts",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c15079"
+    },
+    {
+      "doi": "10.1021/jacs.6c14908",
+      "title": "Modular Synthesis of Azulene-Derived Nonbenzenoid Arenes through Alternating Chemical Reactivity",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c14908"
+    },
+    {
+      "doi": "10.1021/jacs.6c13494",
+      "title": "Constructing the Transfer Ladder between Active Sites and Functional Units within the Cluster-Based Catalyst for Reductive Amination",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c13494"
+    },
+    {
+      "doi": "10.1021/jacs.6c12750",
+      "title": "A Branched Tetraspecific Nanobody Reprograms the Tumor Glyco-Immune Interface through Coupled Protein–Glycan Checkpoint Modulation",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c12750"
+    },
+    {
+      "doi": "10.1021/jacs.6c12432",
+      "title": "Continuity-Engineered Single-Atom Chains Regulate Interfacial Microenvironments for Valorized Alcohol Electrooxidation",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c12432"
+    },
+    {
+      "doi": "10.1021/jacs.6c09406",
+      "title": "Deciphering the Role of Au in CO Reduction on Cu: From Atomic Sites to a Stabilized Proton-Transfer Interface",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c09406"
+    },
+    {
+      "doi": "10.1021/jacs.6c09028",
+      "title": "Rigor and Reproducibility in Electrocatalysis: Integrating Theory and Experiment",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c09028"
+    },
+    {
+      "doi": "10.1021/jacs.6c07562",
+      "title": "Interlayer Mobility Control of 2D-Layered Crystals for Delamination of Nanosheets",
+      "published_date": "2026-10-28",
+      "url": "https://doi.org/10.1021/jacs.6c07562"
+    },
+    {
+      "doi": "10.1021/jacs.6c20703",
+      "title": "Extended Active Learning-Guided Design of Multi-Component Electrolytes with Opposing Cosolvent Properties for Aqueous Zinc-Ion Batteries",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c20703"
+    },
+    {
+      "doi": "10.1021/jacs.6c18749",
+      "title": "A Photosensitizer Bearing an Asymmetric “Push-Pull” Bipyridine Ligand Enhances Excited State Electron Transfer",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c18749"
+    },
+    {
+      "doi": "10.1021/jacs.6c17512",
+      "title": "Molecular Diversity Generation via Selective Enzymatic C–CN Bond Scission",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c17512"
+    },
+    {
+      "doi": "10.1021/jacs.6c17330",
+      "title": "Continuous-Flow Irradiation Facilitates Catalyst-Free Methane-to-Methanol Conversion",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c17330"
+    },
+    {
+      "doi": "10.1021/jacs.6c17043",
+      "title": "Electroenzymatic Cascade Enables Amino Acid Synthesis through Simultaneous Nitrite Reduction and NADH Regeneration",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c17043"
+    },
+    {
+      "doi": "10.1021/jacs.6c16297",
+      "title": "Micelles as a Confined Liquid: Standard and Two-Dimensional Kinetics of Solute Rotation in Surfactant Micelles",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c16297"
+    },
+    {
+      "doi": "10.1021/jacs.6c15465",
+      "title": "Beyond Linker Length: Three-Dimensional Linker Geometry Governs Flexibility in Zn–Triazolate MOFs",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c15465"
+    },
+    {
+      "doi": "10.1021/jacs.6c14863",
+      "title": "Catalytic Asymmetric Diels–Alder Reaction of β,β-Disubstituted Enals with Cyclopentadiene: Syntheses of (−)-Camphene, (−)-β-Santalene, and (−)-(Z)-β-Santalol",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c14863"
+    },
+    {
+      "doi": "10.1021/jacs.6c14858",
+      "title": "Stable N-Heterocyclic Carbene-Derived α-Diimine Radical Cations with Anionic Nitrogen Character",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c14858"
+    },
+    {
+      "doi": "10.1021/jacs.6c14819",
+      "title": "Cryogenically Flexible Organic Single-Crystal Heterostructures via Molecular Alloying for Advanced Optical Tuning",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c14819"
+    },
+    {
+      "doi": "10.1021/jacs.6c14729",
+      "title": "Photochemical Cross-Organoboron Coupling of Heteroaryl and Alkyl Boronic Acids and Esters",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c14729"
+    },
+    {
+      "doi": "10.1021/jacs.6c14207",
+      "title": "Catalytic Uncaging of Anticancer Drugs via a Buchner Ring Expansion",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c14207"
+    },
+    {
+      "doi": "10.1021/jacs.6c11841",
+      "title": "Discovering Underpotentially Deposited Crystalline Sodium Metal Nanoparticles on the Surface of Hard Carbon Anodes",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c11841"
+    },
+    {
+      "doi": "10.1021/jacs.6c06380",
+      "title": "Hierarchically Structured Anti-Perovskite Oxynitride-Hydride Enabling Ammonia Synthesis via a Cooperative Mechanism Mediated by (N2)− Ions",
+      "published_date": "2026-10-27",
+      "url": "https://doi.org/10.1021/jacs.6c06380"
+    },
+    {
+      "doi": "10.1021/jacs.6c21143",
+      "title": "Correction to “Low-Temperature Acetylene Semi-Hydrogenation over the Pd1–Cu1 Dual-Atom Catalyst”",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c21143"
+    },
+    {
+      "doi": "10.1021/jacs.6c20916",
+      "title": "Correction to “Chemoselective Electrosynthesis Using Rapid Alternating Polarity”",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c20916"
+    },
+    {
+      "doi": "10.1021/jacs.6c19160",
+      "title": "Cisplatin Conjugated with Vinylsulfonamide Cross-Links Pyruvate Kinase M2 to Trigger Ferroptosis",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c19160"
+    },
+    {
+      "doi": "10.1021/jacs.6c17944",
+      "title": "Harnessing Surface Wrinkling Instability for Visualizing Dynamic Chemistry in Polymer Networks",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c17944"
+    },
+    {
+      "doi": "10.1021/jacs.6c16957",
+      "title": "Amorphous Halide Cathodes Enable 75C All-Solid-State Lithium Batteries",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c16957"
+    },
+    {
+      "doi": "10.1021/jacs.6c16928",
+      "title": "Mechanistic Insights of Electroreductive Cobalt-Catalyzed Asymmetric Radical Addition",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c16928"
+    },
+    {
+      "doi": "10.1021/jacs.6c15843",
+      "title": "Regioselective Growth of Mesoporous Metal–Organic Frameworks for the Construction of Anisotropic Nanohybrids",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c15843"
+    },
+    {
+      "doi": "10.1021/jacs.6c15829",
+      "title": "General Synthesis of Inverse Opal Covalent Organic Framework Photonic Crystals",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c15829"
+    },
+    {
+      "doi": "10.1021/jacs.6c15580",
+      "title": "Comparing Nuclear Reaction Coordinates Driving Photoinduced Proton-Coupled Electron and Energy Transfer",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c15580"
+    },
+    {
+      "doi": "10.1021/jacs.6c15243",
+      "title": "Pressure-Induced Single-Crystal-to-Single-Crystal Dimerization and Irreversible Optical Reconstruction in a 2D Hybrid Lead Halide",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c15243"
+    },
+    {
+      "doi": "10.1021/jacs.6c14607",
+      "title": "Living Spatially Organized Hybrid Condensates for Efficient Light-Driven CO2-to-Chemical Conversion",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c14607"
+    },
+    {
+      "doi": "10.1021/jacs.6c14057",
+      "title": "Aligned Self-Assembled Nanostructure by Chemical Force Trigger, Biased Migration, and Oscillatory Hydrogel Growth",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c14057"
+    },
+    {
+      "doi": "10.1021/jacs.6c13646",
+      "title": "Macrocycle Size-Controlled Dynamic and Static Chirality in Donor–Acceptor [2]Catenanes",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c13646"
+    },
+    {
+      "doi": "10.1021/jacs.6c13195",
+      "title": "Assisted Tandem Catalysis with M–M Bonded Heterobimetallic Pd–Pt Complexes: Accessing Both Pd and Pt Catalytic Cycles",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c13195"
+    },
+    {
+      "doi": "10.1021/jacs.6c10272",
+      "title": "Quantum Ghost Spectroscopy Reveals Hidden Coherence in Molecular Aggregates",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1021/jacs.6c10272"
+    },
+    {
+      "doi": "10.1021/jacs.6c18826",
+      "title": "Correction to “Well-Defined Homopolymer Nanoparticles with Uniaxial Molecular Orientation by Synchronized Polymerization and Self-Assembly”",
+      "published_date": "2026-10-25",
+      "url": "https://doi.org/10.1021/jacs.6c18826"
+    },
+    {
+      "doi": "10.1021/jacs.6c13006",
+      "title": "Bridging Spectroscopy and Reactivity: Identifying the True Reactive CO Species in Electrocatalytic CO Oxidation",
+      "published_date": "2026-10-25",
+      "url": "https://doi.org/10.1021/jacs.6c13006"
+    },
+    {
+      "doi": "10.1021/jacs.6c17588",
+      "title": "Vacancy-Induced Ligand-Hole Character Redirects Oxygen Redox in Li-Rich Layered Oxides",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/jacs.6c17588"
+    },
+    {
+      "doi": "10.1021/jacs.6c17479",
+      "title": "Highly Enantioselective Synthesis of 1,2,3-Trisubstituted Cyclopropanes through DNA-Catalyzed Johnson–Corey–Chaykovsky Cyclopropanation",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/jacs.6c17479"
+    },
+    {
+      "doi": "10.1021/jacs.6c16309",
+      "title": "Smallest Endohedral Water Cage Featuring a Nonclassic Polyhedron: Experimental Observation of (H2O)17",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/jacs.6c16309"
+    },
+    {
+      "doi": "10.1021/jacs.6c14585",
+      "title": "Understanding the Instability Origin for Design of Robust Pure RuO2 Anode Catalyst in PEM Water Electrolysis",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/jacs.6c14585"
+    },
+    {
+      "doi": "10.1021/jacs.6c13878",
+      "title": "Highly Selective Artificial Lithium Channels",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/jacs.6c13878"
+    },
+    {
+      "doi": "10.1021/jacs.6c11740",
+      "title": "Noncovalent Metal–Water Polarization Governs Helmholtz Capacitance",
+      "published_date": "2026-10-24",
+      "url": "https://doi.org/10.1021/jacs.6c11740"
+    },
+    {
+      "doi": "10.1021/jacs.6c20203",
+      "title": "Correction to “Condensates as Conformation Editors of Disordered Client Proteins”",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c20203"
+    },
+    {
+      "doi": "10.1021/jacs.6c19815",
+      "title": "Photoinduced Ge(II)-Catalyzed Divergent Functionalization of Pyridyl Halides via Electron Donor–Acceptor Complexes",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c19815"
+    },
+    {
+      "doi": "10.1021/jacs.6c16691",
+      "title": "A DNA Origami Nanodevice Programs CD20 Spatial Organization for Selective Apoptosis of Malignant B Cells in Lymphoma Therapy",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c16691"
+    },
+    {
+      "doi": "10.1021/jacs.6c16298",
+      "title": "C–C Bond Formation via the Addition or Redistribution of Hydrogen: Chemical Synthesis Beyond Premetalated Reagents or Metallic Reductants",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c16298"
+    },
+    {
+      "doi": "10.1021/jacs.6c15391",
+      "title": "Hybrid Solid Oxide Cell Enables Efficient and Robust High-Temperature CO2 Electrolysis",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c15391"
+    },
+    {
+      "doi": "10.1021/jacs.6c15227",
+      "title": "Mechanistic Insights of Jahn–Teller Effect Suppression in High-Entropy Prussian Blue Analogue Cathodes",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c15227"
+    },
+    {
+      "doi": "10.1021/jacs.6c15214",
+      "title": "Solid-State NMR Reveals a Bifunctional Disordered Linker That Couples Katanin Microtubule Anchoring to Condensate-Activated Severing",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c15214"
+    },
+    {
+      "doi": "10.1021/jacs.6c14664",
+      "title": "Biphasic Polyarylisocyanide Liquid Crystals with Enhanced Enantiodiscrimination for Residual Chemical Shift Anisotropy Measurements",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c14664"
+    },
+    {
+      "doi": "10.1021/jacs.6c13612",
+      "title": "Low-Temperature Aqueous Upgrading of Waste PET Plastics into Metal–Organic Frameworks with Confined PdNi Clusters for High-Performance Semihydrogenation of Alkynes",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c13612"
+    },
+    {
+      "doi": "10.1021/jacs.6c13399",
+      "title": "Operando Time-Resolved Spectroelectrochemical Microscopy Reveals Distinct Electron Depletion Pathways in Electrocatalysis",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c13399"
+    },
+    {
+      "doi": "10.1021/jacs.6c12691",
+      "title": "Unraveling Water Balances behind Salt Formation in CO2 Reduction Electrolyzers",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c12691"
+    },
+    {
+      "doi": "10.1021/jacs.6c12024",
+      "title": "Finding the Sweet Spot: Isomerization Strategy Enables Balanced Energy Dissipation of NIR-II AIEgens for “One-for-All” Tumor Phototheranostics",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c12024"
+    },
+    {
+      "doi": "10.1021/jacs.6c10255",
+      "title": "Breaking Symmetry Cancellation: Heterovalent Substitution Unlocks Ultrastrong, Phase-Matchable Nonlinearity in Deep-Ultraviolet Tetrahedral Crystals",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c10255"
+    },
+    {
+      "doi": "10.1021/jacs.6c09579",
+      "title": "MetaTag: A Biochemical Reaction-Guided Design Strategy for New Metabolite Discovery",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.6c09579"
+    },
+    {
+      "doi": "10.1021/jacs.5c22588",
+      "title": "Solid–Liquid Transitions in 1D Metal–Organic Chalcogenolates",
+      "published_date": "2026-10-23",
+      "url": "https://doi.org/10.1021/jacs.5c22588"
+    },
+    {
+      "doi": "10.1021/jacs.6c21070",
+      "title": "Correction to “Universal and One-Step Modification to Render Diverse Materials Bioactivation”",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c21070"
+    },
+    {
+      "doi": "10.1021/jacs.6c19546",
+      "title": "MetallopeptiGELs: Injectable Short-Peptide Supramolecular Hydrogels Self-Assembled by Pd Nanosheets for Bioorthogonal Therapy",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c19546"
+    },
+    {
+      "doi": "10.1021/jacs.6c19369",
+      "title": "Uncovering Microbial Nitrogenous Chemical Diversity through Isotope-Guided Molecular Networking",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c19369"
+    },
+    {
+      "doi": "10.1021/jacs.6c18996",
+      "title": "Luminescent Timeline from Confined Active Radicals Enables Infinite Cryptograph",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c18996"
+    },
+    {
+      "doi": "10.1021/jacs.6c18373",
+      "title": "Protecting Groups as Catalysts: Direct Synthesis of Primary Amines from Ammonia under Carbonyl Catalysis",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c18373"
+    },
+    {
+      "doi": "10.1021/jacs.6c17664",
+      "title": "A Stable Phosphinidene Radical Anion as a Multielectron Reducing Agent",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c17664"
+    },
+    {
+      "doi": "10.1021/jacs.6c17010",
+      "title": "Möbius Aromatic Figure-Eight Knotted Three-Dimensional Covalent Organic Frameworks",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c17010"
+    },
+    {
+      "doi": "10.1021/jacs.6c16996",
+      "title": "A Molecular Switch with Dual Responses to Electrochemical and Mechanical Stimuli",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c16996"
+    },
+    {
+      "doi": "10.1021/jacs.6c16561",
+      "title": "Toward the Rational Design of Tailored Ligands for Intrinsically Disordered Proteins through NMR",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c16561"
+    },
+    {
+      "doi": "10.1021/jacs.6c16394",
+      "title": "Water–Organic Interfaces Drive Molecular Evolution from Squalene to Steroids",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c16394"
+    },
+    {
+      "doi": "10.1021/jacs.6c16356",
+      "title": "Dynamic Extraction of Internal Active Species in Liquid Metal-Based Biphasic Catalyst",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c16356"
+    },
+    {
+      "doi": "10.1021/jacs.6c15851",
+      "title": "Complementary Acetonitrile Reduction and Amine Adsorption on Mixed Cu–Ni Oxides for Electrocatalytic N-Ethylation",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c15851"
+    },
+    {
+      "doi": "10.1021/jacs.6c15827",
+      "title": "Radical–Electrochemical Coupling Enables Amination of Methane",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c15827"
+    },
+    {
+      "doi": "10.1021/jacs.6c15370",
+      "title": "A Dynamic Self-Reporting Metal–Organic Framework System for Catalysis and Real-Time Reaction Monitoring",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c15370"
+    },
+    {
+      "doi": "10.1021/jacs.6c15210",
+      "title": "Dead-Potassium Activation Reconstructing Stabilized Interface Enables Stable Anode-Free Potassium Metal Batteries",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c15210"
+    },
+    {
+      "doi": "10.1021/jacs.6c14426",
+      "title": "One-Pot Hierarchical Assembly of Simple Molecules to Vinylene- and Indole-Linked Covalent Organic Frameworks",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c14426"
+    },
+    {
+      "doi": "10.1021/jacs.6c14337",
+      "title": "Photobiocatalytic Diastereo- and Enantioselective Synthesis of Noncanonical Amino Acids Bearing Challenging Stereochemical Dyads and Triads",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c14337"
+    },
+    {
+      "doi": "10.1021/jacs.6c14172",
+      "title": "Cooperative Enantiomorphic-Site and Chain-End Chirality in Isoselective β-Lactone Polymerization",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c14172"
+    },
+    {
+      "doi": "10.1021/jacs.6c14045",
+      "title": "Simultaneous Installation of 1,6-Stereocenters by Asymmetric Allylation of Resorcinol Boronates: Application to the Synthesis of Merocyclophane A",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c14045"
+    },
+    {
+      "doi": "10.1021/jacs.6c13137",
+      "title": "Perfluoroalkyl Anion Strategy to Construct Anion–π+ Type NIR-II Phototheranostic Agents for Enhanced Tumor Immunotherapy via Necroptosis/Ferroptosis",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c13137"
+    },
+    {
+      "doi": "10.1021/jacs.6c13081",
+      "title": "Subcrystal-Mediated Hetero-Crystallization Enables Phase-Controlled Zeolite Intergrowths with Multidimensional Disorder",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c13081"
+    },
+    {
+      "doi": "10.1021/jacs.6c04535",
+      "title": "Dual-Polyhedral Distortion for Low-Cost Amorphous Halide Electrolytes with Improved Ionic Conductivity",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c04535"
+    },
+    {
+      "doi": "10.1021/jacs.6c00918",
+      "title": "When Organic Chemistry Meets Surface Science: From Nanographene Characterization to Single-Molecule Reactions",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1021/jacs.6c00918"
+    },
+    {
+      "doi": "10.1021/jacs.6c20330",
+      "title": "Interhalogen of Iodine Chloride Accelerates Charge Transfer for Efficient Li2O2 Oxidation in Lithium–Oxygen Batteries",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c20330"
+    },
+    {
+      "doi": "10.1021/jacs.6c18514",
+      "title": "Carbon Insertion into Electron-Deficient (Aza)indoles via a Radical-Polar Crossover Strategy",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c18514"
+    },
+    {
+      "doi": "10.1021/jacs.6c17453",
+      "title": "Sky-Blue Thermally Activated Delayed Fluorescence from a Zirconium(IV) Complex",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c17453"
+    },
+    {
+      "doi": "10.1021/jacs.6c16762",
+      "title": "G-Quadruplex-Interacting Photooxidative Platinum(IV) Prodrug for Inhibiting Oncogene Transcription and Amplifying Antitumor Immunity",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c16762"
+    },
+    {
+      "doi": "10.1021/jacs.6c15614",
+      "title": "Support Protection Mechanism Enables Efficient and Stable Anion Exchange Membrane Water Electrolyzers",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c15614"
+    },
+    {
+      "doi": "10.1021/jacs.6c15603",
+      "title": "Boosting Ionomer Oxygen Transport via Pore Confinement in Carbon Supports for Low-Pt Fuel Cells",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c15603"
+    },
+    {
+      "doi": "10.1021/jacs.6c14919",
+      "title": "Synthetic W/Cu Mimics of the Mo/Cu Active Site in Aerobic CODH: Nonclassical Isocyanide Coordination and the Role of the Bridging Sulfide",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c14919"
+    },
+    {
+      "doi": "10.1021/jacs.6c14740",
+      "title": "Efficient Chemical Synthesis and Enzymatic Replication of 3′-Deoxyapionucleic Acid (ApioNA): An RNA-Selective XNA with Conformational Flexibility",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c14740"
+    },
+    {
+      "doi": "10.1021/jacs.6c14489",
+      "title": "Kinetic Control of Polymorphism in Li10.5Si1.5P1.5S12–Based Solid Electrolytes",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c14489"
+    },
+    {
+      "doi": "10.1021/jacs.6c14370",
+      "title": "Modifier-Driven Proton Conductivity in Hybrid Glasses above 200 °C",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c14370"
+    },
+    {
+      "doi": "10.1021/jacs.6c14338",
+      "title": "Enhancing Propanol Production from CO2 Reduction with a Terbium-Doped Copper Nitride Electrocatalyst",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c14338"
+    },
+    {
+      "doi": "10.1021/jacs.6c14135",
+      "title": "Scalable Fluorinated Copper-Based Covalent Organic Frameworks for Coupled Ultratrace Perfluoroalkyl Substances Monitoring and Efficient Remediation",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c14135"
+    },
+    {
+      "doi": "10.1021/jacs.6c14023",
+      "title": "Layer-Distortion Engineering of Acridinium-Based Covalent Organic Frameworks Enables Efficient Photoredox Transformations of Alcohols",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c14023"
+    },
+    {
+      "doi": "10.1021/jacs.6c13739",
+      "title": "A Pseudo-Icosahedral RhH2Au10 Superatom: Two Hydrogen Atoms Acting as Gold-Atom Equivalents and Modifiers",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c13739"
+    },
+    {
+      "doi": "10.1021/jacs.6c13735",
+      "title": "Energy Deposition Timescale Controls Chemistry in Pulsed Methane Plasmas",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c13735"
+    },
+    {
+      "doi": "10.1021/jacs.6c13167",
+      "title": "A Microporous Zr-Tetraphosphonate MOF with Permanent Porosity, Robustness, and Thermochemical Heat Storage Capability",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c13167"
+    },
+    {
+      "doi": "10.1021/jacs.6c12396",
+      "title": "Crossover from Asymmetric to Symmetric Electrowetting Linked to Double-Layer Restructuring",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c12396"
+    },
+    {
+      "doi": "10.1021/jacs.6c12113",
+      "title": "Intricate Proteoform Heterogeneity in the Tailpiece of IgA within and across Its Circulatory and Secretory Configurations",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c12113"
+    },
+    {
+      "doi": "10.1021/jacs.6c10977",
+      "title": "Fluorine-Mediated Molten-Salt Crystallization Regulates Phase Evolution and Structural Stability in Sodium Layered Oxides",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c10977"
+    },
+    {
+      "doi": "10.1021/jacs.6c09727",
+      "title": "Core–Shell Structures Govern Through-Space Interactions in Triblock Copolymers toward Deep-Red Clusteroluminescence",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c09727"
+    },
+    {
+      "doi": "10.1021/jacs.6c09515",
+      "title": "Electrochemical Synthesis of Slaked Lime Utilizing a Diaphragm Flow Cell",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c09515"
+    },
+    {
+      "doi": "10.1021/jacs.6c09065",
+      "title": "Decoupling Dissolution from Water Oxidation at Single-Faceted High-Entropy Perovskite Electrodes",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c09065"
+    },
+    {
+      "doi": "10.1021/jacs.6c06311",
+      "title": "Sugar-Based 1-Dimensional Metal–Organic Chalcogenolates with Hydration-Tunable Chiroptical Emission",
+      "published_date": "2026-10-21",
+      "url": "https://doi.org/10.1021/jacs.6c06311"
+    },
+    {
+      "doi": "10.1021/jacs.6c20285",
+      "title": "Correction to “Redox-Switchable Tristable 1,3,2,4,5-Triboradiazoles”",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c20285"
+    },
+    {
+      "doi": "10.1021/jacs.6c18928",
+      "title": "Radical SAM Enzymes Catalyze Aromatic–Proline Cross-Links in Lanthipeptide Biosynthesis",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c18928"
+    },
+    {
+      "doi": "10.1021/jacs.6c17116",
+      "title": "Molecule-Driven Unusual Incommensurate Modulation in a 2D Hybrid Perovskite Ferroelectric",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c17116"
+    },
+    {
+      "doi": "10.1021/jacs.6c16522",
+      "title": "Selective Methylation of Phenol with CO2/H2 to o-Cresol and 2,6-Xylenol",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c16522"
+    },
+    {
+      "doi": "10.1021/jacs.6c16459",
+      "title": "Secondary-Sphere Control of Electronic Structure and Ligand Basicity in Mo-Nitrogenase: A QM/MM Analysis Guided by Se K-Edge HERFD XAS",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c16459"
+    },
+    {
+      "doi": "10.1021/jacs.6c16438",
+      "title": "Topological Frustration Enables Exchange-Coupled Spin-Qubit Behavior in a Concealed Non-Kekulé Nanographene",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c16438"
+    },
+    {
+      "doi": "10.1021/jacs.6c16379",
+      "title": "Physically Grounded Descriptors for Machine-Learning-Guided Diluent Design in Lithium Metal Batteries",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c16379"
+    },
+    {
+      "doi": "10.1021/jacs.6c15372",
+      "title": "Microenvironment-Directed Galvanostatic Base Generation for Near-Neutral Hydrolysis of a Nerve-Agent Simulant",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c15372"
+    },
+    {
+      "doi": "10.1021/jacs.6c14252",
+      "title": "Thiol-Mediated Hydrazide Installation from Diazo in the Biosynthesis of Spinamycin",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c14252"
+    },
+    {
+      "doi": "10.1021/jacs.6c14242",
+      "title": "Directional Charge Transport via Interlayer Electronic Coupling Enhances Photocatalysis in Covalent Organic Frameworks",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c14242"
+    },
+    {
+      "doi": "10.1021/jacs.6c13726",
+      "title": "A Route to Enhanced Energy Barriers and Reduced Magnetic Relaxation in Axial Bis(stannolediide) Lanthanidocenates",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c13726"
+    },
+    {
+      "doi": "10.1021/jacs.6c12046",
+      "title": "Deoxygenative Metal Carbenation: A Strategy for Stereocontrolled Olefin Metathesis via an Oxo-Ruthenium Precursor",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c12046"
+    },
+    {
+      "doi": "10.1021/jacs.6c11691",
+      "title": "Bridging Ionic Field Strength Disparity in O3-Type Layered Oxides for High-Voltage Sodium-Ion Batteries",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c11691"
+    },
+    {
+      "doi": "10.1021/jacs.6c11644",
+      "title": "Physics-Informed Site-Specific Molecular Interaction Learning Framework for Liquid–Liquid Phase Diagram Reconstruction and Extraction Process Design",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c11644"
+    },
+    {
+      "doi": "10.1021/jacs.6c09555",
+      "title": "Cryo-EM Structure of a Monomeric Safracin B Nonribosomal Peptide Synthetase Enabled by an MbtH-like Protein and Covalent Probe Trapping",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c09555"
+    },
+    {
+      "doi": "10.1021/jacs.6c06653",
+      "title": "A New Paradigm for Computational Chemistry",
+      "published_date": "2026-10-20",
+      "url": "https://doi.org/10.1021/jacs.6c06653"
+    },
+    {
+      "doi": "10.1021/jacs.6c17922",
+      "title": "Symmetry-Broken Coordination of Single-Atom Catalysts Unlocks Spin- and Orbital-Regulated Sulfur Redox in Lithium–Sulfur Batteries",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c17922"
+    },
+    {
+      "doi": "10.1021/jacs.6c17539",
+      "title": "Asymmetric Copper-Catalyzed Conjugate Addition with Trimethylboroxine Enables Direct Synthesis of Frespaciguat",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c17539"
+    },
+    {
+      "doi": "10.1021/jacs.6c17463",
+      "title": "Nonsteady-State Oxidative Modulation of Pt Coordination on CeO2 to Balance the Activity–Selectivity Trade-Off in the Selective Hydrogenation of Nitroarenes",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c17463"
+    },
+    {
+      "doi": "10.1021/jacs.6c16682",
+      "title": "A Critical Spin Moment Governs the Spin-Adsorption Relationship in Magnetic Single-Atom Alloys",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c16682"
+    },
+    {
+      "doi": "10.1021/jacs.6c16624",
+      "title": "Planar Benzene Trianion-Bridged Dilanthanide Complexes Exhibiting Strong Ferromagnetic Exchange via Metal–Radical Covalency",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c16624"
+    },
+    {
+      "doi": "10.1021/jacs.6c16551",
+      "title": "1,3-cis-Disubstituted Cycloalkanes by Iridium-Catalyzed Enantio-convergent Migratory Hydroheteroarylation",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c16551"
+    },
+    {
+      "doi": "10.1021/jacs.6c15992",
+      "title": "Star-Shaped Multivalent Molecular Scavengers for Neutrophil Extracellular Trap-Associated Chromatin Neutralization and Sepsis Treatment",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c15992"
+    },
+    {
+      "doi": "10.1021/jacs.6c15776",
+      "title": "Catalytic Si/B Exchange Condensation Enables Modular Synthesis of Alkynyl-Spaced Conjugated Oligo- and Polyboranes",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c15776"
+    },
+    {
+      "doi": "10.1021/jacs.6c15674",
+      "title": "Programming Symmetry in Colloidal Crystal Engineering with DNA Using Four-Way Junction-Dendrons",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c15674"
+    },
+    {
+      "doi": "10.1021/jacs.6c15479",
+      "title": "Local Symmetry Breaking Facilitates Near-Infrared Circularly Polarized Lanthanide Emission in Perovskite Nanocrystals",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c15479"
+    },
+    {
+      "doi": "10.1021/jacs.6c15371",
+      "title": "Regiocontrolled One-Step Indole Synthesis from Carbonyl Compounds via Organobismuth Chemistry",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c15371"
+    },
+    {
+      "doi": "10.1021/jacs.6c14945",
+      "title": "Chiral Lithium Phosphate-Catalyzed Photoredox-Neutral [2σ + 2σ] Cycloaddition of Cyclopropylamines with Bicyclo[1.1.0]butanes",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c14945"
+    },
+    {
+      "doi": "10.1021/jacs.6c14876",
+      "title": "Prismatic and Antiprismatic Conformations of a Six-Connected Node Direct Topological Isomerism in Three-Dimensional Covalent Organic Frameworks",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c14876"
+    },
+    {
+      "doi": "10.1021/jacs.6c14567",
+      "title": "Isotope Tuning of Fermi Resonance and Vibrational Hybridization in Surface-Adsorbed CO2 Probed by Tip-Enhanced Raman Spectroscopy",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c14567"
+    },
+    {
+      "doi": "10.1021/jacs.6c14482",
+      "title": "Enantioselective Total Synthesis of Sestermobaraene F",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c14482"
+    },
+    {
+      "doi": "10.1021/jacs.6c13867",
+      "title": "Unveiling the Role of Step Density in CO2 Activation and Hydrogenation on Copper Surfaces",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c13867"
+    },
+    {
+      "doi": "10.1021/jacs.6c11562",
+      "title": "Skeletal Remodeling of a Clovane-Type Skeleton Enables Enantiocontrolled Unified Total Syntheses of Angular Triquinane Terpenoids",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c11562"
+    },
+    {
+      "doi": "10.1021/jacs.6c08937",
+      "title": "Native Mass Spectrometry-Based Proteoform Explicit Metrics System (PrEMS) Informs Structural Improvement of Artificial Photocyclase Enzymes",
+      "published_date": "2026-10-19",
+      "url": "https://doi.org/10.1021/jacs.6c08937"
+    },
+    {
+      "doi": "10.1021/jacs.6c16752",
+      "title": "Accessing Diverse C(sp3)-Rich Cyclophane Linkers in Macrocyclic Peptides via Nickel-Mediated Deaminative Macrocyclic Arylation",
+      "published_date": "2026-10-17",
+      "url": "https://doi.org/10.1021/jacs.6c16752"
+    },
+    {
+      "doi": "10.1021/jacs.6c16023",
+      "title": "Topology-Engineered Dual-Functional COFs with Spatially Cooperated Hydrophilic and Photocatalytic Sites for Harvesting Safe Water from Polluted Atmosphere",
+      "published_date": "2026-10-17",
+      "url": "https://doi.org/10.1021/jacs.6c16023"
+    },
+    {
+      "doi": "10.1021/jacs.6c14581",
+      "title": "Aliphatic Diazonium Chemistry through Hydroquinone-Based Nitrate Reduction for Deaminative Halogenation and Nitrate Ester Formation",
+      "published_date": "2026-10-17",
+      "url": "https://doi.org/10.1021/jacs.6c14581"
+    },
+    {
+      "doi": "10.1021/jacs.6c14410",
+      "title": "A Histidine-Mediated, Pendulum-Like Proton Transport Mechanism Is Required for the High Catalytic Activity of [FeFe]-Hydrogenases",
+      "published_date": "2026-10-17",
+      "url": "https://doi.org/10.1021/jacs.6c14410"
+    },
+    {
+      "doi": "10.1021/jacs.6c17862",
+      "title": "Enantioselective Coupling of Unactivated Alkenes with α-Imino Esters via Alkylzirconium Radical Intermediates",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c17862"
+    },
+    {
+      "doi": "10.1021/jacs.6c17355",
+      "title": "Accelerated Zeolite Defect Healing Suppresses Oxygen-Containing Species Trapping for Tandem Propene Epoxidation",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c17355"
+    },
+    {
+      "doi": "10.1021/jacs.6c16606",
+      "title": "Disentangling Modulator and Fluoride Chemistry in Rare-Earth Metal–Organic Framework Formation via Multinuclear NMR Spectroscopy: A Mechanism-Guided Synthetic Redesign",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c16606"
+    },
+    {
+      "doi": "10.1021/jacs.6c16456",
+      "title": "Isolation of a Silver(0) Dimer with a Direct Ag–Ag Bond",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c16456"
+    },
+    {
+      "doi": "10.1021/jacs.6c16389",
+      "title": "Dual-Functional Structure-Directing Agents Enable High-Loading Encapsulation of Ultrasmall Metal Nanoparticles in Zeolites",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c16389"
+    },
+    {
+      "doi": "10.1021/jacs.6c16243",
+      "title": "Supramolecular Mask-Mediated Regioselective bis-Bingel-Functionalization of M3N@Ih-C80 (M = Lu, Sc)",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c16243"
+    },
+    {
+      "doi": "10.1021/jacs.6c15716",
+      "title": "Constructing Dinuclear Cd2-Porphyrin Motifs in Metal–Organic Frameworks to Accelerate Intersystem Crossing for Boosting Photocatalytic Aerobic Oxidation",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c15716"
+    },
+    {
+      "doi": "10.1021/jacs.6c15641",
+      "title": "A Negative Temperature Effect on the Reversible Conversion between Redox Tautomers of CoIII(OH) and CoIV(O) Complexes Bearing a Redox-Non-Innocent Tetraamido Macrocyclic Ligand",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c15641"
+    },
+    {
+      "doi": "10.1021/jacs.6c15350",
+      "title": "Hidden Truchet Architecture in Zinc p-Hydroxybenzoate",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c15350"
+    },
+    {
+      "doi": "10.1021/jacs.6c14696",
+      "title": "Surface-Layer Pore Aperture Engineering in a Metal–Organic Framework for High-Capacity CO2/C2H2 Molecular Sieving",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c14696"
+    },
+    {
+      "doi": "10.1021/jacs.6c14402",
+      "title": "Cu–N3 Single-Atom Catalysts Enable High-Turnover C–N and C–O Cross-Coupling of Aryl Electrophiles",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c14402"
+    },
+    {
+      "doi": "10.1021/jacs.6c14375",
+      "title": "A High-Nickel Cathode Material for Lithium-Ion Batteries Integrating a Proposed 3D Ionic Percolation Network and Interwoven Layered/Rock-Salt Nanodomains",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c14375"
+    },
+    {
+      "doi": "10.1021/jacs.6c14346",
+      "title": "ZnO-Enhanced Cu/ZrO2 for Photothermal Catalytic CO2 Hydrogenation to Methanol",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c14346"
+    },
+    {
+      "doi": "10.1021/jacs.6c13196",
+      "title": "Chirality-Directed Molecular Weaving",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c13196"
+    },
+    {
+      "doi": "10.1021/jacs.6c13049",
+      "title": "Stable Open-Shell Bowl-Shaped Cycloarene with Multiple Hybrid Spin–Spin Coupling and Tunable Radical Characters",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c13049"
+    },
+    {
+      "doi": "10.1021/jacs.6c12833",
+      "title": "Pd(II)-Templated End-to-End Cyclization of Doubly N-Confused Bilatrienes: A Stable Singlet Diradicaloid Dye with Efficient Absorption across the Solar Spectrum",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c12833"
+    },
+    {
+      "doi": "10.1021/jacs.6c11697",
+      "title": "Regenerable Heterogeneous Palladium Single-Atom Catalysts for Direct C–H Arylation",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c11697"
+    },
+    {
+      "doi": "10.1021/jacs.6c11331",
+      "title": "Redox Buffering and Corrosion in Molten Chloride Salts Dictated by Chlorobasicity",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c11331"
+    },
+    {
+      "doi": "10.1021/jacs.6c11170",
+      "title": "Layer Engineering of Quantum Organic–Inorganic Superlattices by Thermodynamic Design",
+      "published_date": "2026-10-16",
+      "url": "https://doi.org/10.1021/jacs.6c11170"
+    },
+    {
+      "doi": "10.1021/jacs.6c18131",
+      "title": "Iron Intermediates in Aminoquinoline-Directed C(sp2)–H Activation/C–C Coupling",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c18131"
+    },
+    {
+      "doi": "10.1021/jacs.6c17473",
+      "title": "High-Resolution 6Li Solid-State Nuclear Magnetic Resonance Reveals Hidden Lithium Dynamics in All-Solid-State Cathodes",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c17473"
+    },
+    {
+      "doi": "10.1021/jacs.6c17373",
+      "title": "Photocatalytic Three-Component Radical Addition of Aromatic Compounds",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c17373"
+    },
+    {
+      "doi": "10.1021/jacs.6c17366",
+      "title": "Regioselective and Stereodivergent C–H Functionalization of Internal Alkenes",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c17366"
+    },
+    {
+      "doi": "10.1021/jacs.6c17310",
+      "title": "Asymmetric Alkylation of α-Cyanoketimines with Alkyl Bromides Catalyzed by Bis-Cinchonium Salts",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c17310"
+    },
+    {
+      "doi": "10.1021/jacs.6c17269",
+      "title": "Unilateral Functionalization of Covalent Organic Frameworks: Local Electronic Modulation and Morphology-Enabled Mass Transport for Electrocatalytic Hydrogen Peroxide Production",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c17269"
+    },
+    {
+      "doi": "10.1021/jacs.6c17168",
+      "title": "Construction of Divergent Enantioenriched 3D-Fluoro Scaffolds via Ni(0) π-Lewis Base-Mediated Umpolung of Fluorodienes",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c17168"
+    },
+    {
+      "doi": "10.1021/jacs.6c17009",
+      "title": "Excited-State Engineering of Viologen Photocatalysts via Synergistic Through-Space and Through-Bond Electronic Coupling",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c17009"
+    },
+    {
+      "doi": "10.1021/jacs.6c15425",
+      "title": "Accessing Syndiotactic Alternating Poly(lactic-co-glycolic acid) via Dual Regio- and Stereocontrol",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c15425"
+    },
+    {
+      "doi": "10.1021/jacs.6c15228",
+      "title": "Structure-Based Design with Arylazopyrazoles to Enable High-Affinity Photoswitchable Inhibitors of N-Myristoyltransferase",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c15228"
+    },
+    {
+      "doi": "10.1021/jacs.6c15184",
+      "title": "Divergent Bioinspired Total Syntheses of Caryophyllene Sesquiterpenoids: Nigrosporinol Sulfoxide B, Punctaporonins C and U, and Desuccinoylpunctaporonin C",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c15184"
+    },
+    {
+      "doi": "10.1021/jacs.6c15106",
+      "title": "Solar Biorefinery: Stoichiometric Coproduction of Gluconic and Glucaric Acids and Impurity-Free Hydrogen from Lignocellulosic Biomass and Water",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c15106"
+    },
+    {
+      "doi": "10.1021/jacs.6c14717",
+      "title": "Super-Cross-Reactive Recognition Enables Preclinical Diagnosis of Alzheimer’s Disease",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c14717"
+    },
+    {
+      "doi": "10.1021/jacs.6c14445",
+      "title": "Engineering Intrinsic Mixed Sodium Ionic–Electronic Conductivity in a Nickel Bis(diimine) Metal–Organic Framework",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c14445"
+    },
+    {
+      "doi": "10.1021/jacs.6c13913",
+      "title": "One-Pot Chirality-Assisted Synthesis of Shape-Persistent Nanobelts with Very High Dissymmetry Factors",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c13913"
+    },
+    {
+      "doi": "10.1021/jacs.6c13799",
+      "title": "Interfacial Quantum States in ZrO2 Quantum Dots as a Strategy to Activate Photocatalytic Efficiency",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c13799"
+    },
+    {
+      "doi": "10.1021/jacs.6c13587",
+      "title": "Autonomous Biogenesis of Early and Late Assembly Intermediates of a Large Ribosomal Subunit in a Minimal System",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c13587"
+    },
+    {
+      "doi": "10.1021/jacs.6c13542",
+      "title": "Functionalized Olefin-Linked Covalent Organic Frameworks for Selective Mercury Capture and Recovery from Vinyl Chloride-Rich Gas Streams",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c13542"
+    },
+    {
+      "doi": "10.1021/jacs.6c13395",
+      "title": "High-Resolution X-ray Absorption Spectroscopy of Soluble Methane Monooxygenase: Room Temperature and Cryogenic Insights into Active Site Electronic Structure Modulation",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c13395"
+    },
+    {
+      "doi": "10.1021/jacs.6c11518",
+      "title": "Dynamics and Structure of Room Temperature Ionic Liquids: Ultrafast IR Experiments and MD Simulations of the Ion Cage Model",
+      "published_date": "2026-10-15",
+      "url": "https://doi.org/10.1021/jacs.6c11518"
+    },
+    {
+      "doi": "10.1021/jacs.6c20554",
+      "title": "News Spotlights, powered by C&EN",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/jacs.6c20554"
+    },
     {
       "doi": "10.1021/jacs.6c18646",
       "title": "Group Theory-Guided Orbital Symmetry Engineering of cis-Quinacridone: From Symmetry-Forbidden to Dipole-Allowed Transitions for Efficient Narrowband Emissions",
@@ -17,6 +4301,12 @@
       "title": "Clickable Photolabile Linkers for Convenient Immobilization and Light-Controlled Release of Substrates from Solid Support",
       "published_date": "2026-10-14",
       "url": "https://doi.org/10.1021/jacs.6c18307"
+    },
+    {
+      "doi": "10.1021/jacs.6c16678",
+      "title": "A Standalone Flavoprotein Monooxygenase Directs Divergent Tropolone Skeletal Editing through Baeyer–Villiger-Triggered Rearrangement",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/jacs.6c16678"
     },
     {
       "doi": "10.1021/jacs.6c16474",
@@ -55,16 +4345,46 @@
       "url": "https://doi.org/10.1021/jacs.6c15420"
     },
     {
+      "doi": "10.1021/jacs.6c15291",
+      "title": "Multicomponent Nanocrystal Superlattice Structure Prediction from First-Principles Validated against Two Decades of Experiments",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/jacs.6c15291"
+    },
+    {
+      "doi": "10.1021/jacs.6c15006",
+      "title": "Tetrapyridophenazine-Based Vinylene-Linked Covalent Organic Frameworks for Efficient Sequential Photocatalysis and Continuous-Flow Synthesis",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/jacs.6c15006"
+    },
+    {
+      "doi": "10.1021/jacs.6c14340",
+      "title": "Visualizing B–N Bond Breaking in Silicone Elastomer Networks through Turn-On Mechanochromic Luminescence",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/jacs.6c14340"
+    },
+    {
       "doi": "10.1021/jacs.6c14098",
       "title": "Unlocking the Tertiary Nitrogen Effect in 3D Anisotropic Covalent Organic Frameworks to Achieve Record Iodine Capture under Industrial Conditions",
       "published_date": "2026-10-14",
       "url": "https://doi.org/10.1021/jacs.6c14098"
     },
     {
+      "doi": "10.1021/jacs.6c13504",
+      "title": "Tuning Second-Sphere Amine Basicity to Modulate Hydride Intermediates and Selectivity in Molecular Manganese Bipyridine CO2 Electroreduction",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/jacs.6c13504"
+    },
+    {
       "doi": "10.1021/jacs.6c13327",
       "title": "Giant Baromagnetic Effect Induced by Spin Engineering in Mn3(Zn0.25Sn0.25Ga0.25Ge0.25)C",
       "published_date": "2026-10-14",
       "url": "https://doi.org/10.1021/jacs.6c13327"
+    },
+    {
+      "doi": "10.1021/jacs.6c12964",
+      "title": "A Pyridoxal 5′-Phosphate-Dependent Decarboxylative Mannich Reaction Initiates Construction of the Nonpeptidic Scaffold of Kaitocephalin",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1021/jacs.6c12964"
     },
     {
       "doi": "10.1021/jacs.6c12600",
