@@ -172,6 +172,17 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     return true;
   }
 
+  if (message?.type === "rsc-detail") {
+    const url = parseCollectorUrl(sender?.url || sender?.tab?.url);
+    if (url?.origin !== "https://pubs.rsc.org" || url.hash !== "#rsc-detail" || !url.pathname.startsWith("/sc/article/")) {
+      sendResponse({ok:false,error:"Invalid detail sender"}); return false;
+    }
+    fetch(`${PUBLISHER_RECEIVER}/rsc-detail`,{
+      method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(message.payload)
+    }).then(async r=>{const payload=await r.json();if(!r.ok)throw Error(payload.error||"HTTP "+r.status);sendResponse({ok:true,payload});})
+      .catch(e=>sendResponse({ok:false,error:e.message}));
+    return true;
+  }
   if (message?.type === "rsc-audit") {
     const url = parseCollectorUrl(sender?.url || sender?.tab?.url);
     if (url?.origin !== "https://pubs.rsc.org" || url.hash !== "#rsc-audit" || !["batch","error"].includes(message.action)) {

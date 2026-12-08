@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Journal Alert Collector",
-  "version": "2.1.5",
+  "version": "2.1.6",
   "description": "Collect journal results from normal user-opened publisher pages.",
   "permissions": [
     "storage",
@@ -66,7 +66,8 @@
       ],
       "js": [
         "rsc-probe.js",
-        "rsc-audit.js"
+        "rsc-audit.js",
+        "rsc-detail.js"
       ],
       "run_at": "document_idle"
     }
