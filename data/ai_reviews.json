@@ -872,217 +872,55 @@
     }
   },
   "last_run": {
-    "at": "2026-12-08T20:04:00+09:00",
-    "checked": 70,
-    "abstract_successes": 38,
-    "interesting": [
-      {
-        "doi": "10.1038/s41467-026-80099-2",
-        "title": "Scalable continuous functional tensor modeling of spatial transcriptomics with ASTER"
-      },
-      {
-        "doi": "10.1021/jacs.6c16073",
-        "title": "Electronic Structure Origins of the Divergent Reactivity of Vanadium Nitrogenase: The Role of the Bridging Carbonate and Protein Environment"
-      },
-      {
-        "doi": "10.1021/jacs.6c18284",
-        "title": "Reversible Dissolution of Covalent III–V Nanocrystals Enables Monodisperse InSb Quantum Dots"
-      },
-      {
-        "doi": "10.1021/jacs.6c18435",
-        "title": "CoordRep: A Canonical, Continuous, and Compositional Representation for Machine Learning in Coordination Chemistry"
-      },
-      {
-        "doi": "10.1021/jacs.6c19455",
-        "title": "Catalytic Deracemization of Phosphorus Stereocenters by Coordination-Gated Photochemical Reset"
-      },
-      {
-        "doi": "10.1021/jacs.6c20375",
-        "title": "Coupling Oxygen Reduction to Alkene Epoxidation with a Manganese Salophen Catalyst"
-      },
-      {
-        "doi": "10.1021/jacs.6c20738",
-        "title": "Nucleus-Independent Chemical Shifts in Disordered Nanoporous Carbons are Governed by the Long-Range Magnetic Response of the Carbon Framework"
-      },
-      {
-        "doi": "10.1021/jacs.6c21080",
-        "title": "Resolving Rare-Earth Dopants and Local Atomic Structure in Ce-Doped CaS Nanocrystals Using Multislice Electron Ptychography"
-      }
-    ],
-    "not_interesting": 30,
-    "reviews": 20,
-    "verified_published": 20,
+    "at": "2026-12-08T20:22:27+09:00",
+    "checked": 0,
+    "abstract_successes": 0,
+    "interesting": [],
+    "not_interesting": 0,
+    "reviews": 0,
+    "verified_published": 0,
     "verified_recovered": 0,
     "skipped_comments": 0,
-    "failed": [
-      {
-        "doi": "10.1038/s41467-026-79900-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79906-7",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79928-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79933-4",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79951-2",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79972-x",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79985-6",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79998-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80040-7",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80064-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80096-5",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: HTTP 429; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80165-9",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80167-7",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80190-8",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80194-4",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80199-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: HTTP 429; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80218-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80276-3",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80290-5",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80313-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80339-5",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80375-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80427-6",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80456-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80463-2",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80493-w",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80610-9",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80655-w",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80678-3",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80793-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80806-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1039/d6sc07071j",
-        "reason": "publication date unverified; not treated as a new paper"
-      }
-    ],
-    "per_journal": {
-      "Nat Commun": {
-        "checked": 44,
-        "failed": 31,
-        "abstract_success": 13,
-        "not_interesting": 12,
-        "verified_published": 13,
-        "interesting": 1
-      },
-      "JACS": {
-        "checked": 25,
-        "abstract_success": 25,
-        "not_interesting": 18,
-        "interesting": 7,
-        "verified_published": 7
-      },
-      "Chem. Sci.": {
-        "checked": 1,
-        "failed": 1
-      }
-    },
+    "failed": [],
+    "per_journal": {},
     "pending": 53
   },
   "legacy_comment_ids": [
+    "0d957c83-5fd0-5cee-b849-23408ab0e86e",
+    "10e90140-8e23-596b-899e-6a167cd3347a",
     "14a6ff05-080e-535a-9749-9de3c8289726",
     "1a3eb8a3-fe51-4b7e-8e72-83685c267438",
     "1e17123b-840b-582d-9aac-ac3beeb97ba7",
     "2a7eee47-6d81-5967-ac1c-4a4a31e37063",
     "34a48a07-42ec-54eb-8c84-e23b57f1e51d",
+    "3930e83b-23eb-5428-8dad-97036754f910",
     "3b73ecaf-b608-4766-9572-8fcca2466134",
+    "4b4d2b4a-bdb8-51de-8ad3-2244048c0b19",
+    "4d14ac77-1767-5518-9343-9ef25659e589",
+    "5268edc0-7a1d-5220-ab84-f3da94aca928",
+    "52c5a360-3c26-5161-b140-63dcc99e4e03",
+    "57ccce15-83c8-5c05-98f2-91abee6a4dbe",
     "59681137-c539-5f3d-8049-7bffa6fc0b83",
+    "61a3a09f-b904-5513-8d8f-ee6e4b7ef779",
+    "6adf8c03-ae4b-54e4-a673-55a6f1d594eb",
+    "6e80fa03-ad39-5751-a2ec-80abbda0ba89",
     "70caf840-5c38-49f1-a3e9-9197130c099b",
     "7e32eac0-4942-5e22-a211-f06829bac5cd",
+    "7eb4f2a2-fed1-55f2-9516-fe5488a3bb1b",
+    "80b8deca-6176-56c0-9500-84797c398cd1",
+    "87941a63-8079-5886-b816-1ef8fdfdbd8d",
+    "9f51e9ec-d4fb-5ecf-b71f-cb9ebdd02d2b",
     "a4dff003-fa40-4824-8750-835b246bffda",
     "ab7c2708-ef1a-5b69-877f-90843c77691c",
+    "c0616599-3afb-5144-b430-ec46c83aadd6",
     "c4409749-e398-4a9a-96b8-e6d9c3274bc0",
     "cbbf5c65-d9c4-4ec6-8f24-9758a14e5e61",
     "ccceb0a6-51de-5a78-bf6f-cacd35058d8b",
+    "d7a5e27d-6a63-50f1-8fcd-3e48a197baa2",
+    "ddba8aad-e6a5-5994-ab16-93f085f343a2",
     "e342103e-fd19-41da-8175-24b46bce2392",
+    "ecc3bd6d-1431-5cf9-a0a7-3416200cec9c",
+    "f0326bef-2c76-570f-8f9f-cf06c5a84a5e",
     "faca9118-be5a-45ba-9c66-955e410868b0",
     "fff45bd2-f8c6-4eae-93bc-c7e5ec707774"
   ]
