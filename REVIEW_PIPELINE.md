@@ -10,6 +10,9 @@ the review checkout before starting, so an older successful build cannot admit
 an unpublished inventory.
 Missed runs start when Desktop01 becomes available. The review task allows up
 to four hours for a recovered backlog and retains its IgnoreNew overlap policy.
+If the collection marker is older than 48 hours, the task retries the existing
+queue without admitting unseen DOIs. A failed collector cannot silently stop
+already pending review retries or convert unverified new inventory into new work.
 
 ## Processing and data protection
 

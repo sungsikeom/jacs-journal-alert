@@ -76,6 +76,11 @@ class Reviews(unittest.TestCase):
     def test_future_publication_is_not_reviewed_early(self):
         self.inventory([article(),article('10.1021/future','2026-12-09')]);self.run_pipeline()
         state=r.read(self.p/'review-state.json',{});self.assertEqual(self.server.posts,1);self.assertEqual(state['pending']['10.1021/future']['stage'],'future_publication')
+    def test_stale_collection_retries_do_not_admit_new_papers(self):
+        self.inventory([article()]);self.run_pipeline();self.inventory([article(),article('10.1021/unadmitted')])
+        self.run_pipeline(retry_only=True);state=r.read(self.p/'review-state.json',{})
+        self.assertNotIn('10.1021/unadmitted',state['known_dois']);self.assertEqual(self.server.posts,1)
+        self.run_pipeline();self.assertEqual(self.server.posts,2)
     def test_missing_evidence_rejected(self):
         row={**evidence(article()),'force_review':False};result=generate([row])['items'][0];result['evidence']={}
         with self.assertRaises(ValueError):r.validate(row,result)

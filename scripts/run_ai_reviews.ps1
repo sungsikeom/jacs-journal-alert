@@ -32,7 +32,9 @@ try {
     if (!(Test-Path -LiteralPath $markerPath)) { throw 'Successful collection/publication marker missing; waiting for the collector.' }
     $marker = Get-Content -LiteralPath $markerPath -Raw -Encoding UTF8 | ConvertFrom-Json
     if ($marker.at -isnot [string] -or $marker.commit -isnot [string]) { throw 'Invalid collection marker schema; rebuild it with the installer.' }
-    if (!$marker.success -or ([DateTimeOffset]::Now - [DateTimeOffset]::Parse($marker.at)).TotalHours -gt 48) { throw 'No recent successful collection/publication; pending work retained.' }
+    if (!$marker.success) { throw 'Successful collection/publication marker required.' }
+    $retryOnly = ([DateTimeOffset]::Now - [DateTimeOffset]::Parse($marker.at)).TotalHours -gt 48
+    if ($retryOnly) { Write-Host 'Collection marker is older than 48 hours; retrying previously admitted DOIs without admitting new papers.' }
     Save-ReviewCheckpoint
     git fetch origin main
     if ($LASTEXITCODE -ne 0) { throw 'Git fetch failed.' }
@@ -60,6 +62,7 @@ try {
     } else {
         $pythonArgs = @('scripts/review_journals.py', '--limit', [string]$Limit)
     }
+    if ($retryOnly) { $pythonArgs += '--retry-only' }
     $previousErrorAction = $ErrorActionPreference
     try {
         $ErrorActionPreference = 'Continue'

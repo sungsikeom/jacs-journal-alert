@@ -148,12 +148,16 @@ def plan(payload,state,today):
     state.update(initialized=True,known_dois=sorted(known|set(articles)),version=2)
     return articles,state
 
-def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,only_doi=None,prepare_only=False,ignore_backoff=False):
+def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,only_doi=None,prepare_only=False,ignore_backoff=False,retry_only=False):
     client=client or CommentClient();today=today or dt.datetime.now(SEOUL).date();payload=read(data/'articles.json',{})
     if not isinstance(payload.get('articles'),list) or not payload['articles']:raise ValueError('missing article inventory')
     feed=read(data/'ai_reviews.json',{'version':1,'items':{}});old=read(data/'review-state.json',{})
     if 'baseline_date' not in old and feed.get('last_run',{}).get('at'):old['baseline_date']=(dt.date.fromisoformat(feed['last_run']['at'][:10])-dt.timedelta(days=1)).isoformat()
-    articles,state=plan(payload,old,today);pending=state['pending'];history=state['history'];items=feed['items'];cache=read(data/'abstract_cache.json',{'version':1,'items':{}})
+    if retry_only:
+        if not old.get('initialized'):raise ValueError('retry-only mode requires an existing baseline')
+        articles={key(a['doi']):a for a in payload['articles'] if DOI.fullmatch(key(a.get('doi')))};state=json.loads(json.dumps(old));state.setdefault('pending',{});state.setdefault('history',{})
+    else:articles,state=plan(payload,old,today)
+    pending=state['pending'];history=state['history'];items=feed['items'];cache=read(data/'abstract_cache.json',{'version':1,'items':{}})
     report={'at':now(),'checked':0,'abstract_successes':0,'interesting':[],'not_interesting':0,'reviews':0,'verified_published':0,'verified_recovered':0,'skipped_comments':0,'failed':[],'per_journal':{},'pending':len(pending)}
     def save():
         report['pending']=len(pending);feed['last_run']=report;write(data/'abstract_cache.json',cache);write(data/'ai_reviews.json',feed);write(data/'review-state.json',state)
@@ -250,9 +254,9 @@ def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,
     save();return report
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--data',type=Path,default=ROOT/'data');p.add_argument('--limit',type=int,default=0,help='0 processes the entire queue');p.add_argument('--doi');p.add_argument('--prepare-only',action='store_true');p.add_argument('--retry-now',action='store_true');p.add_argument('--plan',action='store_true');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--data',type=Path,default=ROOT/'data');p.add_argument('--limit',type=int,default=0,help='0 processes the entire queue');p.add_argument('--doi');p.add_argument('--prepare-only',action='store_true');p.add_argument('--retry-now',action='store_true');p.add_argument('--retry-only',action='store_true');p.add_argument('--plan',action='store_true');args=p.parse_args()
     if args.limit<0:p.error('limit must be zero or positive')
     if args.plan:
-        articles,state=plan(read(args.data/'articles.json',{}),read(args.data/'review-state.json',{}),dt.datetime.now(SEOUL).date());print(json.dumps({'baseline_known':len(state['known_dois']),'backlog':[{**articles.get(d,{'doi':d}),**v} for d,v in state['pending'].items()]},ensure_ascii=True));raise SystemExit(0)
-    with exclusive_lock(args.data/'.review.lock'):report=run(args.data,args.limit,only_doi=args.doi,prepare_only=args.prepare_only,ignore_backoff=args.retry_now)
+        original=read(args.data/'review-state.json',{});articles,state=plan(read(args.data/'articles.json',{}),original,dt.datetime.now(SEOUL).date());state=original if args.retry_only else state;print(json.dumps({'baseline_known':len(state['known_dois']),'backlog':[{**articles.get(d,{'doi':d}),**v} for d,v in state['pending'].items()]},ensure_ascii=True));raise SystemExit(0)
+    with exclusive_lock(args.data/'.review.lock'):report=run(args.data,args.limit,only_doi=args.doi,prepare_only=args.prepare_only,ignore_backoff=args.retry_now,retry_only=args.retry_only)
     print(json.dumps(report,ensure_ascii=True));raise SystemExit(2 if any(x['doi'] is None for x in report['failed']) else 0)
