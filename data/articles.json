@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-08T15:47:59+09:00",
+  "checked_at": "2026-12-08T17:22:02+09:00",
   "journal_count": 12,
-  "new_count": 575,
-  "total_count": 34736,
+  "new_count": 576,
+  "total_count": 34737,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -12,6 +12,19 @@
   "scope_end": "2026-12-08",
   "source_mode": "publisher-only",
   "articles": [
+    {
+      "doi": "10.1039/d6sc07429d",
+      "title": "Aqueous zinc-ion batteries: key challenges and pathways to practicality",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-08T07:02:17Z",
+      "url": "https://doi.org/10.1039/d6sc07429d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
     {
       "doi": "10.1039/d6sc06692e",
       "title": "Heme sequestration and signaling in molecular condensates",
@@ -422832,6 +422845,7 @@
     }
   ],
   "new_dois": [
+    "10.1039/d6sc07429d",
     "10.1039/d6sc06692e",
     "10.1039/d6sc07727g",
     "10.1039/d6sc07465k",
