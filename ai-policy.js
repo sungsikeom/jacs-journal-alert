@@ -2,7 +2,12 @@
 (function (root) {
   const api = {
     isAIComment(comment, feed) {
+      const text = typeof comment?.text === 'string' ? comment.text : '';
+      const taggedReview = text.startsWith('AI 생성 리뷰 · 검증된 초록 기반\n\n')
+        && ['요약 및 설명', '문제, 그게 왜 문제인지', '해결방안', '결과', '결과에 대한 해석'].every(heading => text.includes('\n\n' + heading + '\n'))
+        && text.includes('\n\n출처: https://');
       return comment?.kind === 'ai-review'
+        || taggedReview
         || (feed?.legacy_comment_ids || []).includes(comment?.id)
         || Object.values(feed?.items || {}).some(item => item.comment_id === comment?.id && item.generated_by === 'journal-pulse-ai-v2');
     },

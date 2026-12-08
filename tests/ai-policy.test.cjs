@@ -15,4 +15,7 @@ assert.equal(policy.interest('10.1/a', state, {interest:true}, feed), false);
 assert.equal(JSON.stringify(state), before);
 assert.equal(policy.interest('10.1/a', {}, {interest:true}, feed), true);
 assert.equal(policy.interest('10.1/a', {}, {interest:false}, feed), null);
+const tagged = {id:'not-yet-in-feed', text:'AI 생성 리뷰 · 검증된 초록 기반\n\n' + ['요약 및 설명','문제, 그게 왜 문제인지','해결방안','결과','결과에 대한 해석'].map(h => h+'\n설명입니다.').join('\n\n')+'\n\n출처: https://doi.org/10.1/example'};
+assert.equal(policy.visibleComments([comments[0],tagged], {review:false}, {}).length, 1);
+assert.equal(policy.isAIComment({id:'note',text:'AI 생성 리뷰에 대해 제가 쓴 일반 댓글입니다.'}, {}), false);
 console.log('AI ON/OFF, manual override and data preservation checks passed.');
