@@ -199,101 +199,889 @@
       "publication_status": "verified_published",
       "published_at": "2026-12-08T11:02:47.054Z",
       "verified_at": "2026-12-08T20:02:46+09:00"
+    },
+    "10.1038/s41467-026-79901-y": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "실릴 보호기의 실리콘 인접 탄소에 있는 탄소–수소 결합을 선택적으로 비닐화하여, 특정 거울상 이성질체가 풍부한 알릴 실라놀을 만드는 연구입니다. 재활용 가능한 키랄 케톤 주형으로 생성물의 입체배치를 유도합니다.",
+        "문제, 그게 왜 문제인지": "목표인 알파 위치는 입체적으로 혼잡하고, 베타 위치는 실리콘의 영향으로 반응이 열역학적으로 유리하여 선택적 변환이 어렵습니다. 따라서 원하는 위치와 입체배치를 동시에 제어하는 것이 합성의 핵심 과제입니다.",
+        "해결방안": "온화한 산화환원 중성 광촉매 조건에서 비닐 라디칼이 알파 위치의 수소 원자를 떼어내는 수소 원자 전달 반응을 유도한 뒤, 비닐기 이동을 진행합니다. 키랄 케톤 주형은 입체정보를 전달하고 반응 중 스스로 방출되어 재활용할 수 있습니다.",
+        "결과": "알파 위치에서만 반응하는 선택성, 폭넓은 작용기 허용성, 높은 입체선택성을 보고했습니다. 반응은 탄소–수소 및 탄소–탄소 결합 절단을 수반하며, 초록에는 수율이나 선택성의 구체적인 수치가 제시되지 않았습니다.",
+        "결과에 대한 해석": "실릴 보호기를 유용한 입체선택적 합성의 출발점으로 활용할 수 있음을 보여줍니다. 다만 초록만으로는 기질별 성능 차이나 주형의 반복 재활용 성능을 정량적으로 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-79901-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "2b80edd885748c8457e3348746cb902b6d257be1611729fbc2e601ac787c2462",
+      "reviewed_at": "2026-12-08T20:05:01+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "80b8deca-6176-56c0-9500-84797c398cd1",
+      "comment_sha256": "7325f35cee0053b59915fac74d583c810424d2352d3659007d0bd69bd951506c",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:05:04.836Z",
+      "verified_at": "2026-12-08T20:05:04+09:00"
+    },
+    "10.1038/s41467-026-79935-2": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "전 세계 담수어의 종 분류, 지리적 분포, 진화적 관계에 관한 지식 부족을 분석하고 자료 수집의 우선순위를 제시한 연구입니다. 담수어 18,821종의 자료를 유역과 국가 단위에서 비교했습니다.",
+        "문제, 그게 왜 문제인지": "종 분류의 공백인 린네 부족, 분포 정보의 공백인 월리스 부족, 진화적 관계 정보의 공백인 다윈 부족이 지속되고 있습니다. 이러한 공백은 생물다양성 모형화, 멸종 위험 평가, 진화 양상 이해를 제한합니다.",
+        "해결방안": "종 분류·지리·분자 자료의 기록 과정별로 지식 부족의 분포와 관련 요인을 분석했습니다. 여러 목표를 함께 고려하는 우선순위 설정을 통해 실행 제약과 시나리오에 따라 우선 수집 지역이 어떻게 달라지는지 평가했습니다.",
+        "결과": "지식 부족은 전 세계에 널리 퍼져 있으나 열대 하천계에 특히 집중되었고, 전 세계 유역의 거의 절반이 여러 차원에서 자료가 크게 부족한 단위로 분류되었습니다. 실행 제약에 따라 우선 지역이 달라졌으며, 시나리오 간 차이는 국가보다 유역 단위에서 더 뚜렷했습니다.",
+        "결과에 대한 해석": "자료의 부족 정도와 실제 수집의 실행 제약을 함께 고려하여 조사 우선순위를 정할 정량적 근거를 제공합니다. 다만 제안된 우선순위에 따른 자료 수집이 실제로 지식 공백을 얼마나 줄이는지는 초록에서 검증되지 않았습니다."
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149605/",
+      "source_kind": "pubmed",
+      "abstract_sha256": "41880b75addfaea869d0fa80cf8ec2a577aec20168f6af6ecce7fd6b174243e5",
+      "reviewed_at": "2026-12-08T20:05:02+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "5268edc0-7a1d-5220-ab84-f3da94aca928",
+      "comment_sha256": "2f039a4f4acc0f89fd800e5860a5d213e5477b1ffa17f3f57af08a4371b48220",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:05:07.692Z",
+      "verified_at": "2026-12-08T20:05:08+09:00"
+    },
+    "10.1038/s41467-026-79971-y": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "리보솜 휴면 인자는 성장이 제한될 때 비활성 리보솜의 분해를 막아 세균의 생존을 돕는 단백질입니다. 이 연구는 다양한 세균에서 이 인자의 보존 양상을 재검토하여, 기존 예상보다 소실과 구조적 변형이 흔함을 밝혔습니다.",
+        "문제, 그게 왜 문제인지": "대장균에서 발견된 휴면 인자의 유사 단백질이 여러 세균에 존재한다는 이유로, 이들이 널리 보존된다고 여겨졌습니다. 이러한 가정은 알려진 인자가 없는 세균의 생존 전략이나 변형된 인자의 기능을 이해하는 데 한계가 됩니다.",
+        "해결방안": "세균 종 전반에서 알려진 휴면 인자의 존재 여부와 단백질 도메인 구조를 조사했습니다. 도메인은 단백질의 구조·기능 단위이며, 연구에서는 HPF/RaiA의 일부가 다른 스트레스 반응 단백질 조각과 융합된 형태와 그 활성 조건도 살폈습니다.",
+        "결과": "대표 세균의 10%를 넘는 비율에서 현재 알려진 휴면 인자가 모두 없었으며, 이러한 소실은 작은 유전체를 가진 생물에서 특히 흔했습니다. 긴 HPF/RaiA로 주석된 여러 단백질은 다른 도메인 구성을 보였고, 이 대체 인자들은 정지기에는 기능적으로 비활성인 것으로 보이지만 저산소 같은 특정 스트레스에서 활성화되었습니다.",
+        "결과에 대한 해석": "리보솜 휴면 인자의 보존성과 기능을 세균 전체에 일괄적으로 적용하기 어렵다는 결과입니다. 알려진 인자가 모두 없는 세균은 대체 기전에 의존해야 하지만, 그 기전의 구체적인 정체는 초록에서 제시하지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-79971-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "fd5653397455fc8f23d5d7f056e8d450d0c6a4558a18e89f5ff9b43b87c250a4",
+      "reviewed_at": "2026-12-08T20:06:24+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "0d957c83-5fd0-5cee-b849-23408ab0e86e",
+      "comment_sha256": "900ad773a4660cbbfd28236d31eb98321949cabb8f68be8bc5d2d416b1f933cc",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:06:27.391Z",
+      "verified_at": "2026-12-08T20:06:28+09:00"
+    },
+    "10.1038/s41467-026-80026-5": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "이 연구는 수계 아연 전지에서 아연 이온을 둘러싼 물 분자를 전극 표면에서 거의 완전히 제거하여 수명을 개선하는 전략을 제시합니다. 탈용매화는 이온에 배위된 용매 분자가 떨어져 나가는 과정입니다.",
+        "문제, 그게 왜 문제인지": "아연 이온은 물 분자에 둘러싸인 큰 용매화 복합체로 전극에 접근하며, 계면에서 물을 제거하는 데 큰 부담이 따릅니다. 이는 이온 수송과 전극 반응의 가역성을 제한하여 전지 성능을 떨어뜨립니다.",
+        "해결방안": "아연 표면에 정렬된 과불화카복실레이트 통로를 만들고, 물이 제거된 아연 이온 크기에 맞는 매우 좁은 공간을 형성했습니다. 이 구조로 배위된 물을 배제했으며, 전기화학 석영 결정 미세저울을 이용한 작동 중 질량 측정으로 탈용매화 정도를 정량화했습니다.",
+        "결과": "이온 주변의 평균 물 분자 수는 ~6에서 ~0.6으로 줄었고, 아연 이온 수송도 빨라졌습니다. 충전 전하 대비 방전으로 회수되는 전하의 비율인 쿨롱 효율은 99.9%였으며, 높은 양극 로딩을 적용한 아연–이산화망간 파우치 전지에서 500회 안정적인 충·방전을 보였습니다.",
+        "결과에 대한 해석": "계면의 좁은 통로로 용매화 구조를 제어하면 아연 전지의 가역성과 수명을 개선할 수 있음을 보여줍니다. 다른 금속 이온으로의 확장은 가능성으로 제시되었으며, 초록에 보고된 검증 결과는 아연 전지에 관한 것입니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80026-5",
+      "source_kind": "crossref",
+      "abstract_sha256": "7ba39eb9cdcc423966abc4f1c1483e7ed6de6b59a4d49e923b961330e7596a0f",
+      "reviewed_at": "2026-12-08T20:06:24+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "6adf8c03-ae4b-54e4-a673-55a6f1d594eb",
+      "comment_sha256": "f68f23eb690d6196f44d7d004169d222aa96bd5e8c520c822a2e262133dfc193",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:06:31.088Z",
+      "verified_at": "2026-12-08T20:06:30+09:00"
+    },
+    "10.1038/s41467-026-80099-2": {
+      "interesting": true,
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "coordinate-based neural representations"
+      },
+      "review": {
+        "요약 및 설명": "공간 전사체는 조직 내 위치별 유전자 발현을 측정하는 기술입니다. ASTER는 좌표 기반 신경망 표현과 저차원 구조로 데이터를 분해하는 저랭크 텐서 분해를 결합해 유전자 발현을 연속적인 공간장으로 모델링합니다.",
+        "문제, 그게 왜 문제인지": "기존 계산법은 이산적인 표현과 인접 관계를 나타내는 국소 그래프에 의존합니다. 이는 대규모 고해상도 데이터 처리와 연속적인 공간 패턴 복원을 제한할 수 있습니다.",
+        "해결방안": "텐서 모델을 함수 공간으로 확장하여 명시적인 그래프 구성 없이 격자형 데이터와 불규칙한 단일세포 데이터를 처리합니다. 좌표 기반 신경망 표현은 위치에 따른 연속적인 발현 패턴을 모델링하는 데 사용됩니다.",
+        "결과": "여러 플랫폼의 모의 및 실험 데이터에서 비교 방법보다 유전자 발현 복원과 공간 영역 식별을 개선했습니다. 수십만 개 세포를 포함하는 전체 슬라이드 데이터를 처리하면서 전역 공간 구조를 보존했으며, 인간 암 조직에서 종양 침윤 경계의 구배와 미세환경의 구조화된 영역을 드러냈습니다.",
+        "결과에 대한 해석": "연속적인 공간 표현이 원시 측정값에서 파악하기 어려운 조직 구조를 해석하는 데 유용함을 보여줍니다. 다만 초록에는 개선 폭의 정량적 수치가 제시되지 않아 성능 차이의 크기는 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80099-2",
+      "source_kind": "crossref",
+      "abstract_sha256": "8e6362efec2bb808f618b671617c7bb69b1a306ebcf303df84f654507b24b570",
+      "reviewed_at": "2026-12-08T20:07:50+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "9f51e9ec-d4fb-5ecf-b71f-cb9ebdd02d2b",
+      "comment_sha256": "4a5eca18c55cd31d73523b1c038bb5da9c2d56454eff72b32c54da2a464c2734",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:07:53.025Z",
+      "verified_at": "2026-12-08T20:07:53+09:00"
+    },
+    "10.1038/s41467-026-80118-2": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "사하라 이남 아프리카와 남아시아의 급성 질환 입원 아동 및 건강한 아동에서 혈장 단백질과 혈청 대사물질·지질을 함께 분석했습니다. 이러한 다중 오믹스 분석은 여러 종류의 분자 정보를 통합하여 질환에 따른 생물학적 반응을 살펴보는 접근입니다.",
+        "문제, 그게 왜 문제인지": "폐렴·설사·말라리아처럼 다양한 질환의 전신 반응이 공통적인지 질환별로 다른지, 영양실조가 이를 어떻게 바꾸는지 충분히 알려져 있지 않았습니다. 건강한 아동의 상태와 비교한 이해도 부족하여 후속 연구에서 어떤 경로를 우선 조사할지 정하기 어려웠습니다.",
+        "해결방안": "분자 간 연결 관계를 이용한 군집화, 개별 분자 특성 분석, 집단 간 차이를 함께 고려하는 혼합효과 모형을 사용했습니다. 흔히 동반되는 임상 증후군을 보정하여 공통 반응과 증후군별 반응을 구분했습니다.",
+        "결과": "공통 반응과 증후군별 반응을 확인했으며, 이들은 동반 증후군 보정 후에도 대체로 유지됐습니다. 영양실조는 질환에 대한 숙주 반응을 흔히 변화시켰고, 입원 아동에서는 분자 집단 내부 구조가 대체로 보존되는 가운데 집단 사이 연결이 재편되어 오믹스 간 상호작용이 더 조밀했습니다.",
+        "결과에 대한 해석": "급성 소아 질환이 여러 생물학적 시스템의 협응된 변화와 관련됨을 보여줍니다. 이 결과는 후속 기전 및 임상 결과 연구의 우선순위 설정에 활용될 수 있으나, 초록에서 인과 기전이나 치료 효과가 입증된 것은 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80118-2",
+      "source_kind": "crossref",
+      "abstract_sha256": "bf4ebc7bcd64d2f84fd3d7789152097543074af7834a87dd8046a3c18339de8f",
+      "reviewed_at": "2026-12-08T20:07:50+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "52c5a360-3c26-5161-b140-63dcc99e4e03",
+      "comment_sha256": "dc3d0b30d10e00799fb61cbc661612f395e4834faba5c5533786500a82aeef22",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:07:55.680Z",
+      "verified_at": "2026-12-08T20:07:56+09:00"
+    },
+    "10.1038/s41467-026-80197-1": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "영구동토층이 녹을 때 발생하는 불균일한 지반 침하가 북극 툰드라의 수분 상태에 미치는 영향을 연구했습니다. 얼음쐐기가 다각형 지형을 형성하는 툰드라를 대상으로, 강수 증가에 따른 습윤화와 배수 변화에 따른 건조화의 경쟁을 모의했습니다.",
+        "문제, 그게 왜 문제인지": "북극의 기온 상승과 강수 증가는 토양 수분에 서로 반대되는 영향을 주므로, 전체적으로 습해질지 건조해질지 불확실했습니다. 특히 지하 얼음의 불균일한 분포와 해빙에 따른 지반 침하는 배수를 바꾸며, 이는 육지와 대기의 상호작용 및 영구동토층 탄소의 거동을 이해하는 데 중요합니다.",
+        "해결방안": "공간별 차이를 구분하는 동결·수문 모형을 사용했습니다. 이 모형은 불균일한 지반 침하와 그에 따른 수문 변화를 표현하여 습윤화와 건조화의 경쟁을 분석합니다.",
+        "결과": "모형 전망에서는 강수량이 상당히 증가해도 지형 전반에 강한 건조화 추세가 나타났습니다. 제공된 초록에는 변화량이나 모형 간 비교의 구체적인 수치가 제시되지 않았습니다.",
+        "결과에 대한 해석": "결과는 강수 증가만으로 북극 툰드라의 수분 변화를 판단하기 어렵고, 시간에 따라 변하는 미세지형의 배수 효과를 고려해야 함을 시사합니다. 이는 모형에 기반한 전망이며, 영구동토층 탄소 변화가 기후에 되돌아 미치는 영향과 전 지구 수문·기후 변화를 이해하려면 지구시스템 모형에 이러한 효과를 반영할 필요가 있습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80197-1",
+      "source_kind": "crossref",
+      "abstract_sha256": "8c0b57d7aa392cd956797f847a5ee0ac0e1eb982105bb744a545276dde492188",
+      "reviewed_at": "2026-12-08T20:09:16+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "4d14ac77-1767-5518-9343-9ef25659e589",
+      "comment_sha256": "c9b1e2df92dd837e6455141046efd39c7c860a15de29641bc743424772b64d2c",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:09:19.985Z",
+      "verified_at": "2026-12-08T20:09:20+09:00"
+    },
+    "10.1038/s41467-026-80343-9": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "유전자 발현을 억제하는 단백질 복합체인 PRC2가 발생 시기와 세포 계통에 따라 어떤 역할을 하는지 연구했습니다. 배아 발생을 모사하는 배아체에서 PRC2를 특정 시점에 빠르게 제거해 발생 이상을 추적했습니다.",
+        "문제, 그게 왜 문제인지": "기존의 지속적인 유전자 제거 연구는 PRC2가 발생에 필수적임을 보여주었지만, 복합체 소실이 어떤 과정을 거쳐 발생 이상으로 이어지는지는 충분히 설명하지 못했습니다. 생체 내에서 이를 시간에 따라 구분해 연구하기도 어려웠습니다.",
+        "해결방안": "빠른 단백질 분해 전략과 규모 확장이 가능한 배아체 모델을 결합해 PRC2 소실 시점을 조절했습니다. 유전자 발현과 염색질 상태를 통합 분석하여 발생 이상과 계통별 반응을 비교했습니다.",
+        "결과": "PRC2가 고갈된 배아체에서는 기존에 알려진 후방 발생 이상뿐 아니라 전방·측방 계통 유전자가 정상 위치를 벗어나 발현했습니다. 다양한 세포로 분화할 수 있는 다능성과 관련된 유전자는 PRC2를 초기에 제거했을 때만 발현 억제에 실패했으며, 다능성 상태를 벗어난 뒤에는 영향을 받지 않았습니다.",
+        "결과에 대한 해석": "PRC2에 의한 유전자 억제의 필요성은 발생 시기와 세포 계통에 따라 달라짐을 보여줍니다. 계통별 반응 차이는 각 계통의 전사인자 활성과 관련될 가능성이 제시되었지만, 그 인과관계가 확정된 것은 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80343-9",
+      "source_kind": "crossref",
+      "abstract_sha256": "4554c76022eee992a46428be20eb06a1ac6601610ee1999548dfddad45faa1f8",
+      "reviewed_at": "2026-12-08T20:10:57+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "57ccce15-83c8-5c05-98f2-91abee6a4dbe",
+      "comment_sha256": "ac845b658c1a04c5ff73f68cad15202442e56cba10aff7f24302a719ca49e8e8",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:11:00.155Z",
+      "verified_at": "2026-12-08T20:11:00+09:00"
+    },
+    "10.1038/s41467-026-80355-5": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "물속 성분을 선택적으로 분리하는 폴리아마이드 나노여과막의 형성 과정을 광학적으로 실시간 관찰했습니다. 빛의 흡수 정도인 흡광도를 이용해 막 성장과 분리 성능의 관계를 분석했습니다.",
+        "문제, 그게 왜 문제인지": "서로 다른 상의 경계에서 진행되는 계면중합은 빠르고 비평형적으로 일어나 현장 관찰이 어렵습니다. 이 때문에 막 형성 속도와 성능을 연결해 제조 조건을 예측하는 데 한계가 있었습니다.",
+        "해결방안": "폴리아마이드막의 반투명성을 활용해 흡광도를 비침습적 측정 지표로 사용했습니다. 흡광도와 단위 면적당 질량·두께의 관계로 막 성장을 정량화하고, 중합 반응 속도와 분리 특성을 연결했습니다.",
+        "결과": "흡광도는 막의 단위 면적당 질량 및 두께와 선형적으로 연관되었으며, 결정계수는 0.96을 초과했습니다. 막 성장에 따라 반응이 느려진다는 기존 관점과 달리, 실제 나노여과막 제조에 쓰이는 구간에서는 중합이 대략 일정한 속도로 진행됐습니다.",
+        "결과에 대한 해석": "나노여과 성능은 중합 속도와 폴리아마이드 생성량 사이의 균형에 좌우되는 것으로 나타났습니다. 이는 제조 조건을 반응 속도에 근거해 예측할 토대를 제공하지만, 일정한 성장 속도라는 결과의 확인 범위는 연구에서 다룬 실용적 제조 구간입니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80355-5",
+      "source_kind": "crossref",
+      "abstract_sha256": "2ee4a6f0a182ac4c3b129240a18d9c54c02af516087b99041a22ed7a271cc2c4",
+      "reviewed_at": "2026-12-08T20:10:57+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "d7a5e27d-6a63-50f1-8fcd-3e48a197baa2",
+      "comment_sha256": "7a7bad34e6a953a4fb4b520b039fcc7ec164eab02690e5cbbad05cb263744215",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:11:03.103Z",
+      "verified_at": "2026-12-08T20:11:03+09:00"
+    },
+    "10.1038/s41467-026-80439-2": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "열대우림이 교란 이후 회복되는 생태적 천이 과정에서 여러 생물군의 다양성이 어떻게 변하는지 분석했습니다. 18개 생태 군집의 다양성을 평균한 통합 다양성과, 종마다 선호하는 천이 단계의 변화를 조사했습니다.",
+        "문제, 그게 왜 문제인지": "기존 천이 연구는 소수의 분류군에 집중되어 여러 군집에서 종의 서식 조건과 다양성이 어떻게 함께 변하는지 충분히 알려지지 않았습니다. 이러한 공백은 다양한 생물군의 요구를 반영하는 산림 복원 전략 수립을 어렵게 합니다.",
+        "해결방안": "회복 경과 시간이 다른 열대우림을 비교하고, 관측 양상을 무작위 기준과 비교하는 귀무모형을 적용했습니다. 이를 통해 세균 36,810종, 동물 7243종, 나무 770종이 선호하는 천이 단계를 추정했습니다.",
+        "결과": "통합 다양성의 회복은 주로 천이 후기의 극상종과 폭넓은 환경에 적응하는 일반종이 증가하여 초기 정착종의 감소를 보완하면서 나타났습니다. 이 양상은 목초지와 카카오 농장 이후 회복되는 숲에서 공통적이었지만, 기존 숲에서 멀리 떨어진 목초지에서는 개체수를 반영한 다양성의 회복이 더 느렸습니다.",
+        "결과에 대한 해석": "전체적인 다양성 회복이 모든 생물군에서 동일한 회복 과정을 뜻하지는 않으며, 군집별로 선호하는 천이 단계가 달랐습니다. 연구는 열대림 보전과 복원 관리에서 종별 서식 조건을 고려할 필요성을 뒷받침하지만, 특정 관리 조치의 효과를 직접 검증한 결과는 제시하지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80439-2",
+      "source_kind": "crossref",
+      "abstract_sha256": "070edd7fe097ba70890e39555a5532de345762b6cf39dfafe76a90a019f5d61a",
+      "reviewed_at": "2026-12-08T20:10:57+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "c0616599-3afb-5144-b430-ec46c83aadd6",
+      "comment_sha256": "a643def4e539e4aa012355bb1959ce9fe243f13fd85f3eac57d059c608da5b96",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:11:05.980Z",
+      "verified_at": "2026-12-08T20:11:05+09:00"
+    },
+    "10.1038/s41467-026-80540-6": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "인간 초기 배아에서 유전체와 핵 내부 구조의 접촉 관계가 어떻게 재편되는지 조사한 연구입니다. 핵막 안쪽 지지 구조인 라미나 및 핵 내 구조인 스펙클과 연관된 유전체 영역을 전장 수준에서 분석했습니다.",
+        "문제, 그게 왜 문제인지": "이러한 접촉은 유전체 배치와 유전자 발현에 중요하지만, 인간 초기 배아에서 재편되는 과정은 불분명했습니다. 이 과정의 이해는 발생 단계에 맞는 유전체 활성화가 어떻게 조절되는지 설명하는 데 필요합니다.",
+        "해결방안": "착상 전 인간 배아에서 라미나 및 스펙클 연관 영역을 지도화했습니다. 또한 히스톤 단백질의 특정 메틸화 표지를 교란하여 공간적 유전체 구조를 유지하는 역할을 조사했습니다.",
+        "결과": "두 종류의 영역은 8세포 접합자 유전체 활성화 단계 이후 광범위하게 재편되었습니다. 해당 단계에서 인간 특이적 라미나·스펙클 연관 영역이 활성 크로마틴 환경을 형성했으며, 메틸화 표지 교란 시 라미나 연관 영역이 확장되고 인간 특이적 영역은 소실되었습니다.",
+        "결과에 대한 해석": "결과는 인간 초기 배아에 특이적인 유전체 공간 배치와 이를 유지하는 조절 기전을 뒷받침합니다. 생쥐에서는 해당 영역이 거의 검출되지 않아 종간 차이를 보여주지만, 초록만으로 다른 발생 단계까지 일반화할 수는 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80540-6",
+      "source_kind": "crossref",
+      "abstract_sha256": "21d1259aa8aa2e4401e002829ce1e902130d623d791dd8a53f3612d0876cd94d",
+      "reviewed_at": "2026-12-08T20:13:03+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "f0326bef-2c76-570f-8f9f-cf06c5a84a5e",
+      "comment_sha256": "44a5c20ecae31991528d3901835ff669602882d6ab256530f3a26684cc33f275",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:13:06.978Z",
+      "verified_at": "2026-12-08T20:13:06+09:00"
+    },
+    "10.1038/s41467-026-80556-y": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "기체와 액체가 맞닿는 경계면을 원하는 입체 형태로 안정화하고 재구성하는 연구입니다. 물을 강하게 튕겨내는 초소수성 표면을 가진 개방형 골격을 이용했습니다.",
+        "문제, 그게 왜 문제인지": "기체·액체 경계면은 물질 전달과 계면 화학에 중요하지만, 본래의 열역학적 불안정성 때문에 정밀한 입체 형태를 안정적으로 유지하기 어렵습니다. 이는 유체 구조의 형태와 연결을 설계하는 데 제약이 됩니다.",
+        "해결방안": "계층적 초소수성 골격에 고체·액체·기체가 만나는 삼상 접촉선을 고정했습니다. 고체와 액체의 접촉을 최소화하면서 경계면의 곡률을 제어하여 액체와 기체를 설계한 형태로 유지했습니다.",
+        "결과": "공기 중에서는 매달린 액적의 안정적 유지와 곡률 제어, 모세관 다리를 통한 인접 액적의 빠르고 가역적인 연결·분리를 구현했습니다. 물속에서는 지정된 입체 형태의 기체 공동을 안정화하고 기포 수명을 늘렸으며, 기체 영역의 병합과 분할을 제어했습니다.",
+        "결과에 대한 해석": "동일한 구조 원리로 공기 중 액체와 물속 기체의 형태 및 연결을 조절할 수 있음을 보여줍니다. 적응형 유체 시스템 설계에 활용할 가능성이 있지만, 초록에는 안정성의 지속 시간이나 성능 비교 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80556-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "3b3c076726daeca8a394084879051716f2214051bc5611548a379e8acd283b14",
+      "reviewed_at": "2026-12-08T20:13:03+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "ddba8aad-e6a5-5994-ab16-93f085f343a2",
+      "comment_sha256": "821eac63dacf2b03c678efada9b811f743ab9fb418313406f80094a33c4e987a",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:13:09.786Z",
+      "verified_at": "2026-12-08T20:13:09+09:00"
+    },
+    "10.1038/s41467-026-80577-7": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "원자 수준으로 얇은 강유전성 반도체에서 전기적 분극과 트랜지스터 동작을 결합한 연구입니다. 강유전성은 외부 전기장이 없어도 전기 쌍극자의 정렬이 유지되는 성질이며, 이를 이용해 저항 상태를 조절하는 쌍극자 밸브를 구현했습니다.",
+        "문제, 그게 왜 문제인지": "대부분의 강유전체는 본질적으로 절연성이어서 기능이 수동적 유전체 요소에 제한됩니다. 따라서 분극을 반도체의 전기적 제어 기능과 직접 연결하는 데 어려움이 있습니다.",
+        "해결방안": "얇은 강유전성 인듐 셀레나이드에서 분극과 전계 효과에 의한 반도체 특성 변조를 결합했습니다. 또한 두 층의 쌍극자를 평행 또는 반평행으로 배치할 수 있는 접합을 만들어 게이트로 저항 상태를 조절했습니다.",
+        "결과": "게이트로 분극 이력 곡선을 조절했으며, 분극을 전환하는 데 필요한 항전기장의 조절 폭을 400 %로 보고했습니다. 두 층 접합에서는 쌍극자 배치에 따른 고저항 및 저저항 상태를 게이트로 제어했습니다.",
+        "결과에 대한 해석": "결과는 얇은 반도체에서 강유전 분극을 능동적인 소자 제어 수단으로 사용할 수 있음을 보여줍니다. 비휘발성 전기 프로그래밍 소자로 이어질 가능성을 제시하지만, 초록에는 동작 수명이나 상태 유지 시간에 관한 검증 결과가 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-80577-7",
+      "source_kind": "crossref",
+      "abstract_sha256": "4cb8ffbaca62d2f0cd192ef4deb7049b16b078daae5f4357c00e4ab81133e2e1",
+      "reviewed_at": "2026-12-08T20:13:03+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "61a3a09f-b904-5513-8d8f-ee6e4b7ef779",
+      "comment_sha256": "1933bc10b76cdafb6dc7765c1eab71c6498b3def7955bd7c2df04c89bf496131",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:13:11.936Z",
+      "verified_at": "2026-12-08T20:13:12+09:00"
+    },
+    "10.1021/jacs.6c11442": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c11442",
+      "source_kind": "crossref",
+      "abstract_sha256": "f36b6d36a7d4af470719aa9a7c67488f18ef92d2b6fdda443b4844b886a88c09",
+      "reviewed_at": "2026-12-08T20:14:22+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c13017": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c13017",
+      "source_kind": "crossref",
+      "abstract_sha256": "4822a4defdd1b0f68af0f2dd8cef6b04e7bd8296363e5739b468894d10195cb1",
+      "reviewed_at": "2026-12-08T20:14:22+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c14500": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c14500",
+      "source_kind": "crossref",
+      "abstract_sha256": "45749d625705058b7022b23771cc77c2b868f9083ecb2729234b6aaa85072e44",
+      "reviewed_at": "2026-12-08T20:14:22+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c15027": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c15027",
+      "source_kind": "crossref",
+      "abstract_sha256": "a9fd154ce7c594184f2f4a90dde778fabd692eed751e72a2c78c0334c96f498c",
+      "reviewed_at": "2026-12-08T20:14:22+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c15429": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c15429",
+      "source_kind": "crossref",
+      "abstract_sha256": "cf8e78a75e7945cd3938de40f775d13ca2ac295a684ca0751e738786fec6cbbc",
+      "reviewed_at": "2026-12-08T20:14:22+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c16073": {
+      "interesting": true,
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "broken-symmetry density functional theory"
+      },
+      "review": {
+        "요약 및 설명": "바나듐 질소고정효소가 다른 질소고정효소와 다른 반응성을 보이는 전자구조적 원인을 조사했습니다. 전자밀도로 전자구조를 계산하는 밀도범함수이론을 이용해 활성 부위 보조인자와 주변 단백질의 역할을 분석했습니다.",
+        "문제, 그게 왜 문제인지": "활성 부위의 가교 탄산염 역할이 불명확하고, 휴지 상태의 전자구조에 대해서도 경쟁하는 모형들이 존재했습니다. 이러한 불확실성은 바나듐 질소고정효소의 고유한 반응성을 설명하는 데 장애가 됩니다.",
+        "해결방안": "깨진 대칭 밀도범함수이론과 분자 궤도 분석으로 휴지 상태의 전자구조, 스핀 상태별 에너지, 초기 촉매 중간체의 양성자화 및 철–수소 결합 이성질체를 비교했습니다. 탄산염을 황화물로 바꾼 계산도 수행해 가교 리간드의 영향을 분리해 살폈습니다.",
+        "결과": "바나듐 보조인자에서는 비교 대상 보조인자들에서 접근하기 어려운 추가적인 저에너지 이성질체가 가능했습니다. 양성자화와 환원은 호모큐베인이라는 입방체형 원자 집합에 집중되었으며, 탄산염을 황화물로 대체하면 가능한 이성질체 범위가 크게 좁아졌습니다.",
+        "결과에 대한 해석": "계산 결과는 탄산염, 중심 이종 금속, 단백질 환경이 함께 전자구조의 유연성과 반응 가능한 중간체를 결정한다는 설명을 뒷받침합니다. 다만 이는 조사한 상태와 이성질체에 대한 계산적 근거이며, 전체 촉매 반응 경로나 반응속도를 직접 입증한 결과는 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c16073",
+      "source_kind": "crossref",
+      "abstract_sha256": "499ad9b9eb0406455ad4a0a01965aa129f4278b8c01ea4a70850492fe0b0a8a9",
+      "reviewed_at": "2026-12-08T20:14:55+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "4b4d2b4a-bdb8-51de-8ad3-2244048c0b19",
+      "comment_sha256": "f0c24a86f4fe78b14f751dfbf65283b0d357f5596ff670e0157c33dfd53f9e81",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:14:58.620Z",
+      "verified_at": "2026-12-08T20:14:58+09:00"
+    },
+    "10.1021/jacs.6c16537": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c16537",
+      "source_kind": "crossref",
+      "abstract_sha256": "03f221acc05427ec84803edccb481f95d5cd6d12af34e1a5b239af6dfa136b89",
+      "reviewed_at": "2026-12-08T20:14:55+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c16859": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c16859",
+      "source_kind": "crossref",
+      "abstract_sha256": "76b2d75cfbf5c709d2ef30fba40891b958d8ebb65a7d6556ec450c8e04bfdd3f",
+      "reviewed_at": "2026-12-08T20:14:55+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c17874": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c17874",
+      "source_kind": "crossref",
+      "abstract_sha256": "5e9753c4b914ae78564fa31adba76d3b6d12382ef324c82560963c1249989395",
+      "reviewed_at": "2026-12-08T20:14:55+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c18284": {
+      "interesting": true,
+      "categories": [
+        "IR"
+      ],
+      "evidence": {
+        "IR": "short-wave infrared (SWIR) photodetection"
+      },
+      "review": {
+        "요약 및 설명": "단파장 적외선(SWIR) 검출에 활용할 수 있는 안티몬화인듐 콜로이드 양자점의 합성법을 연구했습니다. 양자점은 크기에 따라 광학적 특성이 달라지는 나노결정이며, 이 연구는 크고 크기가 균일한 입자를 만드는 데 초점을 맞췄습니다.",
+        "문제, 그게 왜 문제인지": "큰 양자점을 균일하게 합성하기는 여전히 어렵습니다. 공유결합이 견고하다는 인식 때문에 용해를 포함한 성장 모형이 흔히 배제되었지만, 용해를 간과하면 입자 크기 분포가 넓어지는 원인을 충분히 설명하기 어렵습니다.",
+        "해결방안": "인듐 기반 Z형 리간드, 즉 표면에서 전자쌍을 받는 결합종을 과량 넣어 화학적 식각을 유도했습니다. 흡광도로 입자 농도를 간접 추적하고, 전구체 용액의 염화인듐 농도를 높여 작은 입자가 녹고 큰 입자가 자라는 오스트발트 숙성 영역을 피했습니다.",
+        "결과": "과량의 리간드는 임계 핵 크기를 높이고 핵 수를 줄여, 온도를 높이지 않고도 더 큰 양자점의 성장을 가능하게 했습니다. 이 접근으로 성장 온도 245 °C에서 밴드갭을 파장으로 나타낸 값이 1400 nm에 이르는, 크기가 매우 균일한 양자점을 합성했습니다.",
+        "결과에 대한 해석": "결과는 이러한 공유결합 나노결정에서도 용해가 성장과 크기 분포를 좌우할 수 있음을 뒷받침합니다. 적외선용 양자점 합성에 유용한 전략이지만, 초록에는 실제 광검출 소자의 성능 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c18284",
+      "source_kind": "crossref",
+      "abstract_sha256": "5d28ad4d878cba43f6e7ae478700016aca6bde1365e701c8215dac357740af33",
+      "reviewed_at": "2026-12-08T20:14:55+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "3930e83b-23eb-5428-8dad-97036754f910",
+      "comment_sha256": "5bae5984cf7d93aa4f856012bf7162e36102bb01e92573e230b3c1d77030680d",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:15:01.030Z",
+      "verified_at": "2026-12-08T20:15:00+09:00"
+    },
+    "10.1021/jacs.6c18435": {
+      "interesting": true,
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "structure-aware machine learning"
+      },
+      "review": {
+        "요약 및 설명": "배위 착물은 금속과 리간드가 결합한 구조로, 연결 관계뿐 아니라 전자 상태와 공간 배치도 구별해야 합니다. 이 연구는 구조 기반 머신러닝과 데이터 정리에 활용할 표준 표현인 CoordRep을 제안합니다.",
+        "문제, 그게 왜 문제인지": "기존 분자 문자열, 그래프 식별자, 좌표 입력은 각각 구조의 일부만 표현합니다. 연속적인 배위 기하와 입체화학을 함께 기록하면서 원자 순서나 좌표계에 영향을 받지 않는 표현이 부족해 구조 비교와 표준화가 어렵습니다.",
+        "해결방안": "동일한 구조 상태를 하나의 결정적 기록으로 만드는 정규화, 기준 구조에서의 변형을 기록하는 연속성, 구조 정보를 독립된 필드로 나누는 조합성을 적용했습니다. 금속 환경과 리간드 및 기하 정보를 분리하여 비교와 속성 해석을 지원합니다.",
+        "결과": "삼차원 구조가 등록된 Cambridge Structural Database의 금속 포함 항목 중 741,402개에서 출처가 뒷받침하는 배위 구조를 표현하여 99.32%의 포괄률을 달성했습니다. 금속 유기 골격체 모음에서는 172,332개의 국소 금속 자리 상태에 걸친 대칭 관련 짝 관계를 확인했습니다.",
+        "결과에 대한 해석": "대규모 구조 데이터에서 표현의 적용 범위와 추적 가능성을 보여줍니다. 머신러닝에 사용할 구조 표현 기반을 제공하지만, 초록에는 예측 모델의 정확도 향상을 검증한 결과는 제시되지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c18435",
+      "source_kind": "crossref",
+      "abstract_sha256": "2b373f208b1071df3e47b7f655e511773fa56ad68d6dfdf3ffb5489dca1339e0",
+      "reviewed_at": "2026-12-08T20:15:33+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "10e90140-8e23-596b-899e-6a167cd3347a",
+      "comment_sha256": "1c8e5b08c7adfbe053653b9c03629b90af3fe6ea1f1c8ff1760b22f0b329f4dd",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:15:36.133Z",
+      "verified_at": "2026-12-08T20:15:36+09:00"
+    },
+    "10.1021/jacs.6c19260": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c19260",
+      "source_kind": "crossref",
+      "abstract_sha256": "8e1e50b1d4aee6f7dbe66e7620b228ed4412a9645c4e1f850e034180c12faa56",
+      "reviewed_at": "2026-12-08T20:15:33+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c19455": {
+      "interesting": true,
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Density functional theory (DFT) calculations"
+      },
+      "review": {
+        "요약 및 설명": "서로 거울상인 분자의 혼합물을 한쪽 거울상 이성질체가 풍부한 상태로 바꾸는 탈라세미화를 인 입체중심에 적용했습니다. 가시광선과 니켈 촉매를 이용하며, 전자구조를 계산하는 밀도범함수 이론(DFT)으로 반응 경로를 해석했습니다.",
+        "문제, 그게 왜 문제인지": "기존 광화학적 탈라세미화는 주로 탄소 입체중심에 집중되어 이종원자 입체중심의 촉매적 전환은 드물었습니다. 입체배치가 쉽게 바뀌는 중간체를 만드는 것만으로는 한쪽 이성질체를 선택적으로 축적하기 어렵습니다.",
+        "해결방안": "키랄 니켈 촉매가 이차 포스핀 옥사이드와 가역적으로 결합하도록 설계했습니다. 기전 실험과 DFT 계산을 결합하여 배위 상태에 따른 광활성화 차이, 전하 이동과 결합 절단, 라디칼의 입체배치 전환을 조사했습니다.",
+        "결과": "분자 연결 관계와 인–수소 작용기를 유지하면서 최대 96%의 분리 수율과 99% ee를 얻었습니다. ee는 두 거울상 이성질체의 비율 차이를 나타내는 지표이며, 조사 중 이성질체별 광학 순도 감소 속도에도 차이가 관찰되었습니다.",
+        "결과에 대한 해석": "결과는 촉매 결합 상태에서의 인식 차이와 광유도 입체배치 재설정이 반복되어 한쪽 이성질체를 농축한다는 모델을 지지합니다. 계산된 낮은 반전 장벽은 라디칼의 입체배치 전환 가능성과 부합하지만, 제안된 경로는 실험과 계산이 뒷받침하는 기전 모델로 해석해야 합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c19455",
+      "source_kind": "crossref",
+      "abstract_sha256": "9c0bf8f2680f86b61e07b3911af250eeeb29e5681082ac4207baafd61fb2b607",
+      "reviewed_at": "2026-12-08T20:15:33+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "ecc3bd6d-1431-5cf9-a0a7-3416200cec9c",
+      "comment_sha256": "8c3f3ff3374174613508a8f9ca436611be26874d17efdfbe08fe3448479b91be",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:15:39.837Z",
+      "verified_at": "2026-12-08T20:15:40+09:00"
+    },
+    "10.1021/jacs.6c19614": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c19614",
+      "source_kind": "crossref",
+      "abstract_sha256": "655b94bc6714edcafe05fe58203d59b107a88b4bacedfcd6e02c45b2dd61adb0",
+      "reviewed_at": "2026-12-08T20:15:33+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c19718": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c19718",
+      "source_kind": "crossref",
+      "abstract_sha256": "87f174194b69d5ea517d1af95d961f80d1aefdf0b585ab475dcc5b289effa6b1",
+      "reviewed_at": "2026-12-08T20:15:33+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c19941": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c19941",
+      "source_kind": "crossref",
+      "abstract_sha256": "8c26bf6eced004826dc5a772f90d646fe40445d13442afd52ec9b0f74c084191",
+      "reviewed_at": "2026-12-08T20:16:11+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c20375": {
+      "interesting": true,
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Density functional theory identifies Mn–Sal–OOH as the key branching intermediate"
+      },
+      "review": {
+        "요약 및 설명": "망간 살로펜 촉매를 이용해 산소 환원과 알켄의 에폭시화를 연결한 연구입니다. 에폭시화는 탄소 이중결합에 산소를 넣어 고리형 구조를 만드는 반응이며, 밀도범함수이론은 전자구조와 반응 경로를 계산하는 방법입니다.",
+        "문제, 그게 왜 문제인지": "기존 분자 산소 환원 촉매는 산소 원자를 전달할 활성 중간체보다 과산화수소를 생성하는 경향이 있습니다. 따라서 산소를 최종 산화제로 사용하더라도 원하는 에폭시화 반응으로 연결하기 어렵습니다.",
+        "해결방안": "촉매 주변에서 방향성 수소결합을 형성하는 양성자 공여체를 도입했습니다. 전기화학 측정과 계산을 결합해 반응 경로를 조사했으며, 밀도범함수이론으로 분기 중간체와 산소–산소 결합 절단에 대한 수소결합의 역할을 분석했습니다.",
+        "결과": "일반적인 양성자 공여체에서는 과산화수소 선택도가 약 96%였고 스티렌 옥사이드는 검출되지 않았습니다. 반면 특정 이미다졸륨 및 피라졸륨 매질에서는 에폭시화가 진행되었으며, 전하가 목표 생성물 형성에 사용된 비율인 패러데이 효율은 Fc+/Fc 기준 −0.75 V에서 최대 42%였습니다.",
+        "결과에 대한 해석": "계산은 Mn–Sal–OOH를 핵심 분기 중간체로 지목하며, 방향성 수소결합이 산소–산소 결합 절단과 산소 전달 활성종 형성을 촉진함을 시사합니다. 이는 촉매 주변의 상호작용 설계로 생성물 경로를 바꿀 수 있음을 보여주지만, 모든 알켄이나 촉매에 대한 일반성까지 입증한 것은 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c20375",
+      "source_kind": "crossref",
+      "abstract_sha256": "689eb12570961668b032797b1c1bd2f59c643a388dafd3d1cba8e234720b497b",
+      "reviewed_at": "2026-12-08T20:16:11+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "7eb4f2a2-fed1-55f2-9516-fe5488a3bb1b",
+      "comment_sha256": "eabca6483a12a1cdb8b588d5690fbe6f62ff843ced68b107d271169d0f1de2c5",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:16:14.298Z",
+      "verified_at": "2026-12-08T20:16:14+09:00"
+    },
+    "10.1021/jacs.6c20557": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c20557",
+      "source_kind": "crossref",
+      "abstract_sha256": "94e1c98e159a6dbc36ddbf95c290d8c7509f1e24781d4a9da4a83e2002114b36",
+      "reviewed_at": "2026-12-08T20:16:11+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c20560": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c20560",
+      "source_kind": "crossref",
+      "abstract_sha256": "f2464359769ed515189095845b2c91eae218de3d00f356439448fe6be54f3c81",
+      "reviewed_at": "2026-12-08T20:16:11+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c20738": {
+      "interesting": true,
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "compute pore-averaged NICS using density functional theory"
+      },
+      "review": {
+        "요약 및 설명": "불규칙한 나노다공성 탄소에서 핵 비의존 화학적 이동(NICS)을 결정하는 구조적 요인을 계산한 연구입니다. NICS는 주변 전자들의 자기적 반응을 나타내는 지표이며, 밀도범함수이론은 전자구조를 계산하는 방법입니다.",
+        "문제, 그게 왜 문제인지": "탄소의 구조적 무질서는 원자 수준의 구조 분석을 어렵게 합니다. 흡착 분자의 핵자기공명 화학적 이동을 구조 탐침으로 사용할 수 있지만, 실제 무질서 탄소에서 NICS와 구조의 관계가 불명확해 측정값 해석에 한계가 있었습니다.",
+        "해결방안": "분자동역학으로 생성하고 표면을 패시베이션한 무질서 탄소 구조에 밀도범함수이론을 적용해 기공 평균 NICS를 계산했습니다. 구조 지표와의 상관관계를 살피고, 자기 차폐를 국소 및 비국소 기여로 나누어 지배 요인을 분석했습니다.",
+        "결과": "계산은 상용 나노다공성 탄소에서 관찰되는 음의 값을 재현했습니다. 탄소 도메인 면적과의 상관관계는 중간 정도였고 이종 원자 함량 및 고리 구조 비율과의 상관관계는 약했으며, 전체 골격의 벌크 자기 감수성이 기공 평균 응답을 지배했습니다.",
+        "결과에 대한 해석": "자기 감수성은 물질이 외부 자기장에 반응하는 정도를 뜻합니다. 결과는 NICS를 개별 방향족 영역의 국소 탐침보다 골격 전체의 집단적 자기 반응을 반영하는 지표로 해석해야 함을 보여주며, 구조와 성능의 연결은 향후 활용 가능성으로 제시됩니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c20738",
+      "source_kind": "crossref",
+      "abstract_sha256": "952d28de1077a015ffe42a26d0acec14c0c45a2e5a3a6c71eb95b3eb7560e87f",
+      "reviewed_at": "2026-12-08T20:16:11+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "87941a63-8079-5886-b816-1ef8fdfdbd8d",
+      "comment_sha256": "068bc4f076c0c6b885cd2a44871b24beb372dc55018f38ca14aef4c95ab1de62",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:16:16.517Z",
+      "verified_at": "2026-12-08T20:16:16+09:00"
+    },
+    "10.1021/jacs.6c21080": {
+      "interesting": true,
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Density functional theory calculations"
+      },
+      "review": {
+        "요약 및 설명": "세륨이 도핑된 황화칼슘 나노결정에서 개별 도펀트와 주변 격자 변형을 직접 관찰한 연구입니다. 다중슬라이스 전자 타이코그래피는 전자 회절 정보를 이용해 시료의 원자 구조를 재구성하는 영상 기법입니다.",
+        "문제, 그게 왜 문제인지": "고체 내부의 개별 희토류 도펀트를 직접 영상화하기 어려워, 도펀트 배치와 농도가 국소 원자 구조에 미치는 영향을 규명하는 데 한계가 있었습니다. 이러한 관계는 양자 소재의 구조를 이해하고 설계하는 데 중요합니다.",
+        "해결방안": "전자 타이코그래피로 도펀트 위치와 주변 변형을 측정하고, 밀도범함수이론으로 변형의 원인을 해석했습니다. 밀도범함수이론은 전자 밀도를 바탕으로 물질의 전자 구조를 계산하는 방법입니다.",
+        "결과": "0.1% Ce에서 개별 도펀트는 ∼25% 향상된 위상 대비를 보였으며, 도펀트 자리에는 ∼1.5% 팽창, 최근접 이웃 자리에는 ∼1% 압축이 관찰됐습니다. 계산은 이러한 변형을 도펀트와 주변 칼슘 이온 사이의 정전기적 반발로 설명했습니다. 0.5% Ce에서는 같은 원자 열 내부의 원자 쌍이 반대 방향으로 횡변위하는 결함을 관찰했고, 최근접 이웃 투영 거리의 변동은 무도핑 시 0.8%에서 1.5% Ce일 때 6.2%로 증가했습니다.",
+        "결과에 대한 해석": "도펀트의 배치와 농도에 따른 국소 변형 및 격자 무질서의 관계를 원자 수준에서 제시했습니다. 양자 응용을 위한 나노결정 설계에 참고할 수 있지만, 실제 소자의 성능 향상은 이 초록에서 검증되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c21080",
+      "source_kind": "crossref",
+      "abstract_sha256": "bf4246b09103f7df9146b27b3ec5c904b6da092a91a875101e92563bb3994d9d",
+      "reviewed_at": "2026-12-08T20:16:39+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "6e80fa03-ad39-5751-a2ec-80abbda0ba89",
+      "comment_sha256": "70faff841a8d2de9849163b8d1f103597d1fcccaf672e25f387a8ad6d0c152f4",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:16:42.232Z",
+      "verified_at": "2026-12-08T20:16:42+09:00"
+    },
+    "10.1021/jacs.6c21160": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c21160",
+      "source_kind": "crossref",
+      "abstract_sha256": "6570f88e05dd60fb5752d524e3e09764b830f8fe4e963a39758e2badc858fb65",
+      "reviewed_at": "2026-12-08T20:16:39+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c21959": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c21959",
+      "source_kind": "crossref",
+      "abstract_sha256": "0f7691efc6506111065f55158d987ed9383056b837a2733bf5cbee66b4dee9ef",
+      "reviewed_at": "2026-12-08T20:16:39+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c22013": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c22013",
+      "source_kind": "crossref",
+      "abstract_sha256": "42e2fdce15f3678605d4850fc1e01abe696b655d393062fe80b4bbff35fe33ea",
+      "reviewed_at": "2026-12-08T20:16:39+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c23124": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c23124",
+      "source_kind": "crossref",
+      "abstract_sha256": "32a27d50790a75dc735c6f9207ce83d70fc323161a592e97ad276384ab0cedf7",
+      "reviewed_at": "2026-12-08T20:16:39+09:00",
+      "generated_by": "journal-pulse-ai-v2"
     }
   },
   "last_run": {
-    "at": "2026-12-08T19:56:35+09:00",
-    "checked": 20,
-    "abstract_successes": 7,
+    "at": "2026-12-08T20:04:00+09:00",
+    "checked": 70,
+    "abstract_successes": 38,
     "interesting": [
       {
-        "doi": "10.1038/s41467-026-79147-8",
-        "title": "The vicious cycle of extreme cold and global disparities in heating-related carbon emissions"
+        "doi": "10.1038/s41467-026-80099-2",
+        "title": "Scalable continuous functional tensor modeling of spatial transcriptomics with ASTER"
       },
       {
-        "doi": "10.1038/s41467-026-79486-6",
-        "title": "Africa’s water revenue paradox"
+        "doi": "10.1021/jacs.6c16073",
+        "title": "Electronic Structure Origins of the Divergent Reactivity of Vanadium Nitrogenase: The Role of the Bridging Carbonate and Protein Environment"
+      },
+      {
+        "doi": "10.1021/jacs.6c18284",
+        "title": "Reversible Dissolution of Covalent III–V Nanocrystals Enables Monodisperse InSb Quantum Dots"
+      },
+      {
+        "doi": "10.1021/jacs.6c18435",
+        "title": "CoordRep: A Canonical, Continuous, and Compositional Representation for Machine Learning in Coordination Chemistry"
+      },
+      {
+        "doi": "10.1021/jacs.6c19455",
+        "title": "Catalytic Deracemization of Phosphorus Stereocenters by Coordination-Gated Photochemical Reset"
+      },
+      {
+        "doi": "10.1021/jacs.6c20375",
+        "title": "Coupling Oxygen Reduction to Alkene Epoxidation with a Manganese Salophen Catalyst"
+      },
+      {
+        "doi": "10.1021/jacs.6c20738",
+        "title": "Nucleus-Independent Chemical Shifts in Disordered Nanoporous Carbons are Governed by the Long-Range Magnetic Response of the Carbon Framework"
+      },
+      {
+        "doi": "10.1021/jacs.6c21080",
+        "title": "Resolving Rare-Earth Dopants and Local Atomic Structure in Ce-Doped CaS Nanocrystals Using Multislice Electron Ptychography"
       }
     ],
-    "not_interesting": 5,
-    "reviews": 7,
-    "verified_published": 7,
+    "not_interesting": 30,
+    "reviews": 20,
+    "verified_published": 20,
     "verified_recovered": 0,
     "skipped_comments": 0,
     "failed": [
       {
-        "doi": "10.1038/s41467-026-79438-0",
+        "doi": "10.1038/s41467-026-79900-z",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79906-7",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79928-1",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79657-5",
+        "doi": "10.1038/s41467-026-79933-4",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79951-2",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79972-x",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79985-6",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79998-1",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79658-4",
+        "doi": "10.1038/s41467-026-80040-7",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79785-y",
+        "doi": "10.1038/s41467-026-80064-z",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79787-w",
+        "doi": "10.1038/s41467-026-80096-5",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: HTTP 429; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80165-9",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79811-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79830-w",
+        "doi": "10.1038/s41467-026-80167-7",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79840-8",
+        "doi": "10.1038/s41467-026-80190-8",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80194-4",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79845-3",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+        "doi": "10.1038/s41467-026-80199-z",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: HTTP 429; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79852-4",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79856-0",
+        "doi": "10.1038/s41467-026-80218-z",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79872-0",
+        "doi": "10.1038/s41467-026-80276-3",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
       },
       {
-        "doi": "10.1038/s41467-026-79881-z",
+        "doi": "10.1038/s41467-026-80290-5",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80313-1",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80339-5",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80375-1",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80427-6",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80456-1",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80463-2",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80493-w",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80610-9",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80655-w",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80678-3",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80793-1",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-80806-z",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc07071j",
+        "reason": "publication date unverified; not treated as a new paper"
       }
     ],
     "per_journal": {
       "Nat Commun": {
-        "checked": 20,
-        "abstract_success": 7,
-        "not_interesting": 5,
-        "verified_published": 7,
-        "interesting": 2,
-        "failed": 13
+        "checked": 44,
+        "failed": 31,
+        "abstract_success": 13,
+        "not_interesting": 12,
+        "verified_published": 13,
+        "interesting": 1
+      },
+      "JACS": {
+        "checked": 25,
+        "abstract_success": 25,
+        "not_interesting": 18,
+        "interesting": 7,
+        "verified_published": 7
+      },
+      "Chem. Sci.": {
+        "checked": 1,
+        "failed": 1
       }
     },
-    "pending": 90
+    "pending": 53
   },
   "legacy_comment_ids": [
+    "14a6ff05-080e-535a-9749-9de3c8289726",
     "1a3eb8a3-fe51-4b7e-8e72-83685c267438",
+    "1e17123b-840b-582d-9aac-ac3beeb97ba7",
+    "2a7eee47-6d81-5967-ac1c-4a4a31e37063",
+    "34a48a07-42ec-54eb-8c84-e23b57f1e51d",
     "3b73ecaf-b608-4766-9572-8fcca2466134",
+    "59681137-c539-5f3d-8049-7bffa6fc0b83",
     "70caf840-5c38-49f1-a3e9-9197130c099b",
     "7e32eac0-4942-5e22-a211-f06829bac5cd",
     "a4dff003-fa40-4824-8750-835b246bffda",
+    "ab7c2708-ef1a-5b69-877f-90843c77691c",
     "c4409749-e398-4a9a-96b8-e6d9c3274bc0",
     "cbbf5c65-d9c4-4ec6-8f24-9758a14e5e61",
+    "ccceb0a6-51de-5a78-bf6f-cacd35058d8b",
     "e342103e-fd19-41da-8175-24b46bce2392",
     "faca9118-be5a-45ba-9c66-955e410868b0",
     "fff45bd2-f8c6-4eae-93bc-c7e5ec707774"
