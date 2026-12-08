@@ -408,7 +408,7 @@ def recent_publication_articles(
         if yesterday
         <= str(
             datetime.fromisoformat(article["first_collected_at"].replace("Z", "+00:00")).astimezone(SEOUL).date().isoformat()
-            if article.get("first_collected_at") and article.get("journal_short") == "Chem Sci"
+            if article.get("first_collected_at") and article.get("journal") == "Chemical Science"
             else article.get("indexed_at", "")[:10]
             if article.get("date_note") and article.get("indexed_at")
             else article.get("published_date") or ""
