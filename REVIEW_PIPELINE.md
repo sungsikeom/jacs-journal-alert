@@ -45,6 +45,7 @@ Transcripts are in the existing user's `journal-pulse-review-logs` directory.
 ## Commands
 
 ```powershell
+./scripts/install_review_pipeline.ps1
 python scripts/review_journals.py --plan
 python scripts/review_journals.py --prepare-only --retry-now
 python scripts/review_journals.py --limit 0
