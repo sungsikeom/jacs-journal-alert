@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import { createHash } from "node:crypto";
 import os from "node:os";
 import path from "node:path";
 import process from "node:process";
@@ -13,7 +14,7 @@ const configs = {
   "nature-main": { slug: "nature", output: "nature_articles.json", prefix: "s41586-", label: "Nature" },
   "nature-machine-intelligence": { slug: "natmachintell", output: "nature_machine_intelligence_articles.json", prefix: "s42256-", label: "Nature Machine Intelligence" },
   "nature-chemistry": { slug: "nchem", output: "nature_chemistry_articles.json", prefix: "s41557-", label: "Nature Chemistry", type: "article" },
-  "nature": { slug: "ncomms", output: "nature_communications_articles.json", prefix: "s41467-", label: "Nature Communications" },
+  "nature": { slug: "ncomms", output: "nature_communications_articles.json", prefix: "s41467-", label: "Nature Communications", type: "article" },
 };
 const config = configs[key];
 if (!config) throw new Error("Specify a Nature journal key: " + Object.keys(configs).join(", "));
@@ -61,6 +62,7 @@ async function readRows(page) {
     const titleNode = item.querySelector("h2 a, h3 a, h4 a") || anchor;
     const dateNode = item.querySelector("time, .c-meta__item time");
     return {
+      article_type: String(item.innerText || "").split("\n").map(s=>s.trim()).find(s=>["Article","Matters Arising","Review Article","Comment","Perspective","Editorial"].includes(s)) || "",
       href: anchor?.href || "",
       title: String(titleNode?.textContent || "").replace(/\s+/g, " ").trim(),
       date: dateNode?.getAttribute("datetime") || dateNode?.textContent || item.textContent || "",
@@ -76,10 +78,11 @@ async function stablePageRows(page, expectedCount) {
     const rawRows = await readRows(page);
     const byDoi = new Map();
     for (const row of rawRows) {
+      if(config.type==="article" && row.article_type!=="Article") throw Error("Unexpected article type in filtered publisher result: "+row.article_type);
       const doi = normalizeDoi(row.href);
       const publishedDate = parseDate(row.date);
       if (!doi.startsWith(DOI_PREFIX) || !row.title || !publishedDate) continue;
-      byDoi.set(doi, { doi, title: row.title, published_date: publishedDate, url: `https://doi.org/${doi}` });
+      byDoi.set(doi, { doi, title: row.title, published_date: publishedDate, ...(config.type==="article"?{article_type:"Article",research_article:true}:{}), url: `https://doi.org/${doi}` });
     }
     const rows = [...byDoi.values()];
     if (rows.length > best.length) best = rows;
@@ -94,6 +97,7 @@ async function stablePageRows(page, expectedCount) {
 
 async function openPage(page, pageNumber) {
   const url = new URL(BASE_URL);
+  url.searchParams.set("searchType", "journalSearch");
   url.searchParams.set("year", year);
   if (config.type) url.searchParams.set("type", config.type);
   url.searchParams.set("sort", "PubDate");
@@ -119,40 +123,69 @@ async function readOfficialTotal(page) {
 
 async function run() {
   const existing = await existingArticles();
-  const previous = JSON.parse(await fs.readFile(OUTPUT,"utf8"));
+  const inventoryRaw = await fs.readFile(OUTPUT,"utf8");
+  const inventoryHash = createHash("sha256").update(inventoryRaw).digest("hex");
+  const previous = JSON.parse(inventoryRaw);
   const lastAudit = Date.parse(previous.last_full_audit_at || "");
   const full = !overlapOnly && (!daily || !Number.isFinite(lastAudit) || Date.now()-lastAudit>=7*86400000 || previous.official_total_year!==year);
   const stopState = {last_success_date:[previous.collected_at,process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0]};
   const baseline = new Set(existing.map(a=>String(a.doi).toLowerCase()));
-  const yearDois = new Set(existing.filter(a=>String(a.published_date).startsWith(year+"-")).map(a=>String(a.doi).toLowerCase()));
+  const yearDois = new Set(existing.filter(a=>a.research_article!==false && String(a.published_date).startsWith(year+"-")).map(a=>String(a.doi).toLowerCase()));
   console.log("MODE: "+(full?"full-year audit":overlapOnly?"targeted overlap recheck; not a full-year audit":"incremental with three overlap pages"));
   if (!existing.length) throw new Error("Existing inventory is empty; audit stopped.");
   const chrome = path.join(process.env.ProgramFiles || "C:\\Program Files", "Google", "Chrome", "Application", "chrome.exe");
-  const context = await chromium.launchPersistentContext(PROFILE, {
-    executablePath: chrome, headless: true, viewport: { width: 1400, height: 1000 },
-  });
   const collected = new Map();
   const firstSeen = new Map();
   const overlaps = new Set();
   const diagnosticPath = path.join(ROOT, "diagnostics", key + "-nature-audit-" + Date.now() + ".json");
   let completedPages = 0;
   let officialTotal = null;
+  const resumeIndex = process.argv.indexOf("--resume");
+  const resume = resumeIndex >= 0 ? JSON.parse(await fs.readFile(process.argv[resumeIndex+1],"utf8")) : null;
+  if (resume) {
+    if (resume.schemaVersion !== 2 || resume.status !== "in-progress; not merged" || resume.key !== key || resume.year !== year ||
+        resume.inventoryHash !== inventoryHash || resume.full !== full || (resume.scopeType??null)!==(config.type??null) ||
+        !Number.isInteger(resume.completedPages) || resume.completedPages < 1 ||
+        !Array.isArray(resume.scanned) || resume.scanned.length !== resume.uniqueScanned)
+      throw Error("Checkpoint scope, inventory, or mode mismatch; refusing resume.");
+    for (const row of resume.scanned) {
+      if (normalizeDoi(row.doi) !== row.doi || !row.title || parseDate(row.published_date) !== row.published_date ||
+          !row.published_date.startsWith(year+"-") || collected.has(row.doi))
+        throw Error("Invalid resumed DOI row.");
+      collected.set(row.doi,row); yearDois.add(row.doi);
+    }
+    for (const [doi,n] of resume.firstSeen) firstSeen.set(doi,n);
+    for (const n of resume.overlapPages) overlaps.add(n);
+    completedPages=resume.completedPages;
+    console.log("RESUMED durable checkpoint at page "+completedPages+"; DOI="+collected.size);
+  }
   async function checkpoint(status) {
     await fs.mkdir(path.dirname(diagnosticPath), {recursive:true});
     const temp = diagnosticPath + ".tmp";
-    await fs.writeFile(temp, JSON.stringify({status, year, officialTotal, completedPages,
-      overlapPages:[...overlaps], uniqueScanned:collected.size,
-      candidates:[...collected.values()].filter(a=>!baseline.has(a.doi))},null,2)+"\n","utf8");
+    const handle = await fs.open(temp,"w");
+    try {
+      await handle.writeFile(JSON.stringify({schemaVersion:2,key,full,scopeType:config.type??null,inventoryHash,status,year,officialTotal,completedPages,
+        overlapPages:[...overlaps],uniqueScanned:collected.size,scanned:[...collected.values()],firstSeen:[...firstSeen],
+        candidates:[...collected.values()].filter(a=>!baseline.has(a.doi))},null,2)+"\n","utf8");
+      await handle.sync();
+    } finally { await handle.close(); }
+    // Keep the previous generation as well as the flushed latest generation.
+    await fs.copyFile(diagnosticPath,diagnosticPath+".previous").catch(e=>{if(e.code!=="ENOENT")throw e;});
     await fs.rename(temp,diagnosticPath);
   }
+  const context = await chromium.launchPersistentContext(PROFILE, {
+    executablePath: chrome, headless: true, viewport: { width: 1400, height: 1000 },
+  });
   try {
     const page = context.pages()[0] || await context.newPage();
     await openPage(page, 1);
     officialTotal = await readOfficialTotal(page);
     const totalPages = Math.ceil(officialTotal / PAGE_SIZE);
+    if (resume && (resume.officialTotal !== officialTotal || completedPages >= totalPages))
+      throw Error("Publisher total changed or checkpoint already finished; refusing resume.");
     console.log(config.label + ": official " + year + " count=" + officialTotal + ", pages=" + totalPages);
     let stoppedEarly = false;
-    for (let n = 1; n <= totalPages; n++) {
+    for (let n = completedPages + 1; n <= totalPages; n++) {
       if (n > 1) await openPage(page, n);
       let expected = Math.min(PAGE_SIZE, officialTotal - (n - 1) * PAGE_SIZE);
       if (n === totalPages) {
@@ -193,7 +226,7 @@ async function run() {
       }
       completedPages=n;
       console.log(n + "/" + totalPages + " page | unique=" + collected.size + " | overlap="+repeated.length);
-      if(n%25===0) await checkpoint("in-progress; not merged");
+      await checkpoint("in-progress; not merged");
       if (!full && !repeated.length) {
         const d = JournalStopPolicy.advance(stopState,rows,baseline,SCOPE_START);
         console.log("POLICY: new="+d.fresh+", newest="+d.newest+", zero_streak="+d.streak);
@@ -240,17 +273,17 @@ async function run() {
     await checkpoint("scan completed; not yet merged");
     const known = new Map(existing.map(a => [String(a.doi).toLowerCase(), a]));
     const missing = [...collected.values()].filter(a => !known.has(a.doi));
-    const localOnly = stoppedEarly ? [] : existing.filter(a => String(a.published_date).startsWith(year + "-") && !collected.has(String(a.doi).toLowerCase()));
-    console.log((stoppedEarly ? "INCREMENTAL (local-only not checked): official=" : "AUDIT: official=") + finalTotal + ", local year=" + existing.filter(a => String(a.published_date).startsWith(year + "-")).length + ", missing=" + missing.length + ", local-only=" + (stoppedEarly ? "not checked" : localOnly.length));
+    const localOnly = stoppedEarly ? [] : existing.filter(a => a.research_article!==false && String(a.published_date).startsWith(year + "-") && !collected.has(String(a.doi).toLowerCase()));
+    console.log((stoppedEarly ? "INCREMENTAL (local-only not checked): official=" : "AUDIT: official=") + finalTotal + ", local year=" + existing.filter(a => a.research_article!==false && String(a.published_date).startsWith(year + "-")).length + ", missing=" + missing.length + ", local-only=" + (stoppedEarly ? "not checked" : localOnly.length));
     console.log("Local union year count="+yearDois.size+", official year count="+finalTotal+", count gap="+(finalTotal-yearDois.size));
     for (const row of missing) console.log("MISSING " + row.published_date + " " + row.doi + " " + row.title);
     for (const row of localOnly) console.log("LOCAL_ONLY " + row.published_date + " " + row.doi);
     if (merge) {
       if (localOnly.length) throw new Error("Local-only DOI(s) require review before merge; inventory unchanged.");
-      for (const row of collected.values()) known.set(row.doi, row);
+      for (const row of collected.values()) known.set(row.doi, {...known.get(row.doi),...row});
       const articles = [...known.values()].sort((a,b) => b.published_date.localeCompare(a.published_date) || b.doi.localeCompare(a.doi));
       const payload = JSON.parse(await fs.readFile(OUTPUT, "utf8"));
-      if(payload.collected_at!==previous.collected_at) throw Error("Inventory changed during scan; refusing overwrite.");
+      if(await fs.readFile(OUTPUT,"utf8")!==inventoryRaw) throw Error("Inventory changed during scan; refusing overwrite.");
       Object.assign(payload, { collected_at: new Date().toISOString(), official_total: finalTotal, official_total_year: year, collection_mode: stoppedEarly ? (overlapOnly ? "targeted-overlap-recovery" : "date-plus-3-pages") : "full-year-audit", stopped_on_known_doi: false, ...(!stoppedEarly ? {last_full_audit_at:new Date().toISOString()} : {}), article_count: articles.length, articles });
       if (stoppedEarly && overlapOnly) console.warn("Targeted recheck complete; full-year audit remains pending.");
       const temp = OUTPUT + ".audit.tmp";

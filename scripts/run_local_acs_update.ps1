@@ -1,4 +1,6 @@
 $ErrorActionPreference = "Stop"
+. (Join-Path $PSScriptRoot "acquire_collection_lock.ps1")
+try {
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $LogPath = Join-Path $RepoRoot "diagnostics\official-publisher-update.log"
 Set-Location $RepoRoot
@@ -7,6 +9,28 @@ foreach ($name in @("ACS_CHROME_PROFILE_DIR", "SCIENCE_CHROME_PROFILE_DIR", "PUB
     if (-not [Environment]::GetEnvironmentVariable($name)) { [Environment]::SetEnvironmentVariable($name, "Default") }
 }
 $Failures = [System.Collections.Generic.List[string]]::new()
+
+# Weekdays use the four-clean-page overlap scan. Saturday is the weekly
+# full audit; Sunday retries only journals without a successful weekend audit.
+function Get-NatureCollectorArgs {
+    param([string]$Key, [string]$Inventory)
+    $now = Get-Date
+    $day = [int]$now.DayOfWeek
+    $full = $false
+    if ($day -eq 6 -or $day -eq 0) {
+        $saturday = $now.Date.AddDays($(if ($day -eq 0) { -1 } else { 0 }))
+        $payload = Get-Content -LiteralPath (Join-Path $RepoRoot $Inventory) -Raw -Encoding UTF8 | ConvertFrom-Json
+        $last = [datetimeoffset]::MinValue
+        $parsed = [datetimeoffset]::TryParse([string]$payload.last_full_audit_at, [ref]$last)
+        $full = -not ($parsed -and $last.LocalDateTime -ge $saturday -and $last.LocalDateTime -le $now)
+    }
+    if ($full) {
+        Write-Host "$Key : weekend full-year audit"
+        return @($Key, "--merge")
+    }
+    Write-Host "$Key : incremental overlap scan"
+    return @($Key, "--merge", "--overlap-only")
+}
 
 function Invoke-Collector {
     param(
@@ -65,16 +89,16 @@ try {
     Invoke-Collector -Label "Science Research Articles" -Script "scripts/receive_science_collection.mjs"
 
     Write-Host "[4/15] Nature Communications"
-    Invoke-Collector -Label "Nature Communications" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature", "--merge", "--daily")
+    Invoke-Collector -Label "Nature Communications" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature" -Inventory "data/nature_communications_articles.json")
 
     Write-Host "[5/15] Nature"
-    Invoke-Collector -Label "Nature" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-main", "--merge", "--daily")
+    Invoke-Collector -Label "Nature" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-main" -Inventory "data/nature_articles.json")
 
     Write-Host "[6/15] Nature Machine Intelligence"
-    Invoke-Collector -Label "Nature Machine Intelligence" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-machine-intelligence", "--merge", "--daily")
+    Invoke-Collector -Label "Nature Machine Intelligence" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-machine-intelligence" -Inventory "data/nature_machine_intelligence_articles.json")
 
     Write-Host "[7/15] Nature Chemistry"
-    Invoke-Collector -Label "Nature Chemistry" -Script "scripts/audit_nature_year.mjs" -CollectorArgs @("nature-chemistry", "--merge", "--daily")
+    Invoke-Collector -Label "Nature Chemistry" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-chemistry" -Inventory "data/nature_chemistry_articles.json")
 
     Write-Host "[8/15] JCTC"
     Invoke-Collector -Label "JCTC" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jctc")
@@ -120,3 +144,5 @@ try {
 finally {
     Stop-Transcript
 }
+
+} finally { if ($script:CollectionLock) { $script:CollectionLock.Dispose() } }

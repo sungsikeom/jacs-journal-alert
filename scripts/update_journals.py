@@ -358,6 +358,10 @@ def load_publisher_articles(path: Path, journal: dict[str, str], minimum: int = 
             continue
         if allowed_prefixes and not doi.startswith(allowed_prefixes):
             continue
+        # Preserve historical records in the source inventory, but publish only
+        # eligible Nature Communications research articles after reconciliation.
+        if journal["key"] == "nature-communications" and item.get("research_article") is False:
+            continue
         by_doi[doi] = {
             "doi": doi,
             "title": normalize_title(str(item.get("title") or doi)),
@@ -368,6 +372,8 @@ def load_publisher_articles(path: Path, journal: dict[str, str], minimum: int = 
             "url": f"https://doi.org/{urllib.parse.quote(doi, safe='/()')}",
             "sources": ["publisher"],
         }
+        if journal["key"] == "nature-communications" and item.get("article_type"):
+            by_doi[doi]["article_type"] = item["article_type"]
         if journal["key"] == "chemical-science":
             for field in ("date_source", "online_published_date", "issue_date", "first_collected_at"):
                 if field in item:
