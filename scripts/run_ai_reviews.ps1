@@ -44,17 +44,28 @@ try {
         $runs = gh run list --repo sungsikeom/jacs-journal-alert --workflow daily-update.yml --branch main --limit 10 --json headSha,status,conclusion,createdAt
         if ($LASTEXITCODE -ne 0) { throw 'Cannot verify GitHub Pages publication.' }
         $published = @(Get-VerifiedJournalPublications -Json ($runs -join "`n") -Commit $marker.commit -NotBefore $marker.at)
-        if ($published.Count) { break }
+        if ($published.Count) {
+            & python scripts/publication_gate.py
+            if ($LASTEXITCODE -eq 0) { break }
+        }
         if ((Get-Date) -ge $deadline) { throw 'Collection publication has not succeeded; queue retained.' }
         Start-Sleep -Seconds 10
+        git fetch origin main
+        if ($LASTEXITCODE -ne 0) { throw 'Publication refresh failed.' }
+        git rebase origin/main
+        if ($LASTEXITCODE -ne 0) { git rebase --abort; throw 'Publication update conflict; checkpoint retained.' }
     } while ($true)
     if ($VerifyOnly) {
-        python scripts/review_journals.py --plan
-        $reviewExit = $LASTEXITCODE
+        $pythonArgs = @('scripts/review_journals.py', '--plan')
     } else {
-        python scripts/review_journals.py --limit $Limit
-        $reviewExit = $LASTEXITCODE
+        $pythonArgs = @('scripts/review_journals.py', '--limit', [string]$Limit)
     }
+    $previousErrorAction = $ErrorActionPreference
+    try {
+        $ErrorActionPreference = 'Continue'
+        & python @pythonArgs 2>&1 | ForEach-Object { Write-Host $_.ToString() }
+        $reviewExit = $LASTEXITCODE
+    } finally { $ErrorActionPreference = $previousErrorAction }
     Save-ReviewCheckpoint
     git fetch origin main
     if ($LASTEXITCODE -ne 0) { throw 'Fetch before publish failed.' }

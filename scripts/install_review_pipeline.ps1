@@ -62,6 +62,10 @@ if ($LASTEXITCODE -ne 0) { throw 'Could not restore collector index after the sc
 
 $action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument ('-NoProfile -NonInteractive -ExecutionPolicy Bypass -File "' + (Join-Path $ReviewRepo 'scripts\run_ai_reviews.ps1') + '" -Limit 0') -WorkingDirectory $ReviewRepo
 Set-ScheduledTask -TaskName $taskName -Action $action | Out-Null
+$settings = (Get-ScheduledTask -TaskName $taskName).Settings
+$settings.StartWhenAvailable = $true
+$settings.ExecutionTimeLimit = 'PT4H'
+Set-ScheduledTask -TaskName $taskName -Settings $settings | Out-Null
 $cache = Join-Path (Split-Path $PSScriptRoot -Parent) 'data\abstract_cache.json'
 $targetCache = Join-Path $ReviewRepo 'data\abstract_cache.json'
 if ((Test-Path -LiteralPath $cache) -and !(Test-Path -LiteralPath $targetCache)) { Copy-Item -LiteralPath $cache -Destination $targetCache }

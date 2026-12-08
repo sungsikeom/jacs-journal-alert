@@ -5,6 +5,11 @@ The successful official collector also triggers that same task. The collector
 records its commit only after all collectors and the inventory push succeed.
 The runner waits for a successful Pages workflow, prevents concurrent execution,
 and checkpoints any interrupted run before updating its checkout.
+It also compares the live DOI, title, journal and publication-date inventory with
+the review checkout before starting, so an older successful build cannot admit
+an unpublished inventory.
+Missed runs start when Desktop01 becomes available. The review task allows up
+to four hours for a recovered backlog and retains its IgnoreNew overlap policy.
 
 ## Processing and data protection
 
@@ -36,6 +41,8 @@ precedence over short metadata descriptions. Short teasers, terminal ellipses,
 challenge pages and incomplete records are rejected and retried with backoff.
 No CAPTCHA solver, paywall bypass, credential extraction or cookie copying is
 used. The browser collection scripts and normal publisher profiles are preserved.
+Up to two source requests run together; generation batches at most five papers.
+Publication, ownership checks and durable outcomes remain individual per DOI.
 
 Verified abstract text is cached privately in ignored
 `data/abstract_cache.json`. Full abstracts are not published to GitHub Pages.
