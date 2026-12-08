@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-08T11:33:21+09:00",
+  "checked_at": "2026-12-08T12:05:27+09:00",
   "journal_count": 12,
-  "new_count": 14,
+  "new_count": 15,
   "total_count": 30097,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
@@ -12,6 +12,19 @@
   "scope_end": "2026-12-08",
   "source_mode": "publisher-only",
   "articles": [
+    {
+      "doi": "10.1039/d6sc06692e",
+      "title": "Heme sequestration and signaling in molecular condensates",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-08T03:01:51Z",
+      "url": "https://doi.org/10.1039/d6sc06692e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
     {
       "doi": "10.1039/d6sc06629a",
       "title": "Desolvation-Driven Transformation in Pillared MOFs: From Close to Open Zinc Paddle-Wheel",
@@ -1368,19 +1381,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-12-02T07:11:18Z",
       "url": "https://doi.org/10.1039/d6sc07149j",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc06692e",
-      "title": "Heme sequestration and signaling in molecular condensates",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-12-01T21:29:18Z",
-      "url": "https://doi.org/10.1039/d6sc06692e",
       "sources": [
         "crossref-fallback"
       ],
@@ -362647,6 +362647,7 @@
     }
   ],
   "new_dois": [
+    "10.1039/d6sc06692e",
     "10.1039/d6sc06629a",
     "10.1039/d6sc05102b",
     "10.1039/d6sc06912f",
