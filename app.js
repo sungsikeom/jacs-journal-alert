@@ -51,6 +51,9 @@ let visibleCount = pageSize;
 let activeProfile = null;
 let profileState = { read: {}, interesting: {}, notInteresting: {}, saved: {}, savedGroups: [], comments: {} };
 let sharedComments = {};
+let sharedCommentsReady = false;
+let aiFeed = {items: {}, last_run: null};
+let aiFeedAvailable = false;
 let profileStateMutationVersion = 0;
 let profileStateSyncPromise = null;
 let profileStateSyncProfileId = null;
@@ -71,6 +74,70 @@ const profileStateKey = id => `${PROFILE_STATE_PREFIX}${id}`;
 function normalizeProfileId(value) {
   return String(value || '').trim().normalize('NFKC').toLocaleLowerCase('ko-KR');
 }
+
+const AI_SETTINGS_PREFIX = 'journalPulseAISettings:v1:';
+const aiSettingsDialog = document.querySelector('#ai-settings-dialog');
+const aiReviewCheckbox = document.querySelector('#ai-show-review');
+const aiInterestCheckbox = document.querySelector('#ai-show-interest');
+const aiSettingsButton = document.querySelector('#ai-settings-button');
+const AI_HEADINGS = ['요약 및 설명', '문제, 그게 왜 문제인지', '해결방안', '결과', '결과에 대한 해석'];
+
+function aiSettings() {
+  if (!activeProfile) return {review: false, interest: false};
+  try {
+    const saved = JSON.parse(localStorage.getItem(AI_SETTINGS_PREFIX + normalizeProfileId(activeProfile.name)) || '{}');
+    return {review: saved.review === true, interest: saved.interest === true};
+  } catch { return {review: false, interest: false}; }
+}
+function saveAISettings() {
+  if (!activeProfile) return;
+  localStorage.setItem(AI_SETTINGS_PREFIX + normalizeProfileId(activeProfile.name), JSON.stringify({review: aiReviewCheckbox.checked, interest: aiInterestCheckbox.checked}));
+  updateAISettingsButton();
+  render(search.value);
+}
+function updateAISettingsButton() {
+  aiSettingsButton.textContent = aiSettings().review ? '설정 · AI 리뷰 ON' : '설정 · AI 리뷰 OFF';
+}
+function updateAIStatus() {
+  const r = aiFeed.last_run;
+  document.querySelector('#ai-review-status').textContent = r
+    ? '최근 리뷰 점검: ' + new Date(r.at).toLocaleString('ko-KR') + ' · 생성 ' + r.reviews + '편 · 보류 ' + r.pending + '편 · 오류 ' + (r.failed || []).length + '건'
+    : aiFeedAvailable ? '아직 자동 리뷰 실행 기록이 없습니다.' : '자동 리뷰 데이터를 불러오지 못했습니다.';
+}
+function aiArticleMarkup(article, comments) {
+  if (!sharedCommentsReady || comments.length) return '';
+  const settings = aiSettings();
+  const entry = aiFeed.items?.[String(article.doi).toLowerCase()];
+  if (!entry) return '';
+  const manual = Boolean(profileState.interesting?.[article.doi] || profileState.notInteresting?.[article.doi]);
+  const classification = settings.interest && !manual
+    ? '<p class="ai-classification">' + (entry.interesting ? 'AI 관심 분야 · ' + escapeHtml((entry.categories || []).join(', ')) : 'AI 분류 · 관심 분야 아님') + '</p>'
+    : '';
+  const review = settings.review && entry.review
+    ? '<details class="ai-review"><summary>AI 간단 리뷰 · Abstract 기반</summary>' + AI_HEADINGS.map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(entry.review[h]) + '</p></section>').join('') + '<p class="ai-review-note">AI 생성 리뷰 · 출판사 Abstract 기반 · 원문 확인 권장</p></details>'
+    : '';
+  return classification + review;
+}
+aiSettingsButton.addEventListener('click', () => {
+  if (!activeProfile) return;
+  const settings = aiSettings();
+  aiReviewCheckbox.checked = settings.review;
+  aiInterestCheckbox.checked = settings.interest;
+  document.querySelector('#ai-settings-profile').textContent = '현재 아이디: ' + activeProfile.name;
+  updateAIStatus();
+  aiSettingsDialog.showModal();
+});
+aiReviewCheckbox.addEventListener('change', saveAISettings);
+aiInterestCheckbox.addEventListener('change', saveAISettings);
+document.querySelector('#ai-settings-close').addEventListener('click', () => aiSettingsDialog.close());
+document.querySelector('#ai-settings-done').addEventListener('click', () => aiSettingsDialog.close());
+fetch('./data/ai_reviews.json', {cache: 'no-store'})
+  .then(r => { if (!r.ok) throw new Error('AI feed unavailable'); return r.json(); })
+  .then(data => {
+    if (data.version !== 1 || !data.items || typeof data.items !== 'object') throw new Error('Invalid AI feed');
+    aiFeed = data; aiFeedAvailable = true; updateAIStatus(); render(search.value);
+  })
+  .catch(() => { aiFeedAvailable = false; updateAIStatus(); });
 
 function profileAuthor(value) {
   let hash = 2166136261;
@@ -296,6 +363,7 @@ async function migrateCommentOwnership() {
 }
 
 async function syncSharedComments() {
+  sharedCommentsReady = false;
   try {
     await migrateCommentOwnership();
   } catch (error) {
@@ -308,6 +376,7 @@ async function syncSharedComments() {
       data = await commentRequest();
       indexSharedComments(data.comments);
     }
+    sharedCommentsReady = true;
   } catch (error) {
     console.error('Shared comments unavailable:', error);
   }
@@ -406,6 +475,7 @@ function closeSaveDialog() {
 
 function render(query = '') {
   updateSavedCount();
+  updateAISettingsButton();
   const needle = query.trim().toLowerCase();
   const matchingRows = [...payload.articles]
     .filter(article => String(article.published_date || '') >= publicationCutoff(article))
@@ -436,6 +506,7 @@ function render(query = '') {
       <div class="article-main"><span class="number">${String(index + 1).padStart(2, '0')}</span><div class="article-copy"><a class="article-title" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer"><h3>${escapeHtml(article.title)}${isNew ? '<span class="new-badge">NEW</span>' : ''}</h3></a><div class="meta"><span class="article-journal">${escapeHtml(journalDisplayName(article.journal_short))}</span><span>${escapeHtml(articleDateLabel(article))}</span><span class="doi">${escapeHtml(article.doi)}</span><div class="article-toolbar"><div class="article-actions"><label><input type="checkbox" class="read-toggle" data-doi="${escapeHtml(article.doi)}"${isRead ? ' checked' : ''}> 살펴봄</label><button type="button" class="interest-toggle${isInteresting ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${isInteresting}">★ 관심 있음</button><button type="button" class="not-interest-toggle${isNotInteresting ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${isNotInteresting}">관심 없음</button><button type="button" class="save-toggle${savedGroup ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${Boolean(savedGroup)}">${savedGroup ? `✓ 저장 · ${escapeHtml(savedGroup.name)}` : '＋ 저장'}</button></div><button type="button" class="comment-toggle" data-doi="${escapeHtml(article.doi)}">댓글${comments.length ? ` ${comments.length}` : ''}</button></div></div></div><a class="article-open" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer" aria-label="논문 열기">→</a></div>
       <form class="comment-form is-collapsed" data-doi="${escapeHtml(article.doi)}"><span>${escapeHtml(activeProfile?.author || '익명')}</span><textarea name="comment" maxlength="5000" rows="5" placeholder="논문 요약이나 설명을 여러 줄로 남겨보세요"></textarea><button type="submit">저장</button><small class="comment-hint">최대 5,000자 · Ctrl+Enter로 저장</small><small class="comment-feedback" aria-live="polite"></small></form>
       ${commentsMarkup}
+      ${aiArticleMarkup(article, comments)}
     </div>`;
   }).join('');
   container.hidden = rows.length === 0;

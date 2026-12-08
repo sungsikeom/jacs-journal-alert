@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="주요 화학·과학 저널의 논문 제목과 DOI를 매일 확인합니다.">
   <title>Journal Pulse · Chemistry &amp; Science</title>
-  <link rel="stylesheet" href="styles.css?v=20260824-2">
+  <link rel="stylesheet" href="styles.css?v=20261208-ai1">
 </head>
 <body>
   <main>
@@ -19,6 +19,7 @@
         <span class="status-dot"></span>
         <div><strong id="status-label">확인 중</strong><small id="checked-at">데이터를 불러오고 있습니다</small></div>
         <div class="profile-actions">
+          <button id="ai-settings-button" class="profile-reset" type="button">설정 · AI 리뷰</button>
           <button id="profile-reset" class="profile-reset" type="button">아이디 재설정</button>
           <button id="saved-library-button" class="saved-library-button" type="button">저장된 논문 <span id="saved-count">0</span></button>
         </div>
@@ -156,7 +157,21 @@
       </div>
     </form>
   </dialog>
+  <dialog id="ai-settings-dialog" class="ai-settings-dialog" aria-labelledby="ai-settings-title">
+    <div class="library-shell">
+      <header class="dialog-heading">
+        <div><p class="eyebrow">AI REVIEW SETTINGS</p><h2 id="ai-settings-title">AI 논문 리뷰 설정</h2></div>
+        <button id="ai-settings-close" class="dialog-close" type="button" aria-label="설정 닫기">×</button>
+      </header>
+      <p id="ai-settings-profile" class="dialog-summary"></p>
+      <label class="ai-setting-row"><input id="ai-show-review" type="checkbox"> AI 간단 리뷰 표시</label>
+      <label class="ai-setting-row"><input id="ai-show-interest" type="checkbox"> AI 관심 분야 분류 표시</label>
+      <p class="dialog-summary">설정은 현재 브라우저의 아이디별로 저장됩니다. OFF는 표시만 숨기며, 기존 댓글과 관심·저장·살펴봄 기록은 변경하지 않습니다.</p>
+      <p id="ai-review-status" class="dialog-summary" aria-live="polite"></p>
+      <div class="save-dialog-actions"><button id="ai-settings-done" class="dialog-primary" type="button">완료</button></div>
+    </div>
+  </dialog>
   <footer>Independent literature alert · Metadata from publisher pages and Crossref · Not affiliated with the monitored publishers</footer>
-  <script src="app.js?v=20260826-1"></script>
+  <script src="app.js?v=20261208-ai1"></script>
 </body>
 </html>

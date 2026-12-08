@@ -101,6 +101,7 @@ jobs:
           cp index.html styles.css app.js _site/
           mkdir _site/data
           cp data/articles.json _site/data/
+          cp data/ai_reviews.json _site/data/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

@@ -85,3 +85,9 @@ Crossref 기반 저널은 `scripts/update_journals.py`의 `JOURNALS` 목록에 �
 ## 데이터 출처와 고지
 
 Article inclusion and displayed metadata are collected from official publisher result pages in a user's local Chrome. This is an independent literature alert service and is not affiliated with or endorsed by the monitored publishers. Journal names and article titles belong to their respective owners.
+
+## AI 간단 리뷰 (별도 데이터)
+
+상단 설정에서 현재 아이디의 리뷰 및 AI 관심 분류 표시를 각각 켜거나 끌 수 있습니다. 기본값은 OFF이며 현재 브라우저의 아이디별 저장입니다. 공유 댓글 서버 또는 수동 관심·저장·살펴봄 기록에는 쓰지 않습니다. AI 제안은 공유 댓글이 이미 있는 논문에는 표시하지 않습니다. OFF는 표시 제어이며 전역 리뷰 생성 작업 자체를 중단하지 않습니다.
+
+Desktop01의 독립 작업용 복제본에서 scripts/run_ai_reviews.ps1을 예약 실행합니다. 최초 실행은 정확한 발행일이 오늘 또는 어제인 논문을 대상으로 하며 이후에는 이전 인벤토리에 없었던 DOI와 미처리 대기열을 대상으로 합니다. 사이트 NEW 배지(최근 발행/색인 기준)와 실제 신규 DOI는 별도로 관리합니다. DOI 출판사 페이지에서 명시적 Abstract를 읽지 못하면 리뷰를 생성하지 않고 보류합니다. 댓글 조회 실패 시에도 생성하지 않습니다. Nature 계열은 모두, 나머지는 관심 분야만 다섯 항목 한국어 리뷰를 작성합니다. Codex CLI 로그인과 Desktop01 사용자 세션이 필요합니다. 기본 한 번에 20편, 실패 DOI는 재시도됩니다. 공개 데이터에는 개인 프로필, 댓글 원문, Abstract 원문 또는 인증 정보가 들어가지 않습니다.
