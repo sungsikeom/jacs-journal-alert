@@ -15,18 +15,20 @@ function Invoke-Collector {
         [int]$IdleTimeoutMs = 180000
     )
 
-    $Listener = Get-NetTCPConnection -LocalPort 47821,47822,47823 -State Listen -ErrorAction SilentlyContinue
-    if ($Listener) {
-        throw "A journal receiver is already running on port $($Listener.LocalPort -join ', ')."
-    }
-
     Write-Host "Collecting $Label from its official publisher page"
     $previousIdleTimeout = $env:PUBLISHER_IDLE_TIMEOUT_MS
     try {
+        $Listener = Get-NetTCPConnection -LocalPort 47821,47822,47823 -State Listen -ErrorAction SilentlyContinue
+        if ($Listener) { throw "A journal receiver is already running on port $($Listener.LocalPort -join ', ')." }
         $env:PUBLISHER_IDLE_TIMEOUT_MS = [string]$IdleTimeoutMs
-        & node $Script @CollectorArgs
-        if ($LASTEXITCODE -ne 0) {
-            throw "$Label collector failed with exit code $LASTEXITCODE."
+        $oldPreference = $ErrorActionPreference
+        try {
+            $ErrorActionPreference = "Continue"
+            & node $Script @CollectorArgs 2>&1 | ForEach-Object { Write-Host $_.ToString() }
+            $collectorExit = $LASTEXITCODE
+        } finally { $ErrorActionPreference = $oldPreference }
+        if ($collectorExit -ne 0) {
+            throw "$Label collector failed with exit code $collectorExit."
         }
     }
     catch {
@@ -47,6 +49,11 @@ New-Item -ItemType Directory -Force (Split-Path $LogPath) | Out-Null
 Start-Transcript -Path $LogPath -Append
 try {
     Write-Host "[1/15] Updating the local repository"
+    $env:GIT_TERMINAL_PROMPT = "0"
+    git diff --cached --quiet
+    if ($LASTEXITCODE -ne 0) { throw "Existing staged changes; refusing automatic commit." }
+    gh auth status
+    if ($LASTEXITCODE -ne 0) { throw "GitHub authentication required." }
     git pull --ff-only
     if ($LASTEXITCODE -ne 0) { throw "Git pull failed." }
 
@@ -86,26 +93,11 @@ try {
     Write-Host "[13/15] Chemical Science"
     Invoke-Collector -Label "Chemical Science" -Script "scripts/audit_rsc_issues.mjs" -CollectorArgs @("--merge")
 
-    Write-Host "[14/15] Building publisher-only site data"
-    & py -3 scripts/update_journals.py `
-        --acs-file data/acs_articles.json `
-        --science-file data/science_articles.json `
-        --nature-file data/nature_communications_articles.json `
-        --nature-main-file data/nature_articles.json `
-        --nature-machine-intelligence-file data/nature_machine_intelligence_articles.json `
-        --nature-chemistry-file data/nature_chemistry_articles.json `
-        --jctc-file data/jctc_articles.json `
-        --jcim-file data/jcim_articles.json `
-        --jpcl-file data/jpcl_articles.json `
-        --jcc-file data/jcc_articles.json `
-        --angew-file data/angew_articles.json `
-        --chemical-science-file data/chemical_science_articles.json
-    if ($LASTEXITCODE -ne 0) { throw "Publisher inventory merge failed." }
-
-    Write-Host "[15/15] Publishing changed inventories"
+    Write-Host "[14/15] Preparing official inventories (GitHub Actions builds site data)"
     git add data/acs_articles.json data/science_articles.json data/nature_communications_articles.json data/nature_articles.json data/nature_machine_intelligence_articles.json data/nature_chemistry_articles.json `
-        data/jctc_articles.json data/jcim_articles.json data/jpcl_articles.json data/jcc_articles.json data/angew_articles.json data/chemical_science_articles.json `
-        data/articles.json data/seen_dois.json
+        data/jctc_articles.json data/jcim_articles.json data/jpcl_articles.json data/jcc_articles.json data/angew_articles.json data/chemical_science_articles.json
+    if ($LASTEXITCODE -ne 0) { throw "Inventory staging failed." }
+    Write-Host "[15/15] Publishing changed inventories"
     if (git diff --cached --quiet) {
         Write-Host "No publisher metadata changes were found."
         if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
@@ -115,7 +107,7 @@ try {
     $Date = Get-Date -Format "yyyy-MM-dd"
     git commit -m "Update official publisher inventories ($Date)"
     if ($LASTEXITCODE -ne 0) { throw "Git commit failed." }
-    git push
+    git -c credential.interactive=never push
     if ($LASTEXITCODE -ne 0) { throw "Git push failed; local commit retained." }
     if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
 }

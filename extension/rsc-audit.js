@@ -52,8 +52,17 @@
     if(!kind)throw Error("Unexpected RSC page "+location.pathname);
     set("reading "+kind);
     let raw,last="",stable=0;
-    for(let i=0;i<30;i++){
-      if(/not found|access denied|security check|just a moment|잠시만 기다리십시오/i.test(document.title))throw Error("Publisher page unavailable: "+document.title);
+    // Allow the ordinary browser to finish a temporary publisher interstitial.
+    // Never interact with or bypass a publisher verification challenge.
+    const deadline=Date.now()+90000;
+    let challengeSeen=false;
+    while(Date.now()<deadline){
+      if(/not found|access denied|forbidden/i.test(document.title))throw Error("Publisher page unavailable: "+document.title);
+      if(/security check|just a moment|잠시만 기다리십시오|verify you are human|checking your browser/i.test(document.title)){
+        challengeSeen=true;stable=0;last="";
+        set("Waiting for normal publisher access; manual verification may be required");
+        await new Promise(r=>setTimeout(r,2000));continue;
+      }
       raw=read();
       const ready=kind==="browse"?(raw.issueLinks.length>0||raw.yearLinks.length>0):raw.cards>0;
       const sig=ready?JSON.stringify(raw):"";
@@ -61,7 +70,7 @@
       if(stable>=2)break;
       await new Promise(r=>setTimeout(r,1000));
     }
-    if(stable<2)throw Error("Page did not stabilize: "+kind);
+    if(stable<2)throw Error(challengeSeen?"Publisher verification did not complete; manual access required":"Page did not stabilize: "+kind);
     if(kind!=="browse"&&(raw.unresolved.length||!raw.rows.length))throw Error("Unresolved card(s): "+JSON.stringify(raw.unresolved.slice(0,3)));
     if(kind==="latest"&&raw.rows.some(r=>!r.published_date))throw Error("Latest article missing exact date.");
     if(kind==="issue"&&raw.dates.length!==1)throw Error("Issue date ambiguous: "+JSON.stringify(raw.dates));
