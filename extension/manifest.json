@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Journal Alert Collector",
-  "version": "2.1.8",
+  "version": "2.1.9",
   "description": "Collect journal results from normal user-opened publisher pages.",
   "permissions": [
     "storage",
@@ -51,7 +51,6 @@
         "https://pubs.acs.org/jctcce/search-results*",
         "https://pubs.acs.org/jcisd8/search-results*",
         "https://pubs.acs.org/jpclcd/search-results*",
-        "https://pubs.rsc.org/*",
         "https://onlinelibrary.wiley.com/action/doSearch*"
       ],
       "js": [
@@ -66,8 +65,7 @@
       ],
       "js": [
         "rsc-probe.js",
-        "rsc-audit.js",
-        "rsc-detail.js"
+        "rsc-audit.js"
       ],
       "run_at": "document_idle"
     }

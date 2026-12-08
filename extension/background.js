@@ -185,8 +185,15 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
   if (message?.type === "rsc-audit") {
     const url = parseCollectorUrl(sender?.url || sender?.tab?.url);
-    if (url?.origin !== "https://pubs.rsc.org" || url.hash !== "#rsc-audit" || !["batch","error"].includes(message.action)) {
+    if (url?.origin !== "https://pubs.rsc.org" || url.hash !== "#rsc-audit" || !["active","batch","error"].includes(message.action)) {
       sendResponse({ok:false,error:"Invalid RSC audit sender"}); return false;
+    }
+    if(message.action==="active"){
+      url.hash="";
+      fetch(`${PUBLISHER_RECEIVER}/rsc-audit/active?url=${encodeURIComponent(url.href)}`)
+        .then(async r=>{const payload=await r.json();sendResponse({ok:r.ok,payload});})
+        .catch(()=>sendResponse({ok:false,payload:{active:false}}));
+      return true;
     }
     armCollectorCleanup(sender).catch(console.warn);
     fetch(`${PUBLISHER_RECEIVER}/rsc-audit/${message.action}`,{

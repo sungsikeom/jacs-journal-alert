@@ -34,6 +34,14 @@ let timer,closing=false;
 function close(code){if(closing)return;closing=true;clearInterval(timer);process.exitCode=code;console.log("REPORT: "+report);console.log(applyMerge&&code===0?"MERGE COMPLETE":"Inventory unchanged on read-only or failed scan.");setTimeout(()=>{server.close();server.closeAllConnections?.();},500);}
 const server=http.createServer(async(req,res)=>{
  try{
+  if(req.method==="GET"&&req.url.startsWith("/rsc-audit/active?")){
+    let active=false;
+    try{
+      const u=canonical(new URL(req.url,"http://127.0.0.1").searchParams.get("url"));
+      active=!closing&&u===expected&&!seen.has(u);
+    }catch{}
+    reply(res,200,{active});return;
+  }
   if(req.method!=="POST"||!["/rsc-audit/batch","/rsc-audit/error"].includes(req.url)){reply(res,404,{error:"Not found"});return;}
   const chunks=[];let n=0;for await(const c of req){n+=c.length;if(n>5e6)throw Error("Batch too large");chunks.push(c);}
   const b=JSON.parse(Buffer.concat(chunks));last=Date.now();

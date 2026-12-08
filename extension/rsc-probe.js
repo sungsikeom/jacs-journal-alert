@@ -1,5 +1,6 @@
 // Manual, read-only inspection in a normally opened publisher tab.
 (() => {
+  if (location.hash !== "#rsc-probe") return;
   if (!/^\/(?:sc\/|en\/content\/articlelanding\/|content\/articlelanding\/)/i.test(location.pathname)) return;
   if (document.getElementById("journal-rsc-probe")) return;
   const button=document.createElement("button");

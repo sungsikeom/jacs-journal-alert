@@ -1,6 +1,13 @@
 // Read-only RSC scan: online dates and issue dates are deliberately separate.
 (async()=>{
   if(location.hash!=="#rsc-audit")return;
+  // A stale marked tab or extension reload is not permission to start a scan.
+  const active=await new Promise(resolve=>chrome.runtime.sendMessage({type:"rsc-audit",action:"active"},r=>{
+    if(chrome.runtime.lastError)resolve(false);
+    else resolve(r?.ok&&r.payload?.active===true);
+  }));
+  if(!active)return;
+  if(document.getElementById("journal-rsc-active-audit"))return;
   const base="https://pubs.rsc.org";
   const browse=base+"/sc/issue/browse-by-year";
   const clean=s=>String(s||"").replace(/\s+/g," ").trim();
@@ -12,6 +19,7 @@
     return [m[3],"january february march april may june july august september october november december".split(" ").indexOf(m[2].toLowerCase())+1,m[1]].map(v=>String(v).padStart(2,"0")).join("-");
   };
   const status=document.createElement("div");
+  status.id="journal-rsc-active-audit";
   status.style.cssText="position:fixed;bottom:16px;right:16px;z-index:2147483647;background:white;color:#123;border:2px solid #246;padding:12px;border-radius:8px;font:14px Arial";
   document.body.append(status);
   const set=s=>status.textContent="RSC read-only audit: "+s;
