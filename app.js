@@ -61,7 +61,7 @@ const escapeHtml = value => String(value ?? '').replace(/[&<>'"]/g, char => ({ '
 const journalDisplayName = value => ({ 'Nat Commun': 'Nat Commun', 'J. Comput. Chem.': 'JCC', 'Angew. Chem. Int. Ed.': 'Angew.' }[value] || value);
 const articleDateLabel = article => {
   const date = article?.published_date || 'Publication date pending';
-  return article?.date_note ? `${String(date).slice(0, 4)} · ${article.date_note}` : date;
+  return article?.date_note ? `${article.date_source === 'rsc-issue' ? date : String(date).slice(0, 4)} · ${article.date_note}` : date;
 };
 const articleSortDate = article => article?.date_note && article?.indexed_at
   ? String(article.indexed_at).slice(0, 10)

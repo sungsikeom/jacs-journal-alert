@@ -84,7 +84,7 @@ try {
     Invoke-Collector -Label "Angewandte" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("angew")
 
     Write-Host "[13/15] Chemical Science"
-    Invoke-Collector -Label "Chemical Science" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("chemical-science") -IdleTimeoutMs 60000
+    Invoke-Collector -Label "Chemical Science" -Script "scripts/audit_rsc_issues.mjs" -CollectorArgs @("--merge")
 
     Write-Host "[14/15] Building publisher-only site data"
     & py -3 scripts/update_journals.py `

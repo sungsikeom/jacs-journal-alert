@@ -85,13 +85,9 @@ try {
                 Invoke-LoggedNative node @("scripts/audit_nature_year.mjs", $key, "--merge", "--daily")
                 $code = $script:CollectorExitCode
             } elseif ($j.Type -eq "rsc") {
-                $mode = "crossref-supplement"
-                Invoke-LoggedNative py @("-3", "scripts/audit_rsc_crossref.py")
+                $mode = "visible-issue-audit"
+                Invoke-LoggedNative node @("scripts/audit_rsc_issues.mjs", "--merge")
                 $code = $script:CollectorExitCode
-                if ($code -eq 0) {
-                    $status = "SUPPLEMENT_ONLY"
-                    $note = "RSC official date-plus-three-page filter not validated; Crossref comparison only."
-                }
             } else {
                 $mode = "visible"
                 Invoke-Visible $key
@@ -99,7 +95,7 @@ try {
             }
             if ($code -ne 0) { throw "Collector exit $code." }
             $after = Read-Inventory $j.File
-            if ($j.Type -ne "rsc") {
+            if ($true) {
                 if ($before.collected_at -eq $after.collected_at) { throw "Inventory timestamp unchanged." }
                 $ids = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
                 foreach ($a in $after.articles) { if (-not $ids.Add([string]$a.doi)) { throw "Duplicate DOI: $($a.doi)" } }

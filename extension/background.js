@@ -17,7 +17,7 @@ function parseCollectorUrl(value) {
 }
 
 function hasAutoMarker(url) {
-  return /#(?:jacs|science|publisher)-auto$/.test(url?.hash || "");
+  return /#(?:(?:jacs|science|publisher)-auto|rsc-audit)$/.test(url?.hash || "");
 }
 
 async function armCollectorCleanup(sender) {
@@ -188,9 +188,10 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     if (url?.origin !== "https://pubs.rsc.org" || url.hash !== "#rsc-audit" || !["batch","error"].includes(message.action)) {
       sendResponse({ok:false,error:"Invalid RSC audit sender"}); return false;
     }
+    armCollectorCleanup(sender).catch(console.warn);
     fetch(`${PUBLISHER_RECEIVER}/rsc-audit/${message.action}`,{
       method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(message.payload)
-    }).then(async r=>{const payload=await r.json();if(!r.ok)throw Error(payload.error||"HTTP "+r.status);sendResponse({ok:true,payload});})
+    }).then(async r=>{const payload=await r.json();if(!r.ok)throw Error(payload.error||"HTTP "+r.status);sendResponse({ok:true,payload});if(payload.done)closeCollectorTab(sender);})
       .catch(e=>sendResponse({ok:false,error:e.message}));
     return true;
   }

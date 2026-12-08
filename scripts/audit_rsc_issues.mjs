@@ -1,5 +1,7 @@
 // Read-only publisher candidate audit, not a complete publication-date audit.
 import fs from "node:fs/promises";
+import {mergeRscAudit} from "./merge_rsc_audit.mjs";
+const applyMerge=process.argv.includes("--merge");
 import path from "node:path";
 import http from "node:http";
 import {spawn} from "node:child_process";
@@ -21,7 +23,7 @@ const report=path.join(dir,"rsc-issue-audit-"+Date.now()+".json");
 const validDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||"")&&Number.isFinite(Date.parse(d));
 function canonical(u){const x=new URL(u);if(x.origin!=="https://pubs.rsc.org")throw Error("Unexpected host");return x.origin+x.pathname.replace(/\/$/,"")+x.search;}
 async function save(status,error=null){
- const candidates=[...rows.values()].filter(a=>!known.has(a.doi)||(!validDate(known.get(a.doi)?.published_date)||known.get(a.doi)?.published_date?.endsWith("-01-01")));
+ const candidates=[...rows.values()].filter(a=>!known.has(a.doi)||(!validDate(known.get(a.doi)?.published_date)||known.get(a.doi)?.published_date?.endsWith("-01-01")||(a.published_date&&known.get(a.doi)?.date_source==="rsc-issue")));
  const data={status,error,boundary,existing:known.size,issueCount,streak,unique:rows.size,
   newDoi:[...rows.keys()].filter(d=>!known.has(d)).length,exactDateCandidates:candidates.filter(a=>a.published_date).length,
   unresolvedDateCandidates:candidates.filter(a=>!a.published_date).length,pages,candidates};
@@ -29,7 +31,7 @@ async function save(status,error=null){
 }
 function reply(res,code,body){res.writeHead(code,{"Content-Type":"application/json","Access-Control-Allow-Origin":"*"});res.end(JSON.stringify(body));}
 let timer,closing=false;
-function close(code){if(closing)return;closing=true;clearInterval(timer);process.exitCode=code;console.log("REPORT: "+report);console.log("READ-ONLY: article inventory unchanged.");setTimeout(()=>{server.close();server.closeAllConnections?.();},500);}
+function close(code){if(closing)return;closing=true;clearInterval(timer);process.exitCode=code;console.log("REPORT: "+report);console.log(applyMerge&&code===0?"MERGE COMPLETE":"Inventory unchanged on read-only or failed scan.");setTimeout(()=>{server.close();server.closeAllConnections?.();},500);}
 const server=http.createServer(async(req,res)=>{
  try{
   if(req.method!=="POST"||!["/rsc-audit/batch","/rsc-audit/error"].includes(req.url)){reply(res,404,{error:"Not found"});return;}
@@ -75,7 +77,11 @@ const server=http.createServer(async(req,res)=>{
   pages.push({kind:b.kind,url,cards:b.cards,articles:b.rows.length,excluded:b.excluded.length,new_dois:fresh,issue_date:issueDate,zero_streak:streak});
   console.log(b.kind+" "+url+" | cards="+b.cards+" | articles="+b.rows.length+" | excluded="+b.excluded.length+" | new="+fresh+" | issue_date="+(issueDate||"-")+" | zero_streak="+streak);
   await save("in-progress");
-  if(b.kind==="issue"&&streak>=4){await save("issue-date-plus-three-issues; online-date coverage not certified");reply(res,200,{done:true});close(0);return;}
+  if(b.kind==="issue"&&streak>=4){
+    await save("issue-date-plus-three-issues; online-date coverage not certified");
+    if(applyMerge)await mergeRscAudit(report,{apply:true,advance:!explicitIssue});
+    reply(res,200,{done:true});close(0);return;
+  }
   if(b.kind==="latest"){
     expected=explicitIssue||browse;
     if(explicitIssue)console.log("Using explicitly selected issue: "+explicitIssue+"; newer issue coverage not certified.");
@@ -91,7 +97,7 @@ const server=http.createServer(async(req,res)=>{
 });
 server.on("error",e=>{console.error(e.message);clearInterval(timer);process.exitCode=1;});
 server.listen(47823,"127.0.0.1",()=>{
- console.log("RSC read-only issue audit | boundary="+boundary+" | existing="+known.size);
+ console.log("RSC issue audit | mode="+(applyMerge?"merge":"read-only")+" | boundary="+boundary+" | existing="+known.size);
  const chrome=path.join(process.env.ProgramFiles||"C:\\Program Files","Google","Chrome","Application","chrome.exe");
  const child=spawn(chrome,["--profile-directory="+(process.env.PUBLISHER_CHROME_PROFILE_DIR||"Default"),"--new-window",start+"#rsc-audit"],{detached:true,stdio:"ignore"});
  child.on("error",e=>{console.error(e.message);close(1);});child.unref();

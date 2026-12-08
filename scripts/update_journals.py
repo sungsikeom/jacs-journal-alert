@@ -368,6 +368,14 @@ def load_publisher_articles(path: Path, journal: dict[str, str], minimum: int = 
             "url": f"https://doi.org/{urllib.parse.quote(doi, safe='/()')}",
             "sources": ["publisher"],
         }
+        if journal["key"] == "chemical-science":
+            for field in ("date_source", "online_published_date", "issue_date", "first_collected_at"):
+                if field in item:
+                    by_doi[doi][field] = item[field]
+            if item.get("date_source") == "rsc-issue":
+                by_doi[doi]["date_note"] = "Issue 발행일 (온라인 발행일 미확인)"
+            elif published_date.endswith("-01-01") and not item.get("date_source"):
+                by_doi[doi]["date_note"] = "기존 연도 기록 (정확한 날짜 미확인)"
     if len(by_doi) < minimum:
         raise ValueError(f"{journal['short_name']} DOI validation left implausibly few articles")
     return by_doi
@@ -399,7 +407,9 @@ def recent_publication_articles(
         for article in fetched
         if yesterday
         <= str(
-            article.get("indexed_at", "")[:10]
+            datetime.fromisoformat(article["first_collected_at"].replace("Z", "+00:00")).astimezone(SEOUL).date().isoformat()
+            if article.get("first_collected_at") and article.get("journal_short") == "Chem Sci"
+            else article.get("indexed_at", "")[:10]
             if article.get("date_note") and article.get("indexed_at")
             else article.get("published_date") or ""
         )
