@@ -1,0 +1,74 @@
+// Read-only RSC scan: online dates and issue dates are deliberately separate.
+(async()=>{
+  if(location.hash!=="#rsc-audit")return;
+  const base="https://pubs.rsc.org";
+  const browse=base+"/sc/issue/browse-by-year";
+  const clean=s=>String(s||"").replace(/\s+/g," ").trim();
+  const plain=s=>clean(new DOMParser().parseFromString(String(s||""),"text/html").body.textContent);
+  const doiOf=s=>String(s||"").match(/10\.1039\/[a-z]\dsc\d+[a-z](?=[/?#\s]|$)/i)?.[0].toLowerCase()||"";
+  const iso=s=>{
+    const m=clean(s).match(/^(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(20\d{2})$/i);
+    if(!m)return null;
+    return [m[3],"january february march april may june july august september october november december".split(" ").indexOf(m[2].toLowerCase())+1,m[1]].map(v=>String(v).padStart(2,"0")).join("-");
+  };
+  const status=document.createElement("div");
+  status.style.cssText="position:fixed;bottom:16px;right:16px;z-index:2147483647;background:white;color:#123;border:2px solid #246;padding:12px;border-radius:8px;font:14px Arial";
+  document.body.append(status);
+  const set=s=>status.textContent="RSC read-only audit: "+s;
+  const send=(action,payload)=>new Promise((resolve,reject)=>chrome.runtime.sendMessage({type:"rsc-audit",action,payload},r=>{
+    if(chrome.runtime.lastError)reject(Error(chrome.runtime.lastError.message));
+    else if(!r?.ok)reject(Error(r?.error||"Receiver unavailable"));
+    else resolve(r.payload);
+  }));
+  function read(){
+    const anchors=[...document.querySelectorAll("a[href]")];
+    const cards=[...document.querySelectorAll(".al-article-items")].filter(c=>!c.parentElement?.closest(".al-article-items"));
+    const rows=[],unresolved=[],excluded=[];
+    for(const c of cards){
+      const links=[...c.querySelectorAll("a[href]")];
+      const dois=[...new Set(links.map(a=>doiOf(a.href)).filter(Boolean))];
+      const t=links.map(a=>[a.getAttribute("aria-label"),a.getAttribute("title"),a.textContent].map(clean)).flat().find(x=>/^view article titled,?\s+/i.test(x));
+      const allText=clean(c.innerText);
+      const title=plain(t?.replace(/^view article titled,?\s+/i,"")||c.querySelector(".al-title,.sri-title,h3,h4,h5")?.textContent||allText.match(/(?:^|\s)View article titled,\s*(.*?)\s*(?:Supplementary data|Open the PDF|$)/i)?.[1]||"");
+      if(/^(?:front cover|back cover|inside front cover|inside back cover|contents list)$/i.test(title)||/^(?:front cover|back cover|inside front cover|inside back cover|contents list)\s+Open Access\b/i.test(allText)){
+        excluded.push({title:title||allText.slice(0,70),doi:dois[0]||null});continue;
+      }
+      if(dois.length!==1||!title||/^10\.1039\/|^https?:|^open the pdf/i.test(title)){
+        unresolved.push({dois,title,text:allText.slice(0,160)});continue;
+      }
+      const online=iso(c.querySelector(".sri-date.al-pub-date")?.textContent);
+      rows.push({doi:dois[0],title,published_date:online});
+    }
+    const dates=[...new Set([...document.querySelectorAll("time,[class*='date']")].map(e=>iso(e.textContent)).filter(Boolean))];
+    const prev=anchors.find(a=>/^previous issue$/i.test(clean(a.textContent)));
+    const issueLinks=anchors.map(a=>{try{return new URL(a.href)}catch{return null}}).filter(u=>u?.origin===base&&/^\/sc\/issue\/\d+\/\d+\/?$/.test(u.pathname)).map(u=>u.origin+u.pathname.replace(/\/$/,""));
+    return {cards:cards.length,rows,unresolved,excluded,dates,previous:prev?.href||null,issueLinks:[...new Set(issueLinks)]};
+  }
+  try{
+    const kind=/\/latest-articles\/?$/.test(location.pathname)?"latest":/\/browse-by-year\/?$/.test(location.pathname)?"browse":/^\/sc\/issue\/\d+\/\d+\/?$/.test(location.pathname)?"issue":null;
+    if(!kind)throw Error("Unexpected RSC page "+location.pathname);
+    set("reading "+kind);
+    let raw,last="",stable=0;
+    for(let i=0;i<30;i++){
+      if(/not found|access denied|security check|just a moment|잠시만 기다리십시오/i.test(document.title))throw Error("Publisher page unavailable: "+document.title);
+      raw=read();
+      const ready=kind==="browse"?raw.issueLinks.length>0:raw.cards>0;
+      const sig=ready?JSON.stringify(raw):"";
+      stable=sig&&sig===last?stable+1:0;last=sig;
+      if(stable>=2)break;
+      await new Promise(r=>setTimeout(r,1000));
+    }
+    if(stable<2)throw Error("Page did not stabilize: "+kind);
+    if(kind!=="browse"&&(raw.unresolved.length||!raw.rows.length))throw Error("Unresolved card(s): "+JSON.stringify(raw.unresolved.slice(0,3)));
+    if(kind==="latest"&&raw.rows.some(r=>!r.published_date))throw Error("Latest article missing exact date.");
+    if(kind==="issue"&&raw.dates.length!==1)throw Error("Issue date ambiguous: "+JSON.stringify(raw.dates));
+    const answer=await send("batch",{kind,url:location.origin+location.pathname,title:document.title,...raw});
+    if(answer.done){set("complete; local diagnostic only");return;}
+    if(!answer.next||!answer.next.startsWith(base+"/sc/"))throw Error("Invalid next page");
+    set("moving to "+answer.next);
+    setTimeout(()=>{const u=new URL(answer.next);u.hash="rsc-audit";location.replace(u.toString());},3500);
+  }catch(e){
+    set(e.message);
+    await send("error",{url:location.origin+location.pathname,message:e.message}).catch(()=>{});
+  }
+})();
