@@ -1,83 +1,79 @@
 {
   "version": 1,
-  "items": {},
+  "items": {
+    "10.1021/jacs.6c19998": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c19998",
+      "source_kind": "crossref",
+      "abstract_sha256": "5a8641310b22205fd2c2009b74d0f29685fe2ec023e7f19bb55808784cf70f00",
+      "reviewed_at": "2026-12-08T18:10:24+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1038/s41467-026-79714-z": {
+      "interesting": true,
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "training deep neural networks gives rise to emergent weight morphologies independent of the training data"
+      },
+      "review": {
+        "요약 및 설명": "여러 층으로 정보를 처리하는 심층 신경망에서 학습 중 가중치의 창발적 형태가 나타나는지 연구했습니다. 창발은 개별 요소만으로는 쉽게 예상하기 어려운 집단적 구조나 거동이 나타나는 현상입니다.",
+        "문제, 그게 왜 문제인지": "심층 신경망의 학습에서 창발적 거동이 발생하는지는 딥러닝의 이해와 인공지능 시스템의 예측 가능성에 관련된 문제입니다. 이러한 구조가 달성 가능한 성능에 영향을 주므로 그 발생 원리를 설명하는 것이 중요합니다.",
+        "해결방안": "물질의 집단적 성질을 다루는 응집물질물리학과 유사한 접근으로 기본 원리에서 이론을 도출했습니다. 가중치가 균질한 상태의 불안정성이 주기적 채널 구조를 만든다고 예측하고, 다양한 데이터셋의 수치 실험으로 확인했습니다.",
+        "결과": "학습 데이터와 독립적으로 창발적 가중치 형태가 나타났으며, 예측된 주기적 채널 구조를 수치 실험에서 확인했습니다. 초록에는 성능 변화의 구체적인 수치나 비교 결과가 제시되지 않았습니다.",
+        "결과에 대한 해석": "이론과 수치 실험은 심층 신경망의 학습 과정 자체에서 구조가 형성될 수 있음을 뒷받침합니다. 이 구조는 달성 가능한 성능에 영향을 주지만, 초록만으로는 영향의 방향이나 크기, 다른 신경망으로의 적용 범위를 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-79714-z",
+      "source_kind": "crossref",
+      "abstract_sha256": "81a599b395604902fe7ecff04e6bc778bb275da2219c506651260e33c2b418b6",
+      "reviewed_at": "2026-12-08T18:19:41+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "7e32eac0-4942-5e22-a211-f06829bac5cd",
+      "comment_sha256": "4c6ce2b64a8f22a7603fe3972abff6a0cd3f6ef34a10a3f4a37cf03e27702c12",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T09:19:44.000Z",
+      "verified_at": "2026-12-08T18:19:44+09:00"
+    }
+  },
   "last_run": {
-    "at": "2026-12-08T17:20:44+09:00",
-    "checked": 17,
-    "interesting": [],
-    "not_interesting": 0,
-    "reviews": 0,
-    "skipped_comments": 0,
-    "failed": [
+    "at": "2026-12-08T18:19:26+09:00",
+    "checked": 1,
+    "abstract_successes": 1,
+    "interesting": [
       {
-        "doi": "10.1038/s41467-026-79772-3",
-        "reason": "explicit abstract not accessible"
-      },
-      {
-        "doi": "10.1038/s41467-026-79859-x",
-        "reason": "explicit abstract not accessible"
-      },
-      {
-        "doi": "10.1038/s41467-026-79897-5",
-        "reason": "explicit abstract not accessible"
-      },
-      {
-        "doi": "10.1038/s41467-026-79917-4",
-        "reason": "explicit abstract not accessible"
-      },
-      {
-        "doi": "10.1038/s41467-026-80103-9",
-        "reason": "explicit abstract not accessible"
-      },
-      {
-        "doi": "10.1038/s41467-026-80412-z",
-        "reason": "explicit abstract not accessible"
-      },
-      {
-        "doi": "10.1021/jacs.6c13225",
-        "reason": "HTTP 403"
-      },
-      {
-        "doi": "10.1021/jacs.6c17707",
-        "reason": "HTTP 403"
-      },
-      {
-        "doi": "10.1021/jacs.6c19998",
-        "reason": "HTTP 403"
-      },
-      {
-        "doi": "10.1021/jacs.6c21540",
-        "reason": "HTTP 403"
-      },
-      {
-        "doi": "10.1039/d6sc06629a",
-        "reason": "redirect outside publisher hosts"
-      },
-      {
-        "doi": "10.1039/d6sc06912f",
-        "reason": "redirect outside publisher hosts"
-      },
-      {
-        "doi": "10.1039/d6sc06991f",
-        "reason": "redirect outside publisher hosts"
-      },
-      {
-        "doi": "10.1039/d6sc07041h",
-        "reason": "redirect outside publisher hosts"
-      },
-      {
-        "doi": "10.1039/d6sc07387e",
-        "reason": "redirect outside publisher hosts"
-      },
-      {
-        "doi": "10.1039/d6sc07465k",
-        "reason": "redirect outside publisher hosts"
-      },
-      {
-        "doi": "10.1039/d6sc07727g",
-        "reason": "redirect outside publisher hosts"
+        "doi": "10.1038/s41467-026-79714-z",
+        "title": "Emergent weight morphologies in deep neural networks"
       }
     ],
-    "pending": 17
-  }
+    "not_interesting": 0,
+    "reviews": 1,
+    "verified_published": 1,
+    "verified_recovered": 0,
+    "skipped_comments": 0,
+    "failed": [],
+    "per_journal": {
+      "Nat Commun": {
+        "checked": 1,
+        "abstract_success": 1,
+        "interesting": 1,
+        "verified_published": 1
+      }
+    },
+    "pending": 8
+  },
+  "legacy_comment_ids": [
+    "1a3eb8a3-fe51-4b7e-8e72-83685c267438",
+    "3b73ecaf-b608-4766-9572-8fcca2466134",
+    "70caf840-5c38-49f1-a3e9-9197130c099b",
+    "a4dff003-fa40-4824-8750-835b246bffda",
+    "c4409749-e398-4a9a-96b8-e6d9c3274bc0",
+    "cbbf5c65-d9c4-4ec6-8f24-9758a14e5e61",
+    "e342103e-fd19-41da-8175-24b46bce2392",
+    "faca9118-be5a-45ba-9c66-955e410868b0",
+    "fff45bd2-f8c6-4eae-93bc-c7e5ec707774"
+  ]
 }

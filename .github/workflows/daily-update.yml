@@ -10,6 +10,7 @@ on:
       - "data/**"
       - "index.html"
       - "app.js"
+      - "ai-policy.js"
       - "styles.css"
   schedule:
     # 05:30 KST (20:30 UTC), after the local collector's usual run.
@@ -59,6 +60,11 @@ jobs:
           [ -f data/chemical_science_articles.json ] && args+=(--chemical-science-file data/chemical_science_articles.json)
           python scripts/update_journals.py "${args[@]}"
 
+      - name: Verify review safety policies
+        run: |
+          python -m unittest discover -s tests -p 'test_review_journals.py' -v
+          node tests/ai-policy.test.cjs
+
       - name: Commit updated metadata
         run: |
           git config user.name "github-actions[bot]"
@@ -98,7 +104,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir _site
-          cp index.html styles.css app.js _site/
+          cp index.html styles.css app.js ai-policy.js _site/
           mkdir _site/data
           cp data/articles.json _site/data/
           cp data/ai_reviews.json _site/data/

@@ -105,7 +105,7 @@ function updateAIStatus() {
     : aiFeedAvailable ? '아직 자동 리뷰 실행 기록이 없습니다.' : '자동 리뷰 데이터를 불러오지 못했습니다.';
 }
 function aiArticleMarkup(article, comments) {
-  if (!sharedCommentsReady || comments.length) return '';
+  if (!sharedCommentsReady) return '';
   const settings = aiSettings();
   const entry = aiFeed.items?.[String(article.doi).toLowerCase()];
   if (!entry) return '';
@@ -113,8 +113,8 @@ function aiArticleMarkup(article, comments) {
   const classification = settings.interest && !manual
     ? '<p class="ai-classification">' + (entry.interesting ? 'AI 관심 분야 · ' + escapeHtml((entry.categories || []).join(', ')) : 'AI 분류 · 관심 분야 아님') + '</p>'
     : '';
-  const review = settings.review && entry.review
-    ? '<details class="ai-review"><summary>AI 간단 리뷰 · Abstract 기반</summary>' + AI_HEADINGS.map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(entry.review[h]) + '</p></section>').join('') + '<p class="ai-review-note">AI 생성 리뷰 · 출판사 Abstract 기반 · 원문 확인 권장</p></details>'
+  const review = settings.review && entry.review && !commentsFor(article.doi).length
+    ? '<details class="ai-review"><summary>AI 간단 리뷰 · 검증된 초록 기반</summary>' + AI_HEADINGS.map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(entry.review[h]) + '</p></section>').join('') + '<p class="ai-review-note">AI 생성 리뷰 · <a href="' + escapeHtml(entry.source_url) + '" target="_blank" rel="noopener noreferrer">초록 출처</a></p></details>'
     : '';
   return classification + review;
 }
@@ -485,8 +485,8 @@ function render(query = '') {
     .filter(article => activeFilter === 'all'
       || (activeFilter === 'new' && payload.new_dois.includes(article.doi))
       || (activeFilter === 'read' && profileState.read[article.doi])
-      || (activeFilter === 'interesting' && profileState.interesting[article.doi])
-      || (activeFilter === 'notInteresting' && profileState.notInteresting?.[article.doi]))
+      || (activeFilter === 'interesting' && JournalPulseAI.interest(article.doi, profileState, aiSettings(), aiFeed) === true)
+      || (activeFilter === 'notInteresting' && JournalPulseAI.interest(article.doi, profileState, aiSettings(), aiFeed) === false))
     .filter(article => `${article.title} ${article.doi} ${commentsFor(article.doi).map(comment => comment.text).join(' ')}`.toLowerCase().includes(needle))
     .sort((a, b) => articleSortDate(b).localeCompare(articleSortDate(a)) || String(b.doi || '').localeCompare(String(a.doi || '')));
   const rows = matchingRows.slice(0, visibleCount);
@@ -500,8 +500,8 @@ function render(query = '') {
     const isInteresting = Boolean(profileState.interesting[article.doi]);
     const isNotInteresting = Boolean(profileState.notInteresting?.[article.doi]);
     const savedGroup = savedGroupById(profileState.saved?.[article.doi]);
-    const comments = commentsFor(article.doi);
-    const commentsMarkup = comments.map(comment => `<div class="comment-item"><p class="comment-text"><b>${escapeHtml(comment.author)}</b> ${escapeHtml(comment.text)}</p>${comment.mine ? `<div class="comment-owner-actions"><button type="button" class="comment-edit" data-doi="${escapeHtml(article.doi)}" data-comment-id="${escapeHtml(comment.id)}">수정</button><button type="button" class="comment-delete" data-doi="${escapeHtml(article.doi)}" data-comment-id="${escapeHtml(comment.id)}">삭제</button></div>` : ''}</div>`).join('');
+    const comments = JournalPulseAI.visibleComments(commentsFor(article.doi), aiSettings(), aiFeed);
+    const commentsMarkup = comments.map(comment => `<div class="comment-item${JournalPulseAI.isAIComment(comment, aiFeed) ? ' ai-generated-comment' : ''}"><p class="comment-text"><b>${JournalPulseAI.isAIComment(comment, aiFeed) ? 'AI 리뷰 · ' : ''}${escapeHtml(comment.author)}</b> ${escapeHtml(comment.text)}</p>${comment.mine ? `<div class="comment-owner-actions"><button type="button" class="comment-edit" data-doi="${escapeHtml(article.doi)}" data-comment-id="${escapeHtml(comment.id)}">수정</button><button type="button" class="comment-delete" data-doi="${escapeHtml(article.doi)}" data-comment-id="${escapeHtml(comment.id)}">삭제</button></div>` : ''}</div>`).join('');
     return `<div class="article${isRead ? ' is-read' : ''}">
       <div class="article-main"><span class="number">${String(index + 1).padStart(2, '0')}</span><div class="article-copy"><a class="article-title" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer"><h3>${escapeHtml(article.title)}${isNew ? '<span class="new-badge">NEW</span>' : ''}</h3></a><div class="meta"><span class="article-journal">${escapeHtml(journalDisplayName(article.journal_short))}</span><span>${escapeHtml(articleDateLabel(article))}</span><span class="doi">${escapeHtml(article.doi)}</span><div class="article-toolbar"><div class="article-actions"><label><input type="checkbox" class="read-toggle" data-doi="${escapeHtml(article.doi)}"${isRead ? ' checked' : ''}> 살펴봄</label><button type="button" class="interest-toggle${isInteresting ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${isInteresting}">★ 관심 있음</button><button type="button" class="not-interest-toggle${isNotInteresting ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${isNotInteresting}">관심 없음</button><button type="button" class="save-toggle${savedGroup ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${Boolean(savedGroup)}">${savedGroup ? `✓ 저장 · ${escapeHtml(savedGroup.name)}` : '＋ 저장'}</button></div><button type="button" class="comment-toggle" data-doi="${escapeHtml(article.doi)}">댓글${comments.length ? ` ${comments.length}` : ''}</button></div></div></div><a class="article-open" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer" aria-label="논문 열기">→</a></div>
       <form class="comment-form is-collapsed" data-doi="${escapeHtml(article.doi)}"><span>${escapeHtml(activeProfile?.author || '익명')}</span><textarea name="comment" maxlength="5000" rows="5" placeholder="논문 요약이나 설명을 여러 줄로 남겨보세요"></textarea><button type="submit">저장</button><small class="comment-hint">최대 5,000자 · Ctrl+Enter로 저장</small><small class="comment-feedback" aria-live="polite"></small></form>

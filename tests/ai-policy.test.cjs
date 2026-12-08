@@ -1,0 +1,18 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const context = {module: {exports: {}}};
+vm.runInNewContext(fs.readFileSync(new URL('../ai-policy.js', 'file://' + __filename.replaceAll('\\', '/')), 'utf8'), context);
+const policy = context.module.exports;
+const feed = {items: {'10.1/a': {interesting: true, generated_by: 'journal-pulse-ai-v2', comment_id: 'ai'}}, legacy_comment_ids: ['legacy']};
+const comments = [{id:'manual', text:'My note'}, {id:'ai'}, {id:'legacy'}];
+assert.equal(policy.visibleComments(comments, {review:false}, feed).length, 1);
+assert.equal(policy.visibleComments(comments, {review:false}, feed)[0].id, 'manual');
+assert.equal(policy.visibleComments(comments, {review:true}, feed).length, 3);
+const state = {interesting:{}, notInteresting:{'10.1/a':true}, read:{'10.1/a':true}, saved:{'10.1/a':'group'}};
+const before = JSON.stringify(state);
+assert.equal(policy.interest('10.1/a', state, {interest:true}, feed), false);
+assert.equal(JSON.stringify(state), before);
+assert.equal(policy.interest('10.1/a', {}, {interest:true}, feed), true);
+assert.equal(policy.interest('10.1/a', {}, {interest:false}, feed), null);
+console.log('AI ON/OFF, manual override and data preservation checks passed.');

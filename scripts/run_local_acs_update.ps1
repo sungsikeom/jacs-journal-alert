@@ -2,6 +2,7 @@ $ErrorActionPreference = "Stop"
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $LogPath = Join-Path $RepoRoot "diagnostics\official-publisher-update.log"
 Set-Location $RepoRoot
+. (Join-Path $PSScriptRoot 'review_after_collection.ps1')
 foreach ($name in @("ACS_CHROME_PROFILE_DIR", "SCIENCE_CHROME_PROFILE_DIR", "PUBLISHER_CHROME_PROFILE_DIR")) {
     if (-not [Environment]::GetEnvironmentVariable($name)) { [Environment]::SetEnvironmentVariable($name, "Default") }
 }
@@ -98,11 +99,15 @@ try {
         data/jctc_articles.json data/jcim_articles.json data/jpcl_articles.json data/jcc_articles.json data/angew_articles.json data/chemical_science_articles.json
     if ($LASTEXITCODE -ne 0) { throw "Inventory staging failed." }
     Write-Host "[15/15] Publishing changed inventories"
-    if (git diff --cached --quiet) {
+    git diff --cached --quiet
+    $inventoryDiff = $LASTEXITCODE
+    if ($inventoryDiff -eq 0) {
         Write-Host "No publisher metadata changes were found."
         if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
+        Invoke-JournalPulseReviewAfterCollection -RepoRoot $RepoRoot
         exit 0
     }
+    if ($inventoryDiff -ne 1) { throw 'Inventory comparison failed.' }
 
     $Date = Get-Date -Format "yyyy-MM-dd"
     git commit -m "Update official publisher inventories ($Date)"
@@ -110,6 +115,7 @@ try {
     git -c credential.interactive=never push
     if ($LASTEXITCODE -ne 0) { throw "Git push failed; local commit retained." }
     if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
+    Invoke-JournalPulseReviewAfterCollection -RepoRoot $RepoRoot
 }
 finally {
     Stop-Transcript
