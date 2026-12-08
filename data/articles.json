@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-08T17:22:02+09:00",
+  "checked_at": "2026-12-08T18:22:06+09:00",
   "journal_count": 12,
-  "new_count": 576,
-  "total_count": 34737,
+  "new_count": 578,
+  "total_count": 34738,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -12,6 +12,32 @@
   "scope_end": "2026-12-08",
   "source_mode": "publisher-only",
   "articles": [
+    {
+      "doi": "10.1039/d6sc07071j",
+      "title": "Total Synthesis of Defined Post-translational Modified DBD-Myc Transcription Factor Reveals Phosphorylation-Dependent Oligomerization and DNA Interactions",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-08T09:07:21Z",
+      "url": "https://doi.org/10.1039/d6sc07071j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc05683k",
+      "title": "Grafting of polymeric N-heterocyclic carbenes onto gold surfaces",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-08T09:03:36Z",
+      "url": "https://doi.org/10.1039/d6sc05683k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
     {
       "doi": "10.1039/d6sc07429d",
       "title": "Aqueous zinc-ion batteries: key challenges and pathways to practicality",
@@ -33680,19 +33706,6 @@
       "published_date": "2026-01-01",
       "indexed_at": "2026-10-29T16:33:41Z",
       "url": "https://doi.org/10.1039/d6sc07398k",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1039/d6sc05683k",
-      "title": "Grafting of Polymeric N-Heterocyclic Carbenes onto Gold Surfaces",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-10-29T14:35:35Z",
-      "url": "https://doi.org/10.1039/d6sc05683k",
       "sources": [
         "crossref-fallback"
       ],
@@ -422845,6 +422858,8 @@
     }
   ],
   "new_dois": [
+    "10.1039/d6sc07071j",
+    "10.1039/d6sc05683k",
     "10.1039/d6sc07429d",
     "10.1039/d6sc06692e",
     "10.1039/d6sc07727g",
