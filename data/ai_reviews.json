@@ -37,38 +37,260 @@
       "publication_status": "verified_published",
       "published_at": "2026-12-08T09:19:44.000Z",
       "verified_at": "2026-12-08T18:19:44+09:00"
+    },
+    "10.1038/s41467-026-75316-x": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "교감신경이 투명세포 신세포암의 진행을 촉진하는 경로를 생쥐 전임상 모델과 사람 임상 시료에서 조사한 연구입니다. 교감신경이 분비하는 노르에피네프린이 암세포의 신호 전달을 활성화하고, 종양 관련 호중구라는 면역세포를 끌어들이는 과정을 제시했습니다.",
+        "문제, 그게 왜 문제인지": "신장은 교감신경이 조밀하게 분포하는 장기이지만, 교감신경이 신장 종양을 조절하는 역할과 기전은 불분명했습니다. 이러한 관계를 규명하면 종양 진행에 관여하는 신경과 암세포, 면역세포 사이의 연결을 이해하고 치료 표적을 탐색하는 데 도움이 됩니다.",
+        "해결방안": "사람 시료와 생쥐 종양 조직에서 교감신경 침윤을 관찰하고, 암세포의 아드레날린성 신호가 면역세포 유인 물질인 CXCL2의 발현을 높이는 경로를 조사했습니다. 또한 신장 혈관 주변 신경을 수술로 차단하거나 ADRB2 및 CXCR2 수용체 억제제를 투여해 해당 경로의 역할을 검증했습니다.",
+        "결과": "사람과 생쥐의 종양 경계에서 교감신경 침윤이 증가했습니다. 아드레날린성 신호는 유전자 발현 조절 단백질인 CREB의 인산화를 촉진하여 CXCL2 전사를 활성화했고, CXCL2는 CXCR2를 통해 종양 관련 호중구를 모집했습니다. 신경 차단과 수용체 억제제 처치는 아드레날린성 신호와 암 진행을 억제했습니다.",
+        "결과에 대한 해석": "결과는 교감신경과 암세포, 호중구를 연결하는 신호 경로가 신장암 진행에 기여함을 뒷받침합니다. 이 경로를 겨냥한 약물·수술 치료의 가능성을 제시하지만, 사람 환자에서의 치료 효과와 안전성은 이 초록에서 확인되지 않았습니다."
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149601/",
+      "source_kind": "pubmed",
+      "abstract_sha256": "5910b33a963c5f1a8a0fa67396e05fa6f60ab0d1d9bc8896edcec6db8c8e04f8",
+      "reviewed_at": "2026-12-08T19:57:12+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "2a7eee47-6d81-5967-ac1c-4a4a31e37063",
+      "comment_sha256": "8d034975a409ac662e67a6a718872bbba2383fddbc67ab00074fcac9d77037f8",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T10:57:15.198Z",
+      "verified_at": "2026-12-08T19:57:16+09:00"
+    },
+    "10.1038/s41467-026-79147-8": {
+      "interesting": true,
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "Using a double machine learning framework"
+      },
+      "review": {
+        "요약 및 설명": "이 연구는 지속적인 극한 추위가 난방 관련 탄소 배출에 미치는 영향과 지역·소득별 격차를 분석했습니다. 교란요인의 영향을 통제하며 인과효과를 추정하는 이중 머신러닝을 사용했습니다.",
+        "문제, 그게 왜 문제인지": "기후 변동성이 커지고 있지만 지속적인 극한 추위의 탄소 배출 영향은 충분히 밝혀지지 않았습니다. 지역과 소득에 따른 차이를 파악해야 난방 수요와 배출 부담의 불평등을 고려할 수 있습니다.",
+        "해결방안": "주요 배출 지역을 대상으로 인구 가중 난방도일이 일인당 이산화탄소 배출에 미치는 영향을 추정했습니다. 난방도일은 추위에 따른 난방 필요를 나타내는 지표이며, 분석에서는 사회경제적·기술적·지리적 요인을 통제했습니다.",
+        "결과": "추위에 대한 배출 민감도는 유럽연합과 영국에서 가장 높았고, 미국과 중국은 중간, 캐나다와 러시아는 가장 낮았습니다. 추위에 따른 배출 영향은 영국·중국에서는 저소득층, 유럽연합에서는 저소득층과 고소득층, 미국에서는 고소득 가구에 불균형하게 나타났습니다.",
+        "결과에 대한 해석": "저자들은 이러한 차이를 건물 효율, 에너지 기반시설, 소득 분포와 관련된 구조적 불평등으로 해석했습니다. 결과는 지역·소득별 여건을 고려하는 에너지 정책의 필요성을 시사하지만, 초록에는 구체적인 효과 크기나 정책 개입의 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-79147-8",
+      "source_kind": "crossref",
+      "abstract_sha256": "4cb3387f9de55a3d77f359f08abf9873cb5a0055855ce0d1713ff6dff96f5302",
+      "reviewed_at": "2026-12-08T19:57:36+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "14a6ff05-080e-535a-9749-9de3c8289726",
+      "comment_sha256": "438d922055751ba55eecdabaa68a3b8e823a94f37808942dab6da0558557c7ea",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T10:57:39.106Z",
+      "verified_at": "2026-12-08T19:57:39+09:00"
+    },
+    "10.1038/s41467-026-79486-6": {
+      "interesting": true,
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "revenues can be predicted using machine learning"
+      },
+      "review": {
+        "요약 및 설명": "아프리카 농촌의 급수시설이 서비스 유지에 필요한 수입을 확보하지 못하는 문제를 분석한 연구입니다. 검증된 수입 자료를 분석하고, 데이터에서 예측 규칙을 학습하는 머신러닝으로 수입을 예측할 수 있음을 제시합니다.",
+        "문제, 그게 왜 문제인지": "급수시설에 막대한 투자가 이루어졌지만 정확한 수입 자료가 부족해 재정적 지속가능성을 판단하기 어려웠습니다. 시설 투자 이후 서비스를 유지할 재원이 확보되는지 파악하는 것이 중요한 과제입니다.",
+        "해결방안": "11개국의 관로 급수시설과 수동펌프 6,190곳에서 확보한 11,957년 분량의 검증된 수입 자료를 활용했습니다. 수입과 물 사용량을 분석하고, 공공재정 투자 결정을 지원하기 위해 머신러닝을 수입 예측에 적용했습니다.",
+        "결과": "미납과 이상치를 제외한 수동펌프의 연간 수입 중앙값은 USD26이었으며, 2024년에는 61%가 수입을 전혀 얻지 못했습니다. 이상치와 영값을 제외한 관로 급수시설의 물 단위 부피당 수입 중앙값은 USD0.77 per m3였고, 개인별 연간 물 사용량 중앙값은 0.82 m3였습니다. 머신러닝으로 수입을 예측할 수 있다고 보고했으나, 초록에는 예측 정확도 수치가 제시되지 않았습니다.",
+        "결과에 대한 해석": "급수시설 설치에 대한 투자만으로 서비스 유지에 필요한 수입이 확보된다고 보기 어렵다는 점을 보여줍니다. 수입 예측은 공공재정 배분을 지원할 가능성이 있지만, 예측을 활용해 실제 재정 지속가능성이 개선되었는지는 초록에서 확인되지 않습니다."
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149567/",
+      "source_kind": "pubmed",
+      "abstract_sha256": "ceb557eb2b73aca19c0c3085533260a7647f696402ef5a9c6aed5f030c6ae290",
+      "reviewed_at": "2026-12-08T19:58:35+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "ab7c2708-ef1a-5b69-877f-90843c77691c",
+      "comment_sha256": "935f7023c140fd64cb9d76e724fb46cf4713c54600735877c0840f0dcfb276fd",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T10:58:37.939Z",
+      "verified_at": "2026-12-08T19:58:38+09:00"
+    },
+    "10.1038/s41467-026-79575-6": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "영아에서 GI.1/GII.4c 노로바이러스 백신 후보의 예방 효과와 항체 반응을 평가한 무작위·이중눈가림·위약 대조 임상시험입니다. 바이러스 유사 입자 백신의 효과를 검증하고, 기존 감염 노출이 여러 GII.4 변이에 대한 항체 반응 범위와 관련되는지 조사했습니다.",
+        "문제, 그게 왜 문제인지": "GII.4 변이는 어린아이의 노로바이러스 급성 위장염에 가장 큰 질병 부담을 일으킵니다. 여러 변이에 대응하는 항체 반응을 유도하기 어렵다면, 감염 경험이 없는 영아를 충분히 보호하기 어려울 수 있습니다.",
+        "해결방안": "백신 또는 위약을 투여하고 중등도·중증 급성 위장염 발생을 비교했습니다. 중화 능력을 간접적으로 평가하는 대리 중화항체 역가와 그 반응 범위를 분석하고, 보관 혈청으로 기존 면역과 항체 반응 범위의 관계를 조사했습니다.",
+        "결과": "GII.4 관련 중등도·중증 위장염은 백신군 23명, 위약군 26명에서 발생했으며, 백신 효능은 13%로 일차 평가목표를 달성하지 못했습니다. 주요 이차 평가목표도 달성하지 못해 시험이 조기 종료되었고, 백신 관련 중대한 이상반응은 없었습니다. GII.4 위장염 이후에는 백신군에서 위약군보다 다른 GII.4 변이에 대한 대리 중화항체 역가가 높았습니다.",
+        "결과에 대한 해석": "이 백신 후보의 영아 보호 효과는 입증되지 않았으며, 보호 효과 부족은 접종 후 항체 반응 범위가 좁았던 양상과 함께 관찰되었습니다. 기존 GII.4 면역이 폭넓은 항체 반응 형성의 전제조건일 가능성이 제시되었지만, 이것이 임상적 보호를 보장한다는 뜻은 아닙니다. 향후 백신은 감염 경험이 없는 영아에서 항체 역가와 반응 범위를 높이는 전략을 평가할 필요가 있습니다."
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149577/",
+      "source_kind": "pubmed",
+      "abstract_sha256": "f3d0623504f645cb8516a845c5c321817a34c590ec7d619b9d7b1e8602078442",
+      "reviewed_at": "2026-12-08T19:59:20+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "1e17123b-840b-582d-9aac-ac3beeb97ba7",
+      "comment_sha256": "b529797e8ed8628909473d2a4a9adca46818ec904f4e61eb94ba2eac21a48c4c",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T10:59:24.332Z",
+      "verified_at": "2026-12-08T19:59:24+09:00"
+    },
+    "10.1038/s41467-026-79578-3": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "엑시톤–페르미 폴라론은 전자와 정공의 결합 상태인 엑시톤이 주변 전자들과 상호작용해 형성하는 집단 상태입니다. 이 연구는 단층 셀레늄화 몰리브덴에서 이러한 상태의 공간적 비선형 광응답을 직접 영상화했습니다.",
+        "문제, 그게 왜 문제인지": "소수의 광자만으로 강한 광학 비선형성을 구현하는 일은 고체계에서 여전히 어렵습니다. 이는 적은 빛으로 광응답을 제어해야 하는 양자 광소자 개발의 중요한 과제입니다.",
+        "해결방안": "초고속 광학 현미경으로 엑시톤–페르미 폴라론의 위치별 비선형 광응답을 측정했습니다. 공명 흡수가 억제되는 공간 범위에서 광학적 차단 반경을 추출하고, 미시적 분석으로 그 기원을 조사했습니다.",
+        "결과": "인력적 페르미 폴라론과 관련된 공명 흡수가 공간적으로 뚜렷하게 억제되었습니다. 추출한 광학적 차단 반경은 중성 엑시톤보다 열 배 넘게 컸으며, 미시적 분석은 주변 전자가 매개하는 폴라론 간 상호작용이 확장된 비선형성의 주된 원인임을 시사했습니다.",
+        "결과에 대한 해석": "결과는 이 물질의 엑시톤–페르미 폴라론이 전기적으로 조절 가능한 강한 상호작용의 광학 준입자임을 뒷받침합니다. 초저전력 비선형 광소자에 활용할 가능성을 제시하지만, 초록은 실제 소자의 구현이나 성능 검증 결과를 제시하지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-79578-3",
+      "source_kind": "crossref",
+      "abstract_sha256": "faa4b9aa6240c2934ec0b6852941087772eed601c87f7d7b8ea0ced2baa55b54",
+      "reviewed_at": "2026-12-08T19:59:43+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "59681137-c539-5f3d-8049-7bffa6fc0b83",
+      "comment_sha256": "c08b2bcd5378472ee0d614e2f170985a787b5bce5a54c40566d4ffca4229064d",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T10:59:46.906Z",
+      "verified_at": "2026-12-08T19:59:47+09:00"
+    },
+    "10.1038/s41467-026-79836-4": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "뎅기바이러스의 증식을 억제하는 세균인 Wolbachia를 이집트숲모기에 도입했을 때, 바이러스의 유전적 다양성에 따라 억제 효과가 달라지는지 조사했습니다. 다양한 뎅기바이러스 분리주를 비교한 결과, Wolbachia 균주와 바이러스 분리주에 따라 억제 효과에 차이가 있었습니다.",
+        "문제, 그게 왜 문제인지": "Wolbachia를 이용한 방제 전략이 유전적으로 다양한 뎅기바이러스에 얼마나 일관되게 효과를 보이는지는 알려지지 않았습니다. 억제에 덜 민감한 바이러스가 존재하면 방제 효과의 지속성에 영향을 줄 수 있습니다.",
+        "해결방안": "모든 혈청형을 포함하는 유전적으로 다양한 바이러스 분리주 60개를 대상으로 w AlbB와 w MelM의 억제 능력을 체계적으로 비교했습니다. 또한 전파 모형을 사용해 억제 효과의 차이가 향후 바이러스 재유행과 선택에 미칠 가능성을 분석했습니다.",
+        "결과": "상대적 전파 정도의 중앙값은 w MelM에서 0.04, w AlbB에서 0.19로, w MelM의 억제가 더 강했습니다. DENV-3에서는 억제가 약한 분리주가 더 많았으며, 해당 중앙값은 w AlbB에서 0.47, w MelM에서 0.39였습니다.",
+        "결과에 대한 해석": "실험 결과는 Wolbachia의 억제 효과가 바이러스 유전적 배경에 따라 달라짐을 보여줍니다. 전파가 활발한 환경에서 재유행이나 모기 내 전파 정도가 높은 바이러스의 선택이 일어날 수 있다는 결과는 모형의 예측이며, 실제 재유행을 관찰한 결과는 아닙니다. 방제 과정에서 유행 바이러스의 유전적 다양성과 변화를 고려할 필요가 있습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-79836-4",
+      "source_kind": "crossref",
+      "abstract_sha256": "e44f4ccb277477a67758653e5cc596bc6c67b6e1f917e395fbb8135c49d89c4e",
+      "reviewed_at": "2026-12-08T20:01:54+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "34a48a07-42ec-54eb-8c84-e23b57f1e51d",
+      "comment_sha256": "6ae09c54da895245c58951bcc218f026143c5806c5bf769c746b9660a2533543",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:01:56.610Z",
+      "verified_at": "2026-12-08T20:01:56+09:00"
+    },
+    "10.1038/s41467-026-79851-5": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "벼의 저장성과 밥맛을 함께 조절하는 SEQ6 유전자의 기능을 분석한 연구입니다. SEQ6는 지방산 합성에 관여하는 β-ketoacyl-CoA synthase를 암호화하며, 현미의 저장성 평가 지표인 유리지방산 함량을 조절합니다.",
+        "문제, 그게 왜 문제인지": "쌀은 저장 중 지질 산화, 풍미 저하, 영양 성분 손실로 품질이 떨어지며, 이는 보존과 유통의 제약이 됩니다. 저장에 유리한 대립유전자 조합이 자포니카 품종에 고정되어 있지 않아 품종 개선의 여지가 있습니다.",
+        "해결방안": "SEQ6를 핵심 유전자로 규명하고, 유전자 발현을 조절하는 프로모터의 염기서열 차이가 지질 조성과 분해에 미치는 영향을 분석했습니다. 전사인자인 OsNF‑YB1의 발현 억제 작용과 전분·지질 복합체 형성을 통한 취식 품질 조절도 조사했습니다.",
+        "결과": "프로모터의 CACC-to-TGAA 변이는 곡립의 초장쇄 지방산 구성을 바꾸고, 지질의 변화와 가수분해에 영향을 주어 저장성을 결정했습니다. SEQ6는 전분·지질 복합체 형성을 조절하여 전분의 호화 특성, 열 안정성, 흐름과 변형 특성에도 영향을 주었습니다.",
+        "결과에 대한 해석": "SEQ6가 저장성과 취식 품질을 연결하는 유전적 표적임을 뒷받침합니다. 이를 표적으로 한 유전체 편집은 두 품질을 함께 개선할 가능성으로 제시되지만, 초록에는 편집 품종에서 동시 개선을 입증한 결과나 정량적 개선 폭이 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-79851-5",
+      "source_kind": "crossref",
+      "abstract_sha256": "788a1203487370f83a335aee7aa1b0d6645e76b0ff2fa6bc063f8bc0dfac24f7",
+      "reviewed_at": "2026-12-08T20:02:44+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "ccceb0a6-51de-5a78-bf6f-cacd35058d8b",
+      "comment_sha256": "ded9088bc592092d72d591e5ce063c8e44e85de96bf82b95597254fab7ef735a",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-08T11:02:47.054Z",
+      "verified_at": "2026-12-08T20:02:46+09:00"
     }
   },
   "last_run": {
-    "at": "2026-12-08T18:19:26+09:00",
-    "checked": 1,
-    "abstract_successes": 1,
+    "at": "2026-12-08T19:56:35+09:00",
+    "checked": 20,
+    "abstract_successes": 7,
     "interesting": [
       {
-        "doi": "10.1038/s41467-026-79714-z",
-        "title": "Emergent weight morphologies in deep neural networks"
+        "doi": "10.1038/s41467-026-79147-8",
+        "title": "The vicious cycle of extreme cold and global disparities in heating-related carbon emissions"
+      },
+      {
+        "doi": "10.1038/s41467-026-79486-6",
+        "title": "Africa’s water revenue paradox"
       }
     ],
-    "not_interesting": 0,
-    "reviews": 1,
-    "verified_published": 1,
+    "not_interesting": 5,
+    "reviews": 7,
+    "verified_published": 7,
     "verified_recovered": 0,
     "skipped_comments": 0,
-    "failed": [],
+    "failed": [
+      {
+        "doi": "10.1038/s41467-026-79438-0",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79657-5",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79658-4",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79785-y",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79787-w",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79811-z",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79830-w",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79840-8",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79845-3",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79852-4",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79856-0",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79872-0",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41467-026-79881-z",
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      }
+    ],
     "per_journal": {
       "Nat Commun": {
-        "checked": 1,
-        "abstract_success": 1,
-        "interesting": 1,
-        "verified_published": 1
+        "checked": 20,
+        "abstract_success": 7,
+        "not_interesting": 5,
+        "verified_published": 7,
+        "interesting": 2,
+        "failed": 13
       }
     },
-    "pending": 8
+    "pending": 90
   },
   "legacy_comment_ids": [
     "1a3eb8a3-fe51-4b7e-8e72-83685c267438",
     "3b73ecaf-b608-4766-9572-8fcca2466134",
     "70caf840-5c38-49f1-a3e9-9197130c099b",
+    "7e32eac0-4942-5e22-a211-f06829bac5cd",
     "a4dff003-fa40-4824-8750-835b246bffda",
     "c4409749-e398-4a9a-96b8-e6d9c3274bc0",
     "cbbf5c65-d9c4-4ec6-8f24-9758a14e5e61",
