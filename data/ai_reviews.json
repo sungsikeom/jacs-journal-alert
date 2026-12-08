@@ -2590,307 +2590,111 @@
     }
   },
   "last_run": {
-    "at": "2026-12-09T05:11:45+09:00",
-    "checked": 110,
-    "abstract_successes": 91,
-    "interesting": [
-      {
-        "doi": "10.1038/s42256-026-01347-0",
-        "title": "Simple three-dimensional pose features support human and machine social scene understanding"
-      },
-      {
-        "doi": "10.1038/s41467-026-79438-0",
-        "title": "Continuous input drives motor cortical dynamics during reaching"
-      },
-      {
-        "doi": "10.1038/s41467-026-79852-4",
-        "title": "Early warning signals to anticipate critical transitions in high-dimensional systems"
-      },
-      {
-        "doi": "10.1038/s41467-026-79906-7",
-        "title": "AI-enabled reasoning bridges the realization gap for computationally designed electrocatalysts"
-      },
-      {
-        "doi": "10.1038/s41467-026-80167-7",
-        "title": "In Situ nanoscale visualization of polarization-driven exsolution in solid oxide cells"
-      },
-      {
-        "doi": "10.1038/s41467-026-80194-4",
-        "title": "Enhanced piezo-photocatalytic oxidation through interface-induced ultrafast charge transfer"
-      },
-      {
-        "doi": "10.1038/s41467-026-80610-9",
-        "title": "Visible-light-mediated divergent intramolecular cyclization of indole-bicyclo[1.1.0]butanes"
-      },
-      {
-        "doi": "10.1038/s41467-026-80678-3",
-        "title": "Machine learning-driven design of copper alloys for improving strength and conductivity"
-      },
-      {
-        "doi": "10.1002/anie.1736154",
-        "title": "Precise Degradation Control of α,β-Acid Amides by Neighboring Bridged Bicyclic Structures for pH-Dependent Peptide Delivery"
-      },
-      {
-        "doi": "10.1002/anie.2053453",
-        "title": "Mechanistic Characterisation of the Diterpene Synthase for Chitinorupenes From Chitinophaga rupis"
-      },
-      {
-        "doi": "10.1002/anie.2559656",
-        "title": "Base-Free Copper-Catalyzed Regiodivergent Silaboration of Acyclic Dienes: Enantioselective Synthesis of Allylic 1,4-Dimetalloids"
-      },
-      {
-        "doi": "10.1002/anie.3284901",
-        "title": "Indole Derived Near-Infrared DNA Fluorescent Probe for Rapid Nuclear Staining and Deep-Learning-Assisted Pathological Diagnosis"
-      },
-      {
-        "doi": "10.1002/anie.4081606",
-        "title": "Sequential Alloying Enables Composition-Programmed PdSbPt Nanoalloys for Alcohol Electrooxidation"
-      },
-      {
-        "doi": "10.1002/anie.4408729",
-        "title": "Dynamic Cu/CeO2 Interface Reconstruction Enables Industrial-Level CO2-to-CH4 Electrosynthesis"
-      },
-      {
-        "doi": "10.1002/anie.5429888",
-        "title": "Hierarchically Decoupled Photo- and Thermo-Responses in a MOF: Ultra-Stable Radicals and Reversible Layer-Sliding"
-      },
-      {
-        "doi": "10.1002/anie.6055845",
-        "title": "Perpendicular Chalcogen Embedding Enables Localized Control of Charge Transport at a C═C Unit"
-      },
-      {
-        "doi": "10.1002/anie.6064280",
-        "title": "Isolable Phosphine Radical Cations Supported by N-Heterocyclic Vinyl Scaffolds"
-      },
-      {
-        "doi": "10.1002/anie.8299286",
-        "title": "Anion-Rich Design Meets Dimensionality Modulation: A 1D Arsenide Ba2Si3As6 with Strong Second-Harmonic Generation and High Laser-Induced Damage Threshold"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c02906",
-        "title": "Mtb-MTAP: A Multitask Learning Framework for Predicting Minimum Inhibitory Concentration and Target-Specific Activity of Compounds against Mycobacterium tuberculosis"
-      },
-      {
-        "doi": "10.1021/acs.jctc.6c01525",
-        "title": "Excited-State Properties beyond the Excitation Energy from Orbital-Optimized Density Functional Calculations II: Absorption Spectra"
-      },
-      {
-        "doi": "10.1021/acs.jctc.6c01618",
-        "title": "Discovering Reaction Mechanisms with Transition Path Sampling-Based Active Learning of Machine-Learned Potentials"
-      },
-      {
-        "doi": "10.1021/acs.jctc.6c01790",
-        "title": "Explicit and Parallelized Octupole and Hexadecapole Moment Interactions in Flexible Smooth Particle Mesh Ewald"
-      },
-      {
-        "doi": "10.1021/acs.jctc.6c01907",
-        "title": "Machine-Learned Potentials for Accelerated CCSD(T)-Level Evaluations: Applications to OH–(H2O)n (n = 2–5) Complexes"
-      },
-      {
-        "doi": "10.1021/acs.jpclett.6c03364",
-        "title": "Controlling the Electronic Excitations at the Tyrosine–Metal Interface by Anchoring Cadmium Ions with Oxytocin"
-      },
-      {
-        "doi": "10.1021/acs.jpclett.6c03570",
-        "title": "Decoherence Dynamics and Magnetic Tuning of Point-Defect Spin Qubits in Monolayer h-BN"
-      },
-      {
-        "doi": "10.1021/jacs.6c21118",
-        "title": "Interfacial Hydroxyl Homeostasis via α-MoC-Directed Hydroxyl Trafficking for Ammonia Electrooxidation"
-      }
-    ],
-    "not_interesting": 65,
-    "reviews": 55,
-    "verified_published": 55,
+    "at": "2026-12-09T06:30:06+09:00",
+    "checked": 0,
+    "abstract_successes": 0,
+    "interesting": [],
+    "not_interesting": 0,
+    "reviews": 0,
+    "verified_published": 0,
     "verified_recovered": 0,
     "skipped_comments": 0,
-    "failed": [
-      {
-        "doi": "10.1038/s41557-026-02318-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s42256-026-01367-w",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79787-w",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79811-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79840-8",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79933-4",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79985-6",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-79998-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80165-9",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80190-8",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80313-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80493-w",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80793-1",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s41467-026-80806-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1021/jacs.6c14542",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1021/jacs.6c22515",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: abstract missing, truncated, challenge or short teaser; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1039/d6sc08060j",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1039/d6sc07071j",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1039/d6sc07429d",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
-      }
-    ],
-    "per_journal": {
-      "Nat Chem": {
-        "checked": 3,
-        "abstract_success": 2,
-        "failed": 1,
-        "not_interesting": 2,
-        "verified_published": 2
-      },
-      "Nature": {
-        "checked": 2,
-        "abstract_success": 2,
-        "not_interesting": 2,
-        "verified_published": 2
-      },
-      "Nat Mach Intell": {
-        "checked": 2,
-        "abstract_success": 1,
-        "failed": 1,
-        "interesting": 1,
-        "verified_published": 1
-      },
-      "Nat Commun": {
-        "checked": 44,
-        "abstract_success": 32,
-        "interesting": 7,
-        "verified_published": 32,
-        "not_interesting": 25,
-        "failed": 12
-      },
-      "Angew. Chem. Int. Ed.": {
-        "checked": 31,
-        "abstract_success": 31,
-        "not_interesting": 21,
-        "interesting": 10,
-        "verified_published": 10
-      },
-      "JCIM": {
-        "checked": 4,
-        "abstract_success": 4,
-        "not_interesting": 3,
-        "interesting": 1,
-        "verified_published": 1
-      },
-      "JCTC": {
-        "checked": 6,
-        "abstract_success": 6,
-        "interesting": 4,
-        "verified_published": 4,
-        "not_interesting": 2
-      },
-      "JPCL": {
-        "checked": 6,
-        "abstract_success": 6,
-        "not_interesting": 4,
-        "interesting": 2,
-        "verified_published": 2
-      },
-      "JACS": {
-        "checked": 9,
-        "failed": 2,
-        "abstract_success": 7,
-        "not_interesting": 6,
-        "interesting": 1,
-        "verified_published": 1
-      },
-      "Chem. Sci.": {
-        "checked": 3,
-        "failed": 3
-      }
-    },
+    "failed": [],
+    "per_journal": {},
     "pending": 26
   },
   "legacy_comment_ids": [
+    "04f15416-ec7c-57b8-b41d-3d270e17278b",
+    "09526262-c6b8-53bd-92d5-8dc433d06946",
     "0d957c83-5fd0-5cee-b849-23408ab0e86e",
     "10e90140-8e23-596b-899e-6a167cd3347a",
+    "120f2886-dc8d-5847-b749-de661b4f0c1a",
+    "13a3fc85-3e56-5391-8560-4363f343cb55",
     "14a6ff05-080e-535a-9749-9de3c8289726",
     "1a3eb8a3-fe51-4b7e-8e72-83685c267438",
+    "1ccb7d6a-8650-5939-b9fe-2fae006f2559",
     "1e17123b-840b-582d-9aac-ac3beeb97ba7",
+    "27a11bf2-be07-56ea-96bf-b242d75d3bc4",
     "2a7eee47-6d81-5967-ac1c-4a4a31e37063",
+    "2e0c79c1-a2f1-556f-8c24-f6317f70bf6d",
     "34a48a07-42ec-54eb-8c84-e23b57f1e51d",
     "3930e83b-23eb-5428-8dad-97036754f910",
     "3b73ecaf-b608-4766-9572-8fcca2466134",
+    "404ac3c6-f729-5284-81d0-30c15c0704ae",
+    "486a5eb1-765f-5a88-bc6c-d9e5686c986e",
     "4b4d2b4a-bdb8-51de-8ad3-2244048c0b19",
     "4d14ac77-1767-5518-9343-9ef25659e589",
+    "4dd4a9e0-7b75-5e00-bcc9-0740eb281161",
+    "4ec6d7a9-8174-5d65-aa02-b28015719023",
     "5268edc0-7a1d-5220-ab84-f3da94aca928",
     "52c5a360-3c26-5161-b140-63dcc99e4e03",
     "57ccce15-83c8-5c05-98f2-91abee6a4dbe",
     "59681137-c539-5f3d-8049-7bffa6fc0b83",
+    "5ceabd32-fbdc-551a-8250-5db348b17590",
     "61a3a09f-b904-5513-8d8f-ee6e4b7ef779",
+    "658f4861-e12b-5482-ab56-9cf29c12b4fb",
+    "68647990-33fa-570d-87a9-79116821726f",
     "6adf8c03-ae4b-54e4-a673-55a6f1d594eb",
     "6e80fa03-ad39-5751-a2ec-80abbda0ba89",
+    "6e96ce5c-107f-5509-b084-bde520e9bf2c",
     "70caf840-5c38-49f1-a3e9-9197130c099b",
+    "71213f3e-5c81-510c-9bdb-1f62c381ccca",
+    "725a083f-ce72-5467-8d23-02bc4d91aa25",
+    "76a2a7e0-fb01-5942-81b9-d8d66184df22",
+    "7bfbc514-f87e-5892-9630-2ae1a7dace09",
+    "7c046c11-63f2-552d-be5a-1524920430e7",
     "7e32eac0-4942-5e22-a211-f06829bac5cd",
+    "7ea45756-2f93-549e-8e1d-edfe34475cc5",
     "7eb4f2a2-fed1-55f2-9516-fe5488a3bb1b",
+    "7fbdc639-8a53-51a6-93a2-0a4cb37bf6e8",
+    "7fbe9658-823f-530d-9e35-13ce3edf8186",
     "80b8deca-6176-56c0-9500-84797c398cd1",
+    "83b78270-92a8-5674-b440-ae8a40c976e0",
+    "86ec7ea8-b4d4-5ef9-b125-202040e4c461",
     "87941a63-8079-5886-b816-1ef8fdfdbd8d",
+    "8ef3e1a5-70c6-5dc2-9cae-f546f8e8730c",
+    "9675b7e5-e629-5904-b693-a14f970f2bd6",
+    "9a048b00-5b7f-5fdd-9437-2bc857e139c1",
     "9f51e9ec-d4fb-5ecf-b71f-cb9ebdd02d2b",
+    "9fb60aa6-d03a-5ed3-9635-7e0359d4c5bf",
+    "a27cbc2b-4094-50f8-83e9-9d3a8a3b25f6",
     "a4dff003-fa40-4824-8750-835b246bffda",
+    "a56cee61-bd67-5868-b89c-812fa10b3cba",
+    "a929771a-f39a-58d8-b3ab-3cac91971799",
+    "a946ed1d-56a7-5448-8e1e-903d89bec1e6",
+    "a9e7ba3c-4e63-5d83-a0ce-5189ca2ed364",
+    "aa2c7b55-8f22-5c6d-9a05-1cd98fefddae",
     "ab7c2708-ef1a-5b69-877f-90843c77691c",
+    "ac48b52e-b209-5f72-883e-9c95b5ba112c",
+    "afc746bc-d3cf-5fdf-9ac8-aacaad25cae5",
+    "b9874ae6-f773-5562-b741-fb2a04928127",
+    "bbb202a1-4519-58bd-8958-9659d0f86c41",
+    "bfba6d70-6a2a-5cb4-a2cc-224b86de0757",
     "c0616599-3afb-5144-b430-ec46c83aadd6",
     "c4409749-e398-4a9a-96b8-e6d9c3274bc0",
+    "c793d22c-bcd4-54a3-bf1e-0176131f8885",
     "cbbf5c65-d9c4-4ec6-8f24-9758a14e5e61",
     "ccceb0a6-51de-5a78-bf6f-cacd35058d8b",
+    "cf4b2363-7a34-5133-9244-2a449d685bd7",
+    "d608d956-eea5-57a5-b0ef-29874f62da75",
+    "d7451e5c-649c-5256-bd7a-4d46cddfcc54",
+    "d793bc14-6e4f-5254-b27f-b5c6a9c3484b",
     "d7a5e27d-6a63-50f1-8fcd-3e48a197baa2",
+    "d96d9621-59ae-5b65-b798-c8de2a94964d",
     "ddba8aad-e6a5-5994-ab16-93f085f343a2",
+    "df2953b7-dd07-551c-a6ba-0f735ad51bff",
     "e342103e-fd19-41da-8175-24b46bce2392",
+    "e49001d3-fe86-5966-878a-0ec6b572538b",
+    "e642f096-6394-5498-a041-f0d4f18671f6",
     "ecc3bd6d-1431-5cf9-a0a7-3416200cec9c",
     "f0326bef-2c76-570f-8f9f-cf06c5a84a5e",
+    "f3f41c41-58a6-5a25-8d5e-d1c48554eb86",
+    "f567a5d7-88dd-50fb-a69f-4f4c2ce2ee2c",
+    "f6dbbf1a-d262-52d6-a997-1f70768edc19",
+    "f770c7b2-d20f-532d-8ce8-d7bfa366c220",
     "faca9118-be5a-45ba-9c66-955e410868b0",
+    "fbe778a7-d61a-57e8-89f1-0e08a3571047",
+    "fc57ec2b-c634-5900-9bc8-db38e829bca6",
     "fff45bd2-f8c6-4eae-93bc-c7e5ec707774"
   ]
 }
