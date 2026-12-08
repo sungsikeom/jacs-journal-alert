@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Journal Alert Collector",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "description": "Collect journal results from normal user-opened publisher pages.",
   "permissions": [
     "storage",
@@ -57,6 +57,15 @@
       "js": [
         "stop-policy.js",
         "publisher.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://pubs.rsc.org/*"
+      ],
+      "js": [
+        "rsc-probe.js"
       ],
       "run_at": "document_idle"
     }

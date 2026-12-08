@@ -415,7 +415,7 @@ async function startPublisherCollection() {
   await processPublisherPage();
 }
 
-if (publisherConfig) {
+if (publisherConfig && location.hash !== "#rsc-probe") {
   publisherPanel(`준비됨 · 현재 페이지 ${readPublisherPage().length}편`);
   loadPublisherState().then((state) => {
     const url = new URL(location.href);
