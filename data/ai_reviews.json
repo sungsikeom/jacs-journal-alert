@@ -1,5 +1,83 @@
 {
   "version": 1,
   "items": {},
-  "last_run": null
+  "last_run": {
+    "at": "2026-12-08T17:20:44+09:00",
+    "checked": 17,
+    "interesting": [],
+    "not_interesting": 0,
+    "reviews": 0,
+    "skipped_comments": 0,
+    "failed": [
+      {
+        "doi": "10.1038/s41467-026-79772-3",
+        "reason": "explicit abstract not accessible"
+      },
+      {
+        "doi": "10.1038/s41467-026-79859-x",
+        "reason": "explicit abstract not accessible"
+      },
+      {
+        "doi": "10.1038/s41467-026-79897-5",
+        "reason": "explicit abstract not accessible"
+      },
+      {
+        "doi": "10.1038/s41467-026-79917-4",
+        "reason": "explicit abstract not accessible"
+      },
+      {
+        "doi": "10.1038/s41467-026-80103-9",
+        "reason": "explicit abstract not accessible"
+      },
+      {
+        "doi": "10.1038/s41467-026-80412-z",
+        "reason": "explicit abstract not accessible"
+      },
+      {
+        "doi": "10.1021/jacs.6c13225",
+        "reason": "HTTP 403"
+      },
+      {
+        "doi": "10.1021/jacs.6c17707",
+        "reason": "HTTP 403"
+      },
+      {
+        "doi": "10.1021/jacs.6c19998",
+        "reason": "HTTP 403"
+      },
+      {
+        "doi": "10.1021/jacs.6c21540",
+        "reason": "HTTP 403"
+      },
+      {
+        "doi": "10.1039/d6sc06629a",
+        "reason": "redirect outside publisher hosts"
+      },
+      {
+        "doi": "10.1039/d6sc06912f",
+        "reason": "redirect outside publisher hosts"
+      },
+      {
+        "doi": "10.1039/d6sc06991f",
+        "reason": "redirect outside publisher hosts"
+      },
+      {
+        "doi": "10.1039/d6sc07041h",
+        "reason": "redirect outside publisher hosts"
+      },
+      {
+        "doi": "10.1039/d6sc07387e",
+        "reason": "redirect outside publisher hosts"
+      },
+      {
+        "doi": "10.1039/d6sc07465k",
+        "reason": "redirect outside publisher hosts"
+      },
+      {
+        "doi": "10.1039/d6sc07727g",
+        "reason": "redirect outside publisher hosts"
+      }
+    ],
+    "pending": 17
+  }
 }
