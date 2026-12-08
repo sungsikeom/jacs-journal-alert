@@ -23,7 +23,8 @@ const old=await fs.readFile(out,"utf8").then(JSON.parse).catch(e=>{if(e.code==="
 if(old&&old.source_sha256!==hash)throw Error("Checkpoint source mismatch");
 const resolved=new Map((old?.resolved_rows||[]).map(a=>[a.doi,a]));
 const unresolved=new Map((old?.unresolved_rows||[]).map(a=>[a.doi,a]));
-const queue=[...candidates.keys()].filter(d=>!resolved.has(d));
+const retryUnresolved=process.argv.includes("--retry-unresolved");
+const queue=[...candidates.keys()].filter(d=>!resolved.has(d)&&(retryUnresolved||!unresolved.has(d)));
 // Test known article first if it is in the unresolved set.
 const sample="10.1039/d6sc05790j";
 if(queue.includes(sample)){queue.splice(queue.indexOf(sample),1);queue.unshift(sample);}
@@ -35,7 +36,7 @@ async function save(status){
 }
 function reply(res,code,obj){res.writeHead(code,{"Content-Type":"application/json","Access-Control-Allow-Origin":"*"});res.end(JSON.stringify(obj));}
 function stop(code){if(closing)return;closing=true;clearInterval(timer);process.exitCode=code;console.log("REPORT: "+out);console.log("READ-ONLY: inventory unchanged");setTimeout(()=>{server.close();server.closeAllConnections?.()},600)}
-if(!expected){console.log("All candidates already resolved: "+out);process.exit(0);}
+if(!expected){console.log("No remaining unattempted candidates. Resolved="+resolved.size+"; unresolved="+unresolved.size+". Use --retry-unresolved to revisit unresolved entries.");console.log("REPORT: "+out);process.exit(0);}
 const validDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||"")&&Number.isFinite(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d;
 const server=http.createServer(async(req,res)=>{
  try{
@@ -45,16 +46,19 @@ const server=http.createServer(async(req,res)=>{
   if(b.doi!==expected||String(b.journal).toLowerCase()!=="chemical science")throw Error("Wrong article: "+b.doi+" expected "+expected);
   if(!validDate(b.published_date)||!b.matches?.length||b.matches.some(m=>m.date!==b.published_date)){
    unresolved.set(expected,{...candidates.get(expected),diagnostic:b});
-   await save("paused-unlabelled-or-ambiguous-date");
-   console.log("UNRESOLVED "+expected+"; inspect labelled article history before continuing.");
-   reply(res,200,{done:true,message:"paused: publication label unresolved"});stop(1);return;
+   console.log("UNRESOLVED "+expected+" | no unambiguous labelled online date; saved for review");
+  }else{
+   resolved.set(expected,{...candidates.get(expected),published_date:b.published_date,date_source:"rsc-labelled-article-history",date_evidence:b.matches,issue_meta:b.issue_meta});
+   unresolved.delete(expected);
+   console.log("["+resolved.size+"/"+candidates.size+"] "+expected+" "+b.published_date+" | "+b.matches.map(m=>m.context).join(" / "));
   }
-  resolved.set(expected,{...candidates.get(expected),published_date:b.published_date,date_source:"rsc-labelled-article-history",date_evidence:b.matches,issue_meta:b.issue_meta});
-  unresolved.delete(expected);processed++;
-  console.log("["+resolved.size+"/"+candidates.size+"] "+expected+" "+b.published_date+" | "+b.matches.map(m=>m.context).join(" / "));
+  processed++;
   const done=!queue.length||(limit>0&&processed>=limit);
   await save(done?"batch-complete":"in-progress");
-  if(done){reply(res,200,{done:true,message:"batch complete"});stop(0);return;}
+  if(done){
+   console.log("SUMMARY: attempted this run="+processed+"; resolved="+resolved.size+"; unresolved="+unresolved.size+"; unattempted="+(candidates.size-resolved.size-unresolved.size));
+   reply(res,200,{done:true,message:"batch complete; unresolved retained"});stop(0);return;
+  }
   expected=queue.shift();reply(res,200,{next:nextUrl(expected)});
  }catch(e){console.error(e.message);await save("failed").catch(()=>{});reply(res,400,{error:e.message});stop(1)}
 });
