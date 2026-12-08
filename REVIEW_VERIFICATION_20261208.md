@@ -1,0 +1,129 @@
+# Journal Pulse 실제 실행 검증
+
+확인 시각: 2026-12-08T20:30:05+09:00
+
+## 처리 결과
+
+- 검사 접수: 109 DOI. 기존 전체 재고를 신규 논문으로 간주하지 않았습니다.
+- 단일 게시 시험 DOI 10.1038/s41467-026-79714-z는 별도 시험 사유로 기록했으며 초기 기준선을 변경하지 않았습니다.
+- 기존 댓글이 없고 게시 기준이 확인된 논문: 72편. 초록이 없는 다른 저널의 관심 여부는 판정하지 않았습니다.
+- 초록 확보: 47편. 초록 확보 실패: 51편. 발행일 또는 현재 목록 확인 보류: 2편.
+- 저장 검증 완료: 28편. 기존 댓글로 제외: 9편. 게시 대상 아님: 19편.
+- 과거 발견 논문 42편은 신규 처리에서 제외했습니다.
+- 초기 기준선 34,736 DOI 전체 보존: True. 누적 이력 34,869 DOI.
+
+| 저널 | 대상 | 게시 검증 | 기존 댓글 | 게시 대상 아님 | 보류 |
+|---|---:|---:|---:|---:|---:|
+| Chem. Sci. | 9 | 0 | 0 | 0 | 9 |
+| JACS | 29 | 7 | 3 | 19 | 0 |
+| Nat Commun | 71 | 21 | 6 | 0 | 44 |
+
+## 관심 분류
+
+관심 있음 11편, 관심 기준 미충족 36편입니다. Nature 계열은 관심 여부와 별개로 리뷰합니다.
+
+| 분야 | 분류 수 |
+|---|---:|
+| DFT / Quantum Chemistry | 5 |
+| IR | 1 |
+| Machine Learning / AI | 5 |
+
+## 검증 및 사용자 데이터
+
+- 기존 댓글 2430개 본문 및 소유 정보 보존: True.
+- 관심, 관심 없음, 살펴봄, 저장, 저장 그룹 원본과 정확히 일치: True.
+- AI 리뷰 OFF에서 수동 댓글을 보존하고, 수동 관심 분류가 AI 분류보다 우선하는 정책 테스트를 통과했습니다.
+- Python 테스트 33개, AI 표시 정책 테스트, Windows PowerShell 5.1 게시 완료 판정 테스트를 통과했습니다.
+- 실제 중복 실행은 전용 실행 잠금으로 차단했습니다. 중간 결과를 저장한 후 전용 리뷰 프로세스만 재시작해 처리 이력을 복구했습니다.
+- 예약 작업 검증: `{"TaskName": "Journal Pulse AI Review", "State": "Ready", "LastTaskResult": 0, "LastRunTime": "2026-12-08T20:29:32.0000000+09:00", "NextRunTime": "2026-12-09T06:30:00.0000000+09:00", "Schedule": "2026-12-08T06:30:00+09:00", "MultipleInstances": "IgnoreNew", "StartWhenAvailable": true, "ExecutionTimeLimit": "PT4H", "DuplicateExecutionBlocked": true, "ControlledRestartRecovered": true}`.
+- 라이브 HTTP 상태 200. app.js 및 ai-policy.js 소스 일치: True. 논문 목록 일치: True.
+- 라이브 피드의 검증 완료 댓글 중 서버 본문, DOI, 작성자, 소유권 불일치: 0편.
+
+## 수정 파일과 커밋
+
+핵심 커밋과 실행 체크포인트는 다음과 같습니다. 이 보고서 자체의 저장 커밋은 후속 저장소 이력에 기록됩니다.
+
+- [ef0eb45](https://github.com/sungsikeom/jacs-journal-alert/commit/ef0eb45f2376da1076882f6dcb82bac18d47fe9a) Checkpoint verified AI journal review processing
+- [4d3bcab](https://github.com/sungsikeom/jacs-journal-alert/commit/4d3bcab1737285124ba4371c4a0828eaf47bc6d9) Keep pending retries active when collection is delayed
+- [cfc99a5](https://github.com/sungsikeom/jacs-journal-alert/commit/cfc99a5e6399a7467683b8634e61d74feb6e679f) Checkpoint verified AI journal review processing
+- [09f24ae](https://github.com/sungsikeom/jacs-journal-alert/commit/09f24ae889515763588383da21a4c1303ae9df9a) Refresh cached AI display policy on deployment
+- [d861834](https://github.com/sungsikeom/jacs-journal-alert/commit/d861834ae0a503f8235e082a442e30e0e40bcc7b) Apply AI visibility settings immediately after comment publication
+- [a8b83d9](https://github.com/sungsikeom/jacs-journal-alert/commit/a8b83d91acb388c127c2d533bfd220be56d0d806) Verify live publication inventory and preserve detailed scheduler logs
+- [0cb9a5c](https://github.com/sungsikeom/jacs-journal-alert/commit/0cb9a5c3ba47ef02843c0afd175fbeb9f603b86f) Checkpoint verified AI journal review processing
+- [18b735a](https://github.com/sungsikeom/jacs-journal-alert/commit/18b735afa48b98e9a20c3e2980b114532585dd18) Checkpoint interrupted review batch before verified restart
+- [87b3062](https://github.com/sungsikeom/jacs-journal-alert/commit/87b30621f75cc6b5d37202f1e96a14c347b37dac) Batch review generation while preserving per-DOI publication verification
+- [be94fc7](https://github.com/sungsikeom/jacs-journal-alert/commit/be94fc7515bd0b8b51fb9be37915d5653579fe43) Verify publication gating on Windows PowerShell 5.1
+- [c7079e1](https://github.com/sungsikeom/jacs-journal-alert/commit/c7079e19938a77ede663edee761587fe6a943286) Install review scheduling while preserving active collection recovery changes
+- [b5d6ca2](https://github.com/sungsikeom/jacs-journal-alert/commit/b5d6ca298819d41668d9ebbd59892f0ea4749d41) Publish verified AI paper reviews with durable DOI retries and profile display controls
+
+- 처리 및 검증: scripts/review_journals.py, abstract_sources.py, smoke_review.py, verify_review_deployment.py, build_review_verification_report.py, publication_gate.py.
+- 예약 실행: scripts/run_ai_reviews.ps1, review_after_collection.ps1, review_schedule_policy.ps1, install_review_pipeline.ps1, run_local_acs_update.ps1.
+- 화면: app.js, ai-policy.js, index.html.
+- 배포 및 테스트: .github/workflows/daily-update.yml, .gitignore, tests/test_review_journals.py, tests/test_publication_gate.py, tests/ai-policy.test.cjs, tests/review-schedule.test.ps1.
+- 영속 기록 및 문서: data/ai_reviews.json, data/review-state.json, REVIEW_PIPELINE.md, 이 보고서 및 review_verification_summary.json.
+
+## 남은 제한
+
+- 검증 가능한 전체 초록이 없는 논문은 리뷰하지 않고 아래 재시도 목록에 유지합니다. 검색 요약과 짧은 소개문은 초록으로 사용하지 않습니다.
+- 두 AI 표시 설정은 현재 브라우저의 프로필별로 저장됩니다. 기기 간 설정 동기화는 미적용입니다.
+- 운영 댓글 서버는 로컬의 오래된 shared-comments 소스보다 최신입니다. 최신 운영 소스를 확보하지 못해 해당 서버를 재배포하지 않았습니다.
+- 사용자 크롬 직접 조작을 중단했습니다. 실제 화면의 추가 브라우저 검증은 수행하지 않았으며, 라이브 자산과 표시 정책을 별도로 검증했습니다.
+- 전체 댓글 조회가 서버의 10,000개 상한에 도달하면 누락 여부를 보장할 수 없어 게시를 중단합니다.
+
+## 보류 DOI와 사유
+
+| DOI | 저널 | 상태 | 사유 |
+|---|---|---|---|
+| 10.1038/s41467-026-79438-0 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79657-5 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79658-4 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79785-y | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79787-w | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79811-z | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79830-w | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79840-8 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79845-3 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79852-4 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79856-0 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79872-0 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79881-z | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79900-z | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79906-7 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79928-1 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79933-4 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79951-2 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79972-x | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79985-6 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-79998-1 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80040-7 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80064-z | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80096-5 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: HTTP 429; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80165-9 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80167-7 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80190-8 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80194-4 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80199-z | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: HTTP 429; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80218-z | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80276-3 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80290-5 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80313-1 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80339-5 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80375-1 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80427-6 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80456-1 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80463-2 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80493-w | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80610-9 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80655-w | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80678-3 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80793-1 | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1038/s41467-026-80806-z | Nat Commun | pending | No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1039/d6sc06629a | Chem. Sci. | pending | No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1039/d6sc06912f | Chem. Sci. | pending | No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1039/d6sc06991f | Chem. Sci. | pending | No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1039/d6sc07041h | Chem. Sci. | pending | No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1039/d6sc07071j | Chem. Sci. | date_unverified | publication date unverified; not treated as a new paper |
+| 10.1039/d6sc07387e | Chem. Sci. | pending | No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1039/d6sc07429d | Chem. Sci. | date_unverified | publication date unverified; not treated as a new paper |
+| 10.1039/d6sc07465k | Chem. Sci. | pending | No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
+| 10.1039/d6sc07727g | Chem. Sci. | pending | No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated, challenge or short teaser; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404 |
