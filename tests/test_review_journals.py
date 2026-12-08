@@ -67,6 +67,15 @@ class Reviews(unittest.TestCase):
         self.assertEqual(self.run_pipeline()['verified_published'],1)
     def test_nature_sister_policy(self):
         self.assertTrue(r.nature({'journal':'Nature Physics'}));self.assertFalse(r.nature({'journal':'Nature-inspired Materials'}))
+    def test_batching_still_verifies_each_saved_comment(self):
+        self.inventory([article('10.1021/batch'+str(i)) for i in range(5)])
+        batches=[]
+        def batch_model(rows):batches.append(len(rows));return generate(rows)
+        report=r.run(self.p,generate=batch_model,fetch=evidence,client=self.server.client(),today=dt.date(2026,12,8))
+        self.assertEqual(batches,[5]);self.assertEqual(report['verified_published'],5);self.assertEqual(len(self.server.rows),5)
+    def test_future_publication_is_not_reviewed_early(self):
+        self.inventory([article(),article('10.1021/future','2026-12-09')]);self.run_pipeline()
+        state=r.read(self.p/'review-state.json',{});self.assertEqual(self.server.posts,1);self.assertEqual(state['pending']['10.1021/future']['stage'],'future_publication')
     def test_missing_evidence_rejected(self):
         row={**evidence(article()),'force_review':False};result=generate([row])['items'][0];result['evidence']={}
         with self.assertRaises(ValueError):r.validate(row,result)

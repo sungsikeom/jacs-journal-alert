@@ -3,6 +3,7 @@
 import argparse
 import base64
 from contextlib import contextmanager
+from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
 import hashlib
 import json
@@ -136,12 +137,13 @@ def plan(payload,state,today):
     state=json.loads(json.dumps(state));articles={key(a['doi']):a for a in payload['articles'] if DOI.fullmatch(key(a.get('doi')))}
     known={key(d) for d in state.get('known_dois',[])};pending=state.setdefault('pending',{});history=state.setdefault('history',{})
     boundary=state.setdefault('baseline_date',(today-dt.timedelta(days=1)).isoformat())
-    candidates=set(articles)-known if state.get('initialized') else {d for d,a in articles.items() if not a.get('date_note') and boundary<=a.get('published_date','')<=today.isoformat()}
+    candidates=set(articles)-known if state.get('initialized') else {d for d,a in articles.items() if not a.get('date_note') and boundary<=a.get('published_date','')}
     for d in candidates:
         if d in history:continue
         a=articles[d];date=a.get('published_date','')
         if a.get('date_note') or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',date):pending.setdefault(d,{'attempts':0,'stage':'date_unverified','first_seen':now()})
         elif date<boundary:history[d]={'status':'historical_discovery','published_date':date,'at':now()}
+        elif date>today.isoformat():pending.setdefault(d,{'attempts':0,'stage':'future_publication','first_seen':now()})
         else:pending.setdefault(d,{'attempts':0,'stage':'pending','first_seen':now()})
     state.update(initialized=True,known_dois=sorted(known|set(articles)),version=2)
     return articles,state
@@ -169,14 +171,19 @@ def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,
     for c in all_comments:
         if c.get('author')==client.author and (c.get('text','').startswith('AI 생성 리뷰 · 검증된 초록 기반\n') or re.search(r'출처:[\s\S]*(?:Abstract 기반 AI 리뷰|초록[\s\S]*기반 AI 리뷰)',c.get('text',''),re.I)):legacy.add(c['id'])
     feed['legacy_comment_ids']=sorted(legacy)
-    ordered=sorted(pending,key=lambda d:(not nature(articles.get(d,{})),pending[d].get('attempts',0),d));checked=0
+    comments_by_doi={}
+    for c in all_comments:comments_by_doi.setdefault(key(c.get('doi')),[]).append(c)
+    ordered=sorted(pending,key=lambda d:(not nature(articles.get(d,{})),pending[d].get('attempts',0),d));checked=0;attempted_failed=set()
     for d in ordered:
+        if d not in pending or d in attempted_failed:continue
         if only_doi and d!=key(only_doi):continue
         if limit and checked>=limit:break
         if d not in articles:failure(d,ValueError('article missing from current inventory; retained for retry'));continue
         a=articles[d];j=a.get('journal_short','unknown')
         try:
-            current=client.comments(d);entry=items.get(d)
+            # A single complete preflight snapshot covers initial eligibility.
+            # publish() still obtains a fresh snapshot immediately before POST.
+            current=comments_by_doi.get(d,[]);entry=items.get(d)
             if current:
                 expected=entry.get('comment_sha256') if entry else None
                 match=next((c for c in current if entry and c['id']==entry.get('comment_id') and c.get('mine') is True and c.get('author')==client.author and hashlib.sha256(c['text'].encode()).hexdigest()==expected),None)
@@ -185,6 +192,8 @@ def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,
                 report['skipped_comments']+=1;count(j,'skipped_existing_comment');finish(d,'skipped_existing_comment',comment_ids=[c['id'] for c in current]);continue
             if not ignore_backoff and pending[d].get('next_retry_at','')>now():continue
             checked+=1;report['checked']+=1;count(j,'checked')
+            if a.get('published_date','')>today.isoformat():
+                pending[d]['stage']='future_publication';save();continue
             if a.get('date_note') or pending[d].get('stage')=='date_unverified':
                 if a.get('date_note') or not a.get('published_date'):raise ValueError('publication date unverified; not treated as a new paper')
                 if a['published_date']<state['baseline_date']:finish(d,'historical_discovery',published_date=a['published_date']);continue
@@ -195,9 +204,41 @@ def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,
             if prepare_only:continue
             entry=items.get(d)
             if not entry or entry.get('abstract_sha256')!=ev['abstract_sha256']:
-                row={**ev,'force_review':nature(a),'journal':a.get('journal',''),'journal_short':j};results=generate([row]).get('items',[])
-                if len(results)!=1:raise ValueError('model must return exactly one DOI')
-                entry=validate(row,results[0]);items[d]=entry;pending[d]['stage']='generated';save()
+                row={**ev,'force_review':nature(a),'journal':a.get('journal',''),'journal_short':j};rows=[row]
+                # Small batches amortize authenticated CLI startup. Two public
+                # source requests at once keep publisher/API traffic bounded.
+                candidates=[]
+                cap=min(5,limit-checked+1) if limit else 5
+                if not only_doi:
+                    for future in ordered[ordered.index(d)+1:]:
+                        other=articles.get(future,{})
+                        if future not in pending or future in attempted_failed or future in comments_by_doi or future in items:continue
+                        if not other or other.get('date_note') or not (state['baseline_date']<=other.get('published_date','')<=today.isoformat()):continue
+                        if not ignore_backoff and pending[future].get('next_retry_at','')>now():continue
+                        candidates.append(future)
+                        if len(candidates)>=cap-1:break
+                if cap<=1:candidates=[]
+                def prefetch(future):return fetch(articles[future],cache['items'].get(future))
+                with ThreadPoolExecutor(max_workers=2) as pool:
+                    futures={future:pool.submit(prefetch,future) for future in candidates}
+                    for future,job in futures.items():
+                        try:
+                            other_ev=job.result();other=articles[future];complete(other_ev['abstract'])
+                            if other_ev.get('doi')!=future or other_ev.get('complete') is not True or not matches_title(other_ev.get('title'),other['title']):raise ValueError('prefetched source identity mismatch')
+                            cache['items'][future]=other_ev;pending[future]['stage']='abstract_verified';save()
+                            rows.append({**other_ev,'force_review':nature(other),'journal':other.get('journal',''),'journal_short':other.get('journal_short','')})
+                        except Exception as e:
+                            checked+=1;report['checked']+=1;count(articles[future].get('journal_short','unknown'),'checked');failure(future,e);attempted_failed.add(future)
+                results=generate(rows).get('items',[])
+                indexed={key(x.get('doi')):x for x in results if isinstance(x,dict)}
+                if len(results)!=len(rows) or set(indexed)!={x['doi'] for x in rows}:raise ValueError('model batch DOI mismatch')
+                for batch_row in rows:
+                    future=batch_row['doi']
+                    try:items[future]=validate(batch_row,indexed[future]);pending[future]['stage']='generated';save()
+                    except Exception as e:
+                        if future==d:raise
+                        checked+=1;report['checked']+=1;count(articles[future].get('journal_short','unknown'),'checked');failure(future,e);attempted_failed.add(future)
+                entry=items[d]
             if entry['interesting']:report['interesting'].append({'doi':d,'title':a['title']});count(j,'interesting')
             else:report['not_interesting']+=1;count(j,'not_interesting')
             if not entry.get('review'):finish(d,'classified_not_eligible',interesting=False);continue
