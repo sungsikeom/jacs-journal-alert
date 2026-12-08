@@ -68,4 +68,18 @@ server.listen(47823,"127.0.0.1",()=>{
  const chrome=path.join(process.env.ProgramFiles||"C:\\Program Files","Google","Chrome","Application","chrome.exe");
  const child=spawn(chrome,["--profile-directory="+(process.env.PUBLISHER_CHROME_PROFILE_DIR||"Default"),"--new-window",nextUrl(expected)],{detached:true,stdio:"ignore"});child.on("error",e=>{console.error(e.message);stop(1)});child.unref();
 });
-timer=setInterval(async()=>{if(!closing&&Date.now()-last>180000){console.error("Timeout; expected "+expected+" (check DOI redirect and #rsc-detail fragment)");await save("timeout").catch(()=>{});stop(1)}},5000);
+timer=setInterval(async()=>{
+ if(closing||Date.now()-last<=180000)return;
+ clearInterval(timer);
+ console.error("Timeout; expected "+expected+" (check DOI redirect, #rsc-detail fragment, or publisher access)");
+ // A missing browser response is not evidence of a missing publication date.
+ // Save a retryable deferred DOI, then stop to avoid repeatedly requesting a possibly unavailable site.
+ if(expected&&!resolved.has(expected)){
+  unresolved.set(expected,{...candidates.get(expected),diagnostic:{reason:"browser-response-timeout",expected_doi:expected,recorded_at:new Date().toISOString()}});
+ }
+ try{
+  await save("paused-timeout-deferred");
+  console.log("Deferred "+expected+"; next normal run skips it. Use --retry-unresolved to revisit deferred articles.");
+ }catch(e){console.error("Could not save timeout checkpoint: "+e.message);}
+ stop(1);
+},5000);
