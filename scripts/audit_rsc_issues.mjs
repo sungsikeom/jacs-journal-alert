@@ -10,12 +10,16 @@ const known=new Map(inventory.articles.map(a=>[String(a.doi).toLowerCase(),a]));
 const boundary=[inventory.collected_at,process.env.JOURNAL_RECHECK_SINCE].filter(Boolean).map(x=>String(x).slice(0,10)).sort()[0];
 if(!/^\d{4}-\d{2}-\d{2}$/.test(boundary||""))throw Error("Missing audit boundary");
 const start="https://pubs.rsc.org/sc/latest-articles",browse="https://pubs.rsc.org/sc/issue/browse-by-year";
-let expected=start,lastIssueDate=null,streak=0,last=Date.now(),issueCount=0;
+const issueArg=process.argv.find(a=>a.startsWith("--start-issue="))?.split("=")[1];
+if(issueArg&&!/^\d+\/\d+$/.test(issueArg))throw Error("Use --start-issue=VOLUME/ISSUE");
+const explicitIssue=issueArg?"https://pubs.rsc.org/sc/issue/"+issueArg:null;
+const targetYear=String(new Date().getFullYear());
+let expected=start,lastIssueDate=null,streak=0,last=Date.now(),issueCount=0,browseDepth=0;
 const rows=new Map(),pages=[],seen=new Set();
 const dir=path.join(root,"diagnostics");await fs.mkdir(dir,{recursive:true});
 const report=path.join(dir,"rsc-issue-audit-"+Date.now()+".json");
 const validDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||"")&&Number.isFinite(Date.parse(d));
-function canonical(u){const x=new URL(u);if(x.origin!=="https://pubs.rsc.org")throw Error("Unexpected host");return x.origin+x.pathname.replace(/\/$/,"");}
+function canonical(u){const x=new URL(u);if(x.origin!=="https://pubs.rsc.org")throw Error("Unexpected host");return x.origin+x.pathname.replace(/\/$/,"")+x.search;}
 async function save(status,error=null){
  const candidates=[...rows.values()].filter(a=>!known.has(a.doi)||(!validDate(known.get(a.doi)?.published_date)||known.get(a.doi)?.published_date?.endsWith("-01-01")));
  const data={status,error,boundary,existing:known.size,issueCount,streak,unique:rows.size,
@@ -35,11 +39,19 @@ const server=http.createServer(async(req,res)=>{
   const url=canonical(b.url);if(url!==expected||seen.has(url))throw Error("Unexpected/repeated page: "+url+" expected "+expected);
   seen.add(url);
   if(b.kind==="browse"){
-    if(url!==browse)throw Error("Wrong issue index");
+    if(++browseDepth>4)throw Error("Issue index navigation limit");
     const links=b.issueLinks.map(canonical).map(u=>({u,m:u.match(/\/sc\/issue\/(\d+)\/(\d+)$/)})).filter(x=>x.m);
     links.sort((a,b)=>Number(b.m[1])-Number(a.m[1])||Number(b.m[2])-Number(a.m[2]));
-    if(!links.length)throw Error("No issue links available on browse page");
-    expected=links[0].u;console.log("DISCOVERED latest listed issue: "+expected);
+    const yearLink=(b.yearLinks||[]).find(x=>x.year===targetYear && !seen.has(canonical(x.url)));
+    if(url===browse&&yearLink){
+      expected=canonical(yearLink.url);
+      console.log("DISCOVERED year "+targetYear+": "+expected);
+    }else if(links.length){
+      expected=links[0].u;console.log("DISCOVERED latest listed issue: "+expected);
+    }else if(yearLink){
+      expected=canonical(yearLink.url);console.log("DISCOVERED year "+targetYear+": "+expected);
+    }else throw Error("No navigable current-year or issue link. Use --start-issue=VOLUME/ISSUE only with a verified issue.");
+    if(!expected.startsWith("https://pubs.rsc.org/sc/")||seen.has(expected))throw Error("Invalid or repeated issue index link");
     reply(res,200,{next:expected});return;
   }
   if(!Array.isArray(b.rows)||!b.rows.length||b.unresolved?.length||b.cards!==b.rows.length+b.excluded.length)throw Error("Incomplete card accounting: "+url);
@@ -64,7 +76,10 @@ const server=http.createServer(async(req,res)=>{
   console.log(b.kind+" "+url+" | cards="+b.cards+" | articles="+b.rows.length+" | excluded="+b.excluded.length+" | new="+fresh+" | issue_date="+(issueDate||"-")+" | zero_streak="+streak);
   await save("in-progress");
   if(b.kind==="issue"&&streak>=4){await save("issue-date-plus-three-issues; online-date coverage not certified");reply(res,200,{done:true});close(0);return;}
-  if(b.kind==="latest")expected=browse;
+  if(b.kind==="latest"){
+    expected=explicitIssue||browse;
+    if(explicitIssue)console.log("Using explicitly selected issue: "+explicitIssue+"; newer issue coverage not certified.");
+  }
   else{
     if(!b.previous)throw Error("Previous issue missing before verified boundary");
     expected=canonical(b.previous);

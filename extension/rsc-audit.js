@@ -42,17 +42,20 @@
     const dates=[...new Set([...document.querySelectorAll("time,[class*='date']")].map(e=>iso(e.textContent)).filter(Boolean))];
     const prev=anchors.find(a=>/^previous issue$/i.test(clean(a.textContent)));
     const issueLinks=anchors.map(a=>{try{return new URL(a.href)}catch{return null}}).filter(u=>u?.origin===base&&/^\/sc\/issue\/\d+\/\d+\/?$/.test(u.pathname)).map(u=>u.origin+u.pathname.replace(/\/$/,""));
-    return {cards:cards.length,rows,unresolved,excluded,dates,previous:prev?.href||null,issueLinks:[...new Set(issueLinks)]};
+    const yearLinks=anchors.filter(a=>/^20\d{2}$/.test(clean(a.textContent))).map(a=>{
+      try { const u=new URL(a.href); if(u.origin!==base||!u.pathname.startsWith("/sc/"))return null; u.hash=""; return {year:clean(a.textContent),url:u.href}; } catch {return null;}
+    }).filter(Boolean);
+    return {cards:cards.length,rows,unresolved,excluded,dates,previous:prev?.href||null,issueLinks:[...new Set(issueLinks)],yearLinks};
   }
   try{
-    const kind=/\/latest-articles\/?$/.test(location.pathname)?"latest":/\/browse-by-year\/?$/.test(location.pathname)?"browse":/^\/sc\/issue\/\d+\/\d+\/?$/.test(location.pathname)?"issue":null;
+    const kind=/\/latest-articles\/?$/.test(location.pathname)?"latest":/^\/sc\/issue\/\d+\/\d+\/?$/.test(location.pathname)?"issue":/^\/sc\//.test(location.pathname)?"browse":null;
     if(!kind)throw Error("Unexpected RSC page "+location.pathname);
     set("reading "+kind);
     let raw,last="",stable=0;
     for(let i=0;i<30;i++){
       if(/not found|access denied|security check|just a moment|잠시만 기다리십시오/i.test(document.title))throw Error("Publisher page unavailable: "+document.title);
       raw=read();
-      const ready=kind==="browse"?raw.issueLinks.length>0:raw.cards>0;
+      const ready=kind==="browse"?(raw.issueLinks.length>0||raw.yearLinks.length>0):raw.cards>0;
       const sig=ready?JSON.stringify(raw):"";
       stable=sig&&sig===last?stable+1:0;last=sig;
       if(stable>=2)break;
@@ -62,7 +65,7 @@
     if(kind!=="browse"&&(raw.unresolved.length||!raw.rows.length))throw Error("Unresolved card(s): "+JSON.stringify(raw.unresolved.slice(0,3)));
     if(kind==="latest"&&raw.rows.some(r=>!r.published_date))throw Error("Latest article missing exact date.");
     if(kind==="issue"&&raw.dates.length!==1)throw Error("Issue date ambiguous: "+JSON.stringify(raw.dates));
-    const answer=await send("batch",{kind,url:location.origin+location.pathname,title:document.title,...raw});
+    const answer=await send("batch",{kind,url:location.origin+location.pathname+location.search,title:document.title,...raw});
     if(answer.done){set("complete; local diagnostic only");return;}
     if(!answer.next||!answer.next.startsWith(base+"/sc/"))throw Error("Invalid next page");
     set("moving to "+answer.next);
