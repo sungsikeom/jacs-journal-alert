@@ -1,12 +1,24 @@
 {
   "source": "Nature Machine Intelligence Research Articles · 2026 filter",
-  "collected_at": "2026-12-07T06:11:56.072Z",
+  "collected_at": "2026-12-08T20:04:34.327Z",
   "scope_start": "2026-01-01",
-  "official_total": 109,
-  "collection_mode": "full-year-audit",
+  "official_total": 111,
+  "collection_mode": "targeted-overlap-recovery",
   "stopped_on_known_doi": false,
-  "article_count": 109,
+  "article_count": 111,
   "articles": [
+    {
+      "doi": "10.1038/s42256-026-01367-w",
+      "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+      "published_date": "2026-12-07",
+      "url": "https://doi.org/10.1038/s42256-026-01367-w"
+    },
+    {
+      "doi": "10.1038/s42256-026-01347-0",
+      "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+      "published_date": "2026-12-07",
+      "url": "https://doi.org/10.1038/s42256-026-01347-0"
+    },
     {
       "doi": "10.1038/s42256-026-01338-1",
       "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",

@@ -1,9 +1,39 @@
 {
   "source": "RSC Chemical Science latest articles and issue inventory",
-  "collected_at": "2026-12-08T04:27:29.700Z",
+  "collected_at": "2026-12-08T20:10:49.765Z",
   "scope_start": "2026-01-01",
-  "article_count": 2092,
+  "article_count": 2095,
   "articles": [
+    {
+      "doi": "10.1039/d6sc07071j",
+      "title": "Total Synthesis of Defined Post-translational Modified DBD-Myc Transcription Factor Reveals Phosphorylation-Dependent Oligomerization and DNA Interactions Open Access",
+      "published_date": "2026-12-08",
+      "online_published_date": "2026-12-08",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07071j",
+      "first_collected_at": "2026-12-08T20:10:49.765Z"
+    },
+    {
+      "doi": "10.1039/d6sc07429d",
+      "title": "Aqueous zinc-ion batteries: key challenges and pathways to practicality Open Access",
+      "published_date": "2026-12-08",
+      "online_published_date": "2026-12-08",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07429d",
+      "first_collected_at": "2026-12-08T20:10:49.765Z"
+    },
+    {
+      "doi": "10.1039/d6sc08060j",
+      "title": "Regulating Anode/Cathode Interphases and Electrolyte Flammability via a Trifunctional Phosphate Additive for High-Voltage Lithium Metal Batteries Open Access",
+      "published_date": "2026-12-08",
+      "online_published_date": "2026-12-08",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc08060j",
+      "first_collected_at": "2026-12-08T20:10:49.765Z"
+    },
     {
       "doi": "10.1039/d6sc06629a",
       "title": "Desolvation-Driven Transformation in Pillared MOFs: From Close to Open Zinc Paddle-Wheel Open Access",
@@ -15855,21 +15885,21 @@
     }
   ],
   "last_issue_audit": {
-    "merged_at": "2026-12-08T04:27:29.700Z",
-    "report": "rsc-issue-audit-1796698484405.json",
-    "boundary": "2026-10-05",
+    "merged_at": "2026-12-08T20:10:49.765Z",
+    "report": "rsc-issue-audit-1796760603187.json",
+    "boundary": "2026-12-08",
     "online_date_coverage_certified": false,
     "full_year_coverage_certified": false,
-    "before": 1528,
-    "candidates": 911,
-    "detail_exact": 138,
-    "new_online": 223,
-    "new_issue": 341,
+    "before": 2092,
+    "candidates": 3,
+    "detail_exact": 0,
+    "new_online": 3,
+    "new_issue": 0,
     "updated_online": 0,
-    "updated_issue": 347,
+    "updated_issue": 0,
     "unchanged": 0,
     "outside_scope": 0,
     "undated": 0,
-    "after": 2092
+    "after": 2095
   }
 }
