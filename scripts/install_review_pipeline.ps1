@@ -3,6 +3,7 @@ param(
     [string]$ReviewRepo = 'C:\Users\user\journal-pulse-review-work'
 )
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'review_schedule_policy.ps1')
 $logDir = Join-Path $HOME 'journal-pulse-review-logs'
 New-Item -ItemType Directory -Force $logDir | Out-Null
 $stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
@@ -70,8 +71,9 @@ $collector = Get-ScheduledTaskInfo -TaskName 'Journal Alert Official Publisher U
 if ($collector.LastTaskResult -ne 0) { throw 'Collector last result was not successful; bootstrap marker not written.' }
 $runs = gh run list --repo sungsikeom/jacs-journal-alert --workflow daily-update.yml --branch main --limit 10 --json databaseId,headSha,status,conclusion,createdAt
 if ($LASTEXITCODE -ne 0) { throw 'Publication verification failed.' }
-$published = @($runs | ConvertFrom-Json | Where-Object {$_.status -eq 'completed' -and $_.conclusion -eq 'success'}) | Select-Object -First 1
-if (!$published) { throw 'No successful published workflow; bootstrap marker not written.' }
+$verified = @(Get-VerifiedJournalPublications -Json ($runs -join "`n"))
+if (!$verified.Count) { throw 'No successful published workflow; bootstrap marker not written.' }
+$published = $verified[0]
 $marker = @{success=$true;at=$published.createdAt;commit=$published.headSha;workflow_run=$published.databaseId;mode='verified-existing-publication';collection_last_success_at=$collector.LastRunTime.ToUniversalTime().ToString('o')}
 $marker | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $logDir 'collection-success.json') -Encoding UTF8
 Write-Output "Installed existing task and collection hook. Original runner checkpoint: $stash"

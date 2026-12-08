@@ -2,6 +2,7 @@ param([int]$Limit = 0, [switch]$VerifyOnly)
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path $PSScriptRoot -Parent
 Set-Location $repo
+. (Join-Path $PSScriptRoot 'review_schedule_policy.ps1')
 $env:GIT_TERMINAL_PROMPT = '0'
 $env:PYTHONUTF8 = '1'
 $logDir = Join-Path $HOME 'journal-pulse-review-logs'
@@ -30,6 +31,7 @@ try {
     $markerPath = Join-Path $logDir 'collection-success.json'
     if (!(Test-Path -LiteralPath $markerPath)) { throw 'Successful collection/publication marker missing; waiting for the collector.' }
     $marker = Get-Content -LiteralPath $markerPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($marker.at -isnot [string] -or $marker.commit -isnot [string]) { throw 'Invalid collection marker schema; rebuild it with the installer.' }
     if (!$marker.success -or ([DateTimeOffset]::Now - [DateTimeOffset]::Parse($marker.at)).TotalHours -gt 48) { throw 'No recent successful collection/publication; pending work retained.' }
     Save-ReviewCheckpoint
     git fetch origin main
@@ -41,7 +43,7 @@ try {
     do {
         $runs = gh run list --repo sungsikeom/jacs-journal-alert --workflow daily-update.yml --branch main --limit 10 --json headSha,status,conclusion,createdAt
         if ($LASTEXITCODE -ne 0) { throw 'Cannot verify GitHub Pages publication.' }
-        $published = @($runs | ConvertFrom-Json | Where-Object { $_.status -eq 'completed' -and $_.conclusion -eq 'success' -and ($_.headSha -eq $marker.commit -or [DateTimeOffset]::Parse($_.createdAt) -ge [DateTimeOffset]::Parse($marker.at)) })
+        $published = @(Get-VerifiedJournalPublications -Json ($runs -join "`n") -Commit $marker.commit -NotBefore $marker.at)
         if ($published.Count) { break }
         if ((Get-Date) -ge $deadline) { throw 'Collection publication has not succeeded; queue retained.' }
         Start-Sleep -Seconds 10
