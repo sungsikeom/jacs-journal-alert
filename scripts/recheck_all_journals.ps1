@@ -1,7 +1,6 @@
 param(
     [string]$Since = "",
-    [string[]]$Only = @(),
-    [switch]$NoVisibleFallback
+    [string[]]$Only = @()
 )
 $ErrorActionPreference = "Stop"
 Set-Location (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
@@ -81,17 +80,7 @@ try {
         Write-Host "===== $key ====="
         try {
             $before = Read-Inventory $j.File
-            if ($j.Type -eq "acs") {
-                $mode = "headless"
-                Invoke-LoggedNative node @("scripts/collect_acs_headless.mjs", $key, "--merge")
-                $code = $script:CollectorExitCode
-                if ($code -ne 0 -and -not $NoVisibleFallback) {
-                    Write-Warning "Headless not verified; using existing visible collector."
-                    $mode = "visible-fallback"
-                    Invoke-Visible $key
-                    $code = $script:CollectorExitCode
-                }
-            } elseif ($j.Type -eq "nature") {
+            if ($j.Type -eq "nature") {
                 $mode = "headless"
                 Invoke-LoggedNative node @("scripts/audit_nature_year.mjs", $key, "--merge", "--daily")
                 $code = $script:CollectorExitCode
