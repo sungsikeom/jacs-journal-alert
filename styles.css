@@ -277,3 +277,12 @@ dialog { color: var(--ink); }
   .save-dialog-actions { flex-wrap: wrap; }
   .remove-saved-article { flex-basis: 100%; margin-right: 0; }
 }
+
+/* Category navigation scales without filling the header with journal badges. */
+.journal-overview strong { color: var(--green); font-size: .9rem; }
+.journal-overview p { color: var(--muted); font-size: .75rem; margin: 4px 0 0; }
+#category-filter { width: 100%; }
+.journal-select-group { align-items: start; }
+.journal-select-group > .filter-label { padding-top: 10px; }
+#journal-filters { display: flex; flex-wrap: wrap; max-height: 154px; overflow-y: auto; overscroll-behavior: contain; }
+#journal-filters .filter { white-space: normal; overflow-wrap: anywhere; }

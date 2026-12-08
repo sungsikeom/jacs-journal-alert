@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="주요 화학·과학 저널의 논문 제목과 DOI를 매일 확인합니다.">
-  <title>Journal Pulse · Chemistry &amp; Science</title>
-  <link rel="stylesheet" href="styles.css?v=20260824-2">
+  <meta name="description" content="주요 학술 저널의 논문 제목과 DOI를 매일 확인합니다.">
+  <title>Journal Pulse · Science &amp; Research</title>
+  <link rel="stylesheet" href="styles.css?v=20261208-category">
 </head>
 <body>
   <main>
@@ -13,7 +13,7 @@
       <div>
         <p class="eyebrow">DAILY JOURNAL MONITOR</p>
         <h1>Journal <span>Pulse</span></h1>
-        <p class="lede">주요 화학·과학 저널의 새 논문을 하루 한 번 확인합니다.</p>
+        <p class="lede">주요 학술 저널의 새 논문을 하루 한 번 확인합니다.</p>
       </div>
       <div class="status-card" aria-live="polite">
         <span class="status-dot"></span>
@@ -26,20 +26,7 @@
     </header>
 
     <section class="journal-bar" aria-label="모니터링 저널">
-      <div class="journal-list">
-        <div><span class="journal-mark">J</span><strong>JACS</strong></div>
-        <div><span class="journal-mark science-mark">S</span><strong>Science</strong></div>
-        <div><span class="journal-mark nature-mark">N</span><strong>Nat Commun</strong></div>
-        <div><span class="journal-mark nature-main-mark">N</span><strong>Nature</strong></div>
-        <div><span class="journal-mark nature-machine-intelligence-mark">M</span><strong>Nat Mach Intell</strong></div>
-        <div><span class="journal-mark nature-chemistry-mark">N</span><strong>Nat Chem</strong></div>
-        <div><span class="journal-mark computational-mark">C</span><strong>JCC</strong></div>
-        <div><span class="journal-mark jctc-mark">T</span><strong>JCTC</strong></div>
-        <div><span class="journal-mark jcim-mark">I</span><strong>JCIM</strong></div>
-        <div><span class="journal-mark jpcl-mark">P</span><strong>JPCL</strong></div>
-        <div><span class="journal-mark angew-mark">A</span><strong>Angewandte</strong></div>
-        <div><span class="journal-mark chemical-mark">C</span><strong>Chem. Sci.</strong></div>
-      </div>
+      <div class="journal-overview"><strong>분야별 논문 탐색</strong><p>카테고리를 선택하고 원하는 저널의 논문을 모아보세요.</p></div>
       <div class="journal-stats">
         <p><strong id="journal-count">0</strong><span>모니터링 저널</span></p>
         <p><strong id="total-count">0</strong><span>전체 논문</span></p>
@@ -53,22 +40,12 @@
         <div class="controls">
           <div class="filter-groups">
             <div class="filter-group">
+              <label class="filter-label" for="category-filter">분야</label>
+              <select id="category-filter" class="year-filter" aria-label="학문 분야 선택"><option value="all">모든 분야</option></select>
+            </div>
+            <div class="filter-group journal-select-group">
               <span class="filter-label">저널</span>
-              <div class="filters journal-filters" role="group" aria-label="저널 복수 선택">
-                <button class="filter journal-filter is-active" type="button" data-journal="all" aria-pressed="true">모든 저널</button>
-                <button class="filter journal-filter" type="button" data-journal="JACS" aria-pressed="false">JACS</button>
-                <button class="filter journal-filter" type="button" data-journal="Science" aria-pressed="false">Science</button>
-                <button class="filter journal-filter" type="button" data-journal="Nat Commun" aria-pressed="false">Nat Commun</button>
-                <button class="filter journal-filter" type="button" data-journal="Nature" aria-pressed="false">Nature</button>
-                <button class="filter journal-filter" type="button" data-journal="Nat Mach Intell" aria-pressed="false">Nat Mach Intell</button>
-                <button class="filter journal-filter" type="button" data-journal="Nat Chem" aria-pressed="false">Nat Chem</button>
-                <button class="filter journal-filter" type="button" data-journal="J. Comput. Chem." aria-pressed="false">JCC</button>
-                <button class="filter journal-filter" type="button" data-journal="JCTC" aria-pressed="false">JCTC</button>
-                <button class="filter journal-filter" type="button" data-journal="JCIM" aria-pressed="false">JCIM</button>
-                <button class="filter journal-filter" type="button" data-journal="JPCL" aria-pressed="false">JPCL</button>
-                <button class="filter journal-filter" type="button" data-journal="Angew. Chem. Int. Ed." aria-pressed="false">Angewandte</button>
-                <button class="filter journal-filter" type="button" data-journal="Chem. Sci." aria-pressed="false">Chem. Sci.</button>
-              </div>
+              <div id="journal-filters" class="filters journal-filters" role="group" aria-label="저널 복수 선택"></div>
             </div>
             <div class="filter-group">
               <span class="filter-label">범위</span>
@@ -157,6 +134,6 @@
     </form>
   </dialog>
   <footer>Independent literature alert · Metadata from publisher pages and Crossref · Not affiliated with the monitored publishers</footer>
-  <script src="app.js?v=20260826-1"></script>
+  <script src="app.js?v=20261208-category"></script>
 </body>
 </html>

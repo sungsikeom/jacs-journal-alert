@@ -31,7 +31,64 @@ const saveDialogCancel = document.querySelector('#save-dialog-cancel');
 const saveDialogSubmit = document.querySelector('#save-dialog-submit');
 const removeSavedArticle = document.querySelector('#remove-saved-article');
 const scopeFilterButtons = [...document.querySelectorAll('.scope-filter')];
-const journalFilterButtons = [...document.querySelectorAll('.journal-filter')];
+const journalFilters = document.querySelector('#journal-filters');
+const categoryFilter = document.querySelector('#category-filter');
+const categoryByJournal = {
+  'JACS': ['Chemistry'],
+  'Science': ['Multidisciplinary'],
+  'Nat Commun': ['Multidisciplinary'],
+  'Nature': ['Multidisciplinary'],
+  'Nat Mach Intell': ['Computer Science & AI'],
+  'Nat Chem': ['Chemistry'],
+  'J. Comput. Chem.': ['Chemistry', 'Computational Science'],
+  'JCTC': ['Chemistry', 'Computational Science'],
+  'JCIM': ['Chemistry', 'Computational Science'],
+  'JPCL': ['Chemistry', 'Physics'],
+  'Angew. Chem. Int. Ed.': ['Chemistry'],
+  'Chem. Sci.': ['Chemistry'],
+  'Nat Rev Mol Cell Biol': ['Biology & Life Sciences'],
+  'Nat Rev Mater': ['Materials Science'],
+  'Nat Energy': ['Energy, Earth & Environment', 'Materials Science'],
+  'Nat Rev Chem': ['Chemistry']
+};
+let activeCategory = 'all';
+let availableJournals = [];
+const journalCategories = new Map();
+function categoryMatches(journal) {
+  return activeCategory === 'all' || (journalCategories.get(journal) || ['Other Sciences']).includes(activeCategory);
+}
+function renderJournalFilters() {
+  const names = availableJournals.filter(categoryMatches);
+  for (const name of [...activeJournals]) if (!names.includes(name)) activeJournals.delete(name);
+  journalFilters.replaceChildren();
+  for (const name of ['all', ...names]) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'filter journal-filter';
+    button.dataset.journal = name;
+    button.textContent = name === 'all' ? '모든 저널' : journalDisplayName(name);
+    const selected = name === 'all' ? !activeJournals.size : activeJournals.has(name);
+    button.classList.toggle('is-active', selected);
+    button.setAttribute('aria-pressed', String(selected));
+    journalFilters.append(button);
+  }
+}
+function configureJournalCategories(data) {
+  journalCategories.clear();
+  for (const article of data.articles || []) {
+    const name = article.journal_short;
+    if (!name) continue;
+    const extra = Array.isArray(article.categories) ? article.categories.filter(x => typeof x === 'string' && x.trim()) : [];
+    journalCategories.set(name, [...new Set([...(journalCategories.get(name) || []), ...(categoryByJournal[name] || []), ...extra])]);
+  }
+  for (const [name, categories] of journalCategories) if (!categories.length) journalCategories.set(name, ['Other Sciences']);
+  availableJournals = [...journalCategories.keys()].sort((a,b) => journalDisplayName(a).localeCompare(journalDisplayName(b), 'en'));
+  const categories = [...new Set([...journalCategories.values()].flat())].sort();
+  categoryFilter.replaceChildren(new Option('모든 분야', 'all'), ...categories.map(name => new Option(name, name)));
+  if (!categories.includes(activeCategory)) activeCategory = 'all';
+  categoryFilter.value = activeCategory;
+  renderJournalFilters();
+}
 const publicationCutoff = article => article.journal_short === 'JACS' ? '2025-01-01' : '2026-01-01';
 const pageSize = 50;
 const PROFILE_KEY = 'journalPulseProfile:v1';
@@ -409,6 +466,7 @@ function render(query = '') {
   const needle = query.trim().toLowerCase();
   const matchingRows = [...payload.articles]
     .filter(article => String(article.published_date || '') >= publicationCutoff(article))
+    .filter(article => categoryMatches(article.journal_short))
     .filter(article => activeJournals.size === 0 || activeJournals.has(article.journal_short))
     .filter(article => activeYear === 'all' || String(article.published_date || '').slice(0, 4) === activeYear)
     .filter(article => activeMonth === 'all' || String(article.published_date || '').slice(5, 7) === activeMonth)
@@ -421,8 +479,8 @@ function render(query = '') {
     .sort((a, b) => articleSortDate(b).localeCompare(articleSortDate(a)) || String(b.doi || '').localeCompare(String(a.doi || '')));
   const rows = matchingRows.slice(0, visibleCount);
   const selectedJournalLabels = [...activeJournals].map(journalDisplayName);
-  const journalLabel = selectedJournalLabels.length ? selectedJournalLabels.join(' · ') : '모든 저널';
-  document.querySelector('#list-title').textContent = selectedJournalLabels.length ? `${journalLabel} 최근 논문` : '최근 확인된 논문';
+  const journalLabel = selectedJournalLabels.length ? selectedJournalLabels.join(' · ') : activeCategory === 'all' ? '모든 저널' : activeCategory;
+  document.querySelector('#list-title').textContent = selectedJournalLabels.length || activeCategory !== 'all' ? `${journalLabel} 최근 논문` : '최근 확인된 논문';
   document.querySelector('#result-summary').textContent = `${journalLabel} · ${matchingRows.length.toLocaleString('ko-KR')}편`;
   container.innerHTML = rows.map((article, index) => {
     const isNew = payload.new_dois.includes(article.doi);
@@ -687,6 +745,7 @@ fetch('./data/articles.json', { cache: 'no-store' })
   .then(response => { if (!response.ok) throw new Error('Data unavailable'); return response.json(); })
   .then(data => {
     payload = data;
+    configureJournalCategories(data);
     const years = [...new Set(data.articles.map(article => String(article.published_date || '').slice(0, 4)).filter(year => /^20\d{2}$/.test(year)))].sort().reverse();
     yearFilter.innerHTML = '<option value="all">모든 연도</option>' + years.map(year => `<option value="${year}">${year}년</option>`).join('');
     const journalCounts = data.articles.reduce((counts, article) => { counts[article.journal_short] = (counts[article.journal_short] || 0) + 1; return counts; }, {});
@@ -703,19 +762,25 @@ fetch('./data/articles.json', { cache: 'no-store' })
 
 search.addEventListener('input', event => { visibleCount = pageSize; render(event.target.value); });
 scopeFilterButtons.forEach(button => button.addEventListener('click', () => { activeFilter = button.dataset.filter; visibleCount = pageSize; scopeFilterButtons.forEach(item => item.classList.toggle('is-active', item === button)); render(search.value); }));
-journalFilterButtons.forEach(button => button.addEventListener('click', () => {
+categoryFilter.addEventListener('change', () => {
+  activeCategory = categoryFilter.value;
+  activeJournals.clear();
+  visibleCount = pageSize;
+  renderJournalFilters();
+  render(search.value);
+});
+journalFilters.addEventListener('click', event => {
+  const button = event.target.closest('button[data-journal]');
+  if (!button || !journalFilters.contains(button)) return;
   const journal = button.dataset.journal;
   if (journal === 'all') activeJournals.clear();
   else if (activeJournals.has(journal)) activeJournals.delete(journal);
-  else activeJournals.add(journal);
+  else if (categoryMatches(journal)) activeJournals.add(journal);
   visibleCount = pageSize;
-  journalFilterButtons.forEach(item => {
-    const selected = item.dataset.journal === 'all' ? activeJournals.size === 0 : activeJournals.has(item.dataset.journal);
-    item.classList.toggle('is-active', selected);
-    item.setAttribute('aria-pressed', String(selected));
-  });
+  renderJournalFilters();
   render(search.value);
-}));
+  [...journalFilters.querySelectorAll('button')].find(b => b.dataset.journal === journal)?.focus();
+});
 yearFilter.addEventListener('change', event => { activeYear = event.target.value; visibleCount = pageSize; render(search.value); });
 monthFilter.addEventListener('change', event => { activeMonth = event.target.value; visibleCount = pageSize; render(search.value); });
 loadMore.addEventListener('click', () => { visibleCount += pageSize; render(search.value); });
