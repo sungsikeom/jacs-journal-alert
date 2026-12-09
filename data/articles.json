@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-09T06:30:22+09:00",
+  "checked_at": "2026-12-09T11:53:58+09:00",
   "journal_count": 12,
-  "new_count": 605,
-  "total_count": 34898,
+  "new_count": 629,
+  "total_count": 34921,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -12,6 +12,45 @@
   "scope_end": "2026-12-09",
   "source_mode": "publisher-only",
   "articles": [
+    {
+      "doi": "10.1039/d6sc06730a",
+      "title": "A Water-resistant Metal-Organic Framework with sp 3 -Carbon-Covered Interdigitated Layers Constructed from a [3.3]Metacyclophane Isophthalate Surrogate",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-09T02:00:50Z",
+      "url": "https://doi.org/10.1039/d6sc06730a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d5sc09264g",
+      "title": "Ligand assisted Co( ii ) catalyzed direct C–H alkylation of aryl ketones with diverse alkyl halides",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-09T00:00:06Z",
+      "url": "https://doi.org/10.1039/d5sc09264g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1038/s41467-026-80250-z",
+      "title": "Electrochemical switching of infrared radiative rectification for dynamic unidirectional thermoregulation films",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-09",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80250-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
     {
       "doi": "10.1039/d6sc05683k",
       "title": "Grafting of polymeric N-heterocyclic carbenes onto gold surfaces",
@@ -87,6 +126,30 @@
       "first_collected_at": "2026-12-08T20:10:49.765Z"
     },
     {
+      "doi": "10.1038/s41586-026-11516-1",
+      "title": "One-step azetidine synthesis by C(sp3)–H amination of free amines",
+      "journal": "Nature",
+      "journal_short": "Nature",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41586-026-11516-1",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1038/s41586-026-11510-7",
+      "title": "A universal log for medical AI",
+      "journal": "Nature",
+      "journal_short": "Nature",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41586-026-11510-7",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
       "doi": "10.1038/s41557-026-02318-z",
       "title": "Two-carbon homologation of alkenyl boronic esters preserving the C(sp2)–B bond",
       "journal": "Nature Chemistry",
@@ -106,6 +169,32 @@
       "published_date": "2026-12-08",
       "indexed_at": null,
       "url": "https://doi.org/10.1038/s41467-026-80493-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80465-0",
+      "title": "Mechanism of the hydrated-electron generation from organic chromophores in bulk and at the air-water interface",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80465-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80340-y",
+      "title": "Task context improves population codes by warping response geometry in human visual cortex",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80340-y",
       "sources": [
         "publisher"
       ],
@@ -151,6 +240,58 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-80114-6",
+      "title": "Multicolor Room-Temperature Phosphorescence from Nonconjugated Polymaleimides",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80114-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80097-4",
+      "title": "Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80097-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80071-0",
+      "title": "Genome-scale CRISPRi profiling reveals metabolic vulnerabilities of uropathogenic Escherichia coli in human urine",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80071-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80035-4",
+      "title": "Genomic traits predict proteome allocation in natural bacterial communities",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80035-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-79998-1",
       "title": "High-temperature humidity sensing enabled by phosphide-sulfide interfacial coupling",
       "journal": "Nature Communications",
@@ -158,6 +299,19 @@
       "published_date": "2026-12-08",
       "indexed_at": null,
       "url": "https://doi.org/10.1038/s41467-026-79998-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79991-8",
+      "title": "Quantitative label-free histological imaging via an engineered meta-pupil",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79991-8",
       "sources": [
         "publisher"
       ],
@@ -190,6 +344,19 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-79942-3",
+      "title": "Antagonistic ligands lock the insulin receptor in an alternative apo-state",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79942-3",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-79933-4",
       "title": "Near-unity emission in a planar radical through vibronic landscape reshaping for organic scintillators",
       "journal": "Nature Communications",
@@ -216,6 +383,32 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-79819-5",
+      "title": "NIR-II imaging-guided photoactivatable nanovaccine reprograms immuno-suppressive microenvironment in glioblastoma",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79819-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79815-9",
+      "title": "Structure-function dissection of huntingtin exon 1 identifies a PRD-driven modifier of neuronal toxicity in Huntington’s disease",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79815-9",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-79811-z",
       "title": "A mesoscale phase in water-in-salt electrolytes",
       "journal": "Nature Communications",
@@ -229,6 +422,19 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-79804-y",
+      "title": "Microbial DNA decay within stalagmites preserves a molecular record of time",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79804-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-79787-w",
       "title": "Humidity-driven nonlinear modulation of graphene reflectivity via interfacial wetting behavior",
       "journal": "Nature Communications",
@@ -236,6 +442,110 @@
       "published_date": "2026-12-08",
       "indexed_at": null,
       "url": "https://doi.org/10.1038/s41467-026-79787-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79783-0",
+      "title": "Distinct cortical profiles underlie the reportability of thought-free experiences",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79783-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79627-x",
+      "title": "Enhanced sulfide metabolism fuels bioenergetic extremes in horses",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79627-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79561-y",
+      "title": "Cohesin can tether two DNA molecules without ring entrapment",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79561-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79514-5",
+      "title": "Dissolved organic carbon production enhances carbon sequestration in a subtropical gyre",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79514-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79454-0",
+      "title": "Conjugation promotes allele segregation in multicopy plasmids",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79454-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79423-7",
+      "title": "Encoding local error signals by breaking the balance of excitation and inhibition",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79423-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79249-3",
+      "title": "Single-shot sorting of Mössbauer time-domain data at X-ray free-electron lasers",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79249-3",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79204-2",
+      "title": "Enantioselective total synthesis of the latest proposed structure of amphidinolide N",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-08",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79204-2",
       "sources": [
         "publisher"
       ],
@@ -195435,19 +195745,6 @@
       "sources": [
         "publisher"
       ]
-    },
-    {
-      "doi": "10.1039/d5sc09264g",
-      "title": "Ligand assisted Co( ii ) catalyzed direct C–H alkylation of aryl ketones with diverse alkyl halides",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-06-09T16:11:34Z",
-      "url": "https://doi.org/10.1039/d5sc09264g",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1038/s41586-026-10748-5",
@@ -436231,23 +436528,47 @@
     }
   ],
   "new_dois": [
+    "10.1039/d6sc06730a",
+    "10.1039/d5sc09264g",
+    "10.1038/s41467-026-80250-z",
     "10.1039/d6sc05683k",
     "10.1039/d6sc06692e",
     "10.1039/d6sc08060j",
     "10.1039/d6sc07429d",
     "10.1039/d6sc07071j",
+    "10.1038/s41586-026-11516-1",
+    "10.1038/s41586-026-11510-7",
     "10.1038/s41557-026-02318-z",
     "10.1038/s41467-026-80493-w",
+    "10.1038/s41467-026-80465-0",
+    "10.1038/s41467-026-80340-y",
     "10.1038/s41467-026-80313-1",
     "10.1038/s41467-026-80190-8",
     "10.1038/s41467-026-80165-9",
+    "10.1038/s41467-026-80114-6",
+    "10.1038/s41467-026-80097-4",
+    "10.1038/s41467-026-80071-0",
+    "10.1038/s41467-026-80035-4",
     "10.1038/s41467-026-79998-1",
+    "10.1038/s41467-026-79991-8",
     "10.1038/s41467-026-79985-6",
     "10.1038/s41467-026-79972-x",
+    "10.1038/s41467-026-79942-3",
     "10.1038/s41467-026-79933-4",
     "10.1038/s41467-026-79840-8",
+    "10.1038/s41467-026-79819-5",
+    "10.1038/s41467-026-79815-9",
     "10.1038/s41467-026-79811-z",
+    "10.1038/s41467-026-79804-y",
     "10.1038/s41467-026-79787-w",
+    "10.1038/s41467-026-79783-0",
+    "10.1038/s41467-026-79627-x",
+    "10.1038/s41467-026-79561-y",
+    "10.1038/s41467-026-79514-5",
+    "10.1038/s41467-026-79454-0",
+    "10.1038/s41467-026-79423-7",
+    "10.1038/s41467-026-79249-3",
+    "10.1038/s41467-026-79204-2",
     "10.1021/jacs.6c22515",
     "10.1021/jacs.6c21739",
     "10.1021/jacs.6c21118",
