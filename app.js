@@ -31,7 +31,7 @@ const saveDialogCancel = document.querySelector('#save-dialog-cancel');
 const saveDialogSubmit = document.querySelector('#save-dialog-submit');
 const removeSavedArticle = document.querySelector('#remove-saved-article');
 const scopeFilterButtons = [...document.querySelectorAll('.scope-filter')];
-const journalFilterButtons = [...document.querySelectorAll('.journal-filter')];
+const journalFilters = document.querySelector('.journal-filters');
 const publicationCutoff = article => article.journal_short === 'JACS' ? '2025-01-01' : '2026-01-01';
 const pageSize = 50;
 const PROFILE_KEY = 'journalPulseProfile:v1';
@@ -761,6 +761,24 @@ fetch('./data/articles.json', { cache: 'no-store' })
     const years = [...new Set(data.articles.map(article => String(article.published_date || '').slice(0, 4)).filter(year => /^20\d{2}$/.test(year)))].sort().reverse();
     yearFilter.innerHTML = '<option value="all">모든 연도</option>' + years.map(year => `<option value="${year}">${year}년</option>`).join('');
     const journalCounts = data.articles.reduce((counts, article) => { counts[article.journal_short] = (counts[article.journal_short] || 0) + 1; return counts; }, {});
+    const existingFilters = new Set([...journalFilters.querySelectorAll('.journal-filter')].map(button => button.dataset.journal));
+    const expansion = Object.keys(journalCounts).filter(name => !existingFilters.has(name));
+    if (expansion.length) {
+      const group = document.createElement('details');
+      const heading = document.createElement('summary');
+      heading.textContent = '2026년 추가 저널 ' + expansion.length + '개';
+      group.append(heading);
+      for (const name of expansion.sort()) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'filter journal-filter';
+        button.dataset.journal = name;
+        button.textContent = name;
+        button.setAttribute('aria-pressed', 'false');
+        group.append(button);
+      }
+      journalFilters.append(group);
+    }
     document.querySelector('#journal-count').textContent = Object.keys(journalCounts).length.toLocaleString('ko-KR');
     document.querySelector('#total-count').textContent = (data.total_count ?? data.articles.length).toLocaleString('ko-KR');
     document.querySelector('#new-count').textContent = (data.new_count ?? data.new_dois?.length ?? 0).toLocaleString('ko-KR');
@@ -774,19 +792,21 @@ fetch('./data/articles.json', { cache: 'no-store' })
 
 search.addEventListener('input', event => { visibleCount = pageSize; render(event.target.value); });
 scopeFilterButtons.forEach(button => button.addEventListener('click', () => { activeFilter = button.dataset.filter; visibleCount = pageSize; scopeFilterButtons.forEach(item => item.classList.toggle('is-active', item === button)); render(search.value); }));
-journalFilterButtons.forEach(button => button.addEventListener('click', () => {
+journalFilters.addEventListener('click', event => {
+  const button = event.target.closest('.journal-filter');
+  if (!button) return;
   const journal = button.dataset.journal;
   if (journal === 'all') activeJournals.clear();
   else if (activeJournals.has(journal)) activeJournals.delete(journal);
   else activeJournals.add(journal);
   visibleCount = pageSize;
-  journalFilterButtons.forEach(item => {
+  journalFilters.querySelectorAll('.journal-filter').forEach(item => {
     const selected = item.dataset.journal === 'all' ? activeJournals.size === 0 : activeJournals.has(item.dataset.journal);
     item.classList.toggle('is-active', selected);
     item.setAttribute('aria-pressed', String(selected));
   });
   render(search.value);
-}));
+});
 yearFilter.addEventListener('change', event => { activeYear = event.target.value; visibleCount = pageSize; render(search.value); });
 monthFilter.addEventListener('change', event => { activeMonth = event.target.value; visibleCount = pageSize; render(search.value); });
 loadMore.addEventListener('click', () => { visibleCount += pageSize; render(search.value); });
