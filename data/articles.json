@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T12:52:01+09:00",
+  "checked_at": "2026-12-09T13:18:54+09:00",
   "journal_count": 38,
   "new_count": 646,
   "total_count": 43820,
@@ -11,6 +11,160 @@
   },
   "scope_end": "2026-12-09",
   "source_mode": "publisher-with-crossref-expansion",
+  "journal_groups": {
+    "ACM Computing Surveys": {
+      "publisher": "ACM",
+      "category": "Machine learning"
+    },
+    "Advanced Materials": {
+      "publisher": "Wiley",
+      "category": "Materials"
+    },
+    "Advances in Optics and Photonics": {
+      "publisher": "Optica",
+      "category": "Optics and electronics"
+    },
+    "Angew. Chem. Int. Ed.": {
+      "publisher": "Wiley",
+      "category": "Chemistry"
+    },
+    "Annual Review of Condensed Matter Physics": {
+      "publisher": "Annual Reviews",
+      "category": "Physics"
+    },
+    "Chem. Sci.": {
+      "publisher": "RSC",
+      "category": "Chemistry"
+    },
+    "Chemical Reviews": {
+      "publisher": "ACS",
+      "category": "Chemistry"
+    },
+    "Chemical Society Reviews": {
+      "publisher": "RSC",
+      "category": "Chemistry"
+    },
+    "Electrochemical Energy Reviews": {
+      "publisher": "Springer Nature",
+      "category": "Energy"
+    },
+    "Energy & Environmental Science": {
+      "publisher": "RSC",
+      "category": "Energy"
+    },
+    "Foundations and Trends in Machine Learning": {
+      "publisher": "Now Publishers",
+      "category": "Machine learning"
+    },
+    "J. Comput. Chem.": {
+      "publisher": "Wiley",
+      "category": "Computational chemistry"
+    },
+    "JACS": {
+      "publisher": "ACS",
+      "category": "Chemistry"
+    },
+    "JCIM": {
+      "publisher": "ACS",
+      "category": "Computational chemistry"
+    },
+    "JCTC": {
+      "publisher": "ACS",
+      "category": "Computational chemistry"
+    },
+    "JPCL": {
+      "publisher": "ACS",
+      "category": "Physics"
+    },
+    "Joule": {
+      "publisher": "Elsevier",
+      "category": "Energy"
+    },
+    "Nano-Micro Letters": {
+      "publisher": "Springer Nature",
+      "category": "Materials"
+    },
+    "Nat Chem": {
+      "publisher": "Springer Nature",
+      "category": "Chemistry"
+    },
+    "Nat Commun": {
+      "publisher": "Springer Nature",
+      "category": "Multidisciplinary"
+    },
+    "Nat Mach Intell": {
+      "publisher": "Springer Nature",
+      "category": "Machine learning"
+    },
+    "Nature": {
+      "publisher": "Springer Nature",
+      "category": "Multidisciplinary"
+    },
+    "Nature Catalysis": {
+      "publisher": "Springer Nature",
+      "category": "Chemistry"
+    },
+    "Nature Chemical Engineering": {
+      "publisher": "Springer Nature",
+      "category": "Chemistry"
+    },
+    "Nature Electronics": {
+      "publisher": "Springer Nature",
+      "category": "Optics and electronics"
+    },
+    "Nature Energy": {
+      "publisher": "Springer Nature",
+      "category": "Energy"
+    },
+    "Nature Materials": {
+      "publisher": "Springer Nature",
+      "category": "Materials"
+    },
+    "Nature Nanotechnology": {
+      "publisher": "Springer Nature",
+      "category": "Materials"
+    },
+    "Nature Photonics": {
+      "publisher": "Springer Nature",
+      "category": "Optics and electronics"
+    },
+    "Nature Reviews Chemistry": {
+      "publisher": "Springer Nature",
+      "category": "Chemistry"
+    },
+    "Nature Reviews Materials": {
+      "publisher": "Springer Nature",
+      "category": "Materials"
+    },
+    "Nature Reviews Physics": {
+      "publisher": "Springer Nature",
+      "category": "Physics"
+    },
+    "Progress in Materials Science": {
+      "publisher": "Elsevier",
+      "category": "Materials"
+    },
+    "Progress in Polymer Science": {
+      "publisher": "Elsevier",
+      "category": "Materials"
+    },
+    "Reviews of Modern Physics": {
+      "publisher": "APS",
+      "category": "Physics"
+    },
+    "Science": {
+      "publisher": "AAAS",
+      "category": "Multidisciplinary"
+    },
+    "eLight": {
+      "publisher": "Springer Nature",
+      "category": "Optics and electronics"
+    },
+    "eScience": {
+      "publisher": "KeAi",
+      "category": "Energy"
+    }
+  },
   "articles": [
     {
       "doi": "10.1039/d6sc06730a",
