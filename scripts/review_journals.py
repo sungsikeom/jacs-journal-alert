@@ -11,6 +11,7 @@ import os
 from pathlib import Path
 import re
 import shutil
+import signal
 import subprocess
 import tempfile
 import unicodedata
@@ -33,6 +34,31 @@ def write(path,value):
     with tmp.open('w',encoding='utf8',newline='\n') as f:
         json.dump(value,f,ensure_ascii=False,indent=2);f.write('\n');f.flush();os.fsync(f.fileno())
     os.replace(tmp,path)
+
+def run_process_tree(cmd, *, input_text, cwd, timeout):
+    options={'stdin':subprocess.PIPE,'stdout':subprocess.PIPE,'stderr':subprocess.PIPE,'encoding':'utf8','errors':'replace','cwd':cwd}
+    if os.name=='nt':options['creationflags']=getattr(subprocess,'CREATE_NEW_PROCESS_GROUP',0)
+    else:options['start_new_session']=True
+    process=subprocess.Popen(cmd,**options)
+    def terminate_tree():
+        if os.name=='nt':
+            try:subprocess.run(['taskkill.exe','/PID',str(process.pid),'/T','/F'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=10,check=False)
+            except Exception:
+                if process.poll() is None:process.kill()
+        else:
+            try:os.killpg(process.pid,signal.SIGKILL)
+            except OSError:
+                if process.poll() is None:process.kill()
+    try:stdout,stderr=process.communicate(input_text,timeout=timeout)
+    except subprocess.TimeoutExpired as exc:
+        terminate_tree()
+        try:process.communicate(timeout=10)
+        except subprocess.TimeoutExpired:
+            terminate_tree()
+            if process.poll() is None:process.kill()
+            process.communicate()
+        raise RuntimeError('Codex generation timed out after '+str(timeout)+' seconds') from exc
+    return process.returncode,stdout,stderr
 
 @contextmanager
 def exclusive_lock(path):
@@ -112,8 +138,8 @@ SOURCE RECORDS:\n'''+json.dumps(rows,ensure_ascii=False)
     with tempfile.TemporaryDirectory(prefix='journal-review-') as d:
         out=Path(d)/'result.json'
         cmd=[exe,'exec','--ephemeral','--sandbox','read-only','-c','approval_policy="never"','--skip-git-repo-check','--output-last-message',str(out),'-']
-        result=subprocess.run(cmd,input=prompt,encoding='utf8',errors='replace',cwd=d,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=240)
-        if result.returncode or not out.exists():raise RuntimeError('Codex generation failed (exit '+str(result.returncode)+')')
+        returncode,stdout,stderr=run_process_tree(cmd,input_text=prompt,cwd=d,timeout=240)
+        if returncode or not out.exists():raise RuntimeError('Codex generation failed (exit '+str(returncode)+')')
         raw=out.read_text(encoding='utf8').strip()
         if raw.startswith('```') and raw.endswith('```'):raw=raw.split('\n',1)[1][:-3].strip()
         return json.loads(raw)
