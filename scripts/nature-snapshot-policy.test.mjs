@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {assertStableSnapshot,withSnapshotRetry} from "./nature-snapshot-policy.mjs";
+import {assertIncrementalCoverage,assertStableSnapshot,withSnapshotRetry} from "./nature-snapshot-policy.mjs";
 test("moving incremental snapshot cannot commit stale records and retries from the head",async()=>{
  const original=["saved"];let inventory=[...original],runs=0;
  await withSnapshotRetry(async()=>{
@@ -20,4 +20,10 @@ test("full audits and concurrent inventory changes are never automatically repea
 });
 test("explicit resume can disable automatic retries",async()=>{
  let runs=0;await assert.rejects(withSnapshotRetry(async()=>{runs++;assertStableSnapshot(10,11,{incremental:true});},{attempts:1}));assert.equal(runs,1);
+});
+
+test("unchanged headline counts cannot hide missing DOIs or a change to the first page", () => {
+  assert.throws(() => assertIncrementalCoverage(11462, 11443, "same", "same"), {code:"PUBLISHER_SNAPSHOT_CHANGED"});
+  assert.throws(() => assertIncrementalCoverage(11462, 11462, "old", "new"), {code:"PUBLISHER_SNAPSHOT_CHANGED"});
+  assert.doesNotThrow(() => assertIncrementalCoverage(11462, 11462, "same", "same"));
 });

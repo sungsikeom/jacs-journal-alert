@@ -6,7 +6,7 @@ import process from "node:process";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
 import "../extension/stop-policy.js";
-import { assertStableSnapshot, withSnapshotRetry } from "./nature-snapshot-policy.mjs";
+import { assertIncrementalCoverage, assertStableSnapshot, withSnapshotRetry } from "./nature-snapshot-policy.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const year = String(new Date().getFullYear());
@@ -186,6 +186,9 @@ async function run() {
       throw Error("Publisher total changed or checkpoint already finished; refusing resume.");
     console.log(config.label + ": official " + year + " count=" + officialTotal + ", pages=" + totalPages);
     let stoppedEarly = false;
+    const headSignature = rows => JSON.stringify(rows.map(row => row.doi).sort());
+    const firstRows = await stablePageRows(page, Math.min(PAGE_SIZE, officialTotal));
+    const initialHead = headSignature(firstRows);
     for (let n = completedPages + 1; n <= totalPages; n++) {
       if (n > 1) await openPage(page, n);
       let expected = Math.min(PAGE_SIZE, officialTotal - (n - 1) * PAGE_SIZE);
@@ -197,7 +200,7 @@ async function run() {
           if(expected<1) throw Error("Page no longer exists in current result set.");
         }
       }
-      let rows = await stablePageRows(page, expected);
+      let rows = n === 1 ? firstRows : await stablePageRows(page, expected);
       function validateYear(batch) {
         for (const row of batch) if (!row.published_date.startsWith(year + "-"))
           throw Error("Unexpected publication year: page="+n+", DOI="+row.doi+", date="+row.published_date+", expected="+year);
@@ -252,6 +255,10 @@ async function run() {
     await openPage(page,1);
     const finalTotal=await readOfficialTotal(page);
     assertStableSnapshot(officialTotal, finalTotal, {incremental:overlapOnly && stoppedEarly});
+    if (stoppedEarly) {
+      const finalRows = await stablePageRows(page, Math.min(PAGE_SIZE, finalTotal));
+      assertIncrementalCoverage(finalTotal, yearDois.size, initialHead, headSignature(finalRows));
+    }
     if(!stoppedEarly && collected.size<officialTotal && overlaps.size) {
       const revisit=[...new Set([...overlaps].flatMap(n=>[n-1,n,n+1]))].filter(n=>n>=1&&n<=totalPages).sort((a,b)=>a-b);
       for(const n of revisit) {
