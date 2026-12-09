@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="주요 화학·과학 저널의 논문 제목과 DOI를 매일 확인합니다.">
   <title>Journal Pulse · Chemistry &amp; Science</title>
-  <link rel="stylesheet" href="styles.css?v=20261209-journal-groups">
+  <link rel="stylesheet" href="styles.css?v=20261209-records-layout">
 </head>
 <body>
   <main>
@@ -51,57 +51,57 @@
     <section class="content">
       <div class="section-heading">
         <div class="section-title"><p class="eyebrow">LATEST RECORDS</p><h2 id="list-title">최근 확인된 논문</h2><p id="result-summary" class="result-summary" aria-live="polite"></p></div>
-        <div class="controls">
-          <div class="filter-groups">
-            <div class="filter-group">
-              <span class="filter-label">저널</span>
-              <div class="journal-filters" aria-label="저널 필터">
-                <div class="journal-filter-header">
-                  <div class="journal-group-modes" role="radiogroup" aria-label="저널 분류 기준">
-                    <label><input type="radio" name="journal-group-mode" value="publisher" checked><span>출판사</span></label>
-                    <label><input type="radio" name="journal-group-mode" value="category"><span>분야</span></label>
-                  </div>
-                  <button class="filter journal-filter is-active" type="button" data-journal="all" aria-pressed="true">모든 저널</button>
-                  <span class="journal-selection-count" aria-live="polite" hidden></span>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="제목 또는 DOI 검색" aria-label="논문 검색"></label>
+      </div>
+      <div class="controls">
+        <div class="filter-groups">
+          <div class="filter-group">
+            <span class="filter-label">저널</span>
+            <div class="journal-filters" aria-label="저널 필터">
+              <div class="journal-filter-header">
+                <div class="journal-group-modes" role="radiogroup" aria-label="저널 분류 기준">
+                  <label><input type="radio" name="journal-group-mode" value="publisher" checked><span>출판사</span></label>
+                  <label><input type="radio" name="journal-group-mode" value="category"><span>분야</span></label>
                 </div>
-                <div class="journal-group-list" aria-label="저널 그룹"></div>
+                <button class="filter journal-filter is-active" type="button" data-journal="all" aria-pressed="true">모든 저널</button>
+                <span class="journal-selection-count" aria-live="polite" hidden></span>
               </div>
-            </div>
-            <div class="filter-group">
-              <span class="filter-label">범위</span>
-              <div class="filters" role="group" aria-label="논문 범위">
-                <button class="filter scope-filter is-active" type="button" data-filter="all">전체</button>
-                <button class="filter scope-filter" type="button" data-filter="new">신규</button>
-                <button class="filter scope-filter" type="button" data-filter="read">살펴봄</button>
-                <button class="filter scope-filter" type="button" data-filter="interesting">관심 있음</button>
-                <button class="filter scope-filter" type="button" data-filter="notInteresting">관심 없음</button>
-              </div>
-            </div>
-            <div class="filter-group">
-              <span class="filter-label">기간</span>
-              <div class="date-filters">
-                <select id="year-filter" class="year-filter" aria-label="발행 연도 선택">
-                <option value="all">모든 연도</option>
-                </select>
-                <select id="month-filter" class="year-filter month-filter" aria-label="발행 월 선택">
-                  <option value="all">모든 월</option>
-                  <option value="01">1월</option>
-                  <option value="02">2월</option>
-                  <option value="03">3월</option>
-                  <option value="04">4월</option>
-                  <option value="05">5월</option>
-                  <option value="06">6월</option>
-                  <option value="07">7월</option>
-                  <option value="08">8월</option>
-                  <option value="09">9월</option>
-                  <option value="10">10월</option>
-                  <option value="11">11월</option>
-                  <option value="12">12월</option>
-                </select>
-              </div>
+              <div class="journal-group-list" aria-label="저널 그룹"></div>
             </div>
           </div>
-          <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="제목 또는 DOI 검색" aria-label="논문 검색"></label>
+          <div class="filter-group">
+            <span class="filter-label">범위</span>
+            <div class="filters" role="group" aria-label="논문 범위">
+              <button class="filter scope-filter is-active" type="button" data-filter="all">전체</button>
+              <button class="filter scope-filter" type="button" data-filter="new">신규</button>
+              <button class="filter scope-filter" type="button" data-filter="read">살펴봄</button>
+              <button class="filter scope-filter" type="button" data-filter="interesting">관심 있음</button>
+              <button class="filter scope-filter" type="button" data-filter="notInteresting">관심 없음</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">기간</span>
+            <div class="date-filters">
+              <select id="year-filter" class="year-filter" aria-label="발행 연도 선택">
+              <option value="all">모든 연도</option>
+              </select>
+              <select id="month-filter" class="year-filter month-filter" aria-label="발행 월 선택">
+                <option value="all">모든 월</option>
+                <option value="01">1월</option>
+                <option value="02">2월</option>
+                <option value="03">3월</option>
+                <option value="04">4월</option>
+                <option value="05">5월</option>
+                <option value="06">6월</option>
+                <option value="07">7월</option>
+                <option value="08">8월</option>
+                <option value="09">9월</option>
+                <option value="10">10월</option>
+                <option value="11">11월</option>
+                <option value="12">12월</option>
+              </select>
+            </div>
+          </div>
         </div>
       </div>
       <div id="articles" class="articles" aria-live="polite"></div>
