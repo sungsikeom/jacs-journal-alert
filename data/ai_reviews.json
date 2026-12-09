@@ -7200,12 +7200,34 @@
       "publication_status": "verified_published",
       "published_at": "2026-12-09T08:01:53.130Z",
       "verified_at": "2026-12-09T17:01:50+09:00"
+    },
+    "10.1038/s41467-026-79026-2": {
+      "interesting": false,
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "칩 간 연결부터 장거리 광섬유망까지 활용할 수 있는 통합 실리콘 광통신 플랫폼을 제시합니다. 코히어런트 전송은 빛의 위상과 진폭 정보를 활용하는 통신 방식으로, 이를 실리콘 광소자에 구현했습니다.",
+        "문제, 그게 왜 문제인지": "기존 장거리 통신은 전송 용량과 주파수 이용 효율 때문에 코히어런트 방식을 사용하지만, 단거리에서는 하드웨어 복잡성과 전력 제약 때문에 주로 빛의 세기를 변조합니다. 거리에 따라 구조가 달라지는 점은 데이터센터와 클라우드·에지 간 연결의 확장성과 유연성을 제한합니다.",
+        "해결방안": "광손실이 매우 낮은 실리콘 질화물 외부 공진기를 사용해 레이저를 구현하고, 실리콘 광송수신기와 결합했습니다. 외부 공진기는 좁은 레이저 선폭을 확보하는 데 활용되며, 통합 플랫폼으로 단거리와 장거리 전송 및 파장 전환을 지원합니다.",
+        "결과": "레이저 직접 출력은 70 mW, 선폭은 sub-kHz이며, 전기 입력 대비 광출력 효율은 13.7%입니다. 광증폭 없이 256개 파장 채널에서 총 81.92 Tb/s의 단거리 전송과 4400 km를 초과하는 전송을 구현했으며, 수십 마이크로초 시간 규모의 파장 전환 및 전송 재설정도 지원했습니다.",
+        "결과에 대한 해석": "결과는 하나의 실리콘 광통신 플랫폼이 서로 다른 거리의 전송 요구를 수용할 수 있음을 보여줍니다. 광인터페이스 단순화와 유연한 파장 경로 연결의 가능성을 제시하지만, 실제 네트워크에서의 비용 절감이나 시스템 전체 전력 절감 수준은 초록에 제시되지 않았습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-79026-2",
+      "source_kind": "openalex",
+      "abstract_sha256": "8cb4d28b306d23185877699e39301d7cd0228c3b03e2f864b1e9e52cc41dab40",
+      "reviewed_at": "2026-12-09T17:10:21+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "ab8683ae-92e5-56d4-bf9e-23fbec24b8fc",
+      "comment_sha256": "2782d214a7fb1f5d98072d9f03129d8791d9d100ed6e8d25242bde7296fa80a3",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-09T08:10:26.618Z",
+      "verified_at": "2026-12-09T17:10:24+09:00"
     }
   },
   "last_run": {
     "at": "2026-12-09T13:02:56+09:00",
-    "checked": 764,
-    "abstract_successes": 715,
+    "checked": 765,
+    "abstract_successes": 716,
     "interesting": [
       {
         "doi": "10.1038/s41467-026-75827-7",
@@ -7332,9 +7354,9 @@
         "title": "Steering directional charge migration via ordered self-assembled molecular layers for efficient BiVO4-silicon artificial leaf"
       }
     ],
-    "not_interesting": 133,
-    "reviews": 164,
-    "verified_published": 164,
+    "not_interesting": 134,
+    "reviews": 165,
+    "verified_published": 165,
     "verified_recovered": 0,
     "skipped_comments": 0,
     "failed": [
@@ -9733,15 +9755,19 @@
       {
         "doi": "10.1038/s41467-026-79020-8",
         "reason": "Command '['C:\\\\Users\\\\user\\\\AppData\\\\Roaming\\\\npm\\\\codex.cmd', 'exec', '--ephemeral', '--sandbox', 'read-only', '-c', 'approval_policy=\"never\"', '--skip-git-repo-check', '--output-last-message', 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\journal-review-bl8zd61u\\\\result.json', '-']' timed out after 240 seconds"
+      },
+      {
+        "doi": "10.1038/s41467-026-79025-3",
+        "reason": "Command '['C:\\\\Users\\\\user\\\\AppData\\\\Roaming\\\\npm\\\\codex.cmd', 'exec', '--ephemeral', '--sandbox', 'read-only', '-c', 'approval_policy=\"never\"', '--skip-git-repo-check', '--output-last-message', 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\journal-review-ob6mugdi\\\\result.json', '-']' timed out after 240 seconds"
       }
     ],
     "per_journal": {
       "Nat Commun": {
-        "checked": 738,
-        "abstract_success": 715,
-        "failed": 573,
-        "not_interesting": 133,
-        "verified_published": 164,
+        "checked": 739,
+        "abstract_success": 716,
+        "failed": 574,
+        "not_interesting": 134,
+        "verified_published": 165,
         "interesting": 31
       },
       "Nature Energy": {
@@ -9793,7 +9819,7 @@
         "failed": 7
       }
     },
-    "pending": 5338
+    "pending": 5337
   },
   "legacy_comment_ids": [
     "04f15416-ec7c-57b8-b41d-3d270e17278b",

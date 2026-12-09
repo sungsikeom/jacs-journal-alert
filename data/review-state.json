@@ -63052,17 +63052,14 @@
       "first_seen": "2026-12-09T13:02:34+09:00",
       "reason": "catch_up_after_2026-10-11"
     },
-    "10.1038/s41467-026-79026-2": {
-      "attempts": 0,
-      "stage": "pending",
-      "first_seen": "2026-12-09T13:02:34+09:00",
-      "reason": "catch_up_after_2026-10-11"
-    },
     "10.1038/s41467-026-79025-3": {
-      "attempts": 0,
+      "attempts": 1,
       "stage": "abstract_verified",
       "first_seen": "2026-12-09T13:02:34+09:00",
-      "reason": "catch_up_after_2026-10-11"
+      "reason": "catch_up_after_2026-10-11",
+      "last_error": "Command '['C:\\\\Users\\\\user\\\\AppData\\\\Roaming\\\\npm\\\\codex.cmd', 'exec', '--ephemeral', '--sandbox', 'read-only', '-c', 'approval_policy=\"never\"', '--skip-git-repo-check', '--output-last-message', 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\journal-review-ob6mugdi\\\\result.json', '-']' timed out after 240 seconds",
+      "last_attempt_at": "2026-12-09T17:09:49+09:00",
+      "next_retry_at": "2026-12-09T19:09:49+09:00"
     },
     "10.1038/s41467-026-79005-7": {
       "attempts": 1,
@@ -126071,6 +126068,14 @@
       "processing_reason": "catch_up_after_2026-10-11",
       "comment_id": "3c137b62-ddd1-5948-b1a4-39422e895c77",
       "comment_sha256": "20a4c006a6f786dc1a0e78395511978d2f2782845d71b1e4e932fddae7dbf5f7"
+    },
+    "10.1038/s41467-026-79026-2": {
+      "status": "verified_published",
+      "at": "2026-12-09T17:10:24+09:00",
+      "journal": "Nat Commun",
+      "processing_reason": "catch_up_after_2026-10-11",
+      "comment_id": "ab8683ae-92e5-56d4-bf9e-23fbec24b8fc",
+      "comment_sha256": "2782d214a7fb1f5d98072d9f03129d8791d9d100ed6e8d25242bde7296fa80a3"
     }
   },
   "version": 2
