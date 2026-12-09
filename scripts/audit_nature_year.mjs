@@ -6,6 +6,7 @@ import process from "node:process";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
 import "../extension/stop-policy.js";
+import { assertStableSnapshot, withSnapshotRetry } from "./nature-snapshot-policy.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const year = String(new Date().getFullYear());
@@ -250,8 +251,7 @@ async function run() {
     // neighborhoods around observed overlaps before declaring a full audit.
     await openPage(page,1);
     const finalTotal=await readOfficialTotal(page);
-    if(finalTotal!==officialTotal && !(overlapOnly && stoppedEarly)) throw Error("Official count changed during scan: "+officialTotal+" -> "+finalTotal+"; inventory unchanged.");
-    if(finalTotal!==officialTotal) console.warn("Live count changed: "+officialTotal+" -> "+finalTotal+"; targeted recovery only, not a full audit.");
+    assertStableSnapshot(officialTotal, finalTotal, {incremental:overlapOnly && stoppedEarly});
     if(!stoppedEarly && collected.size<officialTotal && overlaps.size) {
       const revisit=[...new Set([...overlaps].flatMap(n=>[n-1,n,n+1]))].filter(n=>n>=1&&n<=totalPages).sort((a,b)=>a-b);
       for(const n of revisit) {
@@ -287,7 +287,10 @@ async function run() {
       Object.assign(payload, { collected_at: new Date().toISOString(), official_total: finalTotal, official_total_year: year, collection_mode: stoppedEarly ? (overlapOnly ? "targeted-overlap-recovery" : "date-plus-3-pages") : "full-year-audit", stopped_on_known_doi: false, ...(!stoppedEarly ? {last_full_audit_at:new Date().toISOString()} : {}), article_count: articles.length, articles });
       if (stoppedEarly && overlapOnly) console.warn("Targeted recheck complete; full-year audit remains pending.");
       const temp = OUTPUT + ".audit.tmp";
-      await fs.writeFile(temp, JSON.stringify(payload, null, 2) + "\n", "utf8");
+      if(key==="nature") payload.research_article_count=articles.filter(a=>a.research_article!==false && String(a.published_date).startsWith(year+"-")).length;
+      const handle=await fs.open(temp,"w");
+      try { await handle.writeFile(JSON.stringify(payload,null,2)+"\n","utf8"); await handle.sync(); }
+      finally { await handle.close(); }
       await fs.rename(temp, OUTPUT);
       console.log("MERGED: " + articles.length + " articles, including previous years.");
     } else console.log("READ-ONLY: inventory unchanged.");
@@ -297,4 +300,7 @@ async function run() {
     throw error;
   } finally { await context.close(); }
 }
-run().catch(error => { console.error(error.stack || error.message); process.exitCode = 1; });
+withSnapshotRetry(run, {
+  attempts: process.argv.includes("--resume") ? 1 : 3,
+  onRetry: async(error,attempt)=>{console.warn("INCREMENTAL RETRY "+attempt+"/2: "+error.message+" Restarting at page 1."); await new Promise(resolve=>setTimeout(resolve,1000));}
+}).catch(error => { console.error(error.stack || error.message); process.exitCode = 1; });
