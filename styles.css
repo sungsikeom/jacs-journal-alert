@@ -99,6 +99,9 @@ main { width: min(1240px, calc(100% - 40px)); margin: 0 auto; }
 .date-filters { display: flex; min-width: 0; gap: 6px; }
 .date-filters .year-filter { min-width: 0; flex: 1 1 0; }
 .date-filters .month-filter { flex-basis: 92px; }
+.records-search { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px; }
+.reset-filters { min-height: 42px; border: 1px solid var(--line-strong); background: #f4f7f4; color: var(--ink); }
+.reset-filters:hover { background: #e6ebe7; }
 .search { display: flex; min-width: 0; min-height: 42px; align-items: center; gap: 7px; padding: 10px 12px; background: #fff; border: 1px solid var(--line-strong); border-radius: 10px; }
 .search:focus-within { border-color: var(--green); box-shadow: 0 0 0 3px rgba(36,84,67,.1); }
 .search input { min-width: 0; width: 100%; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: .8rem; }

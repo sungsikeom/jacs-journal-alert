@@ -866,6 +866,20 @@ journalFilters.addEventListener('click', event => {
   syncJournalSelection();
   render(search.value);
 });
+document.querySelector('#reset-filters').addEventListener('click', () => {
+  search.value = '';
+  activeFilter = 'all';
+  scopeFilterButtons.forEach(button => button.classList.toggle('is-active', button.dataset.filter === activeFilter));
+  activeYear = yearFilter.value = 'all';
+  activeMonth = monthFilter.value = 'all';
+  activeJournals.clear();
+  journalGroupMode = 'publisher';
+  journalFilters.querySelector('input[name="journal-group-mode"][value="publisher"]').checked = true;
+  visibleCount = pageSize;
+  renderJournalGroups();
+  render();
+});
+
 yearFilter.addEventListener('change', event => { activeYear = event.target.value; visibleCount = pageSize; render(search.value); });
 monthFilter.addEventListener('change', event => { activeMonth = event.target.value; visibleCount = pageSize; render(search.value); });
 loadMore.addEventListener('click', () => { visibleCount += pageSize; render(search.value); });
