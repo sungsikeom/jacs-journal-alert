@@ -32,14 +32,26 @@ def matches_title(a,b):
     a,b=norm(a),norm(b)
     return bool(a and b and (a==b or SequenceMatcher(None,a,b).ratio()>=0.94))
 
-def complete(text, *, structured=True):
-    text = re.sub(r'^Abstract\s*[:.]?\s*','',clean(text),flags=re.I)
-    # A structured abstract field can still contain a one-sentence TOC teaser.
-    if not 350 <= len(text) <= 30000 or BLOCK.search(text) or re.search(r'(?:\.{3}|…|\[\s*\.\.\.\s*\])\s*$',text):
-        raise ValueError('abstract missing, truncated, challenge or short teaser')
-    if len(re.findall(r'\b\w+\b',text))<55 or not re.search(r'[.!?][\)\]"\u201d]?$',text):
+def complete(text, *, structured=True, allow_short=False):
+    text = re.sub(r'^Abstract\s*[:.]?\s*', '', clean(text), flags=re.I)
+    words = len(re.findall(r'\b\w+\b', text))
+    truncated = re.search(r'(?:\.{3,}|…+|\[\s*(?:\.{3,}|…+)\s*\])\s*$', text)
+    if not text or len(text) > 30000 or BLOCK.search(text) or truncated:
+        raise ValueError('abstract missing, truncated or challenge content')
+    if not re.search(r'[.!?][\)\]"\u201d]?$', text):
         raise ValueError('abstract completeness not established')
-    return text
+    quality = abstract_quality(text)
+    if quality == 'standard_complete':
+        return text
+    if allow_short and structured and len(text) >= 120 and words >= 20:
+        return text
+    raise ValueError('abstract below short-complete threshold')
+
+
+def abstract_quality(text):
+    words = len(re.findall(r'\b\w+\b', text))
+    return 'short_complete' if len(text) < 350 or words < 55 else 'standard_complete'
+
 
 def allowed(url):
     p=up.urlparse(url);h=(p.hostname or '').lower()
@@ -94,7 +106,7 @@ def publisher_html(markup, article, url):
     publisher=m.get('citation_publisher') or m.get('dc.publisher') or up.urlparse(url).hostname
     # Prefer the explicit full abstract section over citation_abstract metadata.
     for t in sorted(p.sections,key=len,reverse=True)+[m.get('citation_abstract','')]:
-        try:return evidence(article,complete(t),url,'publisher',publisher)
+        try:return evidence(article,complete(t, allow_short=True),url,'publisher',publisher)
         except ValueError:pass
     raise ValueError('explicit complete publisher abstract not accessible')
 
@@ -104,15 +116,16 @@ def evidence(article,text,url,kind,publisher):
         for prefix,name in expected.items():
             if article['doi'].startswith(prefix) and name not in publisher.lower() and not (prefix=='10.1038/' and 'nature' in publisher.lower()):
                 raise ValueError('Crossref publisher mismatch')
-    return {'doi':article['doi'].lower(),'title':article['title'],'abstract':text,'source_url':url,'source_kind':kind,'publisher':publisher,'complete':True,'verified_at':dt.datetime.now(dt.timezone.utc).isoformat(),'abstract_sha256':hashlib.sha256(text.encode()).hexdigest()}
+    return {'doi':article['doi'].lower(),'title':article['title'],'abstract':text,'source_url':url,'source_kind':kind,'publisher':publisher,'abstract_quality':abstract_quality(text),'complete':True,'verified_at':dt.datetime.now(dt.timezone.utc).isoformat(),'abstract_sha256':hashlib.sha256(text.encode()).hexdigest()}
 
 def fetch_abstract(article, cache=None):
     doi=article['doi'].lower();errors=[]
     if cache and cache.get('complete') is True and cache.get('doi')==doi and matches_title(cache.get('title'),article['title']):
         try:
-            complete(cache['abstract'])
+            complete(cache['abstract'], allow_short=True)
             if hashlib.sha256(cache['abstract'].encode()).hexdigest()!=cache.get('abstract_sha256'):raise ValueError('cache hash mismatch')
             if not allowed(cache['source_url']):raise ValueError('cache source not allowed')
+            cache['abstract_quality'] = abstract_quality(cache['abstract'])
             return cache
         except (ValueError,KeyError):pass
     def attempt(kind,fn):
@@ -131,7 +144,7 @@ def fetch_abstract(article, cache=None):
         u='https://api.crossref.org/works/'+up.quote(doi,safe='/')
         d,_=request(u,True);crossref=d['message']
         if crossref.get('DOI','').lower()!=doi or not matches_title((crossref.get('title') or [''])[0],article['title']):raise ValueError('Crossref DOI/title mismatch')
-        return evidence(article,complete(crossref.get('abstract')),u,'crossref',crossref.get('publisher',''))
+        return evidence(article,complete(crossref.get('abstract'), allow_short=True),u,'crossref',crossref.get('publisher',''))
     result=attempt('crossref',cr)
     if result:result['attempts']=errors;return result
     # Deposited resource URLs can identify the publisher's current platform.
@@ -147,7 +160,7 @@ def fetch_abstract(article, cache=None):
         for row in d.get('resultList',{}).get('result',[]):
             if row.get('doi','').lower()==doi and matches_title(row.get('title'),article['title']):
                 publisher=(crossref or {}).get('publisher') or row.get('journalInfo',{}).get('journal',{}).get('title','')
-                return evidence(article,complete(row.get('abstractText')),u,'europe-pmc',publisher)
+                return evidence(article,complete(row.get('abstractText'), allow_short=True),u,'europe-pmc',publisher)
         raise ValueError('no DOI/title matched complete Europe PMC abstract')
     result=attempt('europe-pmc',epmc)
     if result:result['attempts']=errors;return result
@@ -162,7 +175,7 @@ def fetch_abstract(article, cache=None):
             title=''.join(row.find('.//ArticleTitle').itertext()) if row.find('.//ArticleTitle') is not None else ''
             if doi not in actual or not matches_title(title,article['title']):continue
             abstract=' '.join(''.join(n.itertext()) for n in row.findall('.//Abstract/AbstractText'))
-            pmid=row.findtext('.//PMID');return evidence(article,complete(abstract),'https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/','pubmed',(crossref or {}).get('publisher','PubMed indexed journal'))
+            pmid=row.findtext('.//PMID');return evidence(article,complete(abstract, allow_short=True),'https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/','pubmed',(crossref or {}).get('publisher','PubMed indexed journal'))
         raise ValueError('PubMed DOI/title mismatch')
     result=attempt('pubmed',pubmed)
     if result:result['attempts']=errors;return result
@@ -172,14 +185,14 @@ def fetch_abstract(article, cache=None):
         if d.get('doi','').lower()!='https://doi.org/'+doi or not matches_title(d.get('title'),article['title']):raise ValueError('OpenAlex DOI/title mismatch')
         words={pos:word for word,positions in (d.get('abstract_inverted_index') or {}).items() for pos in positions}
         if not words or sorted(words)!=list(range(max(words)+1)):raise ValueError('OpenAlex incomplete inverted abstract')
-        return evidence(article,complete(' '.join(words[i] for i in range(max(words)+1))),u,'openalex',(crossref or {}).get('publisher','OpenAlex matched journal'))
+        return evidence(article,complete(' '.join(words[i] for i in range(max(words)+1)), allow_short=True),u,'openalex',(crossref or {}).get('publisher','OpenAlex matched journal'))
     result=attempt('openalex',openalex)
     if result:result['attempts']=errors;return result
     def semantic():
         u='https://api.semanticscholar.org/graph/v1/paper/DOI:'+up.quote(doi,safe='/')+'?fields=title,abstract,externalIds,openAccessPdf'
         d,_=request(u,True)
         if d.get('externalIds',{}).get('DOI','').lower()!=doi or not matches_title(d.get('title'),article['title']):raise ValueError('Semantic Scholar DOI/title mismatch')
-        return evidence(article,complete(d.get('abstract')),u,'semantic-scholar',(crossref or {}).get('publisher','Semantic Scholar matched journal'))
+        return evidence(article,complete(d.get('abstract'), allow_short=True),u,'semantic-scholar',(crossref or {}).get('publisher','Semantic Scholar matched journal'))
     result=attempt('semantic-scholar',semantic)
     if result:result['attempts']=errors;return result
     exc=ValueError('No verified complete abstract: '+'; '.join(x['source']+': '+x['reason'] for x in errors));exc.attempts=errors;raise exc
