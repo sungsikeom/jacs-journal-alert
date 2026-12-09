@@ -118,10 +118,18 @@ try {
     Write-Host "[13/15] Chemical Science"
     Invoke-Collector -Label "Chemical Science" -Script "scripts/audit_rsc_issues.mjs" -CollectorArgs @("--merge")
 
+    $expansionArgs = @("--merge")
+    if ((Get-Date).DayOfWeek -eq "Saturday") { $expansionArgs += "--full" }
+    Invoke-Collector -Label "2026 expansion journals" -Script "scripts/collect_expansion_publishers.mjs" -CollectorArgs $expansionArgs
+
     Write-Host "[14/15] Preparing official inventories (GitHub Actions builds site data)"
     git add data/acs_articles.json data/science_articles.json data/nature_communications_articles.json data/nature_articles.json data/nature_machine_intelligence_articles.json data/nature_chemistry_articles.json `
         data/jctc_articles.json data/jcim_articles.json data/jpcl_articles.json data/jcc_articles.json data/angew_articles.json data/chemical_science_articles.json
     if ($LASTEXITCODE -ne 0) { throw "Inventory staging failed." }
+    if (Test-Path "data/expansion_publisher_articles.json") {
+        git add data/expansion_publisher_articles.json
+        if ($LASTEXITCODE -ne 0) { throw "Expansion inventory staging failed." }
+    }
     Write-Host "[15/15] Publishing changed inventories"
     git diff --cached --quiet
     $inventoryDiff = $LASTEXITCODE

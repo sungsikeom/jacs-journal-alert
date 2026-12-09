@@ -500,12 +500,16 @@ def update(
                     )
         fetched = deduplicate(fetched)
         source_mode = "publisher-only"
-        expansion_path = DATA_DIR / "expansion_articles.json"
-        if expansion_path.exists():
+        existing_dois = {article["doi"] for article in fetched}
+        # Officially collected rows take priority. Previously displayed records
+        # remain available while each publisher's archive is being reconciled.
+        for filename in ("expansion_publisher_articles.json", "expansion_articles.json"):
+            expansion_path = DATA_DIR / filename
+            if not expansion_path.exists():
+                continue
             expansion = load_json(expansion_path, {})
             if expansion.get("scope_start") != "2026-01-01":
-                raise ValueError("Invalid expansion publication scope")
-            existing_dois = {article["doi"] for article in fetched}
+                raise ValueError(f"Invalid expansion publication scope: {filename}")
             for inventory in expansion["journals"].values():
                 for article in inventory:
                     doi = article["doi"]
@@ -513,8 +517,8 @@ def update(
                     if doi not in existing_dois and "2026-01-01" <= published <= min("2026-12-31", scope_end):
                         fetched.append(article)
                         existing_dois.add(doi)
-            fetched = deduplicate(fetched)
-            source_mode = "publisher-with-crossref-expansion"
+            source_mode = "publisher-with-expansion"
+        fetched = deduplicate(fetched)
     else:
         fetched = []
         fixture_payload = load_json(fixture, {}) if fixture else None
