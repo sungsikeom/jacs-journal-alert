@@ -69,13 +69,19 @@ class CommentClient:
         req=urllib.request.Request(url,data=json.dumps(body,ensure_ascii=False).encode() if body is not None else None,headers=headers,method=method)
         with urllib.request.urlopen(req,timeout=30) as r:return r.status,json.load(r)
     def comments(self,doi=None):
-        # Reuse app.js's working complete-list endpoint. Some deployments deny
-        # query-string requests at their edge even though this route is public.
-        code,data=self.transport('GET',None,None)
-        if code!=200 or not isinstance(data.get('comments'),list):raise ValueError('invalid comments response')
-        rows=data['comments']
-        if len(rows)>=10000:raise ValueError('comment snapshot reached server limit; completeness cannot be verified')
-        return [c for c in rows if key(c.get('doi'))==doi] if doi else rows
+        def snapshot(query):
+            code,data=self.transport('GET',query,None)
+            if code!=200 or not isinstance(data.get('comments'),list):raise ValueError('invalid comments response')
+            rows=data['comments']
+            if len(rows)>=10000:raise ValueError('comment snapshot reached server limit; completeness cannot be verified')
+            return rows
+        if doi:
+            try:rows=snapshot(doi)
+            except Exception:
+                # A few deployments reject query strings at the edge.
+                rows=snapshot(None)
+            return [c for c in rows if key(c.get('doi'))==doi]
+        return snapshot(None)
     def publish(self,doi,text,comment_id):
         def match(rows):return next((c for c in rows if c.get('id')==comment_id and key(c.get('doi'))==doi and c.get('text')==text and c.get('author')==self.author and c.get('mine') is True),None)
         current=self.comments(doi)
