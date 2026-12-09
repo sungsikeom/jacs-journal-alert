@@ -423,6 +423,39 @@ def recent_publication_articles(
     ]
 
 
+CORE_JOURNAL_GROUPS = {
+    "JACS": ("ACS", "Chemistry"),
+    "JCTC": ("ACS", "Computational chemistry"),
+    "JCIM": ("ACS", "Computational chemistry"),
+    "JPCL": ("ACS", "Physics"),
+    "Science": ("AAAS", "Multidisciplinary"),
+    "Nature": ("Springer Nature", "Multidisciplinary"),
+    "Nat Commun": ("Springer Nature", "Multidisciplinary"),
+    "Nat Mach Intell": ("Springer Nature", "Machine learning"),
+    "Nat Chem": ("Springer Nature", "Chemistry"),
+    "J. Comput. Chem.": ("Wiley", "Computational chemistry"),
+    "Angew. Chem. Int. Ed.": ("Wiley", "Chemistry"),
+    "Chem. Sci.": ("RSC", "Chemistry"),
+}
+
+
+def journal_groups(articles: list[dict[str, Any]]) -> dict[str, dict[str, str]]:
+    groups = {
+        name: {"publisher": publisher, "category": category}
+        for name, (publisher, category) in CORE_JOURNAL_GROUPS.items()
+    }
+    for journal in load_json(DATA_DIR / "expansion_journals.json", []):
+        groups[journal["short_name"]] = {
+            "publisher": journal["publisher"],
+            "category": journal["category"],
+        }
+    return {
+        name: groups[name]
+        for name in sorted({article["journal_short"] for article in articles})
+        if name in groups
+    }
+
+
 def update(
     fixture: Path | None,
     rows: int,
@@ -520,6 +553,7 @@ def update(
         "journal_scope_starts": {"JACS": JACS_SCOPE_START, "Nat Chem": NATURE_CHEMISTRY_SCOPE_START},
         "scope_end": scope_end,
         "source_mode": source_mode,
+        "journal_groups": journal_groups(fetched),
         "articles": fetched,
         "new_dois": [article["doi"] for article in display_new_articles],
     }
