@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-10T05:17:50+09:00",
+  "checked_at": "2026-12-10T17:55:27+09:00",
   "journal_count": 38,
-  "new_count": 116,
+  "new_count": 117,
   "total_count": 43901,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
@@ -166,6 +166,19 @@
     }
   },
   "articles": [
+    {
+      "doi": "10.1039/d5sc06542a",
+      "title": "Photo-generated radical mediated molecular luminescence enhancement",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-10T00:00:10Z",
+      "url": "https://doi.org/10.1039/d5sc06542a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
     {
       "doi": "10.1039/d6sc06149d",
       "title": "Switching donor-acceptor alternating assembly to self-sorted heteroternary inclusion complex through host–guest complexation",
@@ -374708,19 +374721,6 @@
       ]
     },
     {
-      "doi": "10.1039/d5sc06542a",
-      "title": "Photo-generated radical mediated molecular luminescence enhancement",
-      "journal": "Chemical Science",
-      "journal_short": "Chem. Sci.",
-      "published_date": "2026-01-01",
-      "indexed_at": "2026-02-27T16:10:08Z",
-      "url": "https://doi.org/10.1039/d5sc06542a",
-      "sources": [
-        "crossref-fallback"
-      ],
-      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
       "doi": "10.1038/s41928-026-01575-7",
       "title": "A nonlinear Hall rectenna in NbIrTe4",
       "journal": "Nature Electronics",
@@ -544192,6 +544192,7 @@
     }
   ],
   "new_dois": [
+    "10.1039/d5sc06542a",
     "10.1039/d6sc06149d",
     "10.1039/d6sc07196a",
     "10.1039/d6sc06309h",
