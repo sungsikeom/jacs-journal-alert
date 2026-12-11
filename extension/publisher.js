@@ -48,6 +48,49 @@ function publisherDate(value) {
   return `${monthFirst[3]}-${String(months[monthFirst[1].slice(0, 3).toLowerCase()]).padStart(2, "0")}-${String(monthFirst[2]).padStart(2, "0")}`;
 }
 
+function wileySearchTitle(node, doi) {
+  if (!node) return doi;
+  const copy = node.cloneNode(true);
+  const renderer = "mjx-container, .MathJax, .MathJax_SVG, .MathJax_CHTML";
+  const markTex = (tex) => "$$" + tex.trim().replace(/^\$\$([\s\S]*)\$\$$/, "$1").trim() + "$$";
+  // MathJax v2 keeps the original TeX in a script beside its visual rendering.
+  for (const script of copy.querySelectorAll('script[type^="math/tex"]')) {
+    if (!script.textContent.trim()) continue;
+    const previous = script.previousElementSibling;
+    if (previous?.matches(renderer)) previous.remove();
+    const preview = script.previousElementSibling;
+    if (preview?.matches(".MathJax_Preview")) preview.remove();
+    script.replaceWith(markTex(script.textContent));
+  }
+  // MathML semantics contains the presentation and an equivalent source annotation.
+  for (const math of copy.querySelectorAll("math")) {
+    const tex = [...math.querySelectorAll("annotation")].find((a) =>
+      /^(?:application\/(?:x-)?(?:la)?tex|TeX|LaTeX)$/i.test(a.getAttribute("encoding") || ""));
+    if (tex?.textContent.trim()) (math.closest(renderer) || math).replaceWith(markTex(tex.textContent));
+  }
+  const superscript = {"0":"⁰","1":"¹","2":"²","3":"³","4":"⁴","5":"⁵","6":"⁶","7":"⁷","8":"⁸","9":"⁹","n":"ⁿ"};
+  return copy.textContent.replace(/([^\s$]*)\$\$([^$]+)\$\$/g, (original, before, tex) => {
+    const simple = tex.trim().replace(/\\(?:boldsymbol|mathbf|mathit)\s*\{([A-Za-z0-9]+)\}/g, "$1")
+      .replace(/\{([A-Za-z0-9]+)\}/g, "$1");
+    const match = simple.match(/^([A-Za-z])(?:\s*\^\s*([A-Za-z0-9]+))?$/);
+    if (!match) return original;
+    const [, base, exponent = ""] = match;
+    const flat = base + exponent;
+    // Some Wiley cards contain both a styled Unicode copy and a plain accessibility copy.
+    // Remove them only when that entire suffix is an exact match for this source formula.
+    const chars = [...before];
+    for (const count of [2, 1]) {
+      const suffix = chars.slice(-count * flat.length).join("");
+      if (suffix !== suffix.normalize("NFKC") && suffix.normalize("NFKC") === flat.repeat(count)) {
+        before = chars.slice(0, -count * flat.length).join("");
+        break;
+      }
+    }
+    const power = [...exponent].every((c) => c in superscript) ? [...exponent].map((c) => superscript[c]).join("") : "^{" + exponent + "}";
+    return before + base + power;
+  }).replace(/\s+/g, " ").trim() || doi;
+}
+
 function chemicalScienceTitle(item, anchor, doi) {
   const candidates = [...(item?.querySelectorAll("h1, h2, h3, h4, h5, [class*='title'], [id*='title']") || [])]
     .map((node) => String(node.textContent || "").replace(/\s+/g, " ").trim())
@@ -132,7 +175,9 @@ function readPublisherPage() {
     if (!doi || byDoi.has(doi)) continue;
     const resolvedTitleNode = titleNode || doiAnchor;
     const dateNode = item.querySelector("time, .c-meta__item time, .meta__epubDate, .sri-date");
-    const title = String(resolvedTitleNode?.textContent || doi).replace(/\s+/g, " ").trim();
+    const title = (publisherConfig.key === "jcc" || publisherConfig.key === "angew")
+      ? wileySearchTitle(resolvedTitleNode, doi)
+      : String(resolvedTitleNode?.textContent || doi).replace(/\s+/g, " ").trim();
     if ((publisherConfig.key === "jcc" || publisherConfig.key === "angew") && /^issue information$/i.test(title)) continue;
     if (publisherConfig.key === "angew" && (/^(?:inside |outside )?(?:front |back )?cover:/i.test(title) || /^frontispiece:/i.test(title))) continue;
     byDoi.set(doi, { doi, title, published_date: publisherDate(dateNode?.getAttribute("datetime") || dateNode?.textContent || item.textContent), url: `https://doi.org/${doi}` });
