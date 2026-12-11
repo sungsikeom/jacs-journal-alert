@@ -138110,19 +138110,20 @@
       "processing_reason": "new_or_retry",
       "interesting": false
     },
-    "10.1039/d6sc07196a": {
-      "status": "classified_not_eligible",
-      "at": "2026-12-11T12:02:35+09:00",
-      "journal": "Chem. Sci.",
-      "processing_reason": "new_or_retry",
-      "interesting": false
-    },
     "10.1039/d6sc07860e": {
       "status": "classified_not_eligible",
       "at": "2026-12-11T12:02:05+09:00",
       "journal": "Chem. Sci.",
       "processing_reason": "new_or_retry",
       "interesting": false
+    },
+    "10.1039/d6sc07196a": {
+      "status": "verified_published",
+      "at": "2026-12-11T12:07:55+09:00",
+      "journal": "Chem. Sci.",
+      "processing_reason": "verified_complete_abstract_available",
+      "comment_id": "e631cc80-eb3e-5707-94c7-f18f07f36fd8",
+      "comment_sha256": "131ec5d92ae160ae11aaeda2c9d4586f79302cecb6a22ba6018b40dcc6fcb6c1"
     }
   },
   "version": 2

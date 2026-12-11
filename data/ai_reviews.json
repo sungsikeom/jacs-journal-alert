@@ -103995,16 +103995,31 @@
       "generated_by": "journal-pulse-ai-v2"
     },
     "10.1039/d6sc07196a": {
-      "interesting": false,
-      "abstract_quality": "short_complete",
-      "categories": [],
-      "evidence": {},
-      "review": null,
-      "source_url": "https://api.crossref.org/works/10.1039/d6sc07196a",
-      "source_kind": "crossref",
-      "abstract_sha256": "94c3b944daa8663d229e6105b8834ab5631fba4da009b4be2832a4717fcf3dae",
-      "reviewed_at": "2026-12-11T12:02:35+09:00",
-      "generated_by": "journal-pulse-ai-v2"
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Density functional theory (DFT) and nonequilibrium Green's function (NEGF) calculations"
+      },
+      "review": {
+        "요약 및 설명": "단일 분자 접합에서 분자 내부의 전자 끌개 작용기로 전하 수송을 조절한 연구입니다. 최저 비점유 분자 궤도인 LUMO의 에너지 준위 고정과, 양자 간섭으로 나타나는 파노 공명을 함께 제어했습니다.",
+        "문제, 그게 왜 문제인지": "분자 전자소자를 설계하려면 에너지 준위 정렬과 양자 간섭을 정밀하게 제어해야 합니다. 준위 고정이 주로 전극과의 강한 결합에서 비롯된다는 일반적 설명만으로는 분자 내부 구조의 역할을 파악하기 어렵습니다.",
+        "해결방안": "파라터페닐 기반 골격에 전자 끌개 작용기를 도입해 분자 내부 게이트로 활용했습니다. 주사 터널링 현미경 기반 접합 형성·파단 측정으로 전도도를 조사하고, 밀도범함수이론과 비평형 그린함수 계산으로 전자구조와 수송 특성을 해석했습니다.",
+        "결과": "분자 내부 게이팅으로 전도도를 한 자릿수 규모로 조절하고, 에너지 준위 정렬·LUMO 고정·파노 공명을 함께 변화시켰습니다. 계산에서는 준위 고정의 주된 원인이 중앙 방향족 코어의 강한 전하 축적이며, 파노 공명에는 분자 궤도의 양자 간섭과 카보닐 곁가지가 유발한 구조 변화가 모두 관여하는 것으로 나타났습니다.",
+        "결과에 대한 해석": "결과는 전극과의 결합뿐 아니라 분자 내부의 전하 분포와 구조도 접합의 전자 수송을 설계하는 핵심 요소임을 보여줍니다. 분자 회로의 기능성 부품 설계에 활용할 가능성을 제시하지만, 실제 회로에서의 성능이나 안정성은 초록에 제시되지 않았습니다."
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43163917/",
+      "source_kind": "pubmed",
+      "abstract_sha256": "2bf4523833d67b660c50163f2ebfe274e0d3bd4a7812af5bf25a510d08ef976a",
+      "reviewed_at": "2026-12-11T12:07:52+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "e631cc80-eb3e-5707-94c7-f18f07f36fd8",
+      "comment_sha256": "131ec5d92ae160ae11aaeda2c9d4586f79302cecb6a22ba6018b40dcc6fcb6c1",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-11T03:07:57.024Z",
+      "verified_at": "2026-12-11T12:07:55+09:00"
     },
     "10.1039/d6sc07860e": {
       "interesting": false,
@@ -104020,13 +104035,13 @@
     }
   },
   "last_run": {
-    "at": "2026-12-11T11:56:02+09:00",
+    "at": "2026-12-11T12:07:33+09:00",
     "checked": 1,
     "abstract_successes": 1,
     "interesting": [
       {
-        "doi": "10.1002/jcc.70591",
-        "title": "The NewMag Crystal-Field Code for 𝑓f$$ f $$-Element Systems: Implementation for Extended Active Spaces, Second-Order Correlated Energies, and Generalization to 𝒇𝒏fn$$ {\\boldsymbol{f}}^{\\boldsymbol{n}} $$ Configurations"
+        "doi": "10.1039/d6sc07196a",
+        "title": "Controlling Fano resonance and LUMO pinning in molecular junctions through intramolecular gating"
       }
     ],
     "not_interesting": 0,
@@ -104036,14 +104051,14 @@
     "skipped_comments": 0,
     "failed": [],
     "per_journal": {
-      "J. Comput. Chem.": {
+      "Chem. Sci.": {
         "checked": 1,
         "abstract_success": 1,
         "interesting": 1,
         "verified_published": 1
       }
     },
-    "pending": 446
+    "pending": 447
   },
   "legacy_comment_ids": [
     "0002647f-c2ab-58ea-9021-a90a42808a17",
@@ -104679,6 +104694,7 @@
     "32494c13-555c-5037-9dd0-03e25b345387",
     "326b011f-abcb-5a86-98b6-36a03b887a91",
     "32712e1f-8d5b-5591-9c6a-c16ef855f873",
+    "3277f399-036f-5333-acca-8d6dbbefba5e",
     "3292f810-684c-56f1-a5c1-47f1dc6a16df",
     "32a6b082-a676-54fb-bbed-594fe6e7673d",
     "32c5fce4-2a95-5995-a3ce-738d24b6c788",
