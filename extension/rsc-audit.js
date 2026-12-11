@@ -1,4 +1,36 @@
 // Read-only RSC scan: online dates and issue dates are deliberately separate.
+// Silverchair puts the access indicator beside (or inside) the heading link.
+function readRscTitleNode(node, root = node) {
+  if (node.nodeType === 3) return node.nodeValue;
+  if (node.nodeType !== 1) return "";
+  if (node !== root) {
+    const marker = ["class", "title", "aria-label", "data-original-title"]
+      .map(key => node.getAttribute(key) || "").join(" ");
+    const label = (node.textContent || "").trim();
+    if (/^(?:open access|free access|free to read)$/i.test(label) &&
+        (/access|free|availability|badge|icon|tooltip|sr-only|visually-hidden/i.test(marker) ||
+         (node.localName === "span" && !marker.trim()))) return "";
+    if (/^(?:open access|free access)$/i.test(node.getAttribute("aria-label") || "") ||
+        /^(?:open access|free access)$/i.test(node.getAttribute("title") || "")) return "";
+  }
+  return Array.from(node.childNodes, child => readRscTitleNode(child, root)).join("");
+}
+
+function rscArticleTitle(card, links) {
+  const prefix = /^view article titled,?\s+/i;
+  const linkLabel = a => a.getAttribute("aria-label") || a.getAttribute("title") || "";
+  const labelled = links.find(a => prefix.test(linkLabel(a)) || prefix.test(a.textContent.trim()));
+  const heading = card.querySelector(".al-title,.sri-title,h2,h3,h4,h5");
+  const element = heading?.querySelector("a[href]") || labelled || heading;
+  if (!element) return "";
+  const text = readRscTitleNode(element).trim().replace(prefix, "").trim();
+  if (text) return text;
+  // Accessible names may include sibling UI text. Only accept an unambiguous
+  // name from an otherwise empty title link, never the full card's innerText.
+  const fallback = labelled && linkLabel(labelled).replace(prefix, "").trim();
+  return fallback && !/\s(?:open access|free access)$/i.test(fallback) ? fallback : "";
+}
+
 async function runRscAudit() {
   if(location.hash!=="#rsc-audit")return;
   // A stale marked tab or extension reload is not permission to start a scan.
@@ -39,9 +71,8 @@ async function runRscAudit() {
     for(const c of cards){
       const links=[...c.querySelectorAll("a[href]")];
       const dois=[...new Set(links.map(a=>doiOf(a.href)).filter(Boolean))];
-      const t=links.map(a=>[a.getAttribute("aria-label"),a.getAttribute("title"),a.textContent].map(clean)).flat().find(x=>/^view article titled,?\s+/i.test(x));
       const allText=clean(c.innerText);
-      const title=plain(t?.replace(/^view article titled,?\s+/i,"")||c.querySelector(".al-title,.sri-title,h3,h4,h5")?.textContent||allText.match(/(?:^|\s)View article titled,\s*(.*?)\s*(?:Supplementary data|Open the PDF|$)/i)?.[1]||"");
+      const title=plain(rscArticleTitle(c,links));
       if(/^(?:front cover|back cover|inside front cover|inside back cover|contents list)$/i.test(title)||/^(?:front cover|back cover|inside front cover|inside back cover|contents list)\s+Open Access\b/i.test(allText)){
         excluded.push({title:title||allText.slice(0,70),doi:dois[0]||null});continue;
       }
