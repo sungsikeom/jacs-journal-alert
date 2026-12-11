@@ -137,7 +137,7 @@ try {
         Invoke-Collector -Label "The Journal of Physical Chemistry Letters" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jpcl")
 
         Write-Host "[11/15] Journal of Computational Chemistry"
-        Invoke-Collector -Label "Journal of Computational Chemistry" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jcc") -IdleTimeoutMs 60000
+        Invoke-Collector -Label "Journal of Computational Chemistry" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jcc") -IdleTimeoutMs 150000
 
     }
     if ($JournalSlot -ne 'Morning') {
