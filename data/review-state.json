@@ -42279,6 +42279,7 @@
     "10.1039/d6sc06875h",
     "10.1039/d6sc06879k",
     "10.1039/d6sc06885e",
+    "10.1039/d6sc06888j",
     "10.1039/d6sc06909f",
     "10.1039/d6sc06912f",
     "10.1039/d6sc06938j",
@@ -42309,6 +42310,7 @@
     "10.1039/d6sc07080a",
     "10.1039/d6sc07085j",
     "10.1039/d6sc07093k",
+    "10.1039/d6sc07094a",
     "10.1039/d6sc07102c",
     "10.1039/d6sc07104j",
     "10.1039/d6sc07107d",
@@ -42329,6 +42331,7 @@
     "10.1039/d6sc07244e",
     "10.1039/d6sc07255k",
     "10.1039/d6sc07259c",
+    "10.1039/d6sc07267d",
     "10.1039/d6sc07271b",
     "10.1039/d6sc07280a",
     "10.1039/d6sc07282h",
@@ -42366,6 +42369,7 @@
     "10.1039/d6sc07797h",
     "10.1039/d6sc07805b",
     "10.1039/d6sc07849d",
+    "10.1039/d6sc07860e",
     "10.1039/d6sc07933d",
     "10.1039/d6sc08005g",
     "10.1039/d6sc08009j",
@@ -58113,20 +58117,80 @@
       ]
     },
     "10.1039/d6sc06730a": {
-      "attempts": 2,
-      "stage": "date_unverified",
+      "attempts": 4,
+      "stage": "pending",
       "first_seen": "2026-12-09T13:02:56+09:00",
-      "last_error": "publication date unverified; not treated as a new paper",
-      "last_attempt_at": "2026-12-11T10:42:33+09:00",
-      "next_retry_at": "2026-12-11T14:42:33+09:00"
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
+      "last_attempt_at": "2026-12-11T12:04:02+09:00",
+      "next_retry_at": "2026-12-12T04:04:02+09:00",
+      "source_attempts": [
+        {
+          "source": "publisher",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "crossref",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "publisher-resource",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "europe-pmc",
+          "reason": "The read operation timed out"
+        },
+        {
+          "source": "pubmed",
+          "reason": "DOI not indexed in PubMed"
+        },
+        {
+          "source": "openalex",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "semantic-scholar",
+          "reason": "HTTP 404"
+        }
+      ]
     },
     "10.1039/d6sc07280a": {
-      "attempts": 2,
-      "stage": "date_unverified",
+      "attempts": 4,
+      "stage": "pending",
       "first_seen": "2026-12-09T17:17:00+09:00",
-      "last_error": "publication date unverified; not treated as a new paper",
-      "last_attempt_at": "2026-12-11T10:43:40+09:00",
-      "next_retry_at": "2026-12-11T14:43:40+09:00"
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
+      "last_attempt_at": "2026-12-11T12:04:44+09:00",
+      "next_retry_at": "2026-12-12T04:04:44+09:00",
+      "source_attempts": [
+        {
+          "source": "publisher",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "crossref",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "publisher-resource",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "europe-pmc",
+          "reason": "The read operation timed out"
+        },
+        {
+          "source": "pubmed",
+          "reason": "DOI not indexed in PubMed"
+        },
+        {
+          "source": "openalex",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "semantic-scholar",
+          "reason": "HTTP 404"
+        }
+      ]
     },
     "10.1039/d6sc90238c": {
       "attempts": 2,
@@ -58135,14 +58199,6 @@
       "last_error": "publication date unverified; not treated as a new paper",
       "last_attempt_at": "2026-12-11T10:44:30+09:00",
       "next_retry_at": "2026-12-11T14:44:30+09:00"
-    },
-    "10.1039/d6sc07196a": {
-      "attempts": 5,
-      "stage": "date_unverified",
-      "first_seen": "2026-12-10T06:30:09+09:00",
-      "last_error": "article missing from current inventory; retained for retry",
-      "last_attempt_at": "2026-12-11T11:18:34+09:00",
-      "next_retry_at": "2026-12-12T03:18:34+09:00"
     },
     "10.1039/d6sc90237e": {
       "attempts": 2,
@@ -58161,20 +58217,156 @@
       "next_retry_at": "2026-12-11T14:44:31+09:00"
     },
     "10.1039/d6sc06149d": {
-      "attempts": 2,
-      "stage": "date_unverified",
+      "attempts": 4,
+      "stage": "pending",
       "first_seen": "2026-12-10T06:30:09+09:00",
-      "last_error": "publication date unverified; not treated as a new paper",
-      "last_attempt_at": "2026-12-11T10:42:11+09:00",
-      "next_retry_at": "2026-12-11T14:42:11+09:00"
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
+      "last_attempt_at": "2026-12-11T12:03:41+09:00",
+      "next_retry_at": "2026-12-12T04:03:41+09:00",
+      "source_attempts": [
+        {
+          "source": "publisher",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "crossref",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "publisher-resource",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "europe-pmc",
+          "reason": "The read operation timed out"
+        },
+        {
+          "source": "pubmed",
+          "reason": "DOI not indexed in PubMed"
+        },
+        {
+          "source": "openalex",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "semantic-scholar",
+          "reason": "HTTP 404"
+        }
+      ]
     },
     "10.1039/d6sc07023j": {
-      "attempts": 2,
-      "stage": "date_unverified",
+      "attempts": 4,
+      "stage": "pending",
       "first_seen": "2026-12-10T06:30:09+09:00",
-      "last_error": "publication date unverified; not treated as a new paper",
-      "last_attempt_at": "2026-12-11T10:42:34+09:00",
-      "next_retry_at": "2026-12-11T14:42:34+09:00"
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
+      "last_attempt_at": "2026-12-11T12:04:23+09:00",
+      "next_retry_at": "2026-12-12T04:04:23+09:00",
+      "source_attempts": [
+        {
+          "source": "publisher",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "crossref",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "publisher-resource",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "europe-pmc",
+          "reason": "The read operation timed out"
+        },
+        {
+          "source": "pubmed",
+          "reason": "DOI not indexed in PubMed"
+        },
+        {
+          "source": "openalex",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "semantic-scholar",
+          "reason": "HTTP 404"
+        }
+      ]
+    },
+    "10.1039/d6sc06888j": {
+      "attempts": 2,
+      "stage": "pending",
+      "first_seen": "2026-12-11T12:01:38+09:00",
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
+      "last_attempt_at": "2026-12-11T12:02:59+09:00",
+      "next_retry_at": "2026-12-11T16:02:59+09:00",
+      "source_attempts": [
+        {
+          "source": "publisher",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "crossref",
+          "reason": "abstract missing, truncated or challenge content"
+        },
+        {
+          "source": "publisher-resource",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "europe-pmc",
+          "reason": "The read operation timed out"
+        },
+        {
+          "source": "pubmed",
+          "reason": "DOI not indexed in PubMed"
+        },
+        {
+          "source": "openalex",
+          "reason": "HTTP 404"
+        },
+        {
+          "source": "semantic-scholar",
+          "reason": "HTTP 404"
+        }
+      ]
+    },
+    "10.1039/d6sc07094a": {
+      "attempts": 2,
+      "stage": "pending",
+      "first_seen": "2026-12-11T12:01:38+09:00",
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract below short-complete threshold; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
+      "last_attempt_at": "2026-12-11T12:03:20+09:00",
+      "next_retry_at": "2026-12-11T16:03:20+09:00",
+      "source_attempts": [
+        {
+          "source": "publisher",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "crossref",
+          "reason": "abstract below short-complete threshold"
+        },
+        {
+          "source": "publisher-resource",
+          "reason": "HTTP 403"
+        },
+        {
+          "source": "europe-pmc",
+          "reason": "The read operation timed out"
+        },
+        {
+          "source": "pubmed",
+          "reason": "DOI not indexed in PubMed"
+        },
+        {
+          "source": "openalex",
+          "reason": "HTTP 404"
+        },
+        {
+          "source": "semantic-scholar",
+          "reason": "HTTP 404"
+        }
+      ]
     }
   },
   "baseline_date": "2026-12-07",
@@ -137910,6 +138102,27 @@
       "processing_reason": "new_or_retry",
       "comment_id": "3277f399-036f-5333-acca-8d6dbbefba5e",
       "comment_sha256": "cd6e8f4ff8a62b4ecf6c9a187fa22b6b90adb6e4ae418c3b8d68ce604e687626"
+    },
+    "10.1039/d6sc07267d": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-11T12:02:05+09:00",
+      "journal": "Chem. Sci.",
+      "processing_reason": "new_or_retry",
+      "interesting": false
+    },
+    "10.1039/d6sc07196a": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-11T12:02:35+09:00",
+      "journal": "Chem. Sci.",
+      "processing_reason": "new_or_retry",
+      "interesting": false
+    },
+    "10.1039/d6sc07860e": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-11T12:02:05+09:00",
+      "journal": "Chem. Sci.",
+      "processing_reason": "new_or_retry",
+      "interesting": false
     }
   },
   "version": 2
