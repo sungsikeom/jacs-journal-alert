@@ -6,7 +6,7 @@ JACS, Science Research Articles, Nature, Nature Communications, Nature Machine I
 
 ## 동작 방식
 
-1. Windows 예약 작업이 매일 Asia/Seoul 오전 9시에 공식 출판사 페이지 수집을 시작합니다.
+1. 한국 시각 기준으로 Angewandte Chemie International Edition은 매일 20:00에, 나머지 저널은 매일 05:00에 수집을 시작합니다. Angewandte의 시각은 2026년 12월 9일과 10일에 공식 RSS에서 새 DOI를 처음 확인한 19시보다 한 시간 늦게 정했습니다.
 2. 각 출판사의 공식 검색·Research Articles 페이지에서 제목, DOI, 발행일을 수집합니다.
 3. 변경된 인벤토리를 올리면 GitHub Actions가 사이트 데이터를 생성하고 배포합니다.
 4. 목록은 출간일 내림차순으로 정렬하여 최신 논문을 맨 위에 표시합니다.
@@ -34,7 +34,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 .\scripts\run_local_acs_update.ps1
 ```
 
-첫 수동 실행이 성공하면 Windows 작업 스케줄러의 `Journal Alert Official Publisher Update`가 매일 오전 9시에 실행됩니다. PC가 꺼져 있었으면 다음 시작 시 실행됩니다. Chrome에 CAPTCHA나 접근 차단이 나타나거나 2026년 1월 1일까지 도달하지 못하면 데이터 파일과 GitHub 저장소를 변경하지 않습니다. 실패 화면과 HTML은 로컬 `diagnostics` 폴더에만 저장됩니다.
+설치 후 Windows 작업 스케줄러가 위의 두 시간대에 해당 저널을 수집합니다. 인자 없이 실행하는 수동 명령은 모든 저널을 수집합니다. PC가 꺼져 있었으면 다음 시작 시 실행됩니다. Chrome에 CAPTCHA나 접근 차단이 나타나거나 2026년 1월 1일까지 도달하지 못하면 데이터 파일과 GitHub 저장소를 변경하지 않습니다. 실패 화면과 HTML은 로컬 `diagnostics` 폴더에만 저장됩니다.
 
 ## Science Research Articles 수집
 

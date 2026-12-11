@@ -1,5 +1,17 @@
+param(
+    [ValidateSet('All','Morning','Evening')][string]$JournalSlot = 'All',
+    [switch]$Preview
+)
 $ErrorActionPreference = "Stop"
-. (Join-Path $PSScriptRoot "acquire_collection_lock.ps1")
+. (Join-Path $PSScriptRoot 'collection_slots.ps1')
+$collectionDate = Get-JournalPulseCollectionDate -JournalSlot $JournalSlot
+$scheduleDay = [DateTime]::ParseExact($collectionDate, 'yyyy-MM-dd', [Globalization.CultureInfo]::InvariantCulture)
+$inventories = @(Get-JournalPulseSlotInventories -JournalSlot $JournalSlot)
+if ($Preview) {
+    [pscustomobject]@{slot=$JournalSlot; collection_date_kst=$collectionDate; inventories=$inventories} | ConvertTo-Json
+    return
+}
+. (Join-Path $PSScriptRoot "acquire_collection_lock.ps1") -WaitForCollectionLock:($JournalSlot -ne 'All')
 try {
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $LogPath = Join-Path $RepoRoot "diagnostics\official-publisher-update.log"
@@ -14,15 +26,15 @@ $Failures = [System.Collections.Generic.List[string]]::new()
 # full audit; Sunday retries only journals without a successful weekend audit.
 function Get-NatureCollectorArgs {
     param([string]$Key, [string]$Inventory)
-    $now = Get-Date
-    $day = [int]$now.DayOfWeek
+    $now = [DateTimeOffset]::Now.ToOffset([TimeSpan]::FromHours(9)).DateTime
+    $day = [int]$scheduleDay.DayOfWeek
     $full = $false
     if ($day -eq 6 -or $day -eq 0) {
-        $saturday = $now.Date.AddDays($(if ($day -eq 0) { -1 } else { 0 }))
+        $saturday = $scheduleDay.AddDays($(if ($day -eq 0) { -1 } else { 0 }))
         $payload = Get-Content -LiteralPath (Join-Path $RepoRoot $Inventory) -Raw -Encoding UTF8 | ConvertFrom-Json
         $last = [datetimeoffset]::MinValue
         $parsed = [datetimeoffset]::TryParse([string]$payload.last_full_audit_at, [ref]$last)
-        $full = -not ($parsed -and $last.LocalDateTime -ge $saturday -and $last.LocalDateTime -le $now)
+        $full = -not ($parsed -and $last.ToOffset([TimeSpan]::FromHours(9)).DateTime -ge $saturday -and $last.ToOffset([TimeSpan]::FromHours(9)).DateTime -le $now)
     }
     if ($full) {
         Write-Host "$Key : weekend full-year audit"
@@ -73,6 +85,11 @@ function Invoke-Collector {
 New-Item -ItemType Directory -Force (Split-Path $LogPath) | Out-Null
 Start-Transcript -Path $LogPath -Append
 try {
+    Write-Host "Collector slot $JournalSlot for $collectionDate (KST)"
+    $statePath = Join-Path $RepoRoot "diagnostics\collection-slots-$collectionDate.json"
+    $state = Read-JournalPulseSlotState -Path $statePath -Date $collectionDate
+    Set-JournalPulseSlotResult -State $state -JournalSlot $JournalSlot -Success $false
+    Save-JournalPulseSlotState -State $state -Path $statePath
     Write-Host "[1/15] Updating the local repository"
     $env:GIT_TERMINAL_PROMPT = "0"
     git diff --cached --quiet
@@ -81,73 +98,94 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "GitHub authentication required." }
     git pull --ff-only
     if ($LASTEXITCODE -ne 0) { throw "Git pull failed." }
+    $ahead = @(git rev-list '@{upstream}..HEAD')
+    if ($LASTEXITCODE -ne 0) { throw 'Cannot check the publication branch.' }
+    $publisherPaths = @(Get-JournalPulseSlotInventories -JournalSlot All)
+    foreach ($sha in $ahead) {
+        $aheadPaths = @(git diff-tree --no-commit-id --name-only -r -m $sha)
+        if ($LASTEXITCODE -ne 0 -or @($aheadPaths | Where-Object { $_ -notin $publisherPaths }).Count) {
+            throw "Unpublished changes outside the official publisher inventories; local commits retained."
+        }
+    }
 
-    Write-Host "[2/15] JACS"
-    Invoke-Collector -Label "JACS" -Script "scripts/receive_acs_collection.mjs"
+    if ($JournalSlot -ne 'Evening') {
+        Write-Host "[2/15] JACS"
+        Invoke-Collector -Label "JACS" -Script "scripts/receive_acs_collection.mjs"
 
-    Write-Host "[3/15] Science"
-    Invoke-Collector -Label "Science Research Articles" -Script "scripts/receive_science_collection.mjs"
+        Write-Host "[3/15] Science"
+        Invoke-Collector -Label "Science Research Articles" -Script "scripts/receive_science_collection.mjs"
 
-    Write-Host "[4/15] Nature Communications"
-    Invoke-Collector -Label "Nature Communications" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature" -Inventory "data/nature_communications_articles.json")
+        Write-Host "[4/15] Nature Communications"
+        Invoke-Collector -Label "Nature Communications" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature" -Inventory "data/nature_communications_articles.json")
 
-    Write-Host "[5/15] Nature"
-    Invoke-Collector -Label "Nature" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-main" -Inventory "data/nature_articles.json")
+        Write-Host "[5/15] Nature"
+        Invoke-Collector -Label "Nature" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-main" -Inventory "data/nature_articles.json")
 
-    Write-Host "[6/15] Nature Machine Intelligence"
-    Invoke-Collector -Label "Nature Machine Intelligence" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-machine-intelligence" -Inventory "data/nature_machine_intelligence_articles.json")
+        Write-Host "[6/15] Nature Machine Intelligence"
+        Invoke-Collector -Label "Nature Machine Intelligence" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-machine-intelligence" -Inventory "data/nature_machine_intelligence_articles.json")
 
-    Write-Host "[7/15] Nature Chemistry"
-    Invoke-Collector -Label "Nature Chemistry" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-chemistry" -Inventory "data/nature_chemistry_articles.json")
+        Write-Host "[7/15] Nature Chemistry"
+        Invoke-Collector -Label "Nature Chemistry" -Script "scripts/audit_nature_year.mjs" -CollectorArgs (Get-NatureCollectorArgs -Key "nature-chemistry" -Inventory "data/nature_chemistry_articles.json")
 
-    Write-Host "[8/15] JCTC"
-    Invoke-Collector -Label "JCTC" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jctc")
+        Write-Host "[8/15] JCTC"
+        Invoke-Collector -Label "JCTC" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jctc")
 
-    Write-Host "[9/15] JCIM"
-    Invoke-Collector -Label "JCIM" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jcim")
+        Write-Host "[9/15] JCIM"
+        Invoke-Collector -Label "JCIM" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jcim")
 
-    Write-Host "[10/15] JPCL"
-    Invoke-Collector -Label "The Journal of Physical Chemistry Letters" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jpcl")
+        Write-Host "[10/15] JPCL"
+        Invoke-Collector -Label "The Journal of Physical Chemistry Letters" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jpcl")
 
-    Write-Host "[11/15] Journal of Computational Chemistry"
-    Invoke-Collector -Label "Journal of Computational Chemistry" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jcc") -IdleTimeoutMs 60000
+        Write-Host "[11/15] Journal of Computational Chemistry"
+        Invoke-Collector -Label "Journal of Computational Chemistry" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("jcc") -IdleTimeoutMs 60000
 
-    Write-Host "[12/15] Angewandte"
-    Invoke-Collector -Label "Angewandte" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("angew")
+    }
+    if ($JournalSlot -ne 'Morning') {
+        Write-Host "[12/15] Angewandte"
+        Invoke-Collector -Label "Angewandte" -Script "scripts/receive_publisher_collection.mjs" -CollectorArgs @("angew")
+    }
+    if ($JournalSlot -ne 'Evening') {
+        Write-Host "[13/15] Chemical Science"
+        Invoke-Collector -Label "Chemical Science" -Script "scripts/audit_rsc_issues.mjs" -CollectorArgs @("--merge")
 
-    Write-Host "[13/15] Chemical Science"
-    Invoke-Collector -Label "Chemical Science" -Script "scripts/audit_rsc_issues.mjs" -CollectorArgs @("--merge")
-
-    $expansionArgs = @("--merge")
-    if ((Get-Date).DayOfWeek -eq "Saturday") { $expansionArgs += "--full" }
-    Invoke-Collector -Label "2026 expansion journals" -Script "scripts/collect_expansion_publishers.mjs" -CollectorArgs $expansionArgs
+        $expansionArgs = @("--merge")
+        if ($scheduleDay.DayOfWeek -eq "Saturday") { $expansionArgs += "--full" }
+        Invoke-Collector -Label "2026 expansion journals" -Script "scripts/collect_expansion_publishers.mjs" -CollectorArgs $expansionArgs
+    }
 
     Write-Host "[14/15] Preparing official inventories (GitHub Actions builds site data)"
-    git add data/acs_articles.json data/science_articles.json data/nature_communications_articles.json data/nature_articles.json data/nature_machine_intelligence_articles.json data/nature_chemistry_articles.json `
-        data/jctc_articles.json data/jcim_articles.json data/jpcl_articles.json data/jcc_articles.json data/angew_articles.json data/chemical_science_articles.json
+    $selected = @($inventories | Where-Object { $_ -ne 'data/expansion_publisher_articles.json' -or (Test-Path -LiteralPath $_) })
+    git add -- @selected
     if ($LASTEXITCODE -ne 0) { throw "Inventory staging failed." }
-    if (Test-Path "data/expansion_publisher_articles.json") {
-        git add data/expansion_publisher_articles.json
-        if ($LASTEXITCODE -ne 0) { throw "Expansion inventory staging failed." }
-    }
     Write-Host "[15/15] Publishing changed inventories"
     git diff --cached --quiet
     $inventoryDiff = $LASTEXITCODE
     if ($inventoryDiff -eq 0) {
         Write-Host "No publisher metadata changes were found."
-        if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
-        Invoke-JournalPulseReviewAfterCollection -RepoRoot $RepoRoot
-        exit 0
+    } elseif ($inventoryDiff -eq 1) {
+        git commit -m "Update official publisher inventories ($collectionDate $JournalSlot)"
+        if ($LASTEXITCODE -ne 0) { throw "Git commit failed." }
+    } else { throw 'Inventory comparison failed.' }
+    # A previous interrupted or failed push may have left an inventory commit ahead of main.
+    # Confirm publication even on a no-change rerun before certifying this slot.
+    if ($inventoryDiff -eq 1 -or $ahead.Count) {
+        git -c credential.interactive=never push
+        if ($LASTEXITCODE -ne 0) { throw "Git push failed; local commit retained." }
     }
-    if ($inventoryDiff -ne 1) { throw 'Inventory comparison failed.' }
-
-    $Date = Get-Date -Format "yyyy-MM-dd"
-    git commit -m "Update official publisher inventories ($Date)"
-    if ($LASTEXITCODE -ne 0) { throw "Git commit failed." }
-    git -c credential.interactive=never push
-    if ($LASTEXITCODE -ne 0) { throw "Git push failed; local commit retained." }
     if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
-    Invoke-JournalPulseReviewAfterCollection -RepoRoot $RepoRoot
+    Set-JournalPulseSlotResult -State $state -JournalSlot $JournalSlot -Success $true
+    Save-JournalPulseSlotState -State $state -Path $statePath
+    if ($state.Morning -and $state.Evening) {
+        $commit = git rev-parse HEAD
+        if ($LASTEXITCODE -ne 0) { throw 'Cannot identify published inventory commit.' }
+        if ($state.notifiedCommit -ne $commit) {
+            Invoke-JournalPulseReviewAfterCollection -RepoRoot $RepoRoot
+            $state.notifiedCommit = [string]$commit
+            Save-JournalPulseSlotState -State $state -Path $statePath
+        }
+    } else {
+        Write-Host "Waiting for the other collection slot for $collectionDate (KST)."
+    }
 }
 finally {
     Stop-Transcript
