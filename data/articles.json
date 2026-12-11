@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T11:39:09+09:00",
+  "checked_at": "2026-12-11T11:49:58+09:00",
   "journal_count": 38,
   "new_count": 81,
   "total_count": 43939,
@@ -166,42 +166,6 @@
     }
   },
   "articles": [
-    {
-      "doi": "10.1002/jcc.70599",
-      "title": "Identifying Dynamic Intermediates From Molecular Dynamics Trajectories Using a Recrossing Criterion",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-12-10",
-      "indexed_at": "2026-12-10T13:12:08Z",
-      "url": "https://doi.org/10.1002/jcc.70599",
-      "sources": [
-        "crossref-fallback"
-      ]
-    },
-    {
-      "doi": "10.1002/jcc.70584",
-      "title": "DiffLNN ‐ DTI : Latent Diffusion Trajectory Modeling with Liquid Neural Networks for Drug‐Target Interaction Prediction",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-12-10",
-      "indexed_at": "2026-12-10T13:08:26Z",
-      "url": "https://doi.org/10.1002/jcc.70584",
-      "sources": [
-        "crossref-fallback"
-      ]
-    },
-    {
-      "doi": "10.1002/jcc.70591",
-      "title": "The NewMag Crystal‐Field Code for f‐Element Systems: Implementation for Extended Active Spaces, Second‐Order Correlated Energies, and Generalization to fn Configurations",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-12-10",
-      "indexed_at": "2026-12-10T12:28:41Z",
-      "url": "https://doi.org/10.1002/jcc.70591",
-      "sources": [
-        "crossref-fallback"
-      ]
-    },
     {
       "doi": "10.1039/d6sc06888j",
       "title": "Direct C-H Amidation at C-2 and Dearomative Hydroamidation of Indoles: Divergent Light-Mediated Reactions",
@@ -1046,6 +1010,42 @@
       "published_date": "2026-12-10",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/acs.jcim.6c01971",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70599",
+      "title": "Identifying Dynamic Intermediates From Molecular Dynamics Trajectories Using a Recrossing Criterion",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-10",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/jcc.70599",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70591",
+      "title": "The NewMag Crystal-Field Code for 𝑓f$$ f $$-Element Systems: Implementation for Extended Active Spaces, Second-Order Correlated Energies, and Generalization to 𝒇𝒏fn$$ {\\boldsymbol{f}}^{\\boldsymbol{n}} $$ Configurations",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-10",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/jcc.70591",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70584",
+      "title": "DiffLNN-DTI: Latent Diffusion Trajectory Modeling with Liquid Neural Networks for Drug-Target Interaction Prediction",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-10",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/jcc.70584",
       "sources": [
         "publisher"
       ]
@@ -544516,9 +544516,6 @@
     }
   ],
   "new_dois": [
-    "10.1002/jcc.70599",
-    "10.1002/jcc.70584",
-    "10.1002/jcc.70591",
     "10.1039/d6sc06888j",
     "10.1039/d6sc07267d",
     "10.1039/d5sc06542a",
@@ -544588,6 +544585,9 @@
     "10.1021/acs.jcim.6c02369",
     "10.1021/acs.jcim.6c02290",
     "10.1021/acs.jcim.6c01971",
+    "10.1002/jcc.70599",
+    "10.1002/jcc.70591",
+    "10.1002/jcc.70584",
     "10.1002/adma.76078",
     "10.1002/adma.76077",
     "10.1002/adma.76076",
