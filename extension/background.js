@@ -3,6 +3,7 @@ const SCIENCE_RECEIVER = "http://127.0.0.1:47822";
 const PUBLISHER_RECEIVER = "http://127.0.0.1:47823";
 const COLLECTOR_ALARM_PREFIX = "collector-tab:";
 const COLLECTOR_TIMEOUT_MINUTES = 10;
+const RSC_COLLECTOR_TIMEOUT_MINUTES = 4;
 
 // Track automated tabs across publisher pagination and service-worker suspension.
 // The publisher can drop the #...-auto fragment after the first page.
@@ -27,8 +28,11 @@ async function armCollectorCleanup(sender) {
   const key = collectorKey(tabId);
   const previous = (await chrome.storage.session.get(key))[key];
   if (!hasAutoMarker(url) && previous?.origin !== url.origin) return;
-  await chrome.storage.session.set({ [key]: { origin: url.origin, pathname: url.pathname } });
-  await chrome.alarms.create(collectorAlarmName(tabId), { delayInMinutes: COLLECTOR_TIMEOUT_MINUTES });
+  const rscAudit = url.hash === "#rsc-audit" || previous?.rscAudit === true;
+  await chrome.storage.session.set({ [key]: { origin: url.origin, pathname: url.pathname, rscAudit } });
+  await chrome.alarms.create(collectorAlarmName(tabId), {
+    delayInMinutes: rscAudit ? RSC_COLLECTOR_TIMEOUT_MINUTES : COLLECTOR_TIMEOUT_MINUTES,
+  });
 }
 
 async function closeTrackedTab(tabId, expectedUrl = null) {
@@ -72,6 +76,11 @@ chrome.tabs.onRemoved.addListener((tabId) => {
   chrome.storage.session.remove(collectorKey(tabId)).catch(console.warn);
 });
 
+chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
+  const url = parseCollectorUrl(changeInfo.url || tab?.url);
+  if (!hasAutoMarker(url)) return;
+  armCollectorCleanup({ tab, url: url.href }).catch(console.warn);
+});
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (message?.type === "baseline") {
     armCollectorCleanup(sender).catch(console.warn)
@@ -185,21 +194,48 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
   if (message?.type === "rsc-audit") {
     const url = parseCollectorUrl(sender?.url || sender?.tab?.url);
-    if (url?.origin !== "https://pubs.rsc.org" || url.hash !== "#rsc-audit" || !["active","batch","error"].includes(message.action)) {
-      sendResponse({ok:false,error:"Invalid RSC audit sender"}); return false;
+    if (url?.origin !== "https://pubs.rsc.org" || url.hash !== "#rsc-audit" ||
+        !["active", "status", "batch", "error"].includes(message.action)) {
+      sendResponse({ ok: false, error: "Invalid RSC audit sender" });
+      return false;
     }
-    if(message.action==="active"){
-      url.hash="";
-      fetch(`${PUBLISHER_RECEIVER}/rsc-audit/active?url=${encodeURIComponent(url.href)}`)
-        .then(async r=>{const payload=await r.json();sendResponse({ok:r.ok,payload});})
-        .catch(()=>sendResponse({ok:false,payload:{active:false}}));
+
+    if (message.action === "active" || message.action === "status") {
+      armCollectorCleanup(sender).catch(console.warn);
+      if (message.action === "active") url.hash = "";
+      const endpoint = message.action === "active"
+        ? "/rsc-audit/active?url=" + encodeURIComponent(url.href)
+        : "/rsc-audit/status";
+      fetch(PUBLISHER_RECEIVER + endpoint)
+        .then(async response => {
+          const payload = await response.json();
+          if (!response.ok) throw Error(payload.error || "RSC audit receiver unavailable");
+          sendResponse({ ok: true, payload });
+          if (payload.active !== true) closeCollectorTab(sender);
+        })
+        .catch(error => {
+          closeCollectorTab(sender);
+          sendResponse({ ok: false, payload: { active: false }, error: error.message });
+        });
       return true;
     }
+
     armCollectorCleanup(sender).catch(console.warn);
-    fetch(`${PUBLISHER_RECEIVER}/rsc-audit/${message.action}`,{
-      method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(message.payload)
-    }).then(async r=>{const payload=await r.json();if(!r.ok)throw Error(payload.error||"HTTP "+r.status);sendResponse({ok:true,payload});if(payload.done)closeCollectorTab(sender);})
-      .catch(e=>sendResponse({ok:false,error:e.message}));
+    fetch(PUBLISHER_RECEIVER + "/rsc-audit/" + message.action, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(message.payload),
+    })
+      .then(async response => {
+        const payload = await response.json();
+        if (!response.ok) throw Error(payload.error || "HTTP " + response.status);
+        sendResponse({ ok: true, payload });
+        if (payload.done) closeCollectorTab(sender);
+      })
+      .catch(error => {
+        closeCollectorTab(sender);
+        sendResponse({ ok: false, error: error.message });
+      });
     return true;
   }
   if (message?.type === "publisher-baseline") {

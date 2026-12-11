@@ -1,12 +1,16 @@
 // Read-only RSC scan: online dates and issue dates are deliberately separate.
-(async()=>{
+async function runRscAudit() {
   if(location.hash!=="#rsc-audit")return;
   // A stale marked tab or extension reload is not permission to start a scan.
-  const active=await new Promise(resolve=>chrome.runtime.sendMessage({type:"rsc-audit",action:"active"},r=>{
+  const askReceiver=action=>new Promise(resolve=>chrome.runtime.sendMessage({type:"rsc-audit",action},r=>{
     if(chrome.runtime.lastError)resolve(false);
     else resolve(r?.ok&&r.payload?.active===true);
   }));
+  const active=await askReceiver("active");
   if(!active)return;
+  const activityMonitor=setInterval(()=>{
+    askReceiver("status").then(isActive=>{if(!isActive)clearInterval(activityMonitor);});
+  },15000);
   if(document.getElementById("journal-rsc-active-audit"))return;
   const base="https://pubs.rsc.org";
   const browse=base+"/sc/issue/browse-by-year";
@@ -91,4 +95,25 @@
     set(e.message);
     await send("error",{url:location.origin+location.pathname,message:e.message}).catch(()=>{});
   }
-})();
+}
+
+// This listener also exists on the unmarked page reached after normal RSC
+// sign-in. Only the extension page owning this run may resume its own tab.
+chrome.runtime.onMessage.addListener((message, sender, reply) => {
+  if (message?.type !== "resume-owned-rsc-audit") return;
+  const controller = chrome.runtime.getURL("rsc-window.html") + "#";
+  if (sender.id !== chrome.runtime.id || !sender.url?.startsWith(controller) ||
+      location.origin !== "https://pubs.rsc.org" || location.hash ||
+      location.href !== message.expected || !location.pathname.startsWith("/sc/")) return;
+  const articlePage = document.querySelector(".al-article-items");
+  const issueIndex = location.pathname.includes("browse") &&
+    document.querySelector('a[href*="/sc/issue/"]');
+  if (!articlePage && !issueIndex) { reply({status:"waiting"}); return; }
+  // Reuse the current document after the publisher's redirect. The direct
+  // call starts collection even though changing only a fragment does not
+  // trigger a fresh declarative content-script injection.
+  history.replaceState(history.state, "", location.href + "#rsc-audit");
+  reply({status:"resumed"});
+  runRscAudit().catch(console.warn);
+});
+runRscAudit().catch(console.warn);

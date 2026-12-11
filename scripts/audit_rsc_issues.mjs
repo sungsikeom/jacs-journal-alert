@@ -4,6 +4,7 @@ import {mergeRscAudit} from "./merge_rsc_audit.mjs";
 const applyMerge=process.argv.includes("--merge");
 import path from "node:path";
 import http from "node:http";
+import {createHash, randomUUID} from "node:crypto";
 import {spawn} from "node:child_process";
 import {fileURLToPath} from "node:url";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
@@ -30,18 +31,82 @@ async function save(status,error=null){
  const tmp=report+".tmp";await fs.writeFile(tmp,JSON.stringify(data,null,2)+"\n","utf8");await fs.rename(tmp,report);
 }
 function reply(res,code,body){res.writeHead(code,{"Content-Type":"application/json","Access-Control-Allow-Origin":"*"});res.end(JSON.stringify(body));}
+// Keep a run-specific connection to a local extension page. This connection is
+// independent of publisher redirects, interstitials and the content script.
+const ownerPath = "/rsc-audit/owner/" + randomUUID();
+let ownerStream;
+let ownerStarted = false;
+let firstActive = false;
 let timer,closing=false;
-function close(code){if(closing)return;closing=true;clearInterval(timer);process.exitCode=code;console.log("REPORT: "+report);console.log(applyMerge&&code===0?"MERGE COMPLETE":"Inventory unchanged on read-only or failed scan.");setTimeout(()=>{server.close();server.closeAllConnections?.();},500);}
+let closeTimer;
+function stopServer() {
+  clearTimeout(closeTimer);
+  server.close();
+  server.closeAllConnections?.();
+}
+function close(code) {
+  if (closing) return;
+  closing = true;
+  clearInterval(timer);
+  process.exitCode = code;
+  console.log("REPORT: " + report);
+  console.log(applyMerge && code === 0 ? "MERGE COMPLETE" : "Inventory unchanged on read-only or failed scan.");
+  ownerStream?.end("closed");
+  closeTimer = setTimeout(() => {
+    if (ownerStream) console.warn("RSC controller cleanup receipt unavailable");
+    stopServer();
+  }, ownerStream ? 15000 : 500);
+}
 const server=http.createServer(async(req,res)=>{
  try{
+  if (req.method === "GET" && req.url === ownerPath) {
+    if (closing || ownerStarted) { reply(res, 410, {active:false}); return; }
+    ownerStarted = true;
+    console.log("RSC collection window controller connected");
+    reply(res, 200, {active:true});
+    return;
+  }
+  if (req.method === "GET" && req.url === ownerPath + "/expected" && ownerStarted && !closing) {
+    reply(res, 200, {expected}); return;
+  }
+  if (req.method === "POST" && ownerStarted && !closing &&
+      [ownerPath + "/resumed", ownerPath + "/reloaded"].includes(req.url)) {
+    console.log("RSC audit reattached on expected publisher page (" + req.url.split("/").at(-1) + ")");
+    reply(res, 200, {ok:true}); return;
+  }
+  if (req.method === "GET" && req.url === ownerPath + "/wait") {
+    if (!ownerStarted || closing || ownerStream) { reply(res, 410, {active:false}); return; }
+    res.writeHead(200, {"Content-Type":"text/plain", "Cache-Control":"no-store"});
+    ownerStream = res;
+    res.write("open ");
+    return;
+  }
+  if (req.method === "GET" && req.url.startsWith(ownerPath + "/closing?") && closing) {
+    const params = new URL(req.url, "http://127.0.0.1").searchParams;
+    const outcome = params.get("outcome");
+    if (!["removed", "already-gone", "preserved", "unconfirmed"].includes(outcome)) {
+      reply(res, 400, {error:"Unknown cleanup outcome"}); return;
+    }
+    console.log("RSC publisher tab cleanup=" + outcome + "; controller is sole remaining tab=" + (params.get("sole") === "1"));
+    res.writeHead(200, {"Content-Type":"text/plain", "Cache-Control":"no-store"});
+    res.on("close", () => {
+      console.log("RSC controller document disconnected after self-close request");
+      stopServer();
+    });
+    res.write("ack ");
+    return;
+  }
+  if(req.method==="GET"&&req.url==="/rsc-audit/status"){reply(res,200,{active:!closing});return;}
   if(req.method==="GET"&&req.url.startsWith("/rsc-audit/active?")){
     let active=false;
     try{
       const u=canonical(new URL(req.url,"http://127.0.0.1").searchParams.get("url"));
       active=!closing&&u===expected&&!seen.has(u);
     }catch{}
+    if (active && !firstActive) { firstActive = true; console.log("RSC publisher content script connected"); }
     reply(res,200,{active});return;
   }
+  if(closing){reply(res,410,{error:"RSC audit has ended"});return;}
   if(req.method!=="POST"||!["/rsc-audit/batch","/rsc-audit/error"].includes(req.url)){reply(res,404,{error:"Not found"});return;}
   const chunks=[];let n=0;for await(const c of req){n+=c.length;if(n>5e6)throw Error("Batch too large");chunks.push(c);}
   const b=JSON.parse(Buffer.concat(chunks));last=Date.now();
@@ -107,7 +172,12 @@ server.on("error",e=>{console.error(e.message);clearInterval(timer);process.exit
 server.listen(47823,"127.0.0.1",()=>{
  console.log("RSC issue audit | mode="+(applyMerge?"merge":"read-only")+" | boundary="+boundary+" | existing="+known.size);
  const chrome=path.join(process.env.ProgramFiles||"C:\\Program Files","Google","Chrome","Application","chrome.exe");
- const child=spawn(chrome,["--profile-directory="+(process.env.PUBLISHER_CHROME_PROFILE_DIR||"Default"),"--new-window",start+"#rsc-audit"],{detached:true,stdio:"ignore"});
+ // Chrome derives a Windows unpacked extension ID from the UTF-16LE absolute path.
+ const extensionDir = path.join(root, "extension").replace(/^[a-z]:/, drive => drive.toUpperCase());
+ const hex = createHash("sha256").update(Buffer.from(extensionDir, "utf16le")).digest("hex").slice(0, 32);
+ const extensionId = hex.replace(/./g, digit => "abcdefghijklmnop"[parseInt(digit, 16)]);
+ const controller = "chrome-extension://" + extensionId + "/rsc-window.html#" + ownerPath.split("/").at(-1);
+ const child=spawn(chrome,["--profile-directory="+(process.env.PUBLISHER_CHROME_PROFILE_DIR||"Default"),"--new-window",controller],{detached:true,stdio:"ignore"});
  child.on("error",e=>{console.error(e.message);close(1);});child.unref();
 });
 timer=setInterval(async()=>{if(Date.now()-last>180000&&!closing){console.error("RSC audit timed out");await save("failed","timeout").catch(()=>{});close(1);}},5000);
