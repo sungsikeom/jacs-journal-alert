@@ -103915,35 +103915,96 @@
       "publication_status": "verified_published",
       "published_at": "2026-12-11T01:54:32.975Z",
       "verified_at": "2026-12-11T10:54:31+09:00"
+    },
+    "10.1002/jcc.70584": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "combining sequence‐conditioned diffusion with continuous‐time liquid neural networks (LNNs)"
+      },
+      "review": {
+        "요약 및 설명": "DiffLNN-DTI는 약물–표적 상호작용, 즉 약물과 표적 단백질 사이의 상호작용을 예측하는 인공지능 모델입니다. 단백질 정보를 압축한 잠재 공간에서 표현이 변화하는 궤적을 학습하여 예측의 일반화 성능을 높이고자 했습니다.",
+        "문제, 그게 왜 문제인지": "기존 방법은 주로 정적인 단백질 표현을 사용하여 실제 상황에서 새로운 대상에 대한 예측 일반화가 제한됩니다. 이는 학습에서 접하지 못한 약물이나 표적에 대한 예측이 중요한 계산 기반 신약 탐색에서 문제가 됩니다.",
+        "해결방안": "단백질 서열에 조건화된 확산 모델과 연속 시간의 변화를 처리하는 액체 신경망을 결합하여 잡음 제거 궤적을 단백질 표현으로 인코딩했습니다. 양방향 교차 주의 기법으로 단백질 궤적과 그래프 기반 약물 표현을 통합했으며, 원자 배치 생성이나 분자동역학 시뮬레이션은 수행하지 않았습니다.",
+        "결과": "DrugBank, BioSNAP, Davis 데이터셋의 여러 학습·평가 조건에서 최고 수준의 성능을 보고했습니다. 학습에서 보지 못한 대상을 평가하는 콜드 스타트 예측은 기준 모델보다 4%–8% 개선되었고, 시간 변화 모델링에 필요한 매개변수는 순환 인코더보다 약 40% 적었습니다.",
+        "결과에 대한 해석": "결과는 잠재 공간의 표현 궤적을 활용하는 접근이 예측 일반화와 매개변수 효율을 개선할 수 있음을 뒷받침합니다. 다만 이 궤적은 학습된 표현의 변화이므로 실제 단백질의 원자 운동을 재현했다는 의미는 아니며, 초록에는 실험적 약물–표적 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/jcc.70584",
+      "source_kind": "crossref",
+      "abstract_sha256": "2c6788a4fb1344ffceb5ff911d98fb1fa0d801c70c0f449fc9a8914371c979f7",
+      "reviewed_at": "2026-12-11T11:53:04+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "2e11d94d-2317-56df-94e6-6a2145195faf",
+      "comment_sha256": "ba0081b105b8afd3177802250de2ee3b2148386d8903ec18c93dc4c783f102a7",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-11T02:53:08.376Z",
+      "verified_at": "2026-12-11T11:53:06+09:00"
+    },
+    "10.1002/jcc.70599": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/jcc.70599",
+      "source_kind": "crossref",
+      "abstract_sha256": "99fef3864b0c008b5b058c7c2160cbdfd8011acde120967299f20527448f4426",
+      "reviewed_at": "2026-12-11T11:53:42+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/jcc.70591": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "second‐order NEVPT2 or CASPT2 calculations"
+      },
+      "review": {
+        "요약 및 설명": "NewMag 프로그램을 확장하여 상대론적·다중배치 양자화학 계산에서 스티븐스 결정장 매개변수를 추출하는 연구입니다. 결정장 매개변수는 원자 주변 환경이 전자 에너지 준위에 미치는 영향을 나타내며, 이를 통해 f 원소계의 자기·광학 특성을 해석합니다.",
+        "문제, 그게 왜 문제인지": "서로 다른 활성 공간과 전자 상관 처리 수준의 계산 결과를 결정장 모형으로 분석하고, 모형이 원래 에너지를 얼마나 잘 재현하는지 확인할 필요가 있습니다. 초록은 기존 프로그램의 구체적인 성능 한계나 정량적 비교 수치는 제시하지 않습니다.",
+        "해결방안": "전자 배치를 함께 다루는 다중배치 계산과 전자 간 상관을 보정하는 계산 등을 포함한 ORCA 및 OpenMolcas 출력을 후처리하도록 구현했습니다. 매개변수 정규화를 보정하여 회전에 무관한 지표를 계산하고, 스핀과 궤도 운동의 결합을 포함한 계산에서는 구면 근사로 결합 상수를 추출합니다.",
+        "결과": "최소 또는 확장 활성 공간과 여러 상관 계산 수준의 결과를 처리하고, 각 기준 계산 수준에서 모형 스펙트럼을 재구성하여 재현 품질을 직접 평가할 수 있게 했습니다. 선택한 사례로 활용 가치를 보이고 SINGLE_ANISO 및 AILFT와의 공통점과 차이점을 논의했으나, 정량적인 정확도나 성능 향상 수치는 제시하지 않았습니다.",
+        "결과에 대한 해석": "확장된 후처리 기능은 다양한 양자화학 계산 결과를 결정장 매개변수로 해석하고 모형의 적합성을 점검하는 데 유용합니다. 다만 초록은 원래의 양자화학 에너지를 충분히 재현하지 못하는 경우도 논의하므로, 모든 대상과 계산 조건에서의 성공을 보장하는 결과로 해석할 수는 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/jcc.70591",
+      "source_kind": "crossref",
+      "abstract_sha256": "cc63508d8e03f5e9397675768570390937aed1688dadd35b63d4af13931c4992",
+      "reviewed_at": "2026-12-11T11:56:24+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "3277f399-036f-5333-acca-8d6dbbefba5e",
+      "comment_sha256": "cd6e8f4ff8a62b4ecf6c9a187fa22b6b90adb6e4ae418c3b8d68ce604e687626",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-11T02:56:27.689Z",
+      "verified_at": "2026-12-11T11:56:26+09:00"
     }
   },
   "last_run": {
-    "at": "2026-12-11T11:18:28+09:00",
+    "at": "2026-12-11T11:56:02+09:00",
     "checked": 1,
-    "abstract_successes": 0,
-    "interesting": [],
-    "not_interesting": 0,
-    "reviews": 0,
-    "verified_published": 0,
-    "verified_recovered": 0,
-    "skipped_comments": 0,
-    "failed": [
+    "abstract_successes": 1,
+    "interesting": [
       {
-        "doi": "10.1002/adma.75676",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: HTTP 503; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07196a",
-        "reason": "article missing from current inventory; retained for retry"
+        "doi": "10.1002/jcc.70591",
+        "title": "The NewMag Crystal-Field Code for 𝑓f$$ f $$-Element Systems: Implementation for Extended Active Spaces, Second-Order Correlated Energies, and Generalization to 𝒇𝒏fn$$ {\\boldsymbol{f}}^{\\boldsymbol{n}} $$ Configurations"
       }
     ],
+    "not_interesting": 0,
+    "reviews": 1,
+    "verified_published": 1,
+    "verified_recovered": 0,
+    "skipped_comments": 0,
+    "failed": [],
     "per_journal": {
-      "Advanced Materials": {
+      "J. Comput. Chem.": {
         "checked": 1,
-        "failed": 1
-      },
-      "unknown": {
-        "failed": 1
+        "abstract_success": 1,
+        "interesting": 1,
+        "verified_published": 1
       }
     },
     "pending": 446
@@ -104527,6 +104588,7 @@
     "2de79daf-3523-5d91-9f22-a92668003af4",
     "2dff2202-19aa-58cf-8278-ac6e1f8b7e05",
     "2e0c79c1-a2f1-556f-8c24-f6317f70bf6d",
+    "2e11d94d-2317-56df-94e6-6a2145195faf",
     "2e1c050a-b6ab-57ca-a7db-042158563e6b",
     "2e236c6a-3e5c-5bd7-94ac-b8c18e64ec3d",
     "2e3dbe28-7b33-502b-9bbb-87dff4e17a19",
