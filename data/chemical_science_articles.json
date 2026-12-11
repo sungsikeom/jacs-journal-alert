@@ -1,9 +1,49 @@
 {
   "source": "RSC Chemical Science latest articles and issue inventory",
-  "collected_at": "2026-12-11T02:55:56.956Z",
+  "collected_at": "2026-12-11T21:48:54.556Z",
   "scope_start": "2026-01-01",
-  "article_count": 2134,
+  "article_count": 2138,
   "articles": [
+    {
+      "doi": "10.1039/d6sc06212a",
+      "title": "Redox-controlled cyclophane formation by the bifunctional radical SAM enzyme MscB reveals an unexpected mechanism for 3-cyclophane-forming enzymes Open Access",
+      "published_date": "2026-12-11",
+      "online_published_date": "2026-12-11",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc06212a",
+      "first_collected_at": "2026-12-11T21:48:54.556Z"
+    },
+    {
+      "doi": "10.1039/d6sc07424c",
+      "title": "Urea-Directed Chiral Phosphoric Acid Catalysis Enables Highly Enantioselective Deracemization of Allylic Alcohols Open Access",
+      "published_date": "2026-12-11",
+      "online_published_date": "2026-12-11",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07424c",
+      "first_collected_at": "2026-12-11T21:48:54.556Z"
+    },
+    {
+      "doi": "10.1039/d6sc07851f",
+      "title": "Click & collect: length controlled oligomerisation using H-bond templates Open Access",
+      "published_date": "2026-12-11",
+      "online_published_date": "2026-12-11",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07851f",
+      "first_collected_at": "2026-12-11T21:48:54.556Z"
+    },
+    {
+      "doi": "10.1039/d6sc08106a",
+      "title": "Radical Brook Rearrangement-Mediated Spirolactonization Open Access",
+      "published_date": "2026-12-11",
+      "online_published_date": "2026-12-11",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc08106a",
+      "first_collected_at": "2026-12-11T21:48:54.556Z"
+    },
     {
       "doi": "10.1039/d6sc06888j",
       "title": "Direct C-H Amidation at C-2 and Dearomative Hydroamidation of Indoles: Divergent Light-Mediated Reactions",
@@ -16275,21 +16315,21 @@
     }
   ],
   "last_issue_audit": {
-    "merged_at": "2026-12-11T02:55:56.956Z",
-    "report": "rsc-issue-audit-1796957704225.json",
-    "boundary": "2026-12-08",
+    "merged_at": "2026-12-11T21:48:54.556Z",
+    "report": "rsc-issue-audit-1797025683893.json",
+    "boundary": "2026-12-11",
     "online_date_coverage_certified": false,
     "full_year_coverage_certified": false,
-    "before": 2095,
-    "candidates": 39,
+    "before": 2134,
+    "candidates": 4,
     "detail_exact": 0,
-    "new_online": 9,
-    "new_issue": 30,
+    "new_online": 4,
+    "new_issue": 0,
     "updated_online": 0,
     "updated_issue": 0,
     "unchanged": 0,
     "outside_scope": 0,
     "undated": 0,
-    "after": 2134
+    "after": 2138
   }
 }
