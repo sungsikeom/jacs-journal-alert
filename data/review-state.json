@@ -50265,13 +50265,13 @@
       ]
     },
     "10.1002/adma.75676": {
-      "attempts": 2,
+      "attempts": 3,
       "stage": "pending",
       "first_seen": "2026-12-09T13:02:34+09:00",
       "reason": "catch_up_after_2026-10-11",
-      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-11T07:13:45+09:00",
-      "next_retry_at": "2026-12-11T11:13:45+09:00",
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: HTTP 503; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
+      "last_attempt_at": "2026-12-11T11:18:34+09:00",
+      "next_retry_at": "2026-12-11T19:18:34+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -50287,7 +50287,7 @@
         },
         {
           "source": "europe-pmc",
-          "reason": "abstract missing, truncated or challenge content"
+          "reason": "HTTP 503"
         },
         {
           "source": "pubmed",
@@ -58134,12 +58134,12 @@
       "next_retry_at": "2026-12-11T14:44:30+09:00"
     },
     "10.1039/d6sc07196a": {
-      "attempts": 4,
+      "attempts": 5,
       "stage": "date_unverified",
       "first_seen": "2026-12-10T06:30:09+09:00",
       "last_error": "article missing from current inventory; retained for retry",
-      "last_attempt_at": "2026-12-11T10:55:08+09:00",
-      "next_retry_at": "2026-12-12T02:55:08+09:00"
+      "last_attempt_at": "2026-12-11T11:18:34+09:00",
+      "next_retry_at": "2026-12-12T03:18:34+09:00"
     },
     "10.1039/d6sc90237e": {
       "attempts": 2,
