@@ -7945,14 +7945,17 @@
     "10.1002/jcc.70581",
     "10.1002/jcc.70582",
     "10.1002/jcc.70583",
+    "10.1002/jcc.70584",
     "10.1002/jcc.70585",
     "10.1002/jcc.70586",
     "10.1002/jcc.70587",
     "10.1002/jcc.70588",
     "10.1002/jcc.70590",
+    "10.1002/jcc.70591",
     "10.1002/jcc.70592",
     "10.1002/jcc.70594",
     "10.1002/jcc.70597",
+    "10.1002/jcc.70599",
     "10.1007/s40820-025-01881-3",
     "10.1007/s40820-025-01904-z",
     "10.1007/s40820-025-01906-x",
@@ -137884,6 +137887,29 @@
       "processing_reason": "catch_up_after_2026-10-11",
       "comment_id": "217be621-3d02-555f-aede-631a802c49c4",
       "comment_sha256": "98f75a14a32ab589464afce47227e39e675296e8290df35bf6e6734ee597014b"
+    },
+    "10.1002/jcc.70584": {
+      "status": "verified_published",
+      "at": "2026-12-11T11:53:06+09:00",
+      "journal": "J. Comput. Chem.",
+      "processing_reason": "new_or_retry",
+      "comment_id": "2e11d94d-2317-56df-94e6-6a2145195faf",
+      "comment_sha256": "ba0081b105b8afd3177802250de2ee3b2148386d8903ec18c93dc4c783f102a7"
+    },
+    "10.1002/jcc.70599": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-11T11:56:01+09:00",
+      "journal": "J. Comput. Chem.",
+      "processing_reason": "new_or_retry",
+      "interesting": false
+    },
+    "10.1002/jcc.70591": {
+      "status": "verified_published",
+      "at": "2026-12-11T11:56:26+09:00",
+      "journal": "J. Comput. Chem.",
+      "processing_reason": "new_or_retry",
+      "comment_id": "3277f399-036f-5333-acca-8d6dbbefba5e",
+      "comment_sha256": "cd6e8f4ff8a62b4ecf6c9a187fa22b6b90adb6e4ae418c3b8d68ce604e687626"
     }
   },
   "version": 2
