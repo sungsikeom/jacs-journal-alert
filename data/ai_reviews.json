@@ -103918,60 +103918,22 @@
     }
   },
   "last_run": {
-    "at": "2026-12-11T10:53:00+09:00",
-    "checked": 6,
-    "abstract_successes": 5,
-    "interesting": [
-      {
-        "doi": "10.1038/s41467-026-78406-y",
-        "title": "Predicting protein electrostatics with protein language models"
-      },
-      {
-        "doi": "10.1038/s41467-026-78492-y",
-        "title": "One-shot synthesis of rare gastrointestinal lesions improves diagnostic accuracy and clinical training"
-      },
-      {
-        "doi": "10.1038/s41467-026-78508-7",
-        "title": "One-shot Pareto-optimal federated unlearning for regulation-aligned medical AI"
-      }
-    ],
-    "not_interesting": 1,
-    "reviews": 4,
-    "verified_published": 4,
+    "at": "2026-12-11T10:55:05+09:00",
+    "checked": 0,
+    "abstract_successes": 0,
+    "interesting": [],
+    "not_interesting": 0,
+    "reviews": 0,
+    "verified_published": 0,
     "verified_recovered": 0,
     "skipped_comments": 0,
     "failed": [
-      {
-        "doi": "10.1038/s42256-026-01367-w",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1038/s41467-026-78530-9",
-        "reason": "section must have 1 to 3 sentences"
-      },
       {
         "doi": "10.1039/d6sc07196a",
         "reason": "article missing from current inventory; retained for retry"
       }
     ],
     "per_journal": {
-      "Nature": {
-        "checked": 1,
-        "abstract_success": 1,
-        "not_interesting": 1,
-        "verified_published": 1
-      },
-      "Nat Mach Intell": {
-        "checked": 1,
-        "failed": 1
-      },
-      "Nat Commun": {
-        "checked": 4,
-        "abstract_success": 4,
-        "interesting": 3,
-        "verified_published": 3,
-        "failed": 1
-      },
       "unknown": {
         "failed": 1
       }
@@ -104388,6 +104350,7 @@
     "21652cbb-6ead-5f2a-ba8a-063e776e81e5",
     "216afd0d-64df-5fe6-b3fb-d643e1554d91",
     "216e83bc-39c7-526c-8631-726b409114b5",
+    "217be621-3d02-555f-aede-631a802c49c4",
     "21925ae1-09e4-5e6f-8060-0fe013bf90d5",
     "21c5a871-36c4-54bd-b06e-286f9b03438c",
     "21d0a1bb-911b-5610-9b95-926e79297f50",
@@ -104463,6 +104426,7 @@
     "274f866d-2a97-5b1a-9e9d-e9887fc4d157",
     "2758426e-cf32-57e0-98f3-3057c40580fc",
     "276af73b-a89e-5898-9c1e-9358fe5264c0",
+    "277ccbcd-5306-562a-b6a8-6cb13bccd567",
     "2786577a-6859-5623-86b4-c93c7da920af",
     "278c4ac8-7424-5a4b-8dcf-af7c2dd4955e",
     "27967045-ccd2-5f57-b7dc-586029ff0658",
@@ -106146,6 +106110,7 @@
     "af854a10-74ad-520d-b114-9e8765bcd996",
     "af8a0432-7cba-597b-adb7-9c3b4700c7c9",
     "afa1d588-2908-5e20-9b44-d28b5ffd638c",
+    "afbde76f-63cc-5df5-8d3a-3657259f1d78",
     "afc746bc-d3cf-5fdf-9ac8-aacaad25cae5",
     "afcb65b0-bace-5fe8-8f67-3d93a9a1608d",
     "afd5adea-2a2d-5b20-a23d-3f5000d83f86",
@@ -107089,6 +107054,7 @@
     "fdf6fc26-8377-534e-a24d-2c0d5879a350",
     "fdfef058-6f4e-548f-8d77-2078b0a32fee",
     "fe0c7afd-1837-5879-a64b-59cb61a89f2f",
+    "fe1b1900-514c-59a5-a987-ea830fd9fca3",
     "fe1ca2a7-ce74-5b21-9f67-4e7f854296b3",
     "fe2ba128-3e7a-5e6c-9c38-1819a65232c0",
     "fea9dde8-97de-5236-84a2-cbdd6349697f",
