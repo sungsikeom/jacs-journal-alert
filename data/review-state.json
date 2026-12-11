@@ -44154,12 +44154,12 @@
       ]
     },
     "10.1038/s42256-026-01367-w": {
-      "attempts": 5,
+      "attempts": 6,
       "stage": "pending",
       "first_seen": "2026-12-09T05:11:45+09:00",
-      "last_error": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-10T17:27:12+09:00",
-      "next_retry_at": "2026-12-11T09:27:12+09:00",
+      "last_error": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
+      "last_attempt_at": "2026-12-11T10:53:19+09:00",
+      "next_retry_at": "2026-12-12T02:53:19+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -44175,7 +44175,7 @@
         },
         {
           "source": "europe-pmc",
-          "reason": "The read operation timed out"
+          "reason": "no DOI/title matched complete Europe PMC abstract"
         },
         {
           "source": "pubmed",
@@ -45281,15 +45281,6 @@
           "reason": "abstract missing, truncated or challenge content"
         }
       ]
-    },
-    "10.1038/s41467-026-78508-7": {
-      "attempts": 4,
-      "stage": "abstract_verified",
-      "first_seen": "2026-12-09T13:02:34+09:00",
-      "reason": "catch_up_after_2026-10-11",
-      "last_error": "Codex generation timed out after 240 seconds",
-      "last_attempt_at": "2026-12-10T18:22:33+09:00",
-      "next_retry_at": "2026-12-11T10:22:33+09:00"
     },
     "10.1002/jcc.70506": {
       "attempts": 2,
@@ -53877,13 +53868,13 @@
       "next_retry_at": "2026-12-11T11:28:41+09:00"
     },
     "10.1038/s41467-026-78530-9": {
-      "attempts": 4,
+      "attempts": 5,
       "stage": "abstract_verified",
       "first_seen": "2026-12-09T13:02:34+09:00",
       "reason": "catch_up_after_2026-10-11",
       "last_error": "section must have 1 to 3 sentences",
-      "last_attempt_at": "2026-12-10T18:27:54+09:00",
-      "next_retry_at": "2026-12-11T10:27:54+09:00"
+      "last_attempt_at": "2026-12-11T10:54:48+09:00",
+      "next_retry_at": "2026-12-12T02:54:48+09:00"
     },
     "10.1021/acs.jctc.6c02133": {
       "attempts": 2,
@@ -54800,15 +54791,6 @@
         }
       ]
     },
-    "10.1038/s41467-026-78492-y": {
-      "attempts": 4,
-      "stage": "abstract_verified",
-      "first_seen": "2026-12-09T13:02:34+09:00",
-      "reason": "catch_up_after_2026-10-11",
-      "last_error": "invalid categories",
-      "last_attempt_at": "2026-12-10T18:14:51+09:00",
-      "next_retry_at": "2026-12-11T10:14:51+09:00"
-    },
     "10.1021/jacs.6c18826": {
       "attempts": 2,
       "stage": "pending",
@@ -54847,15 +54829,6 @@
           "reason": "abstract missing, truncated or challenge content"
         }
       ]
-    },
-    "10.1038/s41467-026-78406-y": {
-      "attempts": 4,
-      "stage": "abstract_verified",
-      "first_seen": "2026-12-09T13:02:34+09:00",
-      "reason": "catch_up_after_2026-10-11",
-      "last_error": "invalid categories",
-      "last_attempt_at": "2026-12-10T17:55:07+09:00",
-      "next_retry_at": "2026-12-11T09:55:07+09:00"
     },
     "10.1038/s41578-026-00978-4": {
       "attempts": 4,
@@ -58152,44 +58125,6 @@
       "last_attempt_at": "2026-12-11T10:43:40+09:00",
       "next_retry_at": "2026-12-11T14:43:40+09:00"
     },
-    "10.1038/s41586-026-11383-w": {
-      "attempts": 3,
-      "stage": "pending",
-      "first_seen": "2026-12-10T06:30:09+09:00",
-      "last_error": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: HTTP 429; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-11T00:24:16+09:00",
-      "next_retry_at": "2026-12-11T08:24:16+09:00",
-      "source_attempts": [
-        {
-          "source": "publisher",
-          "reason": "publisher DOI/title mismatch or missing metadata"
-        },
-        {
-          "source": "crossref",
-          "reason": "abstract missing, truncated or challenge content"
-        },
-        {
-          "source": "publisher-resource",
-          "reason": "publisher DOI/title mismatch or missing metadata"
-        },
-        {
-          "source": "europe-pmc",
-          "reason": "The read operation timed out"
-        },
-        {
-          "source": "pubmed",
-          "reason": "HTTP 429"
-        },
-        {
-          "source": "openalex",
-          "reason": "OpenAlex incomplete inverted abstract"
-        },
-        {
-          "source": "semantic-scholar",
-          "reason": "HTTP 404"
-        }
-      ]
-    },
     "10.1039/d6sc90238c": {
       "attempts": 2,
       "stage": "date_unverified",
@@ -58199,12 +58134,12 @@
       "next_retry_at": "2026-12-11T14:44:30+09:00"
     },
     "10.1039/d6sc07196a": {
-      "attempts": 2,
+      "attempts": 3,
       "stage": "date_unverified",
       "first_seen": "2026-12-10T06:30:09+09:00",
       "last_error": "article missing from current inventory; retained for retry",
-      "last_attempt_at": "2026-12-11T10:43:32+09:00",
-      "next_retry_at": "2026-12-11T14:43:32+09:00"
+      "last_attempt_at": "2026-12-11T10:54:48+09:00",
+      "next_retry_at": "2026-12-11T18:54:48+09:00"
     },
     "10.1039/d6sc90237e": {
       "attempts": 2,
@@ -137917,6 +137852,38 @@
       "journal": "JACS",
       "processing_reason": "new_or_retry",
       "interesting": false
+    },
+    "10.1038/s41586-026-11383-w": {
+      "status": "verified_published",
+      "at": "2026-12-11T10:53:36+09:00",
+      "journal": "Nature",
+      "processing_reason": "new_or_retry",
+      "comment_id": "277ccbcd-5306-562a-b6a8-6cb13bccd567",
+      "comment_sha256": "cdb632ffd3ae4242243e5223a4db36f680ac8c489384cb5b4aed1baec2c2b4f7"
+    },
+    "10.1038/s41467-026-78406-y": {
+      "status": "verified_published",
+      "at": "2026-12-11T10:53:56+09:00",
+      "journal": "Nat Commun",
+      "processing_reason": "catch_up_after_2026-10-11",
+      "comment_id": "afbde76f-63cc-5df5-8d3a-3657259f1d78",
+      "comment_sha256": "f7dca12625cd05f84fbcfbf40e15858edd0a1971f512d363d9fc2b3f10253286"
+    },
+    "10.1038/s41467-026-78492-y": {
+      "status": "verified_published",
+      "at": "2026-12-11T10:54:14+09:00",
+      "journal": "Nat Commun",
+      "processing_reason": "catch_up_after_2026-10-11",
+      "comment_id": "fe1b1900-514c-59a5-a987-ea830fd9fca3",
+      "comment_sha256": "38dce202ce90e79ffcd3a5fe4b9dc076721cbbd0bf1124c2b7714e6f2dafecf3"
+    },
+    "10.1038/s41467-026-78508-7": {
+      "status": "verified_published",
+      "at": "2026-12-11T10:54:31+09:00",
+      "journal": "Nat Commun",
+      "processing_reason": "catch_up_after_2026-10-11",
+      "comment_id": "217be621-3d02-555f-aede-631a802c49c4",
+      "comment_sha256": "98f75a14a32ab589464afce47227e39e675296e8290df35bf6e6734ee597014b"
     }
   },
   "version": 2

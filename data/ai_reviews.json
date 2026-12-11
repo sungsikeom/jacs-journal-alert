@@ -103811,1690 +103811,172 @@
       "publication_status": "verified_published",
       "published_at": "2026-12-11T01:52:34.305Z",
       "verified_at": "2026-12-11T10:52:32+09:00"
+    },
+    "10.1038/s41586-026-11383-w": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "현대 유럽 개 품종으로 이어지는 계통이 언제 분화했는지 고대 유전체로 조사한 연구입니다. 고유전체 분석은 과거 생물의 DNA를 분석하여 집단의 유전적 역사와 관계를 추적하는 방법입니다.",
+        "문제, 그게 왜 문제인지": "현대 품종을 만드는 선택교배 과정에서 유전적 다양성이 크게 줄어드는 유전적 병목과 품종 간 교배가 발생했습니다. 이 때문에 현대 유전체만으로는 품종 성립 이전의 계통 역사와 역사시대의 주요 변화를 복원하기 어렵습니다.",
+        "해결방안": "새로 염기서열을 분석한 고대 유럽 개 유전체 51개를 이용하여 집단의 유전적 연속성과 계통 간 분화를 조사했습니다. 고대 DNA는 현대 품종 형성 과정에서 가려진 과거의 유전적 구조를 직접 살펴보는 자료로 활용되었습니다.",
+        "결과": "서유라시아와 동유라시아 조상의 혼합으로 4,000년 전에 안정화된 계통에서 이어지는 유럽 집단의 유전적 연속성을 확인했습니다. 1,000년 전 일부 계통에서는 갈고, 그레이하운드형 시각 사냥개, 닥스훈트 등 현대 품종이나 품종군의 선행 계통에 해당하는 유전적 분화가 관찰되었습니다. 반면 형태가 다양했던 로마시대 개를 포함한 더 이른 유럽 개에서는 이러한 선행 계통의 분화 구조가 나타나지 않았습니다.",
+        "결과에 대한 해석": "현대 품종의 공식적인 성립보다 훨씬 앞서 일부 선행 계통의 유전적 구조가 존재했음을 보여줍니다. 이는 당시 이미 현대 품종 자체가 존재했다는 뜻은 아니며, 고대 유전체가 현대 유전체만으로 파악하기 어려운 계통 역사를 드러낼 수 있음을 뒷받침합니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-026-11383-w&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "83be6d191e20201028d9b14a77981c6f986dd773b8cedd58da38d0d0629f39d6",
+      "reviewed_at": "2026-12-11T10:53:34+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "277ccbcd-5306-562a-b6a8-6cb13bccd567",
+      "comment_sha256": "cdb632ffd3ae4242243e5223a4db36f680ac8c489384cb5b4aed1baec2c2b4f7",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-11T01:53:38.136Z",
+      "verified_at": "2026-12-11T10:53:36+09:00"
+    },
+    "10.1038/s41467-026-78406-y": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "sequence-based neural networks built on the ESM protein language models"
+      },
+      "review": {
+        "요약 및 설명": "단백질의 이온화 평형을 나타내는 pKa를 아미노산 서열로 예측하는 KaML-ESMs를 제시한 연구입니다. 서열의 진화적 패턴을 학습하는 단백질 언어모델을 활용해 정전기적 특성과 기능을 탐색합니다.",
+        "문제, 그게 왜 문제인지": "이온화 상태는 단백질 기능에 중요하지만 그 평형상수를 예측하기는 어렵습니다. 학습 데이터의 부족도 예측 모델 개발의 제약이며, 진화적 근거가 부족한 변이에서는 성능이 저하되었습니다.",
+        "해결방안": "ESM 단백질 언어모델을 기반으로 서열 입력 신경망을 구성하고, GAINES로 보강한 PKAD-3r 데이터셋으로 학습했습니다. 여러 벤치마크에서 비교 평가하고, 인간 전체 단백질 집합에 예측을 적용해 기능 부위와 촉매 작용 방식의 추론 가능성을 살폈습니다.",
+        "결과": "KaML-ESM2/ESMC는 네 벤치마크에서 대안 접근법보다 우수했으며, 천연 단백질의 Asp/Glu/His/Cys/Tyr/Lys 잔기에서 예측 오차의 크기를 나타내는 평균제곱근오차가 약 0.5였습니다. 진화적 근거가 부족한 단백질 내부의 인공 변이 89개에서는 성능이 저하되었고, 인간 전체 단백질에 대한 예측에서는 기능 부위 식별과 촉매 작용 방식 추론에 활용할 수 있음을 보였습니다.",
+        "결과에 대한 해석": "결과는 단백질 서열의 진화적 맥락에 정전기적 특성에 관한 정보도 간접적으로 담겨 있음을 시사합니다. 다만 인공 변이에 대한 일반화에는 한계가 있으며, 지도학습을 통한 개선과 GAINES의 범용적인 데이터 부족 해결 도구로의 확장은 향후 가능성으로 제시되었습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-78406-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "931cdfce3279761e8d2abf253868c608126e96578819075847861e0e8d3920ac",
+      "reviewed_at": "2026-12-11T10:53:54+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "afbde76f-63cc-5df5-8d3a-3657259f1d78",
+      "comment_sha256": "f7dca12625cd05f84fbcfbf40e15858edd0a1971f512d363d9fc2b3f10253286",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-11T01:53:58.076Z",
+      "verified_at": "2026-12-11T10:53:56+09:00"
+    },
+    "10.1038/s41467-026-78492-y": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "a one-shot, retraining-free generative framework"
+      },
+      "review": {
+        "요약 및 설명": "희귀 위장관 병변의 진단 인공지능(AI) 개발과 초보 임상의 교육을 위해, 참조 영상 한 장에서 다양한 병변 영상을 만드는 생성 프레임워크 EndoRare를 제시합니다. 전문가의 영상 평가, AI 분류 성능 평가, 탐색적 판독자 연구로 활용 가능성을 살폈습니다.",
+        "문제, 그게 왜 문제인지": "희귀 병변은 일상적인 내시경 검사에서 드물게 관찰되어 AI 학습 자료와 임상의의 교육 기회가 부족합니다. 이는 신뢰할 수 있는 진단 모델 개발과 초보자의 병변 인식 훈련을 어렵게 합니다.",
+        "해결방안": "언어 안내 기반 개념 분리로 질환을 특징짓는 병변 소견과 진단에 직접 관련되지 않는 속성을 구분합니다. 전자는 학습 가능한 대표 표현에 담고 후자는 변화시켜, 재학습 없이 병변 특성과 영상 다양성을 함께 확보하도록 설계했습니다.",
+        "결과": "여러 희귀 병변에서 전문가들은 합성 영상이 임상적으로 그럴듯하다고 평가했습니다. 합성 영상을 학습 자료에 추가하자 낮은 위양성률에서 진양성률이 높아지는 등 AI 분류 성능이 유의하게 개선되었으며, 탐색적 연구에서는 합성 사례 노출과 초보 내시경 의사의 영상 단위 인식 향상이 연관되었습니다. 초록에는 개선 폭의 수치가 제시되지 않았습니다.",
+        "결과에 대한 해석": "결과는 적은 자료로 희귀 병변의 AI 학습과 교육을 지원할 가능성을 뒷받침합니다. 다만 초보자의 인식 향상은 탐색적 연구에서 관찰된 연관성이므로 교육 효과의 인과관계나 실제 임상 진단 성능 향상으로 단정할 수 없으며, 전향적 대조 검증이 필요합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-026-78492-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "cc5c6de9866ed6ea3f77629be00ab9b1d9be926a8b3e943d05257ab2529613e7",
+      "reviewed_at": "2026-12-11T10:54:13+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "fe1b1900-514c-59a5-a987-ea830fd9fca3",
+      "comment_sha256": "38dce202ce90e79ffcd3a5fe4b9dc076721cbbd0bf1124c2b7714e6f2dafecf3",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-11T01:54:16.379Z",
+      "verified_at": "2026-12-11T10:54:14+09:00"
+    },
+    "10.1038/s41467-026-78508-7": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "Federated learning has emerged as a pivotal paradigm in medical AI"
+      },
+      "review": {
+        "요약 및 설명": "연합학습은 환자 데이터를 공개하지 않고 여러 기관이 인공지능 모델을 공동 학습하는 방식입니다. 이 연구는 공동 모델에서 특정 학습 데이터의 영향을 제거하는 연합 언러닝을 효율적으로 수행하는 FedPU를 제안합니다.",
+        "문제, 그게 왜 문제인지": "의료 현장에서는 오진 정정이나 개인정보 규정 준수를 위해 학습 데이터 삭제가 필요합니다. 기존 방법은 전체 재학습, 모든 참여 기관의 협력 또는 과거 모델 갱신 기록 보관을 요구하여 통신·저장 부담이 컸습니다.",
+        "해결방안": "FedPU는 교사 모델의 안내에 따른 기관 내부 언러닝과 파레토 최적 집계를 결합합니다. 여러 목표 사이의 절충을 다루는 이 집계는 삭제 대상이 없는 기관들의 최신 학습 회차 기울기만 사용하여 데이터 제거에 따른 영향을 보완하고 모델 성능을 유지하도록 설계되었습니다.",
+        "결과": "공개 대장암 조직병리 및 망막 광간섭단층촬영 데이터셋과 일반 영상 벤치마크에서 검증했습니다. 망각 효과는 ≥95.43%, 모델 유용성 저하는 최대 0.88%였으며, 통신 비용은 최대 96% 감소했습니다.",
+        "결과에 대한 해석": "제시된 실험은 선택한 학습 데이터의 영향을 제거하면서 성능 저하와 통신 부담을 줄일 수 있음을 보여줍니다. 다만 초록에는 실제 임상 배포나 법적 준수 검증 결과가 제시되지 않아, 규정 준수에 대한 실무적 유용성과 법적 충족 여부는 구분하여 해석해야 합니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-78508-7",
+      "source_kind": "openalex",
+      "abstract_sha256": "ab495545772973899abdf6b2201eb26682e80a4b3cb486f39a9610ca11bdcf01",
+      "reviewed_at": "2026-12-11T10:54:29+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "217be621-3d02-555f-aede-631a802c49c4",
+      "comment_sha256": "98f75a14a32ab589464afce47227e39e675296e8290df35bf6e6734ee597014b",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-11T01:54:32.975Z",
+      "verified_at": "2026-12-11T10:54:31+09:00"
     }
   },
   "last_run": {
-    "at": "2026-12-11T08:22:31+09:00",
-    "checked": 777,
-    "abstract_successes": 546,
+    "at": "2026-12-11T10:53:00+09:00",
+    "checked": 6,
+    "abstract_successes": 5,
     "interesting": [
       {
-        "doi": "10.1002/anie.2581535",
-        "title": "Mixed-Valence Dimeric Olympicenyl Radical Cation With Improved Electrical Conductivity"
+        "doi": "10.1038/s41467-026-78406-y",
+        "title": "Predicting protein electrostatics with protein language models"
       },
       {
-        "doi": "10.1002/anie.2831686",
-        "title": "Surfactant-Induced Morphology Reconstruction for High-Performance Near-Infrared Perovskite Light-Emitting Diodes"
+        "doi": "10.1038/s41467-026-78492-y",
+        "title": "One-shot synthesis of rare gastrointestinal lesions improves diagnostic accuracy and clinical training"
       },
       {
-        "doi": "10.1002/anie.2852615",
-        "title": "Through-Space Hot-Electron Transfer Between Gold Nanoclusters and MOF Boosting Photothermal Conversion"
-      },
-      {
-        "doi": "10.1002/anie.2886310",
-        "title": "Work Function and High-Coverage Adsorption Energy as Hydrogen-Evolution Descriptors on Ag-Au-Pd-Pt Alloys"
-      },
-      {
-        "doi": "10.1002/anie.2896488",
-        "title": "Thorium and Uranium Cyaphido and Pnictaethynolato Complexes"
-      },
-      {
-        "doi": "10.1002/anie.2902799",
-        "title": "Electric-Field-Manipulated Reaction Pathway Engineering in Lupinus micranthus-Like High-Entropy Alloy Nanowires for Direct Alcohol Fuel Cells"
-      },
-      {
-        "doi": "10.1002/anie.2922945",
-        "title": "Centrosymmetric Coupling Strategy Enabling High-Color-Purity Green Multi-Resonance Thermally Activated Delayed Fluorescence Emitters With 40.84% EQE and CIEy > 0.70"
-      },
-      {
-        "doi": "10.1002/anie.2963350",
-        "title": "Aminophosphonium Dihydrogen Phosphate: A Structurally Modified KDP Analogue With Room-Temperature Ferro- and Piezoelectric Properties"
-      },
-      {
-        "doi": "10.1002/anie.2974644",
-        "title": "Dibenzophenazine-Fused Heterocyclic Luminophores: Decoding High-Performance Organic Light-Emitting Diodes Based on Long-Wavelength Exciplex"
-      },
-      {
-        "doi": "10.1002/anie.2996129",
-        "title": "Boron-Oxygen Covalent Fusion Enables Narrowband Deep-Red CP-OLEDs Based on BODIPY Emitters"
-      },
-      {
-        "doi": "10.1002/anie.2996234",
-        "title": "Cosolvents Disrupt Water H-Bond Networks at Electrode Interfaces: A Surface-Enhanced 2D IR Study"
-      },
-      {
-        "doi": "10.1002/anie.3000759",
-        "title": "Disorder Beats Order: Carbon Microstructure Steers Radical Versus Cationic Pathways in Kolbe Electrolysis"
-      },
-      {
-        "doi": "10.1002/anie.3003798",
-        "title": "Long-Lived Fluorinated Foldamer Channels Conduct Protons Through a Plausible Confined Carbonyl–Water Relay"
-      },
-      {
-        "doi": "10.1002/anie.3010655",
-        "title": "Robust Tetrazine-Bridged Binuclear Iridium(III) Complex Featuring Tunable Conformational Dynamics for Efficient Photothermal Conversion"
-      },
-      {
-        "doi": "10.1002/anie.3112045",
-        "title": "Near Infrared Photoswitching by Direct Excitation—A Next Frontier"
-      },
-      {
-        "doi": "10.1002/anie.3151373",
-        "title": "UV/X-Ray-Induced Reduction of Eu3+ to Eu2+ in Rare-Earth-Based Halide Double Perovskite for Material-Discriminative X-Ray Imaging"
-      },
-      {
-        "doi": "10.1002/anie.3153458",
-        "title": "Dynamic Non-Covalent Interactions at Oxide–Organic Heterointerfaces Enable Simultaneous Dielectric Enhancement and Mechanical Reinforcement of Organic Photovoltaic Devices and Modules"
-      },
-      {
-        "doi": "10.1002/anie.3155700",
-        "title": "A Z-Scheme CuWO4/Poly(heptazine imide) Interface Coupled With Asymmetric Cu2+/Cu+ Sites Enables Efficient Photocatalytic CO2-to-Ethanol Conversion"
-      },
-      {
-        "doi": "10.1002/anie.3175239",
-        "title": "Localized Geometric Frustration in One-Dimensional Covalent Organic Frameworks for Photocoupled Electrocatalytic H2O2 Production"
-      },
-      {
-        "doi": "10.1002/anie.3200173",
-        "title": "On-Surface Synthesis of Germanium-Incorporated Carbon Nanoribbons via Transmetalation"
-      },
-      {
-        "doi": "10.1002/anie.3208849",
-        "title": "Enzymatic In Situ Self-Assembly of a Fluorogenic Photosensitizer Induces PANoptosis for Photodynamic-Immunotherapy"
-      },
-      {
-        "doi": "10.1002/anie.3246217",
-        "title": "Design of Giant Negative Thermal Expansion Based on a Fluorite Structure"
-      },
-      {
-        "doi": "10.1002/anie.3256885",
-        "title": "Unravelling the Role of Oxygen Groups in Fe─N─C Fuel Cell Catalyst Degradation"
-      },
-      {
-        "doi": "10.1002/anie.3357957",
-        "title": "Radical C─N Coupling at Electrified Carbon Nanotube Interfaces"
-      },
-      {
-        "doi": "10.1002/anie.3424879",
-        "title": "Spatial Asymmetry and Spin-Polarization Engineering in Triatomic Sites for Cryogenic Quasi-Solid-State Zinc–Air Batteries"
-      },
-      {
-        "doi": "10.1002/anie.3434133",
-        "title": "Heat-Activated Reversible Conjugation Switching in Polymers Through Cooperative Ion Pairing"
-      },
-      {
-        "doi": "10.1002/anie.3462526",
-        "title": "Intrinsic Near-Infrared Photothermal Effect Induces Single-Crystal-to-Single-Crystal Transformation in Organic Molecular Crystals"
-      },
-      {
-        "doi": "10.1002/anie.3570658",
-        "title": "Charge-Delocalizing sp-Hybridized COFs for Selective H2O2 Electrosynthesis"
-      },
-      {
-        "doi": "10.1002/anie.3697745",
-        "title": "Aqueous and Reversible Covalent Functionalization of Silanol Surfaces by Mechanical Contact"
-      },
-      {
-        "doi": "10.1002/anie.3721194",
-        "title": "Overriding Polarity Mismatch in Radical Difunctionalization of 1,3-Dienes"
-      },
-      {
-        "doi": "10.1002/anie.3747908",
-        "title": "Synthesis of gem-Phosphorylsilylalkenes Bearing Si/Si,P-Stereogenic Centers by Regio- and Enantio-Selective Pd-Catalyzed Hydrosilylation"
-      },
-      {
-        "doi": "10.1002/anie.3874846",
-        "title": "Engineering Porphyrin-Containing Enzymes: From Reactivity to Navigability"
-      },
-      {
-        "doi": "10.1002/anie.4014003",
-        "title": "Interfacial Water-Network Dynamic Connectivity Regulates OH−-to-*OH Conversion in Electrocatalytic Plastic Upgrading"
-      },
-      {
-        "doi": "10.1002/anie.4069300",
-        "title": "Redirecting Excited-State Energy Flow Through Programmed Supramolecular Confinement in Twisted Photosensitizers"
-      },
-      {
-        "doi": "10.1002/anie.4099867",
-        "title": "Photo-Promoted Thermocatalysis: Low-Temperature Methanol Steam Reforming Toward Hydrogen Production"
-      },
-      {
-        "doi": "10.1002/anie.4127398",
-        "title": "Interfacial Bond Fabricated From High Entropy MOFs Facilitates Electric Field Modulation for Boosted Photoelectrochemical DHA Formation on BiVO4"
-      },
-      {
-        "doi": "10.1002/anie.4133117",
-        "title": "Evolution-Inspired Multi-Objective Bayesian Optimization for Protein Engineering"
-      },
-      {
-        "doi": "10.1002/anie.4154533",
-        "title": "Catalytic Aziridination With Simple Acyl Azides via Validated Copper-Acyl Nitrenes"
-      },
-      {
-        "doi": "10.1002/anie.4156517",
-        "title": "Nickel-Catalyzed Direct Asymmetric Conjugate Addition of 1,3-Dienes to Enones"
-      },
-      {
-        "doi": "10.1002/anie.4195754",
-        "title": "Charged Heterogeneous Hydrogen-Bond Networks Restrain Carbonates for Ampere-Level CO2-to-Ethylene Electrosynthesis"
-      },
-      {
-        "doi": "10.1002/anie.4259948",
-        "title": "A Quantitative Map of Boryl Substituent Effects Through Hammett Parameters and Electronic Analysis"
-      },
-      {
-        "doi": "10.1002/anie.4285346",
-        "title": "Biomimetic Reversible Phase Transition in Scandium-Based Metal Halides for Environment-Interactive Information Security"
-      },
-      {
-        "doi": "10.1002/anie.4288841",
-        "title": "From Atoms to Reactors: A Critical Review of a Decade of Machine Learning in Heterogeneous Catalysis (2017–2026)"
-      },
-      {
-        "doi": "10.1002/anie.4309009",
-        "title": "A Sesterterpene Synthase for Tibonene and a Cytochrome P450 for Its Oxidation to Tibonone From Streptomyces sp. YIM 121038"
-      },
-      {
-        "doi": "10.1002/anie.4391987",
-        "title": "Unlocking Intrinsic Narrowband Organic Ultralong Afterglow Through Efficient Two-Photon Ionization"
-      },
-      {
-        "doi": "10.1002/anie.4402713",
-        "title": "Bright Tin Halide Perovskite Quantum Dots via Organic Dication Compensatory Doping"
-      },
-      {
-        "doi": "10.1002/anie.4404754",
-        "title": "Radical-Mediated Surface Reconstruction of SnO2 Nanocrystals Enables Efficient and Durable Perovskite Solar Cells and Modules"
-      },
-      {
-        "doi": "10.1002/anie.4437691",
-        "title": "Dual-Locking Strategy for Highly Bright and Ultralong Red Room-Temperature Phosphorescence Enabling Unconventional Time-Dependent Afterglow"
-      },
-      {
-        "doi": "10.1002/anie.4479729",
-        "title": "Zinc–Halide–Integrated Thermally Reprocessable Molecular–Emitter Supramolecular Glass Scintillators for High–Resolution X–Ray Imaging"
-      },
-      {
-        "doi": "10.1002/anie.4509183",
-        "title": "Asymmetric Electronic-State Regulation in 2D Cobalt(II) Metal–Organic Assemblies for Photothermally Boosted Oxygen Evolution"
-      },
-      {
-        "doi": "10.1002/anie.4569578",
-        "title": "Selective Semi-Hydrogenation of Alkynes Over Palladium Metal via Direct Mechanocatalysis"
-      },
-      {
-        "doi": "10.1002/anie.4575309",
-        "title": "A Quantum Chemical Framework for Oxidative Peptide Folding: Mapping the Thermodynamics and Kinetics of Disulfide Bond Formation in Kalata B1 and α-Conotoxin RgIA"
-      },
-      {
-        "doi": "10.1002/anie.4657618",
-        "title": "Covalent Organic Framework-Templated Spatial Confinement of Self-Assembled Monolayers for High-Performance Perovskite Solar Cells"
-      },
-      {
-        "doi": "10.1002/anie.4699247",
-        "title": "Hierarchically Molecular Programming of Antiparallel H‑Aggregates for NIR Type I Photochemistry"
-      },
-      {
-        "doi": "10.1002/anie.4702298",
-        "title": "A General Strategy to Identify Impurity-Activated Room-Temperature Phosphorescence in Synthetic Triarylamines"
-      },
-      {
-        "doi": "10.1002/anie.4722304",
-        "title": "Melt-State Ligand Addition Generates a Near-Infrared-Emissive Coordination Polymer Glass"
-      },
-      {
-        "doi": "10.1002/anie.4742023",
-        "title": "On-Surface Synthesis of Hexaazatridecacene with an Open-Shell Singlet Ground State"
-      },
-      {
-        "doi": "10.1002/anie.4790968",
-        "title": "Regulating Wide‑Bandgap Perovskite Crystallization at the Buried Interface via Retarded Two‑Dimensional Phase Transition"
-      },
-      {
-        "doi": "10.1002/anie.4792783",
-        "title": "Radical Buffering by Isolated Ru and Fe Sites in ZSM-5 for Selective Methane Oxidation to Formic Acid"
-      },
-      {
-        "doi": "10.1002/anie.4807117",
-        "title": "Ultrastable NIR Absorbing Imidazole-Based Open-Shell Diradicaloids for High-Efficiency Photothermal Steam and Power Generation"
-      },
-      {
-        "doi": "10.1002/anie.4817510",
-        "title": "Potassium-Concentration-Gated C–N Coupling Enables a Volcano-Shaped Selectivity Window for Electrocatalytic Urea Synthesis"
-      },
-      {
-        "doi": "10.1002/anie.4825806",
-        "title": "4,9,13,18-Tetraazateropyrenes: Synthesis, Cross-Locked Saddle Packing and Unique Geometry Reorganization"
-      },
-      {
-        "doi": "10.1002/anie.4875918",
-        "title": "Magnetically Induced Reactive Carbon Capture With Ferromagnetic Multi-Function Materials"
-      },
-      {
-        "doi": "10.1002/anie.4964422",
-        "title": "Easy Access to Experimental Bond Dissociation Energies in Solution Using 2D-IR Spectroscopy"
-      },
-      {
-        "doi": "10.1002/anie.5008545",
-        "title": "π-Extended Bisallyls Through Valence Isomerism: From Transient Diradicals to Persistent Anions"
-      },
-      {
-        "doi": "10.1002/anie.5044613",
-        "title": "One Acceptor Core, Two Bright Pathways: CF3-Substituted Triazines Achieve Highly Efficient Intermolecular Exciplexes and Intramolecular TADF"
-      },
-      {
-        "doi": "10.1002/anie.5172217",
-        "title": "Carbodicarbene σ/π-Donation Enables a Reactive Two-Coordinate Germanium(II) Dication"
-      },
-      {
-        "doi": "10.1002/anie.5181748",
-        "title": "Heterometallic Cu(I)/Ag(I)-I Clusters With Improved Light Yield Towards Amorphous Glass Fibre Scintillators"
-      },
-      {
-        "doi": "10.1002/anie.5191811",
-        "title": "Polyacetylene-Decorated Pt/TiO2 Catalyst for Highly Selective Hydrogenation of Alkynes"
-      },
-      {
-        "doi": "10.1002/anie.5249095",
-        "title": "Programmable Integration of Metal–Sulfur Coordination Motifs Into Layered Lead Halides for Photocatalytic CO2 Reduction"
-      },
-      {
-        "doi": "10.1002/anie.5272666",
-        "title": "O-B-O Positional Isomerism and Matrix Synergy in Arylboronic Ester-Modified Naphthalene: A Strategic Approach for Enhanced Organic Phosphorescence and Time-Resolved Multilevel Information Encryption"
-      },
-      {
-        "doi": "10.1002/anie.5405959",
-        "title": "Cu-Bi2O3/g-C3N4 Single-Atom Catalysts for Boosting Near-Infrared Light-Driven Liquid Biomass Valorization"
-      },
-      {
-        "doi": "10.1002/anie.5475502",
-        "title": "Toward a Visible-Range Helicity Filter: Panchromatic Magnetic Circular Dichroism via 4f-Orbital-Based Charge Transfer in a Cerium(IV) Complex"
-      },
-      {
-        "doi": "10.1002/anie.5503839",
-        "title": "High-Efficiency Deep-Blue Narrowband Electroluminescence via Multi-Sensitization Using a D-meta-π-A Sensitizing Host"
-      },
-      {
-        "doi": "10.1002/anie.5669165",
-        "title": "Atroposelective Access to Bicyclic Peptides via an Amide Photocaging Strategy"
-      },
-      {
-        "doi": "10.1002/anie.5721424",
-        "title": "Sterically Shielded Heavy-Atom Strategy for Constructing Narrowband Pure-Green MR-TADF Emitters With Concentration-Quenching Resistance and Fast Reverse Intersystem Crossing"
-      },
-      {
-        "doi": "10.1002/anie.5745884",
-        "title": "Vibrational Strong Coupling of Hydrogen-Bonding Solvent Modes Modulates Proton Transfer in Wieland–Miescher Ketone Synthesis"
-      },
-      {
-        "doi": "10.1002/anie.5805594",
-        "title": "Decoupling OH and H Binding via Dual-Site Conductive MOFs for Efficient Alkaline Hydrogen Evolution"
-      },
-      {
-        "doi": "10.1002/anie.5814125",
-        "title": "Microscopic Origins of Metal-Dependent pH Effects in Hydrogen Evolution: Metal–Water Interactions Dictate Proton Transfer Pathways"
-      },
-      {
-        "doi": "10.1002/anie.5971003",
-        "title": "Mechanism of Alkene Skeletal Isomerization in Zeolites Revealed by Coupled-Cluster Accurate Free-Energy Simulations"
-      },
-      {
-        "doi": "10.1002/anie.6022271",
-        "title": "Photothermal Upcycling of Waste Polyolefins to Ethylene and Propylene Over Waste Plastic-Derived Carbon Catalysts"
-      },
-      {
-        "doi": "10.1002/anie.6024376",
-        "title": "Autonomous Scanning Electrochemical Cell Microscopy Enables Rapid Exploration of Large Compositionally Complex Material Spaces"
-      },
-      {
-        "doi": "10.1002/anie.6056816",
-        "title": "Cerium Valence-Gated Interfacial Exciton Reconstruction for Fluorescence Modulation"
-      },
-      {
-        "doi": "10.1002/anie.6060934",
-        "title": "Dimerization-Enabled Thermally Activated Delayed Fluorescence and 500-Fold Enhanced Emission in Gold Nanoclusters"
-      },
-      {
-        "doi": "10.1002/anie.6082323",
-        "title": "Anisotropic Near-Infrared Amplified Spontaneous Emission in Single-Benzene Organic Crystals"
-      },
-      {
-        "doi": "10.1002/anie.6116086",
-        "title": "Co/Au(111) Single-Atom Alloy Enables On-Surface Synthesis of Nanographene Through Methyl–Methyl Coupling"
-      },
-      {
-        "doi": "10.1002/anie.6148417",
-        "title": "cis–trans Isomerism Enables Visible Light-Excited Room-Temperature Phosphorescence and Dynamic Afterglow"
-      },
-      {
-        "doi": "10.1002/anie.6269973",
-        "title": "Spiro-Type Molecules Enable Interfacial Stitching for Efficient Perovskite Light-Emitting Diodes"
-      },
-      {
-        "doi": "10.1002/anie.6302856",
-        "title": "An Indeno-Diazatetracene-σ-Dimer Diradical With High Two-Photon Absorption Cross Sections"
-      },
-      {
-        "doi": "10.1002/anie.6338076",
-        "title": "Hijacking Prenyltransferases and Terpene Synthases for the Enzymatic Synthesis of Non-natural C19, C24, and C29 Terpenoids"
-      },
-      {
-        "doi": "10.1002/anie.6426211",
-        "title": "Lattice Nitrogen Couples Cuδ+ Stabilization With Pathway Control for CO2-to-Methanol Electroreduction"
-      },
-      {
-        "doi": "10.1002/anie.6476571",
-        "title": "Heavy Borirenes as a Platform for an Isolable Borirene-Derived 1,3-Dipolar Intermediate and Metal-Free C–H Activation"
-      },
-      {
-        "doi": "10.1002/anie.6566318",
-        "title": "TADF Emitters: How a Donor–Acceptor Phenylene Bridge Controls Their Photophysics"
-      },
-      {
-        "doi": "10.1002/anie.6586813",
-        "title": "Boron-Stabilized Diradicaloids of Chichibabin and Müller Hydrocarbons and Their Extended Analogues"
-      },
-      {
-        "doi": "10.1002/anie.6848748",
-        "title": "Decoding Direct Regeneration of Spent LiFePO4: From Defect Evolution to Thermodynamic–Kinetic Barrier Engineering"
-      },
-      {
-        "doi": "10.1002/anie.6881531",
-        "title": "Terminal Engineering Drives Compact π–π Stacking to Suppress Electron–Phonon Coupling in Narrow-Bandgap Electron Acceptors"
-      },
-      {
-        "doi": "10.1002/anie.6908014",
-        "title": "Identification of the Intrinsic Ordering Effect of PtCo Intermetallic Catalysts on Fuel Cell Durability"
-      },
-      {
-        "doi": "10.1002/anie.6947632",
-        "title": "Discovery of a Potent and Selective First-In-Class Antagonist of GPR15 With In Vivo Anti-Obesity Activity"
-      },
-      {
-        "doi": "10.1002/anie.6994984",
-        "title": "Relay Cascades of Free Carbenes: From Paired Alkynes to Heterobiaryls"
-      },
-      {
-        "doi": "10.1002/anie.7044179",
-        "title": "Aryne Rebound Enables Site-Selective Aryne Generation From Aryl Sulfonium Salts"
-      },
-      {
-        "doi": "10.1002/anie.7062566",
-        "title": "Solution-Processable Semi-Aromatic Polyimide MR-TADF Materials for High-Efficiency Narrowband OLEDs"
-      },
-      {
-        "doi": "10.1002/anie.7073485",
-        "title": "Chiral Disulfonimide-Catalyzed Atroposelective Iodination of (Hetero)arylamines: Generalizing the Brønsted Base Catalysis Strategy"
-      },
-      {
-        "doi": "10.1002/anie.7105195",
-        "title": "A Room-Temperature Fluorescent-Free Imidazol-2-Ylidene: A Versatile Platform for Fluorophore Diversification"
-      },
-      {
-        "doi": "10.1002/anie.7145285",
-        "title": "Tris(4-Halo-2,6-Difluorophenyl)Methyl Radicals Exhibiting Green Doublet Emission"
-      },
-      {
-        "doi": "10.1002/anie.7148966",
-        "title": "Boosting DMF Electrosynthesis Over Bifunctional NiCo Catalysts via Methanol-Supplemented *CHO Supply"
-      },
-      {
-        "doi": "10.1002/anie.7149723",
-        "title": "Asymmetric Zn-N4 Single Atom Sites Facilitate Interfacial Desolvation for Ultrafast Zinc-Ion Storage"
-      },
-      {
-        "doi": "10.1002/anie.7159917",
-        "title": "Cu-Controlled Enantiodivergence in Pd-Catalyzed Stille Cross-Coupling Reactions"
-      },
-      {
-        "doi": "10.1002/anie.7183632",
-        "title": "Chiral Europium Pretzelanes With Switchable Circularly Polarized Luminescence"
-      },
-      {
-        "doi": "10.1002/anie.7185622",
-        "title": "PRISM, a Bidirectional NMR Foundation Model: From Peak List to Structure and Back"
-      },
-      {
-        "doi": "10.1002/anie.7256888",
-        "title": "Palladium-Catalyzed Radical Annulation of α-Iodo-gem-Diborylalkanes with Alkenes: A Facile Approach to Semisaturated Cyclic Scaffolds"
-      },
-      {
-        "doi": "10.1002/anie.7266993",
-        "title": "Rational Regulation of Ligand Conformation Toward Topology Reconfiguration for Sieving Butane Isomers"
-      },
-      {
-        "doi": "10.1002/anie.7322113",
-        "title": "Sub‑Ångström Linker Engineering Dictates Stepwise Conformational Locking in Tetraphenylethylene-Based MOFs for Predictable Luminescence and Boosted Two-Photon Bioimaging"
-      },
-      {
-        "doi": "10.1002/anie.7350605",
-        "title": "The Radical Truth: Why [Mn(CO)5]2 Outperforms Dinuclear Metal Carbonyls of Fe, Ru, Co, and Mo as a Photoinitiator"
-      },
-      {
-        "doi": "10.1002/anie.7425179",
-        "title": "Accelerated CO2 Methanation via d–f Orbital Synergy Enabling Proton-Coupled Hydrogenation on Atomic Cu–Sm Dual Sites"
-      },
-      {
-        "doi": "10.1002/anie.7432783",
-        "title": "Defect-Anchored Pt–Ov–Ti Charge Bridges Enable Iodine-Mediated Selective Photocatalytic Gold Recovery From Electronic Waste"
-      },
-      {
-        "doi": "10.1002/anie.7489823",
-        "title": "The Elusive [B(ReO4)4]− Anion in the Non-Centrosymmetric Crystal Structure of K[B(ReO4)4]"
-      },
-      {
-        "doi": "10.1002/anie.7491177",
-        "title": "Phenonium-Ion-Mediated Skeletal Editing of Paracyclophanes"
-      },
-      {
-        "doi": "10.1002/anie.7558381",
-        "title": "Catalytically Active Species and Sites in CO2 Hydrogenation Identified by Modulation Excitation Spectroscopy"
-      },
-      {
-        "doi": "10.1002/anie.7578327",
-        "title": "Conformationally Locked AIE Chromophores in Organotin Coordination Networks for Enhanced Two-Photon-Excited Fluorescence"
-      },
-      {
-        "doi": "10.1002/anie.7582301",
-        "title": "Cyclic Dimer Acceptor towards 20.9% Efficient Organic Solar Cells by Suppressing Electron-Phonon Coupling"
-      },
-      {
-        "doi": "10.1002/anie.7611412",
-        "title": "Divergent Radical Quenching Versus Diradical Stabilization in MOFs: Geometric Confinement Dictates Bistriarylamine Redox Pathways and Favors Monoradicals for Photothermal Conversion"
-      },
-      {
-        "doi": "10.1002/anie.7680220",
-        "title": "Thermally Induced Self-Assembly of Toroidal Conjugated Small Molecules Enabling High-Performance Deep Blue Quantum Dot Light-Emitting Diodes"
-      },
-      {
-        "doi": "10.1002/anie.7685933",
-        "title": "Selective Depolymerization of Nylon-6 From Mixed Plastic and Textile Waste to ε-Caprolactam via Earth-Abundant Superbase Catalysts"
-      },
-      {
-        "doi": "10.1002/anie.7699510",
-        "title": "Topological Carbon Quantum Rings With Near-Unity Photoluminescence for Efficient Sky-Blue Electroluminescence"
-      },
-      {
-        "doi": "10.1002/anie.7857715",
-        "title": "Intrinsic Redox-Responsive NIR-II Lanthanide Luminescent Nanoprobes Enabled by Phonon-Assisted Cooperative Quenching for Reversible Redox Imaging In Vivo"
-      },
-      {
-        "doi": "10.1002/anie.7932159",
-        "title": "Dual-Force Strategy for Universal Clusteroluminescence in Non-Conjugated Small Molecules"
-      },
-      {
-        "doi": "10.1002/anie.7935318",
-        "title": "A Jointly Optimized Sampling and Reconstruction Deep Learning Network for Accelerated Protein NMR Spectroscopy"
-      },
-      {
-        "doi": "10.1002/anie.7943895",
-        "title": "Efficient Synthesis of Azulene-Fused Acenes: Aromaticity Evolution, Anti-Kasha Emission, and Hole Transport"
-      },
-      {
-        "doi": "10.1002/anie.7962877",
-        "title": "Flexible-Ligand Rigidification Enables Anti-Thermal-Quenching Emission and Cryogenic Afterglow in Antimony-Based Hybrid Bimetallic Halides"
-      },
-      {
-        "doi": "10.1002/anie.7975373",
-        "title": "From Lying to Standing: Anchoring Naphthoquinone via Pd─S Bonds on Pd Nanoclusters to Suppress Over-Hydrogenation for Mild H2O2 Synthesis"
-      },
-      {
-        "doi": "10.1002/anie.7983393",
-        "title": "Pd Embedded in 1T-Rich MoS2 With Island-Sea Confinement for C2-Selective Ethanol Electrooxidation"
-      },
-      {
-        "doi": "10.1002/anie.7991965",
-        "title": "Atmosphere-Dependent Encapsulation and Dewetting in Au/ZnO: A Transient-Overlayer Strategy for Maximizing Metal-Support Interfacial Catalysis"
-      },
-      {
-        "doi": "10.1002/anie.7993802",
-        "title": "Mechanism of Zwitterionic Photochromism in Aza-Diarylethenes Revealed by Direct Observation of a Closed-Ring Intermediate"
-      },
-      {
-        "doi": "10.1002/anie.8140389",
-        "title": "Interfacial Water-Networks Regulate the Anodic Stability of Carbon Electrodes"
-      },
-      {
-        "doi": "10.1002/anie.8180505",
-        "title": "Photocatalytic Biomass Valorization: Electronic Polarization Enables Oxygen Activation and Selective C─C Bond Cleavage"
-      },
-      {
-        "doi": "10.1002/anie.8256356",
-        "title": "Selective Reductive Amination of Long-Chain Diols to Primary Diamines Over Nitrogen-Modulated Ru0/Ruδ+ Dual Sites"
-      },
-      {
-        "doi": "10.1002/anie.8291652",
-        "title": "Structural Rigidity Engineering in One-Dimensional Cuprous(I) Halide to Achieve Significantly Enhanced Photoluminescence and Radioluminescence"
-      },
-      {
-        "doi": "10.1002/anie.8321737",
-        "title": "Efficient Circularly Polarized Luminescence and Chiral-Induced Spin Selectivity in Antimony Halides Assembled From Achiral Building Blocks"
-      },
-      {
-        "doi": "10.1002/anie.8373312",
-        "title": "Coupling Iodine Regulation With Hole-Selective Interfaces for Efficient and Stable Perovskite Solar Cells"
-      },
-      {
-        "doi": "10.1002/anie.8457661",
-        "title": "Circularly Polarized Light Amplifies Spin Polarization for Efficient Photoredox Chemistry in a Chiral Magnetic Catalyst"
-      },
-      {
-        "doi": "10.1002/anie.8668812",
-        "title": "Transformer-Guided Co-Optimization of Mutation Prioritization and Thermodynamic Probe Design for Mutation Detection"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c02288",
-        "title": "FamGeo-DDG: A Mutation-Centered Local Geometric-Semantic Framework for Protein–Protein ΔΔG Prediction"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c02394",
-        "title": "Design Trade-Offs between Target Binding and Self-Association Revealed by De Novo SARS-CoV-2 Binders"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c02396",
-        "title": "Critical Assessments of Computational Hit-finding Experiments Challenge #4: Targeting the Tyrosine Kinase Binding Domain of the E3 Ligase Casitas B-Lineage Lymphoma Proto-Oncogene B, an Immuno-Oncology Target"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c03049",
-        "title": "Prospective Execution of a Generative Peptide Design Workflow at the Keap1–Nrf2 Interface"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c03062",
-        "title": "PertiNet: Interaction-Aware Multimodal Modeling of Protein–Protein Interactions"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c03063",
-        "title": "Thermodynamically Guided CRISPR Spacer Optimization: Strategy-Dependent Off-Target Trade-Offs"
-      },
-      {
-        "doi": "10.1021/acs.jctc.6c01451",
-        "title": "Differentiable OPLS Force-Field Parameterization for Ionic Electrolytes and High-Throughput Application to Lithium-Ion Batteries"
-      },
-      {
-        "doi": "10.1021/acs.jpclett.6c02829",
-        "title": "Polymer-Linked Nanoparticle Networks Running on Heat Can Act as Computing Devices"
-      },
-      {
-        "doi": "10.1021/acs.jpclett.6c03144",
-        "title": "Ad-Lib: An Adsorption-Energy Descriptor Library for Physically Interpretable Catalyst Informatics"
-      },
-      {
-        "doi": "10.1021/jacs.6c14542",
-        "title": "Hybrid Hydrogenated Amorphous Silicon-Molecular Catalyst Photoelectrodes for Bias Free CO2 Catalytic Reduction"
-      },
-      {
-        "doi": "10.1021/jacs.6c19944",
-        "title": "Dynamic Metal Encapsulation in a Pt/TiOx system Regulated by Pt-Assisted TiO2 Amorphization"
-      },
-      {
-        "doi": "10.1145/3847111",
-        "title": "Survey on Verifiable Machine Learning"
-      },
-      {
-        "doi": "10.1145/3849693",
-        "title": "A Survey of Deep Learning Based Software Refactoring"
-      },
-      {
-        "doi": "10.1002/adma.75427",
-        "title": "Closed Pores as Internal Stress‐Regulation Units for Practical Silicon–Carbon Anodes"
-      },
-      {
-        "doi": "10.1039/d6sc07387e",
-        "title": "An intramolecular conjugation-breaking linker for high-performance narrowband emitters with sterically hindered architectures and superimposed absorption characteristics Open Access"
+        "doi": "10.1038/s41467-026-78508-7",
+        "title": "One-shot Pareto-optimal federated unlearning for regulation-aligned medical AI"
       }
     ],
-    "not_interesting": 386,
-    "reviews": 156,
-    "verified_published": 156,
+    "not_interesting": 1,
+    "reviews": 4,
+    "verified_published": 4,
     "verified_recovered": 0,
     "skipped_comments": 0,
     "failed": [
       {
-        "doi": "10.1039/d6sc07071j",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc06629a",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: HTTP 429; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc06912f",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc06991f",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07041h",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07465k",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1002/anie.6222518",
-        "reason": "section must have 1 to 3 sentences"
-      },
-      {
-        "doi": "10.1039/d6sc08060j",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1002/anie.8018415",
-        "reason": "Codex generation timed out after 240 seconds"
-      },
-      {
-        "doi": "10.1002/anie.9731976",
-        "reason": "classification lacks source evidence"
-      },
-      {
-        "doi": "10.1002/anie.anie-26-25801",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1002/jcc.70506",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract below short-complete threshold; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1007/s41918-026-00285-0",
+        "doi": "10.1038/s42256-026-01367-w",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
-        "doi": "10.1016/j.joule.2026.102520",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102521",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102527",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102534",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102535",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102541",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102542",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102590",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102638",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102647",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102650",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102683",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102711",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102714",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102716",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102717",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102719",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102736",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102737",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102738",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: HTTP 503; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102743",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102744",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102745",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102746",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102748",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102749",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102750",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102751",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102752",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102754",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102781",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.joule.2026.102783",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101723",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101726",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101727",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101728",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101729",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101730",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101732",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101733",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101734",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101735",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101736",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101737",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101738",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101739",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101740",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101741",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101742",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101745",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101746",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101747",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101750",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101897",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101899",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101902",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.pmatsci.2026.101903",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102167",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102174",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102177",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102178",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102179",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102190",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102191",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102204",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/j.progpolymsci.2026.102215",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/s0079-6425(26)00153-2",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/s0079-6700(26)00130-9",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1016/s0079-6700(26)00142-5",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/acs.chemrev.6c00782",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/acs.chemrev.6c00929",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: abstract completeness not established; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c03828",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/acs.jcim.6c03953",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/acs.jctc.6c01383",
-        "reason": "classification lacks source evidence"
-      },
-      {
-        "doi": "10.1021/acs.jctc.6c02133",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/acs.jctc.6c02314",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/acs.jpclett.6c03175",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/crv126i019_2142368",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/crv126i019_2142369",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/crv126i020_2148518",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/crv126i020_2148519",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/crv126i021_2154422",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/crv126i021_2154423",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: PubMed DOI/title mismatch; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/crv126i022_2160872",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/crv126i022_2160873",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c18826",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c19420",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c20203",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c20265",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c20285",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c20554",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c20916",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c21070",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c22276",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1021/jacs.6c23399",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract completeness not established; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc00976j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc01239f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc02048h",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc02502a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc02530g",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc02655a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc02731h",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc02927b",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc03053j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc03163c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc03257e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc03325c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc03347d",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc03390c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc03582e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc03762c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc03891c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04018g",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04105a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04108f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04176k",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04230a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04252j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04278c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04285f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04347j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04425e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04434d",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04475a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04499a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04510c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04531f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04534k",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04539a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04549a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04557j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04567g",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04605c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04609f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04670c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04732g",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04786f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04808k",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04813g",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04861g",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04883h",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04912e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04917f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04933h",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc04969a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05110c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05138c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05155c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05234g",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05273h",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc05294k",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05320c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05322j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05351c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05359a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05403j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05531a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05559a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05613j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05630j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05687c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05697k",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05745d",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05784e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05807h",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05851e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05922h",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05954f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc05963e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc06134f",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc06149d",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc06417e",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc06730a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc07023j",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc07148a",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07153h",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07158a",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07160k",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+        "doi": "10.1038/s41467-026-78530-9",
+        "reason": "section must have 1 to 3 sentences"
       },
       {
         "doi": "10.1039/d6sc07196a",
         "reason": "article missing from current inventory; retained for retry"
-      },
-      {
-        "doi": "10.1039/d6sc07237b",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07259c",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract below short-complete threshold; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07280a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc07283f",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07316f",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07495b",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc08023e",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc90190e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc90197b",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc90198k",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc90202b",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc90224c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc90237e",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc90238c",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1039/d6sc90239a",
-        "reason": "publication date unverified; not treated as a new paper"
-      },
-      {
-        "doi": "10.1126/science.aem1178",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1126/science.aem9151",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1126/science.aem9387",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1126/science.aen0146",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1126/science.aen1236",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aen1237",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aen3875",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aen3876",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aen4323",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1126/science.aen5955",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aen5956",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aen6332",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1126/science.aen6718",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1126/science.aen8052",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aen8053",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aeo0221",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aeo0222",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aeo2218",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aeo2219",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aeo2658",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1126/science.aeo3370",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aeo3371",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aeo6342",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: The read operation timed out; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1126/science.aeo6343",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
-      },
-      {
-        "doi": "10.1186/s43593-026-00149-6",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1364/aop.609143",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1002/adma.75276",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1002/adma.75277",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1002/adma.75279",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
       }
     ],
     "per_journal": {
-      "Angew. Chem. Int. Ed.": {
-        "checked": 527,
-        "abstract_success": 526,
-        "interesting": 141,
-        "verified_published": 141,
-        "not_interesting": 382,
-        "failed": 4
-      },
-      "Chem. Sci.": {
-        "checked": 108,
-        "failed": 105,
-        "abstract_success": 3,
-        "interesting": 1,
-        "verified_published": 1,
-        "not_interesting": 2
-      },
-      "J. Comput. Chem.": {
+      "Nature": {
         "checked": 1,
-        "failed": 1
-      },
-      "Electrochemical Energy Reviews": {
-        "checked": 1,
-        "failed": 1
-      },
-      "Joule": {
-        "checked": 32,
-        "failed": 32
-      },
-      "Progress in Materials Science": {
-        "checked": 26,
-        "failed": 26
-      },
-      "Progress in Polymer Science": {
-        "checked": 11,
-        "failed": 11
-      },
-      "Chemical Reviews": {
-        "checked": 10,
-        "failed": 10
-      },
-      "JCIM": {
-        "checked": 8,
-        "abstract_success": 6,
-        "interesting": 6,
-        "verified_published": 6,
-        "failed": 2
-      },
-      "JCTC": {
-        "checked": 4,
-        "abstract_success": 2,
-        "failed": 3,
-        "interesting": 1,
+        "abstract_success": 1,
+        "not_interesting": 1,
         "verified_published": 1
       },
-      "JPCL": {
-        "checked": 3,
-        "abstract_success": 2,
-        "interesting": 2,
-        "verified_published": 2,
+      "Nat Mach Intell": {
+        "checked": 1,
         "failed": 1
       },
-      "JACS": {
-        "checked": 13,
-        "abstract_success": 3,
-        "interesting": 2,
-        "verified_published": 2,
-        "failed": 10,
-        "not_interesting": 1
+      "Nat Commun": {
+        "checked": 4,
+        "abstract_success": 4,
+        "interesting": 3,
+        "verified_published": 3,
+        "failed": 1
       },
       "unknown": {
         "failed": 1
-      },
-      "Science": {
-        "checked": 24,
-        "failed": 24
-      },
-      "ACM Computing Surveys": {
-        "checked": 2,
-        "abstract_success": 2,
-        "interesting": 2,
-        "verified_published": 2
-      },
-      "eLight": {
-        "checked": 1,
-        "failed": 1
-      },
-      "Advances in Optics and Photonics": {
-        "checked": 1,
-        "failed": 1
-      },
-      "Advanced Materials": {
-        "checked": 5,
-        "failed": 3,
-        "abstract_success": 2,
-        "interesting": 1,
-        "verified_published": 1,
-        "not_interesting": 1
       }
     },
-    "pending": 450
+    "pending": 446
   },
   "legacy_comment_ids": [
     "0002647f-c2ab-58ea-9021-a90a42808a17",
@@ -105517,15 +103999,20 @@
     "016e9d42-9c9b-5095-b4e7-a418876b426a",
     "018a447b-ce6b-583f-b3c7-66294775c5d0",
     "019635e1-ffba-51c9-a21a-ffedf596ca63",
+    "019fb2e2-eea3-55bf-ba61-f7ec978b31a4",
     "01ad2573-912a-5702-bcce-3f8f0c62321d",
+    "01adafac-050a-5610-872a-2aae2fca7b23",
     "01ae81e0-dbf2-5e07-b2ff-80340a42b098",
+    "01cd0cc8-0d6f-5b8d-9f40-e8274857b759",
     "01d12967-fe16-50e0-ac5f-fd3d31013c90",
     "0201f430-3b0a-5ee7-987e-ed88f153b1df",
     "0213dca9-fa03-5a09-8163-259ef877b197",
     "0244b2dd-d5c4-56ad-9cdb-f4ef70a58611",
     "024ac2f6-74a8-5350-a8af-e2166c53f1a5",
     "028b2c9c-69ad-5dd6-9ade-84abd376775d",
+    "028fc20f-0cb8-5cc1-84a4-1332b22e9b7f",
     "029b521d-fcc0-5788-8590-f992d5791cc8",
+    "02a0482f-3923-5c01-a5a8-6919e9634931",
     "02b4592e-b903-5d6d-a67a-3b18106b9c0c",
     "02c35798-69d4-53f9-9e52-4069aea9e9ed",
     "02d49479-7254-5684-a6a3-5bca252f6aa1",
@@ -105538,6 +104025,7 @@
     "03672145-bda3-5b6a-8c6e-5ed6d9899dd6",
     "036f03d4-6f4d-5779-ae27-b19d373564e1",
     "0370fcad-b4bd-5a7c-8892-ea7db141fb49",
+    "038ebdf7-adf1-57e0-8fe4-dcd8c9b91154",
     "0392cd62-26e0-5d7c-aa56-584dc733c560",
     "0397c169-58ba-5448-8bf2-a0eb2c88388d",
     "039c1ff6-0eb3-50c8-a4ba-47f275503c01",
@@ -105577,6 +104065,7 @@
     "0650fcbf-c311-53f1-97b8-193957aedf50",
     "0682ed76-14d6-517a-a99d-f4691e459ffe",
     "06b1e993-67b5-51e4-ab17-0a8e35fe6c1e",
+    "06c44186-58f5-57e0-ba3e-65a10fa3ff6d",
     "06e3fa4c-f61b-5d46-959f-6114a5f851be",
     "06e8ef64-54cc-5267-9510-e369bf3c44f2",
     "06ea1474-076f-563e-bdfd-56de0638a490",
@@ -105592,6 +104081,7 @@
     "08046d84-ab5f-59ed-b535-464997847bcf",
     "086eba07-401b-5303-b08f-4db1a8e97438",
     "08810d76-ade8-54df-a157-6b0214516599",
+    "08a686c9-2eec-591a-a5bc-4effc8bc03f1",
     "08ab85d6-ccbb-5a8e-b2a2-8a647f9328bc",
     "08ce5596-4394-5abb-8726-9d15ce9235ae",
     "08d36a5a-053d-5e9d-b106-c6bfaba3b81e",
@@ -105600,6 +104090,8 @@
     "08fbb165-63bb-51e2-ae5f-36887d46dc66",
     "090d03f2-b008-5924-aa24-6d27dccf5673",
     "09226aa2-5e98-5ce8-b9bf-c87a0b67fccc",
+    "0924dbb9-4ca4-5f0d-ad7c-c080623e2044",
+    "092f6ad3-3511-500e-aa09-11bf5aa0ad5c",
     "0940bee8-717a-5cfe-9a7f-76f0b5ad7a97",
     "09523c37-cff6-5ec2-878d-b615ae4a80e9",
     "09526262-c6b8-53bd-92d5-8dc433d06946",
@@ -105615,6 +104107,8 @@
     "0a0798d0-afbf-537e-a352-b7ce705f1b10",
     "0a0c7462-de0c-5f53-88c9-be98b3b888e5",
     "0a177be4-cd8f-5431-b8ea-b2d9155ad6dd",
+    "0a234bc7-216e-5a8e-9b97-b5f44b538756",
+    "0a2e9514-4409-55ac-9d63-4c321d040915",
     "0a5bcb6c-d310-5c3f-a949-d08b2a5779ac",
     "0ac04fa1-7be2-5869-bbd8-17774e2d03ed",
     "0ae184c5-82fc-5c09-88ca-132c53e6276f",
@@ -105651,7 +104145,9 @@
     "0d551984-f95e-561a-b236-f7cf2ad1f746",
     "0d588744-6cb9-58e7-8f22-48c309e00739",
     "0d6866a5-c164-5eca-8678-633bf77e0725",
+    "0d6ac3e1-e511-52e3-97ef-2d300a128322",
     "0d90e195-2da0-5168-aad3-07df3ec5e1d1",
+    "0d91c0de-16ef-5853-84a5-e24ad87a4e76",
     "0d957c83-5fd0-5cee-b849-23408ab0e86e",
     "0dbc69d3-0662-5ac1-8897-025622f1c0a9",
     "0dc24114-2e70-58a6-ab65-a8d131d01276",
@@ -105661,6 +104157,7 @@
     "0dd98663-4867-56ab-b8fa-bd7cc6a84b8d",
     "0ddf3646-913e-5df0-a1b1-dbbdd437bc8b",
     "0def56c0-2ea9-545e-989a-29a914261915",
+    "0df23a38-2d22-51b5-8fa3-f857a7c82c09",
     "0e0526cf-537e-5a42-bdae-b2c44b4d6ef6",
     "0e1b9696-2890-5f13-9c9a-c97639edb06b",
     "0e47d0dc-f3bd-56f2-93e9-981aff8767ad",
@@ -105675,6 +104172,7 @@
     "0f34081c-5569-5ec2-978e-9d8274fb292a",
     "0f34849f-37c1-5528-a140-e7ff9935181e",
     "0f663513-f52a-5e34-aa35-8db52507510e",
+    "0f7b14fa-25db-58ba-b92d-1a3ba841cef8",
     "0f8d58cd-0280-5d2f-a4ad-48f2c2394d9a",
     "0f9eb7ad-5f7f-52b3-b5ed-e31b9c8ed02d",
     "0fc12227-c032-51bc-8213-41a4988ac912",
@@ -105694,6 +104192,7 @@
     "105b03e1-308f-55c7-8bb9-5ad510db315a",
     "106d4bed-c9bc-5f7d-9638-964ef5df87e1",
     "107f4b5d-eddf-5069-9d8c-3ba22db5b78d",
+    "10815d55-fb4c-5e24-b254-7c8d3e2a6b46",
     "10b6aca8-22c8-511d-9b6e-3f52cf5c785c",
     "10be200f-73ef-5661-8f88-a445632b5916",
     "10c5a7ae-beef-5ca7-a0a9-47e563ddf03d",
@@ -105705,11 +104204,13 @@
     "113b7b56-1804-57ce-8650-2382b4874e3b",
     "114b491e-31f7-5a03-b0d1-5ab6c1b96894",
     "1150bf0b-c99a-5740-ac60-31e692b4be6c",
+    "115aeb15-4f5c-530b-b93c-9a0aff177f0d",
     "116f4ade-4fa8-59c0-aece-83a04aaa2758",
     "1171f5b0-73a8-5fdc-b404-48dacb90a350",
     "1174bf0b-4c08-5c33-8668-113d5f280e96",
     "117b1adf-7cc3-5596-b7d4-b8b7af9388cb",
     "11cc7909-53ba-534d-aaa1-2af3575f4498",
+    "11e124b8-3d57-50a6-8078-f9143b9fd60a",
     "11ec3b0a-1bed-54b4-98e3-8232dfe695cb",
     "120f2886-dc8d-5847-b749-de661b4f0c1a",
     "12149a0d-b428-524d-a63a-cc278183dd89",
@@ -105744,6 +104245,7 @@
     "14b75920-5560-5fc8-a3cb-9169d1821bf2",
     "14b7c056-b4ee-5449-890b-ae1aee3b5709",
     "14c28a2f-2199-5e24-9280-65d18980ba79",
+    "14edc843-6a51-5a9f-8d4c-2bad1629c8a3",
     "1514acfd-e29b-54b5-9999-37417eeaa2ca",
     "1514e211-2bd1-5912-9ef7-a62ccf0e1610",
     "154a6eb2-676b-55d1-b4c4-aadf53920661",
@@ -105797,12 +104299,15 @@
     "19e00331-66a4-5e36-a105-ea4eb2fbd078",
     "19e43fcb-60cb-5d26-be5c-2a70aa102d29",
     "19ea4268-f7a6-5316-978c-f4e08e809a0c",
+    "19fc791f-76c9-51d6-9328-2ecc5b144ba7",
+    "1a0485b9-d58f-5874-9760-cbc83c454c34",
     "1a0b721e-0ac8-56d8-b242-c58ffae6cb5d",
     "1a3eb8a3-fe51-4b7e-8e72-83685c267438",
     "1a3f3c40-c95c-5fea-bf0a-9c89daa4bf3d",
     "1a4c928b-67a4-5360-a01a-7eff51c57607",
     "1a4f3c7a-71a6-509f-a1ce-8c0d75bde2df",
     "1a6308e5-6a0a-507e-9d91-607d5fae6988",
+    "1a6a8ab8-3354-5bae-ac10-79dbd74a8d89",
     "1a7b2f30-cb9d-56b5-8556-32624bd5a544",
     "1a81ea8c-daa2-5cc1-9d50-19bb3c09c3cb",
     "1a9c08ee-febe-51ee-a60a-a7e9a1bd29fc",
@@ -105813,6 +104318,8 @@
     "1b282bc7-1d97-5a67-9c1d-62a1d9ee6edf",
     "1b31e32a-e208-513e-b98e-736acabd725c",
     "1b3d5ed0-2dc4-55e4-92d7-2e3a149e6e27",
+    "1b644b6d-98b0-5a74-b406-cb1de232ab31",
+    "1b7bca9b-c1d1-557e-ae08-cafc9edf6a38",
     "1b93d893-47fc-5c24-92c3-294871769ed3",
     "1b9531cc-7cbb-5808-a006-e76af9fdef3b",
     "1bc21571-51fa-5ff4-b96b-79cc8d9f3232",
@@ -105843,6 +104350,7 @@
     "1eae99fb-6bf1-55a9-9687-96d1805778b5",
     "1ecf2f8a-7bda-5ce9-897e-cb94d78a70f7",
     "1f1401a9-e8be-5e6b-9016-7d77bff170f6",
+    "1f1823c4-d6c2-5fb8-8d2d-625fdcc5aefd",
     "1f28cbe7-5b80-52d7-878c-af0c53752520",
     "1f4e7bea-ed34-506a-bfed-521d0fba1fe2",
     "1f5ea7bd-7f36-5ea4-ae2f-a4ffc0dbbff7",
@@ -105860,10 +104368,12 @@
     "201b1277-6db4-5fe1-a74e-413eec8d1b2a",
     "201f511c-dac7-5d2f-b553-fa7856a61721",
     "202c733c-fb5b-506a-a9e8-de8e3edbe1e7",
+    "202fb8fb-7b19-5d49-b6f2-c9df570e2059",
     "203f2d67-982d-5179-9a02-3cd4e4713e6b",
     "204398a1-0b27-591b-9d02-0e88ee15797c",
     "2043ea66-3374-5a81-a7a0-d8a538033330",
     "2047fec4-1899-5304-aab0-1f402bb9cb0b",
+    "2065aa60-8f17-5aef-8bbe-f0ed509ea12a",
     "206654e0-bfaf-529a-b5b5-e60435add217",
     "207b9da5-4431-5ac3-bdf8-4ae6561775b0",
     "2095db65-7dcd-5fbe-b3d2-e34ea8d7f6de",
@@ -105873,6 +104383,7 @@
     "211303c4-58b4-5aea-87c1-431506094f59",
     "2115e6a1-cb8a-5606-b32f-0099dcb10b78",
     "211ec639-7e81-5163-b59a-8c06ff0cffbd",
+    "21474bc9-32ce-5645-81c0-0328d1e1acee",
     "2163f67e-0726-519e-8355-35326fa1686e",
     "21652cbb-6ead-5f2a-ba8a-063e776e81e5",
     "216afd0d-64df-5fe6-b3fb-d643e1554d91",
@@ -105896,6 +104407,7 @@
     "22f65b63-6194-5912-a0ce-4ab592dfc513",
     "22fc017b-f1e6-5276-9e47-98e190ffb010",
     "2309afef-9552-5e92-93c8-28445dae1ae6",
+    "2310824a-f166-59ee-976b-1a7e83dd2857",
     "231a5945-117b-5eeb-98df-928a764d29a7",
     "231b2e22-702a-575e-b837-a9430db12b7d",
     "2369754a-a2ba-53fc-9ace-4814161b5d79",
@@ -105906,12 +104418,14 @@
     "2399a740-39d9-5af6-ab10-817f7257fda1",
     "239efdb8-6290-5846-877a-45691821b385",
     "23a7951d-0b9f-5441-bcad-9a5540164762",
+    "23b136c9-a593-50b1-a44b-4058332340a0",
     "23fa0f9c-392a-519d-bd35-0820049509be",
     "23fc00fd-da2f-5baa-8a76-2a3e1876d97e",
     "24101b63-4a20-5457-add2-ec355c4be796",
     "242ec023-19ef-5250-89da-495b7ddd5ced",
     "245e9be6-5643-5f1e-a54c-6fa435556dd2",
     "246517f7-9860-5ca8-9cfe-a1e06ae53de1",
+    "2469d1a4-1c4a-5f96-ac7f-8b62f5af7715",
     "247a00c4-f0cb-506c-8907-1911ac9b5737",
     "24840d99-e1d2-566b-8be9-62a71abb552a",
     "248bf2a9-0710-5d4e-8507-9bcd161d0320",
@@ -105969,6 +104483,7 @@
     "28c79b64-6542-5d69-8300-55f45840bfb9",
     "28cf0edd-8c49-54e0-b46d-8ef6e6147023",
     "28d09f0c-d152-5ca2-8a6f-67e218d2aa2c",
+    "2917af6f-33d2-509d-bde3-cd4319ef038a",
     "2918b07b-0564-58c7-a8d7-16761010353c",
     "292b5208-a61b-59f5-babe-e1c208fa3332",
     "2973d988-5f70-5043-adbb-9ea54488cd64",
@@ -105997,6 +104512,7 @@
     "2aa4b8bc-0b73-5961-bd53-e3d8783f9fab",
     "2aaa1d67-3871-5bda-9b96-ccdfc00c941a",
     "2abda483-2193-56a8-95ba-690c5aed2c3d",
+    "2ad14607-c469-5ef1-aec5-0dd14167625f",
     "2adf62da-2da8-5e0b-8ab8-0e45697c594e",
     "2afa6d1f-0bb6-546f-8900-61f7017c1eb9",
     "2afbf072-f53f-5b7c-a0b1-350a74d57761",
@@ -106004,14 +104520,17 @@
     "2b0106f1-a9d0-5cde-a468-16a2f9725df4",
     "2b050404-e606-5926-a5d1-39f158a485ce",
     "2b05618b-3c1b-554f-a289-560e2590ac34",
+    "2b0eaf8f-055e-5012-9a7d-590ab48b239e",
     "2b323757-9244-5e73-b185-ab17920367f9",
     "2bcd191a-724f-5080-b137-736820337671",
     "2bdceb60-bcaf-5939-9ebc-9df0b0b81265",
+    "2be2a5f4-3903-5f3c-af59-3f5275a2a05d",
     "2bfe3607-a39e-5b14-abe1-a999967f0fd9",
     "2bffb601-e3a1-5a4e-bdfe-57e09f5272fe",
     "2c2bc6d3-8256-5c65-9b9a-44cd0457e80b",
     "2c2eebb2-92ca-5654-a7ea-ece67906ac63",
     "2c2f70ba-50f1-5814-a46c-e15083037798",
+    "2c30bc1b-51c8-569b-8483-d639a98ebaaa",
     "2c3ac4ea-cb28-5a5a-9832-0a175506075c",
     "2c48eb36-3a1f-5f70-9831-56988c9b9b35",
     "2c4cd6e2-01a6-5334-8977-798d48aae771",
@@ -106027,6 +104546,7 @@
     "2ce7a3b1-b884-5df4-ac9d-87ed5b34bada",
     "2cf27c31-0ba4-50c8-a3f9-8ed3294d6947",
     "2d46e110-35e5-59c3-9038-d1d2ae27a180",
+    "2d523d8e-41d0-5842-83a7-26af54453c8f",
     "2d89698f-36c6-502f-b1e0-e44881401854",
     "2d9287a5-e037-5c79-a1a7-2f3269d557fc",
     "2dad5600-9c3e-5562-8ade-f5f2eea9b778",
@@ -106038,6 +104558,7 @@
     "2e1c050a-b6ab-57ca-a7db-042158563e6b",
     "2e236c6a-3e5c-5bd7-94ac-b8c18e64ec3d",
     "2e3dbe28-7b33-502b-9bbb-87dff4e17a19",
+    "2e570505-967d-5754-8f71-b12c7bbcc4bd",
     "2e633e33-aa38-57e2-a71e-9d163bb01e96",
     "2e6459c8-96a1-55a6-9ac3-ee0119a32637",
     "2e8c43f8-2d12-561f-bea6-046005322450",
@@ -106053,6 +104574,7 @@
     "2f7fd86f-cad8-57b5-9dc1-ddd09ebb218a",
     "2fa4b9ca-6efb-571c-94ff-44a31b6ecb27",
     "2fc3105e-71f2-5f1e-b375-3d5a18f03749",
+    "2fc3a715-260e-5fdd-ae3b-c5f7071730a3",
     "2fd164fe-19d8-59d7-b1ed-2c7c44ffd9b2",
     "2ff1fc1a-ec3c-5060-a6b6-aa65e0d63d9e",
     "300e236e-561f-57a1-be87-0ebd9a4e8d6c",
@@ -106077,7 +104599,9 @@
     "315bdf27-8340-532a-8143-374e496da6f6",
     "3170cda4-4703-5591-afe2-4866a6d916e1",
     "3170db66-1e24-5c94-b140-ab4c3e5a7d82",
+    "3186fd81-6151-5044-9577-5d5cd4f13750",
     "318c1a09-2205-5f80-9ce4-5902b436fafe",
+    "3194ce3c-751f-56f4-8bb0-e58e7719e0e0",
     "31a14e5c-2d0a-5706-8f4a-bc5961647804",
     "31e7f45e-0403-5167-8ed5-e520b79c508b",
     "31f95709-5cc1-5f64-b81a-b7cc196ffde1",
@@ -106093,6 +104617,7 @@
     "32e6e563-360d-56ee-b0ca-2912eff53aa3",
     "32f874dd-8bfe-59d5-848f-133678f47699",
     "330ec37a-343b-57ba-a5db-805683288217",
+    "331c967f-a00c-5eb1-9919-6f4421c3cf9e",
     "333c359b-33b9-5750-9cda-9d9305e3f919",
     "334686fc-9989-577f-b811-2708e495ec4b",
     "3357a4db-9f9f-5549-a669-e33e7628bb0a",
@@ -106102,8 +104627,10 @@
     "339109d6-89a9-5e45-9eb4-3fc4d4c0998a",
     "33986225-6877-5a7d-83a2-434f5d0ab6cc",
     "33986e60-29dd-573f-b2cf-7e007f86e587",
+    "339d6e50-946e-5740-9a00-e97dcf89b814",
     "33b63f8e-6154-54fe-90af-098fabda8a32",
     "33d4d73a-24e1-5a79-8a87-a7362fe5369f",
+    "33e89f4b-7752-58d0-bead-e44655658edb",
     "33ef4ecd-8d6a-5f13-9df5-28636b009e21",
     "3413baf7-14e2-5526-9fa4-065c851ceb4c",
     "34364ad5-1431-5edf-98c5-23a1db1e6d07",
@@ -106170,6 +104697,7 @@
     "395607fb-1a85-5f1e-9058-60ca59cc607c",
     "395f4545-d90f-5ede-83bd-9771c56160ec",
     "39b0998d-9cdc-5b58-93d0-65033d6c1931",
+    "39d9fb33-3321-5ed0-b35b-bdde7d39ab4f",
     "39dd2c73-3bdf-59fc-8e47-2a780f662b3f",
     "39e0f95c-4a99-5767-8178-3e27342e8394",
     "3a092bad-9d3c-57e4-8ec2-38a9f94c58f2",
@@ -106210,6 +104738,7 @@
     "3c9019df-6c9a-5bd5-8b9f-5e0125171066",
     "3c9ab670-02e4-5541-809c-6712eb392e88",
     "3ca364f3-0f33-5a32-a395-0b1a1bf08699",
+    "3ccc4d58-feba-51e7-825e-dd153002b7bc",
     "3cf04d29-1c72-5884-9ea9-9218d7ce9ae0",
     "3cfff5c1-d3cf-52f5-9578-25d264f978f6",
     "3d1e338d-64cd-5f05-bff6-989a0b4bb6e5",
@@ -106235,12 +104764,14 @@
     "3ef957a0-db9b-53e2-bc16-8d04ab5cf73f",
     "3efdf678-b27a-5ffa-b880-bcc80aaeb256",
     "3f023bea-c533-5886-bea4-acc023ed4ee0",
+    "3f5dad1c-df30-5fc3-a0bc-7944b83a3dcb",
     "3f63acf5-753b-5f86-9b34-2597c67e021e",
     "3f75c3ea-f205-5045-9b33-33106e5d4be0",
     "3f794193-497b-5025-89f9-24d293fb976b",
     "3f9664af-2487-5770-9720-ae9737b9dd80",
     "3fa31f41-e3ee-56b0-8896-bc06856138d1",
     "3fb62850-92e6-5d5d-b824-0a3bdb808fd0",
+    "3fea587f-97e8-5116-9e45-b519a5c6fa91",
     "40375172-9233-53ff-af8b-5933df7425e1",
     "404ac3c6-f729-5284-81d0-30c15c0704ae",
     "404c602d-b505-5927-9ab6-e108062d4d74",
@@ -106251,6 +104782,7 @@
     "414852b9-4176-5cd4-8e15-0e502ad01aad",
     "41638eb2-eca5-5eb5-b3db-3846a60420cf",
     "4167978b-79a1-5015-b097-a6a30f4efee0",
+    "4183f6ca-0220-589c-8503-0afbe0446170",
     "423299f4-2f41-5b33-a026-6ad6312a2c08",
     "4239453b-9901-5186-a2b3-01623d1f0fb9",
     "4252f7ca-0903-5dee-a199-72ce10fa9ab9",
@@ -106294,6 +104826,7 @@
     "457f1023-a933-5326-aec2-b985d8048411",
     "458f54f3-3cf9-5c88-9672-0bf29a0946ff",
     "4594c3c3-7cb7-5065-a369-e014ad2817fb",
+    "459f8667-b532-5425-8fe7-17ef87b3ec05",
     "45a04645-269e-5654-9cf6-44671c9c0977",
     "45d45463-b590-5c25-b825-d745117adb11",
     "45e1c445-2ac1-584b-b688-487150018c42",
@@ -106322,6 +104855,7 @@
     "47b918e3-a204-5a9f-b255-e34b7026f576",
     "47ef918f-a361-5fda-9b1f-d9a7ac8ff529",
     "47f7b921-4f96-5c81-90d8-7fcabc6dc934",
+    "47fcb689-dbad-51ba-8533-41065d65e7c9",
     "482d6cc7-c206-5b71-8db8-fc290dbe45ab",
     "482e308e-6f7b-5e01-8f1d-83841c3fc55a",
     "4830e361-fbe9-5381-b921-92dcb7cf3419",
@@ -106341,6 +104875,7 @@
     "498fd0f8-5531-54fe-902e-7533e2648c92",
     "49a25d3f-f825-5a1b-9ab6-2aa5bf661785",
     "49b4d0a2-6f04-5c50-8d1d-e2331ba344a7",
+    "49db04fc-3a02-5c4a-8997-32adc2081eac",
     "49e91fd5-c7da-50fb-bd2e-29ce5417d03e",
     "49ee1342-e4c7-50c1-9ea1-ea09492f72e0",
     "49f02b3e-6aa2-5f1a-bb45-30ef3d62c9a6",
@@ -106416,8 +104951,10 @@
     "4edeacef-b7e8-51b5-8fed-dd8f09167c36",
     "4f04613d-106d-5e0a-b7b1-5c06258f64ba",
     "4f09febe-c403-563a-ba5c-929e9cfeb999",
+    "4f31a4bc-c692-53b0-8a11-7f7af46d5c51",
     "4f478864-b78b-51f9-89dc-386cbb73dd0b",
     "4f53399f-a387-51c0-bb6e-06ca2bc4aac0",
+    "4f5a2cb9-c884-54d2-a712-1a7077cf0a53",
     "4f6471bc-b014-5420-b9a9-cd14751e924c",
     "4f81c483-7499-5070-90e5-470e299a3244",
     "4f9f46a4-9e4c-5a51-959f-859e9091dee8",
@@ -106429,6 +104966,7 @@
     "508e8d4c-2a2f-585f-adf7-08e5d838d674",
     "50ad164d-acbf-5e6b-afe0-c666441244f5",
     "50e49297-084b-516c-bcad-3788877df8e9",
+    "50e7ebc3-acdc-57c8-bc3a-408eb11e8ec0",
     "51127f2e-9eb6-547b-aee4-9a7079fc7025",
     "51199ce4-a351-5cd5-a7d8-f13e59a96037",
     "5125076d-9521-558f-9412-c268e55a2341",
@@ -106469,6 +105007,7 @@
     "541acbda-0b19-5d38-906a-05c41dfdbacd",
     "5420ae0a-b3c7-5abc-91ee-bf99ed2596ae",
     "542f1b96-c94c-56b4-8990-edcbdb11c49d",
+    "5468e35b-2be9-5649-bf20-67dee39cc790",
     "54a66463-ac66-58f5-9339-f72e5fcbf8f7",
     "54b7fb6b-e4c2-5ecf-9c3f-0e68a90b3c44",
     "54c569e6-918f-5e6e-b8fa-3ba4213ad849",
@@ -106489,9 +105028,11 @@
     "562e356f-b837-56f9-945d-9962ed53ad92",
     "56389b3e-31b9-56e6-a672-d95b9d711e75",
     "564b86fa-852c-5481-8fca-4a51f10254fb",
+    "56815c24-9831-5c6a-9e61-14fbdabcdfac",
     "5683476d-58f8-58a8-94fd-7c7305d0ce2a",
     "56a8a586-ddf4-5bfb-ac41-d5a198b2b123",
     "56b9ac82-a17f-5d82-915d-2a15f9387837",
+    "56be4c59-416e-517c-9d64-4b8661d82b7b",
     "56c23427-8cec-5beb-8ed9-c6948978a295",
     "56e1fde6-cc72-500a-8ab7-5872268a13ae",
     "56eb1a33-97a3-5b77-a722-224012ec21f1",
@@ -106535,12 +105076,14 @@
     "5a8ff7fe-1ebd-501d-9112-5ce9c1e1807e",
     "5aa28499-3bb9-5c66-80c5-9796973c936a",
     "5ae83db0-73ca-52fc-864b-1da8766070b8",
+    "5aee09d8-e055-5ce9-a41f-473c0860a2ee",
     "5af9fbf1-34a9-54ae-9432-801b175af4de",
     "5b06c194-a4f6-50d8-8a49-daf3e99b5d1f",
     "5b0a7d4b-124d-5634-b78a-f792d875103d",
     "5b0ad1f9-f578-5f4a-bad5-14327767f2b9",
     "5b1d18c0-3900-5968-bfa0-9961fbf7615f",
     "5b206580-407b-5f78-9dc1-e6711be676cd",
+    "5b276e5e-a710-567f-80a2-fdb5c2c3bbeb",
     "5b659726-6d5b-502f-8b9b-7f86d6a1556b",
     "5b753aaa-4f30-5bcd-9827-8870b2fa2ff4",
     "5b780bc3-7776-5336-acba-8fbc0ad0f878",
@@ -106580,6 +105123,7 @@
     "5e144f7b-380e-56ac-9245-674fc6ac78e8",
     "5e22a83f-18d6-5bf0-b220-517ce3b7ac27",
     "5e384f2e-47ed-5044-9ca5-6ca2d517cb53",
+    "5e5129f4-0c2e-58a5-9128-5c43488bc886",
     "5e51e267-d450-5834-a87a-1784d022f54a",
     "5e5b6852-e43c-55d1-a82d-4b06725f6bc4",
     "5e6e4ba9-750f-52fd-86d1-ecb1f0838f13",
@@ -106628,6 +105172,7 @@
     "62997239-2b15-5796-ae4c-0a32c333aac0",
     "62ae117b-4d9d-5bd2-94fe-a3c194f4743a",
     "62c74796-4a9c-5a5c-98bc-0aff5c09f672",
+    "62d3d47d-8eea-5aa7-9dc2-6ac0e56c8de8",
     "62e09585-8584-5019-aa28-5bf6b19b122b",
     "62f06053-c8ba-500d-8f6c-40aa188d7987",
     "6357a6cf-6a07-5c5b-8a36-1d4547d426bc",
@@ -106654,12 +105199,15 @@
     "655879ea-c14e-5155-bf3d-ca840b422cd5",
     "655b4f5a-7f50-5638-ad00-5d7887d6b89c",
     "65751a50-6b79-5a9d-99bc-ade9922aaba5",
+    "6577a8d5-0179-5c25-90f9-92890c0fbbda",
+    "6579243d-50b7-5c0f-bd66-08096a82331e",
     "658f4861-e12b-5482-ab56-9cf29c12b4fb",
     "65a530ee-618a-5360-9361-5abe6b04b8a9",
     "65c46980-f46a-58ca-95d8-5c22788436dd",
     "65ee39bc-0d11-53be-b8e6-b1a49ed2beee",
     "660771f6-c621-5d7c-84eb-4517ebd2ba2c",
     "66167b6f-8441-5907-b9d6-a4ee20c60131",
+    "6651a6a6-a3d5-5a2e-93e0-1f3eae4cd323",
     "665bd599-7755-57ba-a85a-6913329b747e",
     "668d178b-e84f-5151-b662-659b48494286",
     "669f5415-f93e-5768-8fa4-d6e19166c50e",
@@ -106688,6 +105236,7 @@
     "681293fa-e366-550a-84b3-d28a2bec4daf",
     "682691cb-f03c-59ab-aaa4-c6802964087f",
     "68647990-33fa-570d-87a9-79116821726f",
+    "6866978f-6da9-53e7-93b0-aa76bbd75ef6",
     "6888f66d-26e8-5bfc-8ad7-0afd4d973de3",
     "6889b179-5e11-5873-aad0-264a46681c31",
     "688c8af6-edaf-5650-979e-b52bf1ae21c7",
@@ -106702,7 +105251,9 @@
     "6969aa27-a1ad-5c3a-a09d-68a37f6813e2",
     "69a2a94e-79b3-525d-a468-2212e9154be6",
     "69a6285f-6b09-55f4-8dcf-de65f2912b47",
+    "69d5875e-b55a-514c-a138-c1f401551b4d",
     "69dcdd3d-7d7b-539a-8dbc-99d58596ce15",
+    "69e24c33-720e-5028-8408-812b948afa1d",
     "69ff83d6-4f22-562d-bd69-dfd5fdc2ae3d",
     "6a000792-c29c-53c6-bee0-642dc0730cbc",
     "6a0a4777-43e3-5677-9de8-71ca4b8dbcb3",
@@ -106715,6 +105266,7 @@
     "6a46c43d-e869-55dc-8cca-44b242f35854",
     "6a56acb0-a710-5d79-b4f7-753573a9793a",
     "6a7057db-45c4-5211-9e52-205dcd16fced",
+    "6a755f5d-c4e9-5649-a012-bb5b4d7938d3",
     "6a75c31e-9ed9-5be4-a58e-0e6fcae84969",
     "6a90b1c9-b61e-53d8-b354-027fa511a872",
     "6a9a28b9-7b9f-596a-963a-5ffe5636e3c4",
@@ -106722,9 +105274,11 @@
     "6ab07623-d2b2-5a40-b66c-4f209ff8e7d2",
     "6abe32bb-cfd0-59bf-b7d6-da5053c0cb3d",
     "6acc33b0-2dd7-5e17-8694-5e0a7999dd01",
+    "6accb5d2-c104-5282-8d59-6c9508188447",
     "6adf8c03-ae4b-54e4-a673-55a6f1d594eb",
     "6adfe759-198f-5a66-9312-cb2bd117fdcd",
     "6b19bf28-9c9a-5928-b5c4-ff5a4ab1fd1c",
+    "6b605472-4e7c-5860-882c-ca7371aec871",
     "6b6148b7-3681-5ad4-bede-76e70bbf38b8",
     "6b679041-fe3d-55aa-8869-c37520a8719a",
     "6b6aaaf3-3996-56be-a3af-da016e9362d0",
@@ -106788,7 +105342,9 @@
     "6ff0c2c3-7fd1-52db-926a-49c0e007522f",
     "6ff2d0d0-17a9-5ad7-b176-13359fc1e188",
     "7005d7bb-f7d3-56f4-b2c4-bc6d9a3c50c6",
+    "7014d9ad-430b-5a98-92f2-f21b3a35781d",
     "70171e3f-1618-58f0-9ebe-d07015fa637b",
+    "701c2e7a-ad0b-5954-9444-9f8691a7d757",
     "703ed34a-a6c9-514e-8f01-432ca596054b",
     "7041fa9f-c9b8-512a-a068-0cdfad520377",
     "70433ca7-270d-5e70-be7b-210aba272338",
@@ -106837,6 +105393,7 @@
     "72970565-8d80-5514-94da-98a6522ddb05",
     "7298c3cf-fa00-5f34-a499-5177291af1e7",
     "72a36569-702e-5e39-9d92-9d3cae2f03d6",
+    "72b7ebd7-2f9c-5b38-9562-4534d4c75f25",
     "72bc3238-03e0-5121-b85a-aebf605e219a",
     "72bc5d96-e18c-5346-98f6-0ef550f4b298",
     "72dc6985-7166-5caf-8d81-2d570f8a99cd",
@@ -106855,6 +105412,7 @@
     "73e45da3-ad35-559b-82e1-6bc7d6279b41",
     "73eff20f-03fb-5bc3-8cfa-719c95fab04e",
     "73f78e82-7659-5cfc-9b4e-76e700670f63",
+    "73fac310-64df-59ad-9b73-d0332c235ca3",
     "7403efc2-146f-5ff8-8fa3-9c26aab88c7b",
     "742c872f-58e4-5926-8dcf-1c236e992528",
     "744adfaf-3bf3-5338-aedc-148bb74b8946",
@@ -106881,6 +105439,7 @@
     "7640f04b-61df-5ebf-85fc-a60e630e40ed",
     "76428ae6-5650-5132-b317-e10305a619a3",
     "765da70e-981b-546e-8d51-96b1a39a4dda",
+    "7662569a-ebab-5892-89a1-f0959cc4935e",
     "7692a384-6fb3-5198-9d40-76b6bd3e3d2a",
     "7696b695-b76a-51ea-85c1-b8ddc77725e0",
     "76a005bd-17e1-59a8-9d4b-e1cc91dec08b",
@@ -106920,12 +105479,17 @@
     "78d474c3-4922-54f7-8370-e1579357a8a7",
     "78fe1714-8e77-5b0b-83ff-ce3e8ebcb468",
     "78ff2c5f-5747-5b1d-9a6a-0e0016b6f132",
+    "79015d5f-cf39-5893-8b28-ce1f6f0b1bc3",
+    "798066f5-e51d-5781-ab97-03f0c23fd71f",
+    "79843865-7ca7-5dbd-a15f-7ef21dee8e7b",
     "79873d23-6253-5bd4-9584-034989af4695",
     "7992156b-f45a-5c02-980f-12906ddf7b4f",
     "79ac7658-b249-566d-bf23-c12a050e5404",
     "79c61153-e74a-5adc-9fcf-3b92be075838",
     "79c74ef9-ad44-50e1-9d46-726a10ce509c",
     "7a504d18-a60f-5587-9d3e-815534f83f56",
+    "7a591314-290c-59b1-bba3-8794a29c9eab",
+    "7a7144a1-eaa0-5cbd-b91d-bc310588bd2a",
     "7a8f117d-fee9-5efe-9d81-dc63908aa686",
     "7a928483-478c-5a80-9c19-2c00e8874878",
     "7a9364be-d6a7-5fe7-8590-f5830b11b548",
@@ -106933,6 +105497,7 @@
     "7ac0a27d-590a-5fe2-8983-51b57b7c73dd",
     "7ad51524-53f8-5b6d-a8dd-3423b33d162a",
     "7afca726-7eb2-567c-bf0b-4962c2fd7222",
+    "7b20a382-e65d-5255-bfb1-57426c9aa8c3",
     "7b651812-4560-5806-9b4b-26c985bf2000",
     "7b75d999-70a1-5f73-8170-473d9d1ec37a",
     "7b765409-1d72-5afc-8d63-f69b0e8257a2",
@@ -106986,6 +105551,7 @@
     "7ee2db7d-5cd1-53a7-9db4-fc30125e3a20",
     "7f055b4a-8f69-5dd8-9a3b-d77b5103912d",
     "7f15de23-07c7-57ab-978c-573b3534f0d3",
+    "7f1b0920-db20-5282-97f2-f8fbf06393fb",
     "7f367e63-c00e-5f99-a583-f564dabf855c",
     "7f3afc82-51ae-5ce5-9b1c-db538ad639e2",
     "7f3c595a-e1d3-592c-9956-4960f4c96fc2",
@@ -106996,6 +105562,7 @@
     "7fa1a7c8-17e3-5493-a45a-1533669b1266",
     "7fa70517-6733-55a8-bf45-0e96a4512621",
     "7fb63b25-7e8d-54a0-b6d8-75eec7d90200",
+    "7fb96c7e-0886-54f2-9e06-a971a13f5d5b",
     "7fbdc639-8a53-51a6-93a2-0a4cb37bf6e8",
     "7fbe9658-823f-530d-9e35-13ce3edf8186",
     "7fd79d24-dcc8-5c6d-a8f4-3f0f7639c110",
@@ -107008,6 +105575,7 @@
     "807b5396-4019-5b14-94ed-5f8f9945a1cc",
     "807c663c-8325-554a-bf98-8ba42acf0cbb",
     "808073d9-ef86-5713-82a4-3b96460d33bc",
+    "80835c48-c095-5c43-aea4-fde80cadea85",
     "808f7db3-a22c-5bcc-a8eb-e266f08a824f",
     "80991a13-ff2d-50d2-a211-55a47b1b6c2e",
     "80b8deca-6176-56c0-9500-84797c398cd1",
@@ -107040,6 +105608,7 @@
     "833f92e3-d7b5-52c1-8440-cdc30cdfcbae",
     "839530e4-9b6a-548d-a842-6c7d6ab8dbe1",
     "839b074c-320b-5bd5-87a0-b0aa05d53b3c",
+    "83a985bb-d9eb-5fde-a24d-226fe3ec3f0f",
     "83b07334-6a3b-52ee-ba4e-ed71d51bee62",
     "83b09ef2-f13f-5e70-897f-6d6281644879",
     "83b78270-92a8-5674-b440-ae8a40c976e0",
@@ -107063,9 +105632,11 @@
     "84a8c5b6-3272-579d-8297-cfe585e839ee",
     "84f582e1-384c-5d56-a06c-e222c9934cad",
     "8505e5f5-369a-50ed-9e5f-3ebacf136ffa",
+    "85105510-5d7f-5b32-b6c0-b42bd8150faf",
     "851e0a57-c861-53b9-a24d-ad20cdfd9b6a",
     "852122e9-4a6c-555b-b235-fcf29ac57967",
     "85385226-5403-52cf-a66e-e362d893e901",
+    "85387cc2-5006-5a8e-bdff-51bf7764b910",
     "85435005-2dad-5245-b397-c3cf8b081b16",
     "855869b6-09c8-50ff-873a-b41f99cd96a8",
     "855c5301-15ca-5ecf-ae30-83d836373363",
@@ -107111,6 +105682,7 @@
     "8874f769-152b-5144-996e-37d9c8a72309",
     "889cf20f-dc2f-53f8-bc6e-8829ff89e5ee",
     "88a5a9e7-93ce-5f41-9eb9-fd2ed4af6890",
+    "88ba09ee-2ad4-5548-b91c-1bff0f8d768c",
     "88c48f1e-910a-5513-b28e-68675639911c",
     "88e03803-0d74-5e00-9707-409bd92bbf6d",
     "88e3924c-8e81-5a78-a70e-057c0d6e1e12",
@@ -107147,6 +105719,7 @@
     "8bb06b51-858a-56cc-ba3d-f39e11b158c1",
     "8bb68871-cc76-5e3c-a774-1fddf25d6490",
     "8bd52c49-1bf7-582a-ae14-6f3efd814be1",
+    "8bebd088-5566-5b00-aada-217c8b2d2c17",
     "8bf65c64-b95a-559d-a6f9-9dbaab1d90cf",
     "8c318a6f-e4a5-55e8-ace5-cf6819faa7c2",
     "8c60f96a-0bdb-549c-8743-4ca5ee29a77b",
@@ -107165,6 +105738,7 @@
     "8dba2164-085b-537f-9aeb-3a18b093a9e0",
     "8dbb210d-ca65-5deb-8650-d3ff4f83ac68",
     "8ddcc664-6ad8-55ab-b7e7-da2b42256abf",
+    "8e00d3cf-d723-5803-9c4c-9c4794b287aa",
     "8e2ce373-f8b1-5db4-8722-e19f12ef3eb5",
     "8e3715d1-5bc8-5fc4-bb16-0b16231aa7a0",
     "8e460f74-66d5-5b4e-963d-a823f3dcaf91",
@@ -107213,6 +105787,7 @@
     "91f872c6-92e5-5cd6-a380-a6aa41e934a6",
     "920a8703-69bd-559a-9a6a-d954644af042",
     "92148e96-ef33-539f-935a-01995c670827",
+    "9218605d-e8f3-5d99-bb0f-248f3631ded9",
     "9220250b-4b18-527b-8d99-db4643da0f94",
     "9225378c-487c-58d4-87e5-9177e4cbb5bd",
     "922580c3-3274-5dff-970c-a96b5b3619d4",
@@ -107228,6 +105803,8 @@
     "93b475cf-48e7-5c0d-94de-22a11378016a",
     "93f296c8-339c-5d4b-84ff-d5a3d2800b66",
     "9413d1fa-2a2a-5756-9a6b-60d823e3c3bc",
+    "94321721-885a-5cd1-a36a-af606ad7f8dd",
+    "94558a58-38ae-5f31-b485-831c0145c6f7",
     "948852cc-9560-5b7f-a0c3-0843e67285d0",
     "9496c5b8-dc85-5931-8a97-a7eb5f112dcb",
     "949b3eb8-6e1e-570b-a20e-e9dbfc4c8861",
@@ -107239,6 +105816,7 @@
     "94f0e394-cad6-5405-ba53-c8ba16a890b5",
     "94fc9f4b-b366-51df-8314-36221c14b314",
     "950efd3b-a7d3-5b3d-892f-f007aa92d0f8",
+    "951fe9a3-f124-5ea5-9c72-7f8d1b061f62",
     "954b4d1b-4341-50b7-903f-92635e0d83a1",
     "955c5fce-0635-54c3-a8d8-cc86bab75e2d",
     "9568964f-9ddd-55da-a09d-a5b21e7f9afe",
@@ -107266,8 +105844,11 @@
     "96f28fdd-9a9f-52df-a849-917e2ae272b4",
     "96fe800f-f990-5cf9-a617-43c6fe7f364c",
     "970b43c5-eda4-5d56-baec-164215534713",
+    "9744a1f3-b99f-57c4-b983-8673817cd24e",
+    "9770ba18-656f-52aa-9c87-0437df8e7e92",
     "97c03f68-cec5-5a1e-8e89-860eebf71170",
     "9834172c-2f9e-542f-a5c9-dab359dac4e6",
+    "9856e433-861b-5b85-abc4-e7c236796ca6",
     "98bc351b-9adb-5b44-855d-88420ecc1a2a",
     "98bc72cf-5c4c-51cd-baf3-25ac94071bec",
     "98c046c2-d25e-5bb6-b3c0-12e9a20bf1a8",
@@ -107279,11 +105860,13 @@
     "98e57c5b-ff0f-5b81-af9b-460e2e919496",
     "98eb8480-74e0-5428-8bfe-b047eb3c4533",
     "9904c2de-83ef-5922-98c4-60bcc91be14c",
+    "9906f0ea-7762-53e2-bb6c-b14f812c6781",
     "9913cc41-c914-5db1-b63d-f9bf1f06176f",
     "992683c6-5329-57f3-9cb8-1eeb4d44b2c3",
     "993aa69e-2c98-5104-a56a-3f7c444e0f6e",
     "995bab78-7031-5885-8fc5-c588b3e1ceb5",
     "99610250-afd0-52ab-a4f1-5805082c9003",
+    "99693d66-af5a-5083-9538-fbb007f4be45",
     "99e408bf-246b-5091-9e0a-325023a2558e",
     "99fdd1df-bc5b-53ee-81c7-846b31111fa3",
     "9a048b00-5b7f-5fdd-9437-2bc857e139c1",
@@ -107297,9 +105880,11 @@
     "9a62cf70-10ae-5aba-998b-29a86f96174b",
     "9a6c8df9-d941-57e3-82cd-df1c08a0e59f",
     "9a762060-26af-5a2b-9a80-591a53957945",
+    "9a9b97fc-1857-50e0-91cb-0c1b74748c59",
     "9ac84738-b81b-5e06-9b38-c5cad63d53ed",
     "9acafa51-ec1a-5b09-9f36-f654f80d7cd6",
     "9ad99c22-1a46-5c2f-9fa8-294c1ff57b03",
+    "9adc0611-4c19-5ca7-a0be-9b6aa4bfc881",
     "9b23343a-fedb-5f74-8da3-fd023a6edcb2",
     "9b26cef9-b027-584a-a699-51a4d4945e15",
     "9b2e4276-1c2b-5506-8ab8-48386c66410d",
@@ -107343,6 +105928,7 @@
     "9e07fc45-cea4-515c-9d22-45ed968e4862",
     "9e1a9d3d-b0dc-5661-9f30-476eb4e5b22e",
     "9e2055bd-84c4-563a-a784-711b33f1d283",
+    "9e74f744-502c-5dfc-87d7-826510124e25",
     "9e771451-aa07-5e11-86e9-db572bfd1b94",
     "9e9a18ed-a37a-5a72-888e-6d66f9aa7051",
     "9e9c307b-5e58-5a82-adfe-be37b28323bf",
@@ -107360,6 +105946,7 @@
     "9f9475d0-a7cc-56cb-8296-a51d61c71411",
     "9f9be45f-ef68-5f2d-9e5a-854bfea10862",
     "9f9c52c6-b178-5eb7-97b3-be65d0196c0f",
+    "9f9c9a84-30fb-5419-a8dd-77bf10b99ecf",
     "9f9e9757-0b7c-5ad5-bd80-ea812cdc2461",
     "9fa6cf2f-42ad-5763-a8bb-a866bad7a640",
     "9facae5a-f12c-561e-b43f-c7edc97be363",
@@ -107381,10 +105968,12 @@
     "a060335c-1aa5-54c6-99d3-1f25eb396d8c",
     "a07680a4-0964-548c-a087-a02b1bd9a775",
     "a08b9337-5055-5aff-85a2-93e6c0f9b18a",
+    "a09014e3-acd2-540d-ac52-b4b151d50bd2",
     "a0973937-fe76-5cbc-8c4d-3b2691754633",
     "a0abead8-5af1-54d1-8bf0-20379326c0c7",
     "a0acd469-5970-5d16-9efb-88473f8e6147",
     "a0ae1a7b-6d03-59d0-ba00-af56efc99734",
+    "a0dd6153-4dd6-51da-94a2-6aa6f99f3c41",
     "a0e69a32-accf-5e08-9482-caa95dfbdf04",
     "a0feb9b7-5bf0-5ba1-bdc0-3fbe1dc40c59",
     "a108979d-01d7-5da1-afe8-22c4aab75553",
@@ -107394,9 +105983,11 @@
     "a149711e-3191-58ab-a740-d4e0e1726793",
     "a1739ab9-c74e-59b0-bdad-ce376301e93d",
     "a1981825-bec6-5faf-beed-2f805ded783d",
+    "a1bfb26d-a6e9-5053-a825-ff842251ebd5",
     "a1c4156d-0db7-5372-b240-815ba4126c75",
     "a1cb7927-3bc7-53a9-8de1-bc7fb8656019",
     "a1d3bc13-c9fc-5d0b-a2e4-9ace1d7887e9",
+    "a1dd800a-aee3-5114-8030-4c41edf1c393",
     "a1f1803f-0b0e-5461-808f-a043f0611e41",
     "a1fd4e31-4d5b-5763-9f96-9ca43b7912d5",
     "a203b930-8493-5311-a394-d7ac244244a4",
@@ -107428,6 +106019,7 @@
     "a464b6a4-cf34-5efa-a1be-4a45fe5fd23d",
     "a4657de0-d87c-54bb-bed1-1b35b057d4a0",
     "a483341a-d33c-56fe-8e52-e459989c3222",
+    "a4846ece-83b4-504c-b522-73f01e2f86d0",
     "a48b8b85-2c84-57d6-86ac-40c39f9bfd90",
     "a4d5fe73-519d-5794-ba16-3b9e837aaeda",
     "a4dff003-fa40-4824-8750-835b246bffda",
@@ -107457,8 +106049,10 @@
     "a7210af2-2796-5759-b2fc-e88af70432eb",
     "a7323411-7843-53fe-a894-685056507a9f",
     "a73324fc-3ec3-5a34-9b1f-a22882b6d3f2",
+    "a74b1293-4b14-5446-bd70-a05785c4732b",
     "a75e0805-dc5f-534f-b7e6-32133c08943d",
     "a763a7e4-ce8b-5587-b309-69830a2877db",
+    "a764626f-642e-5fd1-befb-e748e2cefcc7",
     "a76dd341-cab4-538a-b1a0-5d6f207cef8a",
     "a7775028-a768-59e6-a17f-dff5fc056975",
     "a77bb781-bc26-5b0a-b728-82cce5237522",
@@ -107521,6 +106115,7 @@
     "ac853e19-4add-5db5-9715-0256bfd0833e",
     "ac9ab44a-1309-59b0-a94e-37b4d7b819e8",
     "acb25f71-ab42-5d2b-b12f-4d0c70ddc387",
+    "acbe14df-b59f-5fef-a3fb-f40d0110c4f6",
     "acc62bc8-de03-5940-9a35-3cf4243836d5",
     "acce21c8-a6f6-5b57-8136-a922620e498e",
     "acec1e03-ee70-5a9f-b902-3bc50398c474",
@@ -107533,6 +106128,7 @@
     "ad3e84a4-e782-5ce2-8d8d-a95b50adb785",
     "ad512541-b444-593a-8f8f-7dc585b8fe96",
     "ad5ad441-0bd1-55d3-9f03-d4019526ab49",
+    "ad876ea3-419d-562c-b77a-e68280aab23f",
     "ad88855a-2e39-5190-820e-4463a83b515c",
     "ad96b5ec-9a4d-54b3-8e5c-6de1f8474254",
     "adfbdccc-227d-5518-8f04-2db16be87d8f",
@@ -107553,6 +106149,7 @@
     "afc746bc-d3cf-5fdf-9ac8-aacaad25cae5",
     "afcb65b0-bace-5fe8-8f67-3d93a9a1608d",
     "afd5adea-2a2d-5b20-a23d-3f5000d83f86",
+    "b0057049-6673-54f5-856a-e7cc4366a318",
     "b0164890-a54c-5a53-a5cc-f2185ee3f85c",
     "b044776c-40ed-5b00-b6fe-93fb99585c91",
     "b06848fe-8373-5a82-bda0-ff838b23bbb0",
@@ -107596,6 +106193,7 @@
     "b3798e6c-fb91-5f27-837c-14168b59ebe8",
     "b38f8e95-cb78-5b9d-8a6c-21359dfd0cf7",
     "b39349ee-232c-5e22-9777-d3dccfe8328c",
+    "b3acaf5f-879b-5c93-9449-b5a2410ff078",
     "b3ad72c5-359f-545f-ab0c-482123826eae",
     "b3d84008-ae5d-5082-986f-bd66f41f294d",
     "b3e06936-ad64-555b-a6b8-c8fa7e4933f9",
@@ -107604,6 +106202,7 @@
     "b42cdca5-baf1-5eec-b722-63b1c8ba7acf",
     "b42f0d4a-9588-5f12-a364-34bd9b16a32d",
     "b43a83f6-2b21-507f-9611-81316bba461f",
+    "b43f7ee9-acc8-5c55-a9dd-2c142937859d",
     "b453ff14-19db-5185-990c-dce04b49b560",
     "b45d8e19-b24b-54d6-9bf9-0975bde97da8",
     "b45db48e-f09a-5aa6-bd77-4a9401102689",
@@ -107628,6 +106227,7 @@
     "b67a48fb-1803-5e1e-bd2b-396e30891c73",
     "b68af3ab-8624-5b1d-94df-c9e6b1c4662c",
     "b68fa81d-4622-5474-87ca-15018fa3e5fc",
+    "b6a560b6-df04-5447-85c7-c486f3f493e0",
     "b6bdc57f-3df6-57f7-abf7-e33f1f019c7e",
     "b6c6d627-9be4-5bbe-8501-98ec9deedcb3",
     "b6d8631c-73dd-585f-a0c2-5a3a6c4acc42",
@@ -107638,6 +106238,7 @@
     "b7327d1c-b099-51f3-a07a-393033e426d0",
     "b75d22ae-9a32-5d64-aee8-fb6b95d2de5b",
     "b76dabd5-914e-5d60-a5fe-979373f77f5f",
+    "b786d0ac-aa29-594f-9fee-6616594c22a6",
     "b78dfafc-8df3-53c3-af17-cafc62c7fde2",
     "b79d5960-d5af-58f5-bcd6-2dca7f9c95b7",
     "b7d30fc7-26df-5d43-95b7-80f9c686c46a",
@@ -107653,8 +106254,10 @@
     "b85a8d2b-b837-5aa9-b447-7c45b5e87edb",
     "b860faa0-e4e6-551b-bfcd-84e50ce399e0",
     "b861ed35-5e71-57e9-978a-6bffd43fa047",
+    "b864bc20-67ef-5435-abf5-996a6b6a6675",
     "b8b34c4a-da1e-5bb4-b3f2-5d4ac9f567fe",
     "b8c2c863-82fa-5772-9440-e4ab171e3ebd",
+    "b8cb2868-3c46-5d13-8025-af3cdfdf7b49",
     "b8e560de-3b26-5ce6-8c94-1b9bced9ee3c",
     "b8ea5da0-b97b-516a-8c19-ba7940c0f600",
     "b9305958-331f-5fc0-bfe1-c52246e99184",
@@ -107670,6 +106273,7 @@
     "b9b0b25a-0a2d-525e-a165-da0f8f5cca09",
     "b9ca6053-450f-5580-a8b9-61a2ab3062ad",
     "b9f04460-8f94-5303-8029-12bef7235907",
+    "b9fb9c0c-d13d-5dc0-a75f-40961f95370e",
     "ba0b3041-9a8a-5a0f-a585-5e9a92c9cb57",
     "ba145f4b-2026-5db5-8441-52e9545f68c0",
     "ba150bc7-b16b-5bc1-8071-835c8d208ff0",
@@ -107708,12 +106312,14 @@
     "bc8e0606-1227-5a55-9cab-662428afee6f",
     "bc956aad-489c-50c0-a967-15261aa19521",
     "bce414fe-64f6-5f5b-b256-723e82c586ea",
+    "bd2060a0-a17f-5f95-87fc-957e798b924b",
     "bd29425f-ca12-5033-9cf7-ae7113a0860b",
     "bd2bf14c-1437-553c-abdb-7a6545c12cf0",
     "bd580f8c-798b-585f-8cf0-44e1beb079a1",
     "bd593177-97bc-5743-a69d-1c8457221fb1",
     "bd8e70d6-5b64-5f6b-9ff6-71188f51d067",
     "bd97e46e-7869-5fa6-bcc8-53e71041f366",
+    "bda56380-5a75-5f43-85c3-0f42f99bcf90",
     "bdbbbf15-1eec-5c3d-b0bb-5f3716b0bc9a",
     "bdbf4caa-c4dd-53ef-a836-c08f07bbf0da",
     "bde3c4c5-c50d-5118-b882-c5ddfba2405d",
@@ -107749,11 +106355,13 @@
     "c0b18864-d8ec-51df-bdea-3ab8a20b247a",
     "c0b421c4-a969-5653-97f5-166d2bf14937",
     "c0b9e407-fe12-5cd9-971d-0bbe9bcee866",
+    "c0e4e25a-09e3-5432-a139-4cd4d65e581c",
     "c1205a55-6f58-59a1-8148-fc5201e31288",
     "c12996e1-6d9a-53b2-b94a-dad50f5cd4eb",
     "c129d6ea-c697-54f6-9d0a-88170548a030",
     "c12a0503-0950-59a2-b08c-8d02736dfe8a",
     "c12a2cbd-5085-518f-882f-e644796ce1cc",
+    "c1498f02-bf04-5210-9fb9-e07ac3938272",
     "c1668510-9d9f-5149-99c7-0f47d962e255",
     "c1a86679-ae1d-547c-8939-91004dd4b5c0",
     "c1b74d4e-9682-5ee8-8b97-53f16bebf7ad",
@@ -107787,6 +106395,7 @@
     "c35f0d5c-b1f2-5d8d-9ce0-c5dfbce40a7b",
     "c36307e7-9d83-5390-8d8a-d57692d74232",
     "c3bc07a9-0429-5683-904f-d7b923be65a4",
+    "c40f3b36-dc76-501d-b1a9-81898e5845db",
     "c42255f5-dffe-55f8-a107-67a448b1fb56",
     "c4256049-a9ed-5b58-9630-fcacfc69a9e3",
     "c4263514-4ed6-50ff-9401-2a8ea75c5e3e",
@@ -107794,8 +106403,10 @@
     "c457075e-54a6-5bdf-bd58-80fba74bb056",
     "c459ac18-b97e-5ba5-858c-38aaa43e1356",
     "c46e37bc-4180-5d55-ba83-8fe01ca0a139",
+    "c471beae-74ad-58f9-a4a1-f16c48d22d60",
     "c484ce9c-9791-5092-b824-d531744efcb1",
     "c48e2dbb-4dde-5c97-b75c-cc7db97fc213",
+    "c492442e-0930-578c-a6ed-64101ef16520",
     "c4a51aa2-e0de-5289-b3ed-c38d1d1c99e0",
     "c4aa5036-8587-5710-ac7e-906f8e05e5ba",
     "c4bacf76-67a9-56ca-b335-f3ece0114eb0",
@@ -107803,8 +106414,10 @@
     "c4eddbe4-f0fd-5e74-8b6d-8e68c08cc0d6",
     "c50106a4-dec1-5c5a-8ed5-89213e981ded",
     "c5033cde-6c43-5e22-bb99-502f078e9a2e",
+    "c514835d-6d23-54b9-b843-2bf283a76fcb",
     "c51e68e6-c6e0-59ee-a584-60fb896b3a97",
     "c51f2346-72ab-5697-a0bd-da0364b7b814",
+    "c523585c-9ec3-5ecd-8c89-a9875f706fea",
     "c56af97c-ffb5-5ee5-9aff-7df70f617868",
     "c575bd67-06c5-595b-a311-a682844f48b2",
     "c58a2aef-ee49-5c6d-87bc-32aa378b0659",
@@ -107845,6 +106458,7 @@
     "c9130c0a-a699-5cbf-8ac4-1796901d457f",
     "c9194ec9-d431-5eee-aca4-801d7c09af4b",
     "c919d3a2-1009-59d8-b689-d08bd52c6df6",
+    "c91c36a2-400e-587b-a984-35f8361cb2ef",
     "c962992d-d145-5f8b-b69e-d19e763b08b5",
     "c97251c5-5ea9-5b02-8a04-2e010d372be7",
     "c9a2b3b2-5328-57b2-9224-2d9fc1f0bf56",
@@ -107880,6 +106494,7 @@
     "cccd6291-6713-5f31-a18a-a6e143ef37eb",
     "ccceb0a6-51de-5a78-bf6f-cacd35058d8b",
     "ccd7c8fc-eced-5d4a-babc-b6cba205e266",
+    "cd022552-ca4e-5cb0-9708-395820a6363b",
     "cd040bd5-3ee0-507f-a965-130127cac88c",
     "cd410110-93d3-50fd-971c-965cc0ec89d7",
     "cda0693c-91a3-5537-9e8b-1851082ae335",
@@ -107913,12 +106528,14 @@
     "d02d9f99-2f9b-52c8-a079-90e97e23cc0f",
     "d055ffa0-f8cf-5010-8918-d510b09a50d5",
     "d06fd33a-cefc-5828-92be-e8aa7f7dcb24",
+    "d07a07ae-deca-5396-9410-18a8a4a6150e",
     "d080d5ca-d821-5ad4-bf10-e2d49ecacc70",
     "d09c9f9f-538b-5e43-aab7-fef004688336",
     "d0a389e9-fc19-5e20-80ae-931db512d638",
     "d0dc0abd-21cc-58c8-a92e-a0edf0998652",
     "d0de12f4-0bd0-59f3-8ae7-1f77a3391701",
     "d107b53c-0b75-50af-8040-372fbae1bafa",
+    "d1092163-e7de-570f-9cd0-7f95e892fb19",
     "d121db70-caf3-51dc-9927-b050083f9fcf",
     "d13f3622-ec80-5e71-946b-d4732d8dc106",
     "d19a7d77-2693-5e4f-bd18-b8ebda0d6a21",
@@ -107929,6 +106546,7 @@
     "d2050018-efcd-5c51-8175-0b65c96bfec2",
     "d2102e80-65b0-5e5c-8277-4e48af39c86a",
     "d21ff598-9a50-5a75-8ac2-8bb8e126e278",
+    "d22cb1a3-5519-5957-91f9-e7bcb1707061",
     "d23d924b-8d9d-5412-8c0b-21aa441e870b",
     "d23ffb93-c2bd-5022-beab-588f73ee0684",
     "d249fd40-5760-5b1e-90f5-7b3119c91343",
@@ -107996,6 +106614,7 @@
     "d68fbf03-497a-5fb1-9a10-bdd0588fa9db",
     "d6b21367-6623-58ec-b7ab-d255234814e2",
     "d6bee487-9b96-5d93-b273-4be4fd1be548",
+    "d6f3e979-d31c-508f-97ff-33c4b76080e1",
     "d6f64032-b629-5ce1-b37d-037f545ce7e4",
     "d7080fdb-17d8-5dfc-9ac7-1c8700e8cba6",
     "d742d9ff-26f2-53c5-8ff8-7b51dd980d92",
@@ -108026,6 +106645,7 @@
     "d96d9621-59ae-5b65-b798-c8de2a94964d",
     "d9769558-f441-5870-8276-5ba6fc1c861a",
     "d9801761-e4cd-5db7-837c-bc1506b5a242",
+    "d991e4e0-b25b-5b23-85eb-dd1177d13d3a",
     "d9bce81a-0f0f-5581-861d-948c0e91b30d",
     "d9d58703-b810-5eac-8322-5719bc8ee19c",
     "d9e9045c-6ae7-5654-9e62-8d854a7bfdcc",
@@ -108054,6 +106674,8 @@
     "dbbcd852-4e61-5b49-87da-c6126abc2181",
     "dbc5409a-333a-5215-ac3f-51b90b6dad04",
     "dbd9b322-3737-50a9-9994-17133f5845aa",
+    "dbdc8696-4128-5352-8dbb-f4e7bbc3ac65",
+    "dbe4abde-0b79-5c15-9447-449e42dfa949",
     "dbfa5e0c-970f-5277-a61a-93588c3ad139",
     "dc1a23d9-2834-54c5-b262-6f73d0a93356",
     "dc50fafd-f725-5c4e-9d14-9792e2709f61",
@@ -108065,6 +106687,7 @@
     "dccd966e-6bda-5cf6-ad3f-56293acc76d4",
     "dcd11807-98af-5071-93e2-4c92c680a67a",
     "dce0013a-b3ac-5db4-b937-063f7f00b830",
+    "dcff0d7e-4ea1-5d03-b5f1-26b72b43bddd",
     "dd03ef25-67ff-509a-a7c1-33872dc8ea52",
     "dd0f7f72-f095-5aeb-a3db-3917ec22ceb7",
     "dd127b90-755d-50f3-ac81-70125051fe4b",
@@ -108105,6 +106728,7 @@
     "dfa8dcf0-40bb-5d26-b621-a669c43389f7",
     "dfc2ea6b-75e3-5ad1-9c26-f19e8766bbce",
     "dfd827f5-5c7c-5be2-8e5d-b9c0799a922a",
+    "dfff7407-a777-5431-9f3b-c219cd150e8d",
     "e0067b12-8667-518d-b7ca-b4de610b034b",
     "e0159bed-df47-5f81-a274-fbfa387b5485",
     "e0200593-b20e-57ea-93b4-35300a01eeae",
@@ -108129,9 +106753,11 @@
     "e1ec44c9-7f19-5ad0-92e3-b857e52fbb90",
     "e21631dc-a418-5466-a1a6-2b29d9f4ba68",
     "e21adf00-2db3-5e3a-8972-1551b19126ef",
+    "e239427d-5084-5aa5-8a7e-66cd5f13046b",
     "e255e36e-374a-5933-aecd-e2e1f573f7e6",
     "e25b9f66-b62d-55da-8f66-72f5168fc0df",
     "e2806754-ae85-54a7-ab3a-621e5117ce99",
+    "e28c6320-ab64-536c-8340-eca56efd775f",
     "e2996d17-50ff-5949-a34b-e1f05290c8e8",
     "e2d0d374-95fe-569b-b496-38e487a772f2",
     "e2e582b8-ffa8-5eea-84f1-1cf587896dff",
@@ -108192,6 +106818,7 @@
     "e6d05dc0-82e0-55ed-8dc0-239f42f329c6",
     "e6ffa2c6-23d5-583f-b7e3-a0f813f0052a",
     "e703694e-fb75-5b8e-adc8-7b40d89cd36b",
+    "e7049ecc-391c-5435-9601-e163bf25f3bf",
     "e7405e98-52e4-5f5a-86b0-182d4bdfc5f2",
     "e755096c-bd64-5669-bf75-e551ffc69ca8",
     "e7739a4d-b0b4-58c6-b4f9-1a01f768daa5",
@@ -108255,20 +106882,24 @@
     "ecc3bd6d-1431-5cf9-a0a7-3416200cec9c",
     "ecc58888-3c56-5c8b-b639-9ed23ccc27cc",
     "ecc67af9-0917-57e2-939c-f078a05cac4f",
+    "ecc68cd4-988e-5a7b-965f-5157a6c62c0b",
     "ecefa621-b772-57db-80b7-67363cc16f67",
     "ecf7e404-a164-5a82-8ef7-f5df593fab77",
     "ed0b95f5-c58e-550f-b898-0c46fd560b7e",
+    "ed0bc4f0-5544-5efd-be41-322e2afb3b11",
     "ed2abd23-5378-5612-8ea5-386e6c31c862",
     "ed420db6-a6ea-51d0-bbeb-6496359ea365",
     "ed494d8b-78fa-5b24-80e9-43e5764c4783",
     "ed881a21-8d69-5a0e-9846-20f8c42647c1",
     "edc47b92-cf0f-5012-903f-cf3a14761583",
     "ededf6d9-c236-558e-83d9-c0ba7152359b",
+    "ee04f8af-b89f-53ca-857e-62553046e453",
     "ee103322-a4c0-586b-aa18-852d908cfb20",
     "ee31080b-bb96-5096-aa54-c67629012c78",
     "ee4eeddb-03db-52f2-86ec-ce199c255a46",
     "ee726d71-c599-5195-a4b5-09841888877a",
     "ee897572-93fb-517e-b6ad-f9f0400478ce",
+    "ee8feaa6-ae20-52bf-aaa4-99cc1dd7afa5",
     "eea6dcdc-59fd-59af-a772-a0093e1335df",
     "eeb831a7-37c2-507d-992c-ff569646df22",
     "eebdd053-6f4e-5c44-9e44-ce443f8d2a48",
@@ -108321,6 +106952,7 @@
     "f245c6ae-b5ed-5927-9774-c33cb71a7275",
     "f2532eca-b506-53bb-b5bc-4442cecf8506",
     "f263631b-296f-5f8f-b243-16ec329a1e43",
+    "f285cee3-6240-53f7-8b06-07ecba2b0cb0",
     "f297b09f-0565-56d0-8a62-5e5fc07314e7",
     "f29f99ee-fec7-5976-b4e5-1fc22ac815fb",
     "f2adb903-dfd7-536a-8c15-1d12a1bb8dd2",
@@ -108370,6 +107002,7 @@
     "f6a0cf19-f27b-57a6-96d8-91e4db4aad9b",
     "f6a5acfd-1d6a-575f-b9d8-71137dd4aee4",
     "f6b336e3-2db1-5b9f-9d01-4ce563d30b10",
+    "f6caf12c-19ef-5b65-8586-c358af2716e3",
     "f6dbbf1a-d262-52d6-a997-1f70768edc19",
     "f6f0cf14-deb0-5085-ae3d-e228e0839bd4",
     "f6f865b9-23d4-58eb-86d5-ab4911dc9c13",
@@ -108411,11 +107044,13 @@
     "fa69d5ff-cf72-5234-a1d2-5c343fa789d9",
     "fa7b5ad5-ae11-5dc8-8d89-1300fa26338a",
     "fa852adc-7582-5fa8-8337-e29ee23f0b65",
+    "fa972f5d-26ef-5b7a-8118-377cacb899fe",
     "fa9ad29b-81c1-5c66-a858-01ee48daafed",
     "faa96556-a1b7-5194-aabd-b2501ac69fd5",
     "fabf5e10-8199-5e71-a44b-61d26b785788",
     "faca9118-be5a-45ba-9c66-955e410868b0",
     "fad9f317-a1bb-5aa1-b652-4a4e780e2fa8",
+    "fada7dbc-e86f-58ca-89ef-ee50d9aa91ed",
     "faff496b-cd54-557e-9223-21d96e43f94f",
     "fb0bbceb-8bf6-56da-905f-d103f2a1a86f",
     "fb1962bc-4141-51fc-88a7-51077308ee6c",
@@ -108424,6 +107059,8 @@
     "fb608c54-532e-5316-994e-49548fec7903",
     "fba0dc02-3d6c-5752-918d-51ef54159383",
     "fbbb37e7-eb0c-549d-b2fe-44f1d00d4ddd",
+    "fbc34f10-2b5d-5808-a66b-072e64c2a55d",
+    "fbc4259b-2013-51dc-8986-a4de3d1b00cb",
     "fbd644b1-b286-531b-a994-39b6ccc9c599",
     "fbd64e34-bd01-523a-9873-ea8b086c8cfc",
     "fbe778a7-d61a-57e8-89f1-0e08a3571047",
@@ -108446,6 +107083,7 @@
     "fd76a0f8-f72c-58d1-92a7-776c9010cd2c",
     "fd8bc076-225b-5f3f-a614-3093ce4bb098",
     "fd95bb1f-e3c0-5f57-936a-8df8e78e2a3a",
+    "fdd04e62-da2b-5738-8e47-c0b911793ec8",
     "fddf9535-77bb-5569-abd0-a5e18100c4c2",
     "fde4bfd8-09ae-53a3-94a3-18dcd2724e20",
     "fdf6fc26-8377-534e-a24d-2c0d5879a350",
