@@ -1,9 +1,19 @@
 {
   "source": "RSC Chemical Science latest articles and issue inventory",
-  "collected_at": "2026-12-11T21:48:54.556Z",
+  "collected_at": "2026-12-12T21:10:40.322Z",
   "scope_start": "2026-01-01",
-  "article_count": 2138,
+  "article_count": 2139,
   "articles": [
+    {
+      "doi": "10.1039/d6sc04407g",
+      "title": "Spectroscopic Probes of the MOF Nanoparticle Interphase Region",
+      "published_date": "2026-12-12",
+      "online_published_date": "2026-12-12",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc04407g",
+      "first_collected_at": "2026-12-12T21:10:40.322Z"
+    },
     {
       "doi": "10.1039/d6sc06212a",
       "title": "Redox-controlled cyclophane formation by the bifunctional radical SAM enzyme MscB reveals an unexpected mechanism for 3-cyclophane-forming enzymes Open Access",
@@ -16315,21 +16325,21 @@
     }
   ],
   "last_issue_audit": {
-    "merged_at": "2026-12-11T21:48:54.556Z",
-    "report": "rsc-issue-audit-1797025683893.json",
+    "merged_at": "2026-12-12T21:10:40.322Z",
+    "report": "rsc-issue-audit-1797109793826.json",
     "boundary": "2026-12-11",
     "online_date_coverage_certified": false,
     "full_year_coverage_certified": false,
-    "before": 2134,
-    "candidates": 4,
+    "before": 2138,
+    "candidates": 1,
     "detail_exact": 0,
-    "new_online": 4,
+    "new_online": 1,
     "new_issue": 0,
     "updated_online": 0,
     "updated_issue": 0,
     "unchanged": 0,
     "outside_scope": 0,
     "undated": 0,
-    "after": 2138
+    "after": 2139
   }
 }
