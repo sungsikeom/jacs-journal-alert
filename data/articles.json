@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-12T20:02:23+09:00",
+  "checked_at": "2026-12-13T06:11:29+09:00",
   "journal_count": 38,
-  "new_count": 93,
-  "total_count": 44064,
+  "new_count": 13,
+  "total_count": 44081,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-12",
+  "scope_end": "2026-12-13",
   "source_mode": "publisher-with-expansion",
   "journal_groups": {
     "ACM Computing Surveys": {
@@ -167,15 +167,115 @@
   },
   "articles": [
     {
-      "doi": "10.1002/jcc.70601",
-      "title": "Metal–Ligand Bonding in Group 10 NHC ‐Based CCC Pincer Complexes: Influence of Ancillary Ligands",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-12-11",
-      "indexed_at": "2026-12-12T06:03:09Z",
-      "url": "https://doi.org/10.1002/jcc.70601",
+      "doi": "10.1039/d6sc04407g",
+      "title": "Spectroscopic Probes of the MOF Nanoparticle Interphase Region",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc04407g",
       "sources": [
-        "crossref-fallback"
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-12",
+      "issue_date": null,
+      "first_collected_at": "2026-12-12T21:10:40.322Z"
+    },
+    {
+      "doi": "10.1021/jacs.6c16710",
+      "title": "Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and Its Shunt Metabolites",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c16710",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c14529",
+      "title": "Intriguing Electronic Structures of C8 and C12 Carbon Rings",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c14529",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c12405",
+      "title": "Electron Transfer Occurs with Multiple Rates in Strongly Coupled Systems: An Atomistic Simulation of the Creutz–Taube Ion in Solution",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c12405",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c12292",
+      "title": "Molecular Spectroscopy Insights into Cryoprotection",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c12292",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03816",
+      "title": "Cleavage-Dependent Spectral Weight Constrains Bulk Charge-Order Interpretations in EuAl4",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03816",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03687",
+      "title": "Interfacial Polarization Enhanced Ultrafast Carrier Relaxation in Plasmonic Au/GaN Heterojunctions: Ab Initio Nonadiabatic Molecular Dynamics",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03687",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03524",
+      "title": "Beyond Crystal Structures: Anion Recognition and Cavity Adaptation in thio-hCB[8]",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03524",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01856",
+      "title": "Machine-Learned Solid-State 13C Chemical Shifts for Structure-Resolved Analysis of Polymer Simulations",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c01856",
+      "sources": [
+        "publisher"
       ]
     },
     {
@@ -253,6 +353,18 @@
         "publisher-expansion"
       ],
       "article_type": "Perspective"
+    },
+    {
+      "doi": "10.1038/s41928-026-01745-7",
+      "title": "Memristors based on strained CuInP2S6 ferroionic nanoscale junctions",
+      "journal": "Nature Electronics",
+      "journal_short": "Nature Electronics",
+      "published_date": "2026-12-11",
+      "url": "https://doi.org/10.1038/s41928-026-01745-7",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41565-026-02355-2",
@@ -495,6 +607,18 @@
       ]
     },
     {
+      "doi": "10.1021/jacs.6c14214",
+      "title": "Steric Protection Enabled Air-Stable α-Amide/Ester Radicals: Concise Synthesis, Broad Scope and Luminescent Behavior",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-11",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c14214",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
       "doi": "10.1021/jacs.6c06885",
       "title": "Three-Dimensional Mapping of Metal–Oxygen Coordination Environments in Mn3O4 Nanoparticle Catalysts",
       "journal": "Journal of the American Chemical Society",
@@ -502,6 +626,18 @@
       "published_date": "2026-12-11",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/jacs.6c06885",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c06128",
+      "title": "Seed-Directed Recruitment and Pathway Control in Minimal Peptide Assemblies",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-11",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c06128",
       "sources": [
         "acs"
       ]
@@ -639,6 +775,18 @@
       ]
     },
     {
+      "doi": "10.1021/acs.jcim.6c03319",
+      "title": "Generation-Augmented Self-Training Framework for Anti-TNBC Activity Prediction with Imbalanced Data",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-11",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c03319",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
       "doi": "10.1021/acs.jcim.6c02923",
       "title": "Coarse-Grained Neural Network Potentials for P3HT in Solution: Capturing Local Structure, Chain Conformation, and Early-Stage Aggregation Dynamics",
       "journal": "Journal of Chemical Information and Modeling",
@@ -658,6 +806,18 @@
       "published_date": "2026-12-11",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/acs.jcim.6c02581",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70601",
+      "title": "Metal–Ligand Bonding in Group 10 NHC-Based CCC Pincer Complexes: Influence of Ancillary Ligands",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-11",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/jcc.70601",
       "sources": [
         "publisher"
       ]
@@ -812,6 +972,50 @@
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-11",
       "url": "https://doi.org/10.1002/adma.76090",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76089",
+      "title": "Molecularly Encoded Thermochromic Pathways in Polymeric Photonic Films",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-11",
+      "url": "https://doi.org/10.1002/adma.76089",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76085",
+      "title": "Wearable Electrofluidic Biosensing System for Real‐Time Quantitation and Adaptive Stratification of Fluctuating Trace Sweat Antibodies",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-11",
+      "url": "https://doi.org/10.1002/adma.76085",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76082",
+      "title": "Incorporating Spiropyran into Main Chain of Liquid Crystal Elastomers toward Photoinduced Rapidly Reprogrammable Shape Morphing of Actuators",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-11",
+      "url": "https://doi.org/10.1002/adma.76082",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76070",
+      "title": "Yarn‐Level Engineering of Industrially Weavable MXene‐Based Architected Textile for High‐Performance Terahertz Absorption",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-11",
+      "url": "https://doi.org/10.1002/adma.76070",
       "sources": [
         "publisher-expansion"
       ]
@@ -4062,17 +4266,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.76047",
-      "title": "Mitochondria‑Super‑Enriched Extracellular Vesicle Microspheres for Osteoarthritis Therapy",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-12-09",
-      "url": "https://doi.org/10.1002/adma.76047",
-      "sources": [
-        "publisher-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.76045",
       "title": "Bonding Signatures of Incipient Electron Localization in Topological Chiral Semimetals Near the Metal–Insulator Transition",
       "journal": "Advanced Materials",
@@ -6135,6 +6328,17 @@
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-08",
       "url": "https://doi.org/10.1002/adma.76048",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76047",
+      "title": "Mitochondria‑Super‑Enriched Extracellular Vesicle Microspheres for Osteoarthritis Therapy",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-08",
+      "url": "https://doi.org/10.1002/adma.76047",
       "sources": [
         "publisher-expansion"
       ]
@@ -546171,98 +546375,18 @@
     }
   ],
   "new_dois": [
-    "10.1002/jcc.70601",
+    "10.1039/d6sc04407g",
+    "10.1021/jacs.6c16710",
+    "10.1021/jacs.6c14529",
+    "10.1021/jacs.6c12405",
+    "10.1021/jacs.6c12292",
+    "10.1021/acs.jpclett.6c03816",
+    "10.1021/acs.jpclett.6c03687",
+    "10.1021/acs.jpclett.6c03524",
+    "10.1021/acs.jctc.6c01856",
     "10.1039/d6sc08106a",
     "10.1039/d6sc07851f",
     "10.1039/d6sc07424c",
-    "10.1039/d6sc06212a",
-    "10.1038/s44286-026-00484-y",
-    "10.1038/s41565-026-02355-2",
-    "10.1038/s41557-026-02299-z",
-    "10.1038/s41557-026-02295-3",
-    "10.1021/jacs.6c23315",
-    "10.1021/jacs.6c22069",
-    "10.1021/jacs.6c22020",
-    "10.1021/jacs.6c21994",
-    "10.1021/jacs.6c21069",
-    "10.1021/jacs.6c21037",
-    "10.1021/jacs.6c20913",
-    "10.1021/jacs.6c20665",
-    "10.1021/jacs.6c19738",
-    "10.1021/jacs.6c19728",
-    "10.1021/jacs.6c18639",
-    "10.1021/jacs.6c18363",
-    "10.1021/jacs.6c18106",
-    "10.1021/jacs.6c18087",
-    "10.1021/jacs.6c17905",
-    "10.1021/jacs.6c17586",
-    "10.1021/jacs.6c17152",
-    "10.1021/jacs.6c06885",
-    "10.1021/acs.jpclett.6c03740",
-    "10.1021/acs.jpclett.6c03532",
-    "10.1021/acs.jpclett.6c03495",
-    "10.1021/acs.jpclett.6c03361",
-    "10.1021/acs.jpclett.6c03276",
-    "10.1021/acs.jpclett.6c03249",
-    "10.1021/acs.jpclett.6c02247",
-    "10.1021/acs.jctc.6c02221",
-    "10.1021/acs.jctc.6c01889",
-    "10.1021/acs.jctc.6c00888",
-    "10.1021/acs.jcim.6c04163",
-    "10.1021/acs.jcim.6c02923",
-    "10.1021/acs.jcim.6c02581",
-    "10.1002/anie.anie-26-23269",
-    "10.1002/anie.9542805",
-    "10.1002/anie.9181872",
-    "10.1002/anie.7092575",
-    "10.1002/anie.3875027",
-    "10.1002/anie.3050517",
-    "10.1002/anie.2462540",
-    "10.1002/anie.2190580",
-    "10.1002/anie.1683319",
-    "10.1002/anie.1395590",
-    "10.1002/anie.1169367",
-    "10.1002/adma.76131",
-    "10.1002/adma.76090",
-    "10.1002/adma.76022",
-    "10.1039/d6sc07860e",
-    "10.1039/d6sc07267d",
-    "10.1039/d6sc07094a",
-    "10.1039/d6sc06888j",
-    "10.1039/d6sc90214f",
-    "10.1039/d6sc07398k",
-    "10.1039/d6sc07280a",
-    "10.1039/d6sc07210k",
-    "10.1039/d6sc07196a",
-    "10.1039/d6sc07023j",
-    "10.1039/d6sc06998c",
-    "10.1039/d6sc06967c",
-    "10.1039/d6sc06885e",
-    "10.1039/d6sc06730a",
-    "10.1039/d6sc06722k",
-    "10.1039/d6sc06692e",
-    "10.1039/d6sc06688g",
-    "10.1039/d6sc06678j",
-    "10.1039/d6sc06552j",
-    "10.1039/d6sc06455h",
-    "10.1039/d6sc06370e",
-    "10.1039/d6sc06309h",
-    "10.1039/d6sc06298a",
-    "10.1039/d6sc06149d",
-    "10.1039/d6sc05985f",
-    "10.1039/d6sc05974k",
-    "10.1039/d6sc05964c",
-    "10.1039/d6sc05931g",
-    "10.1039/d6sc05841h",
-    "10.1039/d6sc05797g",
-    "10.1039/d6sc05627j",
-    "10.1039/d6sc05417j",
-    "10.1039/d6sc05400e",
-    "10.1039/d6sc05377g",
-    "10.1039/d6sc05302e",
-    "10.1039/d6sc05227d",
-    "10.1039/d6sc04846c",
-    "10.1039/d6sc04573a",
-    "10.1039/d6sc04444a"
+    "10.1039/d6sc06212a"
   ]
 }
