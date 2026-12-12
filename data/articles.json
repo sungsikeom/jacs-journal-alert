@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-12T07:26:04+09:00",
+  "checked_at": "2026-12-12T19:39:11+09:00",
   "journal_count": 38,
-  "new_count": 81,
-  "total_count": 43999,
+  "new_count": 82,
+  "total_count": 44000,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -166,6 +166,18 @@
     }
   },
   "articles": [
+    {
+      "doi": "10.1002/jcc.70601",
+      "title": "Metal–Ligand Bonding in Group 10 NHC ‐Based CCC Pincer Complexes: Influence of Ancillary Ligands",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-11",
+      "indexed_at": "2026-12-12T06:03:09Z",
+      "url": "https://doi.org/10.1002/jcc.70601",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
     {
       "doi": "10.1039/d6sc08106a",
       "title": "Radical Brook Rearrangement-Mediated Spirolactonization Open Access",
@@ -545391,6 +545403,7 @@
     }
   ],
   "new_dois": [
+    "10.1002/jcc.70601",
     "10.1039/d6sc08106a",
     "10.1039/d6sc07851f",
     "10.1039/d6sc07424c",
