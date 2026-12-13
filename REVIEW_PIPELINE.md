@@ -74,3 +74,52 @@ requires retrieving and testing the current production source first.
 
 Unreadable abstracts and uncertain dates remain in `pending` with per-source
 errors. They are not replaced by search snippets or speculative reviews.
+
+## General article summaries
+
+`scripts/summarize_articles.py` supplies separate static summaries for papers
+outside the personal interest review policy. It does not call the comments API,
+post comments, change personal classifications, or modify `review-state.json`
+and its original baseline. Existing verified reviews and summaries are reused.
+
+The default run considers the latest 50 articles with exact, nonfuture publication
+dates and attempts at most 10 missing summaries. `--latest` is limited to 500;
+`--limit` is limited to 50. Zero and unlimited runs are rejected. Unknown dates,
+issue-date substitutes with `date_note`, and future publication dates are excluded.
+
+```powershell
+# Read-only candidate list: no source requests, model calls, or file writes.
+python scripts/summarize_articles.py --latest 50 --limit 20 --plan
+
+# Verify public sources without generating or publishing anything.
+python scripts/summarize_articles.py --latest 50 --limit 20 --prepare-only --export-evidence
+
+# Generate only from those prepared sources, with no new source requests.
+python scripts/summarize_articles.py --latest 50 --limit 20 --cached-only
+
+# Alternatively validate prepared JSON results without invoking a model.
+python scripts/summarize_articles.py --latest 50 --limit 20 --cached-only --import-results diagnostics/paper-summaries/generated.json
+```
+
+DOI, title, complete abstract, source domain, source digest and verification time
+are rechecked before generation. The existing Korean five-section validator also
+rejects numerical claims absent from the source. Every article is summarized
+regardless of personal interest classification. Generation uses batches of at
+most five; each valid summary is checkpointed individually. Failed attempts use
+backoff, and `--retry-now` bypasses only that delay, not evidence checks.
+Imported results use the existing model schema (`items` list with DOI,
+classification, supporting evidence and five-section `review`). They must match
+all selected prepared DOIs exactly. The entire imported batch and its cached
+sources are validated before the first public write; this mode cannot make a
+source request or invoke a model.
+
+Public output is `data/paper_summaries.json`, with `version: 1` and DOI-keyed
+`items`. Each item has `title`, `review` (the five Korean sections), `source_url`,
+`source_kind`, `abstract_sha256`, `verified_at`, `abstract_quality`, `reviewed_at`,
+`generated_by: "journal-pulse-summary-v1"`, `basis: "abstract"`, and
+`status: "source_verified"`. This status describes the source verification; the
+generated text remains an AI summary of the abstract, not full-paper review.
+Full abstracts, errors, retry state and optional evidence exports stay in ignored
+`diagnostics/paper-summaries/`. The original private abstract cache may be read
+but is never changed by this script. The static site build exports only validated
+summary text and provenance, not the private source or checkpoint files.

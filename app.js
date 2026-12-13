@@ -47,7 +47,7 @@ const journalCategoryLabels = {
 let journalNames = [];
 let journalMetadata = {};
 let journalGroupMode = 'publisher';
-const publicationCutoff = article => article.journal_short === 'JACS' ? '2025-01-01' : '2026-01-01';
+const publicationCutoff = article => payload.journal_scope_starts?.[article.journal_short] || payload.scope_start || '2026-01-01';
 const pageSize = 50;
 const PROFILE_KEY = 'journalPulseProfile:v1';
 const PROFILE_STATE_PREFIX = 'journalPulseState:v1:';
@@ -74,6 +74,27 @@ let profileStateSyncPromise = null;
 let profileStateSyncProfileId = null;
 let activeSaveDoi = null;
 let activeSavedGroup = 'all';
+const dataStore = new JournalPulseData.Store('./');
+const articleIndex = new Map();
+const commentLoads = new Map();
+const commentErrors = new Map();
+const loadedCommentDois = new Set();
+const openCommentDois = new Set();
+const commentDrafts = new Map();
+const openSummaryDois = new Set();
+const summaryDetails = new Map();
+let commentGeneration = 0;
+let bootstrapData = null;
+let newDois = new Set();
+let catalogGeneration = 0;
+let catalogKey = '';
+let catalogComplete = false;
+let catalogLoading = false;
+let catalogError = '';
+let refreshing = false;
+let renderedProfileId = null;
+const connectionMessage = document.querySelector('#connection-message');
+const retryConnection = document.querySelector('#retry-connection');
 
 const escapeHtml = value => String(value ?? '').replace(/[&<>'"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char]));
 const journalDisplayName = value => ({ 'Nat Commun': 'Nat Commun', 'J. Comput. Chem.': 'JCC', 'Angew. Chem. Int. Ed.': 'Angew.' }[value] || value);
@@ -98,11 +119,11 @@ const aiSettingsButton = document.querySelector('#ai-settings-button');
 const AI_HEADINGS = ['요약 및 설명', '문제, 그게 왜 문제인지', '해결방안', '결과', '결과에 대한 해석'];
 
 function aiSettings() {
-  if (!activeProfile) return {review: false, interest: false};
+  if (!activeProfile) return {review: true, interest: false};
   try {
     const saved = JSON.parse(localStorage.getItem(AI_SETTINGS_PREFIX + normalizeProfileId(activeProfile.name)) || '{}');
-    return {review: saved.review === true, interest: saved.interest === true};
-  } catch { return {review: false, interest: false}; }
+    return {review: saved.review !== false, interest: saved.interest === true};
+  } catch { return {review: true, interest: false}; }
 }
 function saveAISettings() {
   if (!activeProfile) return;
@@ -111,27 +132,29 @@ function saveAISettings() {
   render(search.value);
 }
 function updateAISettingsButton() {
-  aiSettingsButton.textContent = aiSettings().review ? '설정 · AI 리뷰 ON' : '설정 · AI 리뷰 OFF';
+  aiSettingsButton.textContent = aiSettings().review ? '설정 · 논문 요약 ON' : '설정 · 논문 요약 OFF';
 }
 function updateAIStatus() {
   const r = aiFeed.last_run;
   document.querySelector('#ai-review-status').textContent = r
-    ? '최근 리뷰 점검: ' + new Date(r.at).toLocaleString('ko-KR') + ' · 생성 ' + r.reviews + '편 · 보류 ' + r.pending + '편 · 오류 ' + (r.failed || []).length + '건'
-    : aiFeedAvailable ? '아직 자동 리뷰 실행 기록이 없습니다.' : '자동 리뷰 데이터를 불러오지 못했습니다.';
+    ? '제공 중인 요약 ' + (bootstrapData?.review_meta?.summary_count || 0).toLocaleString('ko-KR') + '편 · 최근 자동 점검 ' + new Date(r.at).toLocaleString('ko-KR') + ' · 보류 ' + r.pending + '편'
+    : aiFeedAvailable ? '제공 중인 요약 ' + (bootstrapData?.review_meta?.summary_count || 0).toLocaleString('ko-KR') + '편' : '논문 데이터를 불러오고 있습니다.';
 }
-function aiArticleMarkup(article, comments) {
-  if (!sharedCommentsReady) return '';
+function aiArticleMarkup(article) {
   const settings = aiSettings();
   const entry = aiFeed.items?.[String(article.doi).toLowerCase()];
-  if (!entry) return '';
   const manual = Boolean(profileState.interesting?.[article.doi] || profileState.notInteresting?.[article.doi]);
-  const classification = settings.interest && !manual
+  const classification = settings.interest && entry && !manual
     ? '<p class="ai-classification">' + (entry.interesting ? 'AI 관심 분야 · ' + escapeHtml((entry.categories || []).join(', ')) : 'AI 분류 · 관심 분야 아님') + '</p>'
     : '';
-  const review = settings.review && entry.review && !commentsFor(article.doi).length
-    ? '<details class="ai-review"><summary>AI 간단 리뷰 · 검증된 초록 기반</summary>' + AI_HEADINGS.map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(entry.review[h]) + '</p></section>').join('') + '<p class="ai-review-note">AI 생성 리뷰 · <a href="' + escapeHtml(entry.source_url) + '" target="_blank" rel="noopener noreferrer">초록 출처</a></p></details>'
-    : '';
-  return classification + review;
+  if (!settings.review) return classification;
+  if (!article.summary) {
+    const status = article.summary_status === 'pending' ? '초록·발행 정보 확인이 필요해 요약이 보류되어 있습니다.' : '아직 제공된 요약이 없습니다.';
+    return classification + '<p class="summary-unavailable">' + status + '</p>';
+  }
+  const detail = summaryDetails.get(article.doi);
+  const sections = detail ? AI_HEADINGS.map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(detail.review[h]) + '</p></section>').join('') : '<p class="summary-detail-status" role="status">상세 요약을 불러오고 있습니다…</p>';
+  return classification + '<section class="paper-summary" data-doi="' + escapeHtml(article.doi) + '"><div class="summary-heading"><strong>논문 요약</strong><span>AI · 검증된 초록 기반</span></div><p class="summary-preview">' + escapeHtml(article.summary.preview) + '</p><a class="summary-source" href="' + escapeHtml(article.summary.source_url) + '" target="_blank" rel="noopener noreferrer">초록 출처 확인 ↗</a><details class="summary-details" data-doi="' + escapeHtml(article.doi) + '"' + (openSummaryDois.has(article.doi) ? ' open' : '') + '><summary>연구 배경·방법·결과 자세히 보기</summary><div class="summary-detail-body">' + sections + '</div><p class="ai-review-note">초록에 근거한 AI 요약입니다. 논문 전체의 검토를 대신하지 않습니다.</p></details></section>';
 }
 aiSettingsButton.addEventListener('click', () => {
   if (!activeProfile) return;
@@ -146,13 +169,6 @@ aiReviewCheckbox.addEventListener('change', saveAISettings);
 aiInterestCheckbox.addEventListener('change', saveAISettings);
 document.querySelector('#ai-settings-close').addEventListener('click', () => aiSettingsDialog.close());
 document.querySelector('#ai-settings-done').addEventListener('click', () => aiSettingsDialog.close());
-fetch('./data/ai_reviews.json', {cache: 'no-store'})
-  .then(r => { if (!r.ok) throw new Error('AI feed unavailable'); return r.json(); })
-  .then(data => {
-    if (data.version !== 1 || !data.items || typeof data.items !== 'object') throw new Error('Invalid AI feed');
-    aiFeed = data; aiFeedAvailable = true; updateAIStatus(); render(search.value);
-  })
-  .catch(() => { aiFeedAvailable = false; updateAIStatus(); });
 
 function profileAuthor(value) {
   let hash = 2166136261;
@@ -225,32 +241,35 @@ function commentsFor(doi) {
   return sharedComments[String(doi || '').toLowerCase()] || [];
 }
 
-async function commentRequest(method = 'GET', body = null, owner = commentOwnerCredential()) {
+async function commentRequest(method = 'GET', body = null, owner = commentOwnerCredential(), doi = null) {
   const headers = {};
   if (body) headers['Content-Type'] = 'application/json';
   if (owner) headers['X-Comment-Owner'] = owner;
-  const response = await fetch(COMMENTS_API_URL, {
+  const url = new URL(COMMENTS_API_URL);
+  if (method === 'GET') {
+    if (!doi) throw new Error('댓글을 읽을 논문을 선택해 주세요.');
+    url.searchParams.set('doi', doi);
+  }
+  return JournalPulseData.requestJSON(url.href, {
     method,
     headers,
     body: body ? JSON.stringify(body) : null,
+    timeoutMs: 9000,
+    retries: 1,
   });
-  const data = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(data.error || '댓글 서버에 연결하지 못했습니다.');
-  return data;
 }
 
 async function profileStateRequest(method = 'GET', body = null, owner = commentOwnerCredential()) {
   const headers = {};
   if (body) headers['Content-Type'] = 'application/json';
   if (owner) headers['X-Profile-Owner'] = owner;
-  const response = await fetch(PROFILE_STATE_API_URL, {
+  return JournalPulseData.requestJSON(PROFILE_STATE_API_URL, {
     method,
     headers,
     body: body ? JSON.stringify(body) : null,
+    timeoutMs: 9000,
+    retries: 1,
   });
-  const data = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(data.error || '프로필 설정 서버에 연결하지 못했습니다.');
-  return data;
 }
 
 function profileStatePayload() {
@@ -378,6 +397,13 @@ async function migrateCommentOwnership() {
 }
 
 async function syncSharedComments() {
+  const generation = ++commentGeneration;
+  sharedComments = {};
+  loadedCommentDois.clear();
+  commentLoads.clear();
+  commentErrors.clear();
+  openCommentDois.clear();
+  commentDrafts.clear();
   sharedCommentsReady = false;
   try {
     await migrateCommentOwnership();
@@ -385,17 +411,43 @@ async function syncSharedComments() {
     console.error('Comment ownership migration unavailable:', error);
   }
   try {
-    let data = await commentRequest();
-    indexSharedComments(data.comments);
-    if (await migrateLocalComments()) {
-      data = await commentRequest();
-      indexSharedComments(data.comments);
-    }
+    if (generation !== commentGeneration) return;
+    await migrateLocalComments();
+    if (generation !== commentGeneration) return;
     sharedCommentsReady = true;
   } catch (error) {
     console.error('Shared comments unavailable:', error);
   }
-  render(search.value);
+  if (generation === commentGeneration) render(search.value);
+}
+
+async function loadArticleComments(doi, refresh = false) {
+  const key = doi.toLowerCase();
+  if (!refresh && loadedCommentDois.has(key)) return;
+  if (commentLoads.has(key)) return commentLoads.get(key);
+  const generation = commentGeneration;
+  const owner = commentOwnerCredential();
+  commentErrors.delete(key);
+  const promise = (async () => {
+    try {
+      const data = await commentRequest('GET', null, owner, key);
+      if (generation !== commentGeneration) return;
+      if (!Array.isArray(data.comments) || data.comments.some(row => String(row.doi).toLowerCase() !== key)) {
+        throw new Error('이 논문의 댓글을 확인하지 못했습니다.');
+      }
+      sharedComments[key] = data.comments;
+      loadedCommentDois.add(key);
+    } catch (error) {
+      if (generation === commentGeneration) commentErrors.set(key, error.message);
+    } finally {
+      if (generation === commentGeneration) {
+        commentLoads.delete(key);
+        render(search.value);
+      }
+    }
+  })();
+  commentLoads.set(key, promise);
+  return promise;
 }
 
 function savedGroupById(id) {
@@ -407,11 +459,10 @@ function updateSavedCount() {
 }
 
 function savedArticlesFor(groupId = 'all') {
-  const articlesByDoi = new Map(payload.articles.map(article => [String(article.doi).toLowerCase(), article]));
   return Object.entries(profileState.saved || {})
     .filter(([, savedGroupId]) => groupId === 'all' || savedGroupId === groupId)
     .map(([doi, savedGroupId]) => ({
-      article: articlesByDoi.get(doi.toLowerCase()) || { doi, title: doi, url: `https://doi.org/${doi}`, journal_short: '저장됨', published_date: '' },
+      article: articleIndex.get(doi.toLowerCase()) || { doi, title: doi, url: `https://doi.org/${doi}`, journal_short: '저장됨', published_date: '' },
       savedGroupId,
     }))
     .sort((a, b) => articleSortDate(b.article).localeCompare(articleSortDate(a.article)) || String(a.article.title).localeCompare(String(b.article.title)));
@@ -466,7 +517,7 @@ function renderSaveGroupOptions() {
 }
 
 function openSaveDialog(doi) {
-  const article = payload.articles.find(item => String(item.doi).toLowerCase() === String(doi).toLowerCase());
+  const article = articleIndex.get(String(doi).toLowerCase());
   if (!article) return;
   activeSaveDoi = article.doi;
   saveArticleTitle.textContent = article.title;
@@ -488,46 +539,205 @@ function closeSaveDialog() {
   saveFeedback.textContent = '';
 }
 
+function setArticleRows(rows) {
+  const prepared = rows.map(article => ({ ...article,
+    _search: `${article.title} ${article.doi}`.toLocaleLowerCase(),
+    _sortDate: articleSortDate(article),
+  })).sort((a, b) => b._sortDate.localeCompare(a._sortDate) || b.doi.localeCompare(a.doi));
+  for (const article of prepared) articleIndex.set(article.doi.toLowerCase(), article);
+  payload = { ...bootstrapData, articles: prepared };
+  aiFeed.items = Object.fromEntries(prepared.filter(article => article.ai).map(article => [article.doi.toLowerCase(), {
+    ...article.ai, generated_by: 'journal-pulse-ai-v2',
+  }]));
+}
+
+function currentDataset() {
+  const journals = [...activeJournals].sort();
+  const latest = !search.value.trim() && !journals.length && activeYear === 'all' && activeMonth === 'all'
+    && activeFilter === 'all' && visibleCount <= (bootstrapData?.articles.length || pageSize);
+  return { key: latest ? 'latest' : activeFilter === 'summary' ? 'summary' : JSON.stringify([journals, activeYear]),
+    latest, journals, year: activeYear, summaries: activeFilter === 'summary' };
+}
+
+async function refreshArticles(force = false) {
+  if (!bootstrapData) { render(search.value); return; }
+  const spec = currentDataset();
+  if (!force && catalogKey === spec.key && !catalogError && !catalogLoading) { render(search.value); return; }
+  const generation = ++catalogGeneration;
+  catalogError = '';
+  if (spec.latest) {
+    setArticleRows(bootstrapData.articles);
+    catalogKey = 'latest';
+    catalogComplete = bootstrapData.articles.length >= bootstrapData.total_count;
+    catalogLoading = false;
+    render(search.value);
+    return;
+  }
+  catalogLoading = true;
+  catalogComplete = false;
+  render(search.value);
+  try {
+    const rows = await dataStore.catalog(spec);
+    if (generation !== catalogGeneration) return;
+    setArticleRows(rows);
+    catalogKey = spec.key;
+    catalogComplete = true;
+  } catch (error) {
+    if (generation !== catalogGeneration) return;
+    catalogError = error.message;
+    retryConnection.hidden = false;
+  } finally {
+    if (generation === catalogGeneration) {
+      catalogLoading = false;
+      render(search.value);
+    }
+  }
+}
+
+function applyBootstrap(data) {
+  const changed = bootstrapData?.catalog?.path !== data.catalog.path;
+  bootstrapData = data;
+  newDois = new Set(data.new_dois || []);
+  journalNames = Object.keys(data.journal_counts);
+  journalMetadata = data.journal_groups || {};
+  yearFilter.innerHTML = '<option value="all">모든 연도</option>' + data.years.map(year => `<option value="${escapeHtml(year)}">${escapeHtml(year)}년</option>`).join('');
+  if (data.years.map(String).includes(activeYear)) yearFilter.value = activeYear;
+  else activeYear = yearFilter.value = 'all';
+  renderJournalGroups();
+  document.querySelector('#journal-count').textContent = journalNames.length.toLocaleString('ko-KR');
+  document.querySelector('#total-count').textContent = data.total_count.toLocaleString('ko-KR');
+  document.querySelector('#new-count').textContent = (data.new_count || 0).toLocaleString('ko-KR');
+  document.querySelector('#summary-count').textContent = (data.review_meta?.summary_count || 0).toLocaleString('ko-KR');
+  document.querySelector('#checked-at').textContent = data.checked_at ? new Date(data.checked_at).toLocaleString('ko-KR') : '확인 시각 없음';
+  aiFeed.last_run = data.review_meta?.last_run || null;
+  aiFeed.legacy_comment_ids = data.review_meta?.legacy_comment_ids || [];
+  aiFeedAvailable = true;
+  updateAIStatus();
+  if (changed) catalogKey = '';
+  // Replacing a manifest must also replace its NEW flags and summary references.
+  if (!changed && payload.articles.length) payload = { ...data, articles: payload.articles };
+  refreshArticles(changed);
+}
+
+async function loadSiteData() {
+  if (refreshing) return;
+  refreshing = true;
+  retryConnection.disabled = true;
+  connectionMessage.textContent = '최신 논문 목록을 확인하고 있습니다…';
+  try {
+    const result = await dataStore.bootstrap(data => {
+      applyBootstrap(data);
+      document.querySelector('#status-label').textContent = '저장된 목록 표시 중';
+      connectionMessage.textContent = '저장된 목록을 먼저 표시하고 최신 정보를 확인하고 있습니다.';
+    });
+    applyBootstrap(result.data);
+    document.querySelector('#status-label').textContent = result.stale ? '저장된 목록 표시 중' : '마지막 확인 완료';
+    connectionMessage.textContent = result.stale
+      ? '연결이 원활하지 않아 마지막으로 받은 목록을 표시합니다. 상단의 확인 시각을 참고해 주세요.'
+      : '최근 목록을 먼저 불러옵니다. 검색·저널 선택 시 필요한 목록을 추가로 받습니다.';
+    retryConnection.hidden = !result.stale;
+    if (catalogError) refreshArticles(true);
+  } catch (error) {
+    document.querySelector('#status-label').textContent = '연결을 확인해 주세요';
+    connectionMessage.textContent = error.message;
+    retryConnection.hidden = false;
+    catalogError = '논문 목록을 아직 불러오지 못했습니다.';
+    render(search.value);
+  } finally {
+    refreshing = false;
+    retryConnection.disabled = false;
+  }
+}
+
+function rememberDrafts() {
+  container.querySelectorAll('.comment-form').forEach(form => {
+    const text = form.querySelector('textarea').value;
+    if (text || form.dataset.editId) commentDrafts.set(form.dataset.doi, { text, editId: form.dataset.editId || '' });
+    else commentDrafts.delete(form.dataset.doi);
+  });
+}
+
+async function showSummaryDetail(details) {
+  const article = articleIndex.get(details.dataset.doi.toLowerCase());
+  if (!article?.summary || summaryDetails.has(article.doi)) return;
+  const body = details.querySelector('.summary-detail-body');
+  try {
+    const detail = await dataStore.detail(article);
+    if (!AI_HEADINGS.every(heading => typeof detail.review[heading] === 'string')) throw new Error('상세 요약 형식을 확인하지 못했습니다.');
+    summaryDetails.set(article.doi, detail);
+    if (body.isConnected) body.innerHTML = AI_HEADINGS.map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(detail.review[h]) + '</p></section>').join('');
+  } catch (error) {
+    if (body.isConnected) {
+      body.innerHTML = '<p class="summary-detail-status">' + escapeHtml(error.message) + '</p><button type="button" class="summary-retry">다시 불러오기</button>';
+      body.querySelector('button').addEventListener('click', () => showSummaryDetail(details));
+    }
+  }
+}
+
 function render(query = '') {
+  if (renderedProfileId === activeProfile?.id) rememberDrafts();
+  else commentDrafts.clear();
+  renderedProfileId = activeProfile?.id;
   updateSavedCount();
   updateAISettingsButton();
   const needle = query.trim().toLowerCase();
-  const matchingRows = [...payload.articles]
+  const matchingRows = payload.articles
     .filter(article => String(article.published_date || '') >= publicationCutoff(article))
     .filter(article => activeJournals.size === 0 || activeJournals.has(article.journal_short))
     .filter(article => activeYear === 'all' || String(article.published_date || '').slice(0, 4) === activeYear)
     .filter(article => activeMonth === 'all' || String(article.published_date || '').slice(5, 7) === activeMonth)
     .filter(article => activeFilter === 'all'
-      || (activeFilter === 'new' && payload.new_dois.includes(article.doi))
+      || (activeFilter === 'new' && newDois.has(article.doi))
+      || (activeFilter === 'summary' && Boolean(article.summary))
       || (activeFilter === 'read' && profileState.read[article.doi])
       || (activeFilter === 'interesting' && JournalPulseAI.interest(article.doi, profileState, aiSettings(), aiFeed) === true)
       || (activeFilter === 'notInteresting' && JournalPulseAI.interest(article.doi, profileState, aiSettings(), aiFeed) === false))
-    .filter(article => `${article.title} ${article.doi} ${commentsFor(article.doi).map(comment => comment.text).join(' ')}`.toLowerCase().includes(needle))
-    .sort((a, b) => articleSortDate(b).localeCompare(articleSortDate(a)) || String(b.doi || '').localeCompare(String(a.doi || '')));
+    .filter(article => !needle || article._search.includes(needle));
   const rows = matchingRows.slice(0, visibleCount);
   const selectedJournalLabels = [...activeJournals].map(journalDisplayName);
   const journalLabel = selectedJournalLabels.length ? selectedJournalLabels.join(' · ') : '모든 저널';
   document.querySelector('#list-title').textContent = selectedJournalLabels.length ? `${journalLabel} 최근 논문` : '최근 확인된 논문';
-  document.querySelector('#result-summary').textContent = `${journalLabel} · ${matchingRows.length.toLocaleString('ko-KR')}편`;
+  document.querySelector('#result-summary').textContent = catalogLoading
+    ? `${journalLabel} · 선택한 조건의 전체 목록을 불러오는 중…`
+    : catalogError ? `${catalogError} 현재 받은 목록만 표시합니다.`
+    : catalogComplete ? `${journalLabel} · ${matchingRows.length.toLocaleString('ko-KR')}편`
+    : `${journalLabel} · 최근 ${payload.articles.length.toLocaleString('ko-KR')}편 중 ${rows.length}편 표시 · 전체 ${(bootstrapData?.total_count || 0).toLocaleString('ko-KR')}편`;
   container.innerHTML = rows.map((article, index) => {
-    const isNew = payload.new_dois.includes(article.doi);
+    const isNew = newDois.has(article.doi);
     const isRead = Boolean(profileState.read[article.doi]);
     const isInteresting = Boolean(profileState.interesting[article.doi]);
     const isNotInteresting = Boolean(profileState.notInteresting?.[article.doi]);
     const savedGroup = savedGroupById(profileState.saved?.[article.doi]);
-    const comments = JournalPulseAI.visibleComments(commentsFor(article.doi), aiSettings(), aiFeed);
+    const comments = JournalPulseAI.visibleComments(commentsFor(article.doi), aiSettings(), aiFeed)
+      .filter(comment => !(article.summary && JournalPulseAI.isAIComment(comment, aiFeed)));
+    const commentsOpen = openCommentDois.has(article.doi);
+    const draft = commentDrafts.get(article.doi) || { text: '', editId: '' };
+    const commentsStatus = commentErrors.has(article.doi.toLowerCase()) ? escapeHtml(commentErrors.get(article.doi.toLowerCase()))
+      : commentLoads.has(article.doi.toLowerCase()) ? '댓글을 불러오고 있습니다…'
+      : loadedCommentDois.has(article.doi.toLowerCase()) ? (comments.length ? '' : '등록된 일반 댓글이 없습니다.') : '';
     const commentsMarkup = comments.map(comment => `<div class="comment-item${JournalPulseAI.isAIComment(comment, aiFeed) ? ' ai-generated-comment' : ''}"><p class="comment-text"><b>${JournalPulseAI.isAIComment(comment, aiFeed) ? 'AI 리뷰 · ' : ''}${escapeHtml(comment.author)}</b> ${escapeHtml(comment.text)}</p>${comment.mine ? `<div class="comment-owner-actions"><button type="button" class="comment-edit" data-doi="${escapeHtml(article.doi)}" data-comment-id="${escapeHtml(comment.id)}">수정</button><button type="button" class="comment-delete" data-doi="${escapeHtml(article.doi)}" data-comment-id="${escapeHtml(comment.id)}">삭제</button></div>` : ''}</div>`).join('');
-    return `<div class="article${isRead ? ' is-read' : ''}">
+    return `<div class="article${isRead ? ' is-read' : ''}" data-doi="${escapeHtml(article.doi)}">
       <div class="article-main"><span class="number">${String(index + 1).padStart(2, '0')}</span><div class="article-copy"><a class="article-title" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer"><h3>${escapeHtml(article.title)}${isNew ? '<span class="new-badge">NEW</span>' : ''}</h3></a><div class="meta"><span class="article-journal">${escapeHtml(journalDisplayName(article.journal_short))}</span><span>${escapeHtml(articleDateLabel(article))}</span><span class="doi">${escapeHtml(article.doi)}</span><div class="article-toolbar"><div class="article-actions"><label><input type="checkbox" class="read-toggle" data-doi="${escapeHtml(article.doi)}"${isRead ? ' checked' : ''}> 살펴봄</label><button type="button" class="interest-toggle${isInteresting ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${isInteresting}">★ 관심 있음</button><button type="button" class="not-interest-toggle${isNotInteresting ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${isNotInteresting}">관심 없음</button><button type="button" class="save-toggle${savedGroup ? ' is-active' : ''}" data-doi="${escapeHtml(article.doi)}" aria-pressed="${Boolean(savedGroup)}">${savedGroup ? `✓ 저장 · ${escapeHtml(savedGroup.name)}` : '＋ 저장'}</button></div><button type="button" class="comment-toggle" data-doi="${escapeHtml(article.doi)}">댓글${comments.length ? ` ${comments.length}` : ''}</button></div></div></div><a class="article-open" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer" aria-label="논문 열기">→</a></div>
-      <form class="comment-form is-collapsed" data-doi="${escapeHtml(article.doi)}"><span>${escapeHtml(activeProfile?.author || '익명')}</span><textarea name="comment" maxlength="5000" rows="5" placeholder="논문 요약이나 설명을 여러 줄로 남겨보세요"></textarea><button type="submit">저장</button><small class="comment-hint">최대 5,000자 · Ctrl+Enter로 저장</small><small class="comment-feedback" aria-live="polite"></small></form>
-      ${commentsMarkup}
-      ${aiArticleMarkup(article, comments)}
+      ${aiArticleMarkup(article)}
+      <div class="article-comments"${commentsOpen ? '' : ' hidden'}><p class="comments-status" role="status">${commentsStatus}</p>${commentErrors.has(article.doi.toLowerCase()) ? '<button type="button" class="comments-retry" data-doi="' + escapeHtml(article.doi) + '">댓글 다시 불러오기</button>' : ''}${commentsMarkup}</div>
+      <form class="comment-form${commentsOpen ? '' : ' is-collapsed'}" data-doi="${escapeHtml(article.doi)}"${draft.editId ? ' data-edit-id="' + escapeHtml(draft.editId) + '"' : ''}><span>${escapeHtml(activeProfile?.author || '익명')}</span><textarea name="comment" maxlength="5000" rows="5" placeholder="논문 요약이나 설명을 여러 줄로 남겨보세요">${escapeHtml(draft.text)}</textarea><button type="submit">저장</button><small class="comment-hint">최대 5,000자 · Ctrl+Enter로 저장</small><small class="comment-feedback" aria-live="polite"></small></form>
     </div>`;
   }).join('');
   container.hidden = rows.length === 0;
-  empty.hidden = rows.length !== 0;
-  loadMore.hidden = rows.length === 0 || rows.length >= matchingRows.length;
-  loadMore.textContent = `논문 더 보기 (${matchingRows.length - rows.length}편 남음)`;
+  empty.hidden = rows.length !== 0 || catalogLoading || Boolean(catalogError) || !bootstrapData;
+  loadMore.hidden = catalogLoading || Boolean(catalogError) || (catalogComplete ? rows.length >= matchingRows.length : !bootstrapData);
+  loadMore.textContent = catalogComplete ? `논문 더 보기 (${matchingRows.length - rows.length}편 남음)` : '논문 더 보기';
+  container.querySelectorAll('.summary-details').forEach(details => {
+    details.addEventListener('toggle', () => {
+      if (details.open) { openSummaryDois.add(details.dataset.doi); showSummaryDetail(details); }
+      else openSummaryDois.delete(details.dataset.doi);
+    });
+    if (details.open) showSummaryDetail(details);
+  });
+  container.querySelectorAll('.comments-retry').forEach(button => button.addEventListener('click', () => {
+    loadArticleComments(button.dataset.doi, true);
+    render(search.value);
+  }));
   container.querySelectorAll('.read-toggle').forEach(input => input.addEventListener('change', async event => {
     const currentInput = event.currentTarget;
     const doi = currentInput.dataset.doi;
@@ -623,6 +833,9 @@ function render(query = '') {
         : await commentRequest('POST', { id: crypto.randomUUID(), doi, author: activeProfile.author, text: value });
       if (editing) sharedComments[doiKey] = comments.map(comment => comment.id === editing.id ? data.comment : comment);
       else (sharedComments[doiKey] ||= []).push(data.comment);
+      currentForm.querySelector('textarea').value = '';
+      delete currentForm.dataset.editId;
+      commentDrafts.delete(doi);
       render(search.value);
     } catch (error) {
       submitButton.disabled = false;
@@ -638,14 +851,12 @@ function render(query = '') {
   container.querySelectorAll('.comment-toggle').forEach(button => button.addEventListener('click', event => {
     event.preventDefault();
     event.stopPropagation();
-    const form = container.querySelector(`.comment-form[data-doi="${CSS.escape(event.currentTarget.dataset.doi)}"]`);
+    const doi = event.currentTarget.dataset.doi;
+    const form = container.querySelector(`.comment-form[data-doi="${CSS.escape(doi)}"]`);
     if (!form) return;
-    form.classList.toggle('is-collapsed');
-    if (!form.classList.contains('is-collapsed')) {
-      delete form.dataset.editId;
-      form.querySelector('textarea').value = '';
-      form.querySelector('textarea')?.focus();
-    }
+    if (openCommentDois.has(doi)) openCommentDois.delete(doi);
+    else { openCommentDois.add(doi); loadArticleComments(doi); }
+    render(search.value);
   }));
   container.querySelectorAll('.comment-edit').forEach(button => button.addEventListener('click', event => {
     const doi = event.currentTarget.dataset.doi;
@@ -653,6 +864,7 @@ function render(query = '') {
     const form = container.querySelector(`.comment-form[data-doi="${CSS.escape(doi)}"]`);
     if (!comment || !form) return;
     form.dataset.editId = comment.id;
+    openCommentDois.add(doi);
     form.querySelector('textarea').value = comment.text;
     form.classList.remove('is-collapsed');
     form.querySelector('textarea')?.focus();
@@ -697,15 +909,26 @@ profileForm.addEventListener('submit', event => {
   ensureCommentIdentity();
   saveProfileState();
   profileGate.hidden = true;
-  render(search.value);
   syncSharedComments();
+  render(search.value);
   syncProfileState();
 });
 
-savedLibraryButton.addEventListener('click', () => {
+savedLibraryButton.addEventListener('click', async () => {
   activeSavedGroup = 'all';
   renderSavedLibrary();
   if (!savedLibraryDialog.open) savedLibraryDialog.showModal();
+  if (bootstrapData && Object.keys(profileState.saved || {}).some(doi => !articleIndex.has(doi.toLowerCase()))) {
+    const profileId = activeProfile?.id;
+    savedLibrarySummary.textContent += ' · 저장된 논문 정보를 불러오는 중…';
+    try {
+      const articles = await dataStore.catalog();
+      for (const article of articles) articleIndex.set(article.doi.toLowerCase(), article);
+      if (activeProfile?.id === profileId && savedLibraryDialog.open) renderSavedLibrary();
+    } catch {
+      if (activeProfile?.id === profileId) savedLibrarySummary.textContent += ' · 연결이 지연되어 일부 제목 대신 DOI를 표시합니다.';
+    }
+  }
 });
 savedLibraryClose.addEventListener('click', () => savedLibraryDialog.close());
 savedLibraryDialog.addEventListener('click', event => {
@@ -769,29 +992,20 @@ removeSavedArticle.addEventListener('click', async () => {
   }
 });
 
-fetch('./data/articles.json', { cache: 'no-store' })
-  .then(response => { if (!response.ok) throw new Error('Data unavailable'); return response.json(); })
-  .then(data => {
-    payload = data;
-    const years = [...new Set(data.articles.map(article => String(article.published_date || '').slice(0, 4)).filter(year => /^20\d{2}$/.test(year)))].sort().reverse();
-    yearFilter.innerHTML = '<option value="all">모든 연도</option>' + years.map(year => `<option value="${year}">${year}년</option>`).join('');
-    const journalCounts = data.articles.reduce((counts, article) => { counts[article.journal_short] = (counts[article.journal_short] || 0) + 1; return counts; }, {});
-    journalNames = Object.keys(journalCounts);
-    journalMetadata = data.journal_groups ?? {};
-    renderJournalGroups();
-    document.querySelector('#journal-count').textContent = Object.keys(journalCounts).length.toLocaleString('ko-KR');
-    document.querySelector('#total-count').textContent = (data.total_count ?? data.articles.length).toLocaleString('ko-KR');
-    document.querySelector('#new-count').textContent = (data.new_count ?? data.new_dois?.length ?? 0).toLocaleString('ko-KR');
-    document.querySelector('#status-label').textContent = '마지막 확인 완료';
-    document.querySelector('#checked-at').textContent = data.checked_at ? new Date(data.checked_at).toLocaleString('ko-KR') : '확인 시각 없음';
-    render();
-    syncSharedComments();
-    syncProfileState();
-  })
-  .catch(() => { document.querySelector('#status-label').textContent = '데이터 확인 대기 중'; document.querySelector('#checked-at').textContent = '잠시 후 다시 시도해 주세요'; render(); });
-
-search.addEventListener('input', event => { visibleCount = pageSize; render(event.target.value); });
-scopeFilterButtons.forEach(button => button.addEventListener('click', () => { activeFilter = button.dataset.filter; visibleCount = pageSize; scopeFilterButtons.forEach(item => item.classList.toggle('is-active', item === button)); render(search.value); }));
+let searchTimer;
+search.addEventListener('input', () => {
+  visibleCount = pageSize;
+  clearTimeout(searchTimer);
+  // Invalidate a previous search before its network response can be applied.
+  catalogGeneration += 1;
+  searchTimer = setTimeout(() => refreshArticles(), 180);
+});
+scopeFilterButtons.forEach(button => button.addEventListener('click', () => {
+  activeFilter = button.dataset.filter;
+  visibleCount = pageSize;
+  scopeFilterButtons.forEach(item => item.classList.toggle('is-active', item === button));
+  refreshArticles();
+}));
 function syncJournalSelection() {
   journalFilters.querySelectorAll('.journal-filter').forEach(button => {
     const selected = button.dataset.journal === 'all'
@@ -864,7 +1078,7 @@ journalFilters.addEventListener('click', event => {
   else activeJournals.add(journal);
   visibleCount = pageSize;
   syncJournalSelection();
-  render(search.value);
+  refreshArticles();
 });
 document.querySelector('#reset-filters').addEventListener('click', () => {
   search.value = '';
@@ -877,9 +1091,22 @@ document.querySelector('#reset-filters').addEventListener('click', () => {
   journalFilters.querySelector('input[name="journal-group-mode"][value="publisher"]').checked = true;
   visibleCount = pageSize;
   renderJournalGroups();
-  render();
+  refreshArticles();
 });
 
-yearFilter.addEventListener('change', event => { activeYear = event.target.value; visibleCount = pageSize; render(search.value); });
-monthFilter.addEventListener('change', event => { activeMonth = event.target.value; visibleCount = pageSize; render(search.value); });
-loadMore.addEventListener('click', () => { visibleCount += pageSize; render(search.value); });
+yearFilter.addEventListener('change', event => { activeYear = event.target.value; visibleCount = pageSize; refreshArticles(); });
+monthFilter.addEventListener('change', event => { activeMonth = event.target.value; visibleCount = pageSize; refreshArticles(); });
+loadMore.addEventListener('click', () => { visibleCount += pageSize; refreshArticles(); });
+
+retryConnection.addEventListener('click', async () => {
+  await loadSiteData();
+  if (bootstrapData) await refreshArticles(true);
+});
+window.addEventListener('online', () => { loadSiteData(); syncProfileState(); });
+window.addEventListener('offline', () => {
+  connectionMessage.textContent = '오프라인입니다. 이미 받은 논문과 요약은 계속 볼 수 있습니다.';
+  retryConnection.hidden = false;
+});
+loadSiteData();
+syncSharedComments();
+syncProfileState();

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="주요 화학·과학 저널의 논문 제목과 DOI를 매일 확인합니다.">
-  <title>Journal Pulse · Chemistry &amp; Science</title>
-  <link rel="stylesheet" href="styles.css?v=20261209-filter-reset">
+  <meta name="description" content="주요 과학 저널의 최신 논문과 출처가 확인된 한국어 요약을 살펴보세요.">
+  <title>Journal Pulse · Science &amp; Research</title>
+  <link rel="stylesheet" href="styles.css?v=20261213-fast-summary">
 </head>
 <body>
   <main>
@@ -13,7 +13,7 @@
       <div>
         <p class="eyebrow">DAILY JOURNAL MONITOR</p>
         <h1>Journal <span>Pulse</span></h1>
-        <p class="lede">주요 화학·과학 저널의 새 논문을 하루 한 번 확인합니다.</p>
+        <p class="lede">주요 과학 저널의 최신 논문과 초록에 근거한 한국어 요약을 확인합니다.</p>
       </div>
       <div class="status-card" aria-live="polite">
         <span class="status-dot"></span>
@@ -25,6 +25,11 @@
         </div>
       </div>
     </header>
+
+    <div class="connection-bar" role="status">
+      <p id="connection-message">최근 논문 목록을 불러오고 있습니다…</p>
+      <button id="retry-connection" type="button" hidden>다시 연결</button>
+    </div>
 
     <section class="journal-bar" aria-label="모니터링 저널">
       <div class="journal-list">
@@ -77,6 +82,7 @@
             <div class="filters" role="group" aria-label="논문 범위">
               <button class="filter scope-filter is-active" type="button" data-filter="all">전체</button>
               <button class="filter scope-filter" type="button" data-filter="new">신규</button>
+              <button class="filter scope-filter" type="button" data-filter="summary">요약 있는 논문 <span id="summary-count">0</span></button>
               <button class="filter scope-filter" type="button" data-filter="read">살펴봄</button>
               <button class="filter scope-filter" type="button" data-filter="interesting">관심 있음</button>
               <button class="filter scope-filter" type="button" data-filter="notInteresting">관심 없음</button>
@@ -159,11 +165,11 @@
   <dialog id="ai-settings-dialog" class="ai-settings-dialog" aria-labelledby="ai-settings-title">
     <div class="library-shell">
       <header class="dialog-heading">
-        <div><p class="eyebrow">AI REVIEW SETTINGS</p><h2 id="ai-settings-title">AI 논문 리뷰 설정</h2></div>
+        <div><p class="eyebrow">PAPER SUMMARY SETTINGS</p><h2 id="ai-settings-title">논문 요약 설정</h2></div>
         <button id="ai-settings-close" class="dialog-close" type="button" aria-label="설정 닫기">×</button>
       </header>
       <p id="ai-settings-profile" class="dialog-summary"></p>
-      <label class="ai-setting-row"><input id="ai-show-review" type="checkbox"> AI 간단 리뷰 표시</label>
+      <label class="ai-setting-row"><input id="ai-show-review" type="checkbox"> 초록 기반 AI 논문 요약 표시</label>
       <label class="ai-setting-row"><input id="ai-show-interest" type="checkbox"> AI 관심 분야 분류 표시</label>
       <p class="dialog-summary">설정은 현재 브라우저의 아이디별로 저장됩니다. OFF는 표시만 숨기며, 기존 댓글과 관심·저장·살펴봄 기록은 변경하지 않습니다.</p>
       <p id="ai-review-status" class="dialog-summary" aria-live="polite"></p>
@@ -171,7 +177,8 @@
     </div>
   </dialog>
   <footer>Independent literature alert · Metadata from publisher pages and Crossref · Not affiliated with the monitored publishers</footer>
-  <script src="ai-policy.js?v=20261208-ai3"></script>
-  <script src="app.js?v=20261209-filter-reset"></script>
+  <script src="ai-policy.js?v=20261213-fast-summary"></script>
+  <script src="data-client.js?v=20261213-fast-summary"></script>
+  <script src="app.js?v=20261213-fast-summary"></script>
 </body>
 </html>

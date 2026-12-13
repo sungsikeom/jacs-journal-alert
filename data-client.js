@@ -1,0 +1,177 @@
+// Public, versioned site data only. Profile state and comments are never cached here.
+(function (root) {
+  'use strict';
+  const CACHE_NAME = 'journal-pulse-public-v1';
+  const MAX_CACHE_FILES = 180;
+  const MAX_CACHE_BYTES = 40 * 1024 * 1024;
+  const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+  async function requestJSON(url, options = {}) {
+    const { timeoutMs = 9000, retries = 1, signal, ...init } = options;
+    const attempts = (init.method || 'GET').toUpperCase() === 'GET' ? retries + 1 : 1;
+    for (let attempt = 0; attempt < attempts; attempt += 1) {
+      const controller = new AbortController();
+      let timedOut = false;
+      const abort = () => controller.abort();
+      if (signal?.aborted) abort();
+      signal?.addEventListener('abort', abort, { once: true });
+      const timer = setTimeout(() => { timedOut = true; controller.abort(); }, timeoutMs);
+      try {
+        const response = await fetch(url, { ...init, signal: controller.signal });
+        if (!response.ok) {
+          const data = await response.json().catch(() => ({}));
+          const error = new Error(data.error || `서버 응답을 받지 못했습니다 (${response.status}).`);
+          error.retryable = response.status === 429 || response.status >= 500;
+          throw error;
+        }
+        return await response.json();
+      } catch (error) {
+        if (signal?.aborted) throw error;
+        const retryable = timedOut || error instanceof TypeError || error.retryable;
+        if (!retryable || attempt + 1 >= attempts) {
+          if (timedOut) throw new Error('연결 응답이 늦어지고 있습니다. 다시 연결해 주세요.');
+          throw error;
+        }
+      } finally {
+        clearTimeout(timer);
+        signal?.removeEventListener('abort', abort);
+      }
+      await delay(350 * (attempt + 1));
+    }
+  }
+
+  function validRows(data) {
+    return data?.version === 1 && Array.isArray(data.articles)
+      && data.articles.every(row => typeof row.doi === 'string' && typeof row.title === 'string'
+        && typeof row.journal_short === 'string');
+  }
+
+  function validBootstrap(data) {
+    return validRows(data) && typeof data.catalog?.path === 'string'
+      && Number.isInteger(data.total_count) && data.total_count >= data.articles.length
+      && Array.isArray(data.shards) && typeof data.summaries?.path === 'string'
+      && data.journal_counts && typeof data.journal_counts === 'object'
+      && Array.isArray(data.years) && data.years.every(year => /^20\d{2}$/.test(String(year)));
+  }
+
+  class Store {
+    constructor(base = './') {
+      this.base = new URL(base, root.location?.href || 'https://journal-pulse.invalid/');
+      this.memory = new Map();
+      this.pending = new Map();
+      this.manifest = null;
+    }
+
+    url(path) {
+      const url = new URL(path, this.base);
+      if (url.origin !== this.base.origin || !url.pathname.startsWith(this.base.pathname)) {
+        throw new Error('논문 데이터의 경로를 확인하지 못했습니다.');
+      }
+      return url.href;
+    }
+
+    async cache() {
+      try { return await root.caches?.open(CACHE_NAME); } catch { return null; }
+    }
+
+    async readCache(url, validate) {
+      try {
+        const data = await (await (await this.cache())?.match(url))?.json();
+        return validate(data) ? data : null;
+      } catch { return null; }
+    }
+
+    async writeCache(url, data) {
+      try {
+        const cache = await this.cache();
+        if (!cache) return;
+        const text = JSON.stringify(data);
+        const bytes = new TextEncoder().encode(text).byteLength;
+        await cache.put(url, new Response(text, { headers: { 'Content-Type': 'application/json', 'X-Journal-Pulse-Bytes': String(bytes) } }));
+        const keys = await cache.keys();
+        const entries = await Promise.all(keys.map(async key => ({ key,
+          bytes: Number((await cache.match(key))?.headers.get('X-Journal-Pulse-Bytes') || 0),
+        })));
+        let totalBytes = entries.reduce((sum, entry) => sum + entry.bytes, 0);
+        let totalFiles = entries.length;
+        for (const entry of entries) {
+          if (totalBytes <= MAX_CACHE_BYTES && totalFiles <= MAX_CACHE_FILES) break;
+          if (new URL(entry.key.url).pathname.endsWith('/bootstrap.json')) continue;
+          await cache.delete(entry.key);
+          totalBytes -= entry.bytes;
+          totalFiles -= 1;
+        }
+      } catch { /* Storage quota or private browsing must not block reading papers. */ }
+    }
+
+    async bootstrap(onCached = () => {}) {
+      const url = this.url('data/bootstrap.json');
+      const cached = await this.readCache(url, validBootstrap);
+      if (cached) { this.manifest = cached; onCached(cached); }
+      try {
+        const data = await requestJSON(url, { cache: 'no-cache', timeoutMs: 6500, retries: 1 });
+        if (!validBootstrap(data)) throw new Error('논문 목록 형식을 확인하지 못했습니다.');
+        this.manifest = data;
+        await this.writeCache(url, data);
+        return { data, cached: false, stale: false };
+      } catch (error) {
+        if (!cached) throw error;
+        return { data: cached, cached: true, stale: true, error };
+      }
+    }
+
+    async load(descriptor, validate = validRows) {
+      const path = typeof descriptor === 'string' ? descriptor : descriptor?.path;
+      if (!path) throw new Error('논문 데이터 경로가 없습니다.');
+      const url = this.url(path);
+      if (this.memory.has(url)) return this.memory.get(url);
+      if (this.pending.has(url)) return this.pending.get(url);
+      const promise = (async () => {
+        const complete = data => validate(data) && (!Number.isInteger(descriptor?.count) || data.articles?.length === descriptor.count);
+        const cached = await this.readCache(url, complete);
+        if (cached) { this.memory.set(url, cached); return cached; }
+        const data = await requestJSON(url, { cache: 'force-cache', timeoutMs: 12000, retries: 1 });
+        if (!complete(data)) {
+          throw new Error('논문 데이터가 완전하지 않습니다. 다시 연결해 주세요.');
+        }
+        this.memory.set(url, data);
+        await this.writeCache(url, data);
+        return data;
+      })().finally(() => this.pending.delete(url));
+      this.pending.set(url, promise);
+      return promise;
+    }
+
+    async catalog({ journals = [], year = 'all', summaries = false } = {}) {
+      const manifest = this.manifest;
+      if (!manifest) throw new Error('먼저 최근 논문 목록을 불러와 주세요.');
+      if (summaries) return (await this.load(manifest.summaries)).articles;
+      if (!journals.length && year === 'all') return (await this.load(manifest.catalog)).articles;
+      let shards = manifest.shards.filter(shard => (!journals.length || journals.includes(shard.journal))
+        && (year === 'all' || String(shard.year) === year));
+      // One large request is cheaper than dozens of separate requests for a global year.
+      if (!journals.length && (shards.length > 8 || shards.reduce((sum, shard) => sum + shard.bytes, 0) > manifest.catalog.bytes * 0.8)) {
+        return (await this.load(manifest.catalog)).articles;
+      }
+      const rows = [];
+      let cursor = 0;
+      const worker = async () => {
+        while (cursor < shards.length) {
+          const shard = shards[cursor++];
+          rows.push(...(await this.load(shard)).articles);
+        }
+      };
+      await Promise.all(Array.from({ length: Math.min(3, shards.length) }, worker));
+      return rows;
+    }
+
+    async detail(article) {
+      const doi = article.doi.toLowerCase();
+      return this.load(article.summary?.path, data => data?.version === 1 && data.doi === doi
+        && data.review && typeof data.source_url === 'string');
+    }
+  }
+
+  root.JournalPulseData = { Store, requestJSON, validRows, validBootstrap };
+  if (typeof module !== 'undefined') module.exports = root.JournalPulseData;
+})(globalThis);

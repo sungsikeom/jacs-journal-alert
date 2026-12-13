@@ -1,5 +1,17 @@
 // Shared UI policy: explicit manual classifications always have priority.
 (function (root) {
+  const indexes = new WeakMap();
+  function commentIds(feed) {
+    if (!feed || typeof feed !== 'object') return new Set();
+    const cached = indexes.get(feed);
+    if (cached && cached.items === feed.items && cached.legacy === feed.legacy_comment_ids) return cached.ids;
+    const ids = new Set(feed.legacy_comment_ids || []);
+    for (const item of Object.values(feed.items || {})) {
+      if (item.comment_id && item.generated_by === 'journal-pulse-ai-v2') ids.add(item.comment_id);
+    }
+    indexes.set(feed, { items: feed.items, legacy: feed.legacy_comment_ids, ids });
+    return ids;
+  }
   const api = {
     isAIComment(comment, feed) {
       const text = typeof comment?.text === 'string' ? comment.text : '';
@@ -8,8 +20,7 @@
         && text.includes('\n\n출처: https://');
       return comment?.kind === 'ai-review'
         || taggedReview
-        || (feed?.legacy_comment_ids || []).includes(comment?.id)
-        || Object.values(feed?.items || {}).some(item => item.comment_id === comment?.id && item.generated_by === 'journal-pulse-ai-v2');
+        || commentIds(feed).has(comment?.id);
     },
     visibleComments(comments, settings, feed) {
       return comments.filter(comment => settings.review || !api.isAIComment(comment, feed));
