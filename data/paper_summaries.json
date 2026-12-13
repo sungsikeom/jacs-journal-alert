@@ -4066,7 +4066,957 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00582": {
+      "title": "Leveraging a Deep Learning Model and Computational Screening for the Discovery of ABCG2 Inhibitors against Drug-Resistant Breast Cancer",
+      "review": {
+        "요약 및 설명": "약물을 세포 밖으로 내보내는 수송체 ABCG2를 억제해 유방암 세포의 아드리아마이신 내성을 낮추는 후보물질을 탐색했습니다.",
+        "문제, 그게 왜 문제인지": "ABCG2는 세포 내 아드리아마이신 농도를 낮춰 항암제 내성을 유발하므로, 이를 억제할 물질의 발굴이 중요합니다.",
+        "해결방안": "단백질과 화합물 표현을 결합한 딥러닝 모델 PPLK로 가상 선별을 수행하고, 분자 움직임을 모사하는 분자동역학을 활용했습니다. 결합 및 단백질 안정성 분석으로 후보물질의 표적 결합을 확인했습니다.",
+        "결과": "레세르핀과 F0161-0219는 내성 세포의 약물 감수성을 각각 1.90배와 1.94배 높였습니다. F0161-0219의 ABCG2 직접 결합도 확인했습니다.",
+        "결과에 대한 해석": "계산 선별과 세포 실험을 연결한 억제제 발굴 가능성을 보여줍니다. 초록에는 동물이나 환자에서의 효능·안전성 결과가 없어 임상 효과는 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00582",
+      "source_kind": "crossref",
+      "abstract_sha256": "de48df5a2bd20719ce5a204772c3f6194298bfd47833e32ab21d9eed0552e051",
+      "verified_at": "2026-12-13T16:42:18.712731+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:24+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01644": {
+      "title": "SA-MPNN: A Sequence-Aware ThermoMPNN for Accurate Prediction of Mutational Effects on Protein Thermodynamic Stability",
+      "review": {
+        "요약 및 설명": "아미노산 치환이 단백질의 열역학적 안정성에 미치는 영향을 예측하는 통합 모델 SA-MPNN을 개발했습니다.",
+        "문제, 그게 왜 문제인지": "기존 ThermoMPNN은 입체구조를 활용하지만 진화 정보를 포착하는 데 한계가 있어, 안정성 예측을 보완할 필요가 있습니다.",
+        "해결방안": "서열에서 특징을 학습하는 단백질 언어모델 ESM2의 표현을 ThermoMPNN에 결합했습니다. 정보 간 관련성을 반영하는 자기주의 기법으로 융합하고, 대규모 데이터 학습과 효소 변이체 실험을 수행했습니다.",
+        "결과": "여러 평가에서 ThermoMPNN보다 작지만 일관된 개선을 보였습니다. 최적 변이체 GC20의 녹는점은 76.98 °C로 야생형보다 5.97 °C 높았습니다.",
+        "결과에 대한 해석": "서열의 진화 정보와 구조 정보를 결합하는 접근의 실용성을 뒷받침합니다. 다만 제시된 실험은 특정 효소 사례이므로 다른 단백질에서의 효과는 별도 검증이 필요합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01644",
+      "source_kind": "crossref",
+      "abstract_sha256": "e5d4bd35025393bb1510b5fda7db80c2ed5379c811424cd66f8b4aac45c0f3f8",
+      "verified_at": "2026-12-13T16:42:18.707563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:24+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01189": {
+      "title": "Rational Polyligand Design for G-Quadruplex Multimer Stabilization",
+      "review": {
+        "요약 및 설명": "구아닌이 풍부한 핵산의 비정형 구조인 G-사중체 다량체를 안정화하도록, 결합 분자를 사슬처럼 연결하는 설계를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "개별 결합 분자의 친화도가 낮아도 강한 안정화를 얻을 수 있는 설계가 필요하며, 결합에 따른 구조 변화와 열적 안정성의 관계도 설명해야 합니다.",
+        "해결방안": "원자들을 묶어 단순화하는 조립질 분자동역학으로 연결형 분자의 삽입 결합을 분석했습니다. 고분자 이론으로 다량체의 크기·강성 변화와 열적 안정화를 연결했습니다.",
+        "결과": "연결형 분자는 단량체보다 효율적으로 삽입되었고, 개별 친화도가 낮아도 협동 효과로 강한 안정화를 보였습니다. 다량체의 크기와 강성도 달라졌습니다.",
+        "결과에 대한 해석": "연결부 길이와 골격 강성 조절을 안정화 분자의 설계 원리로 제시합니다. 결과는 계산과 이론에 근거하며, 초록에는 실험 검증이 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01189",
+      "source_kind": "crossref",
+      "abstract_sha256": "503fca74a2f5f14d223a6a7ba41742590cd9d9363763626c1d0805d04ba997fc",
+      "verified_at": "2026-12-13T16:42:18.708563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:24+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02530": {
+      "title": "Catalytic Mechanism of γ-Elimination and Michael Addition Catalyzed by Pyridoxal-5′-Phosphate-Dependent γ-Substitution Enzyme Fub7 Involved in the Biosynthesis of 5-Alkyl-pipecolic Acid",
+      "review": {
+        "요약 및 설명": "비타민 유래 보조인자인 피리독살 인산에 의존하는 효소 Fub7의 전체 촉매 반응 경로를 계산으로 조사했습니다.",
+        "문제, 그게 왜 문제인지": "합성화학에 활용 가능성이 있는 이 효소를 이해하고 설계하려면, 반응 단계와 촉매 잔기의 역할을 규명해야 합니다.",
+        "해결방안": "분자동역학으로 구조 움직임을 조사하고, 반응 부위의 전자 변화와 주변 환경을 함께 다루는 양자역학·분자역학 결합 계산으로 촉매 주기를 분석했습니다.",
+        "결과": "γ-제거와 마이클 첨가가 상대적으로 높은 에너지 장벽을 보였습니다. Lys211은 보조인자 결합과 양성자 전달에 관여했고, Tyr109는 마이클 첨가에서 반응성 탄소 음이온 생성에 관여했습니다.",
+        "결과에 대한 해석": "계산 결과는 촉매 잔기의 다중 역할을 설명하며 생체촉매 설계에 단서를 제공합니다. β-제거 가능성도 시험 계산에서 제시됐지만, 초록에는 이를 확인한 실험 결과가 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02530",
+      "source_kind": "crossref",
+      "abstract_sha256": "07dab88c266175205d564637a57218e670eb5b18996339a8e9c450d4dddbb955",
+      "verified_at": "2026-12-13T16:42:18.699563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:24+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02407": {
+      "title": "Artificial Intelligence in the Discovery and Design of Ionic Liquids for Thermal Energy Applications",
+      "review": {
+        "요약 및 설명": "이온으로 이루어진 액체인 이온성 액체를 열에너지 저장에 활용하기 위해, 기계학습 기반 물성 예측 연구를 비판적으로 검토한 종설입니다.",
+        "문제, 그게 왜 문제인지": "데이터의 화학적 범위와 편향, 검증 방식은 예측의 신뢰성과 새로운 물질에 대한 적용성을 좌우합니다.",
+        "해결방안": "열전도도·열용량 등 관련 물성의 데이터와 모델을 비교했습니다. 물성 선택을 위한 단계별 체계와 공통 평가 기준을 도입해 분자 표현, 검증 관행 및 데이터 범위를 정리했습니다.",
+        "결과": "물성별 데이터와 모델링·검증 현황을 요약표로 체계화했습니다. 데이터 표준화, 데이터·코드 공개, 공통 검증 절차 마련을 권고했습니다.",
+        "결과에 대한 해석": "재현성과 모델 적용성을 점검할 틀을 제공합니다. 초록에는 특정 모델의 정량적 우월성이나 새 물질의 실증 성능이 제시되지 않아, 권고의 효과를 확정할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02407",
+      "source_kind": "crossref",
+      "abstract_sha256": "ca5fe7f6d4bb80a985123c4daf53022308bae19217e62163dbe258fbce07c1c5",
+      "verified_at": "2026-12-13T16:42:18.701563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:24+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01049": {
+      "title": "Pro-GAT: Reconnecting Fragmented PROTACs Using Graph Attention Transformer",
+      "review": {
+        "요약 및 설명": "PROTAC은 표적 단백질과 단백질 분해를 돕는 E3 연결효소를 연결하는 분자입니다. 이 연구는 확산 생성 모델이 만든 PROTAC의 끊어진 화학 결합을 복구하는 Pro-GAT을 제안합니다.",
+        "문제, 그게 왜 문제인지": "기존 확산 모델은 연속적인 원자 좌표를 생성하지만, 고정된 연결 지점 아래에서 결합 연결성과 원자가 규칙을 보장하지 못합니다. 따라서 모양은 그럴듯해도 화학적으로 사용할 수 없는 구조가 반복되며, 단순 재생성으로 해결되지 않습니다.",
+        "해결방안": "인위적으로 결합을 끊은 자료로 모델을 학습하고, 원자 간 관계와 기하 구조를 반영하는 그래프 주의집중으로 제한된 좌표 보정과 원자 종류 수정을 예측했습니다. 연결 지점의 좌표는 고정해 기존 배치를 보존했습니다.",
+        "결과": "DiffPROTAC 시험 자료의 끊어진 구조 중 31.58%를 복구했습니다. 화학적으로 유효한 후보 비율은 DiffPROTAC에서 76.70%에서 83.92%로, PROTAC 자료로 미세조정한 DiffLinker에서 63.16%에서 68.73%로 높아졌습니다.",
+        "결과에 대한 해석": "실험적으로 규명된 복합체들에서 복구 후보의 도킹 점수는 기준 결정 구조와 비슷해, 구조 복구의 활용 가능성을 뒷받침합니다. 다만 도킹은 결합 배치를 계산으로 평가하는 방법이므로, 이 결과만으로 실제 단백질 분해 활성이 검증되었다고 볼 수는 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01049",
+      "source_kind": "crossref",
+      "abstract_sha256": "e86a1be9e249fb2114fa53445d9ec3df5ee405c32ad1df1dc705dcb1678de735",
+      "verified_at": "2026-12-13T16:42:18.713731+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:32+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02546": {
+      "title": "GAPEK: A General Framework for Multiparameter Enzyme Kinetic Prediction with Adaptive Learning",
+      "review": {
+        "요약 및 설명": "GAPEK은 효소의 반응 처리 속도, 기질과의 반응 특성, 저해 특성을 나타내는 효소 반응속도 매개변수를 예측하는 학습 체계입니다. 효소와 기질 정보를 함께 활용하면서 드문 극단값의 예측을 개선하고자 했습니다.",
+        "문제, 그게 왜 문제인지": "기존 자료는 규모와 형식의 일관성이 부족하고, 모델은 효소와 기질 각각에만 있는 정보를 충분히 활용하지 못했습니다. 측정값 분포도 불균형해 드물지만 중요한 극단값에서 예측 정확도가 떨어졌습니다.",
+        "해결방안": "공개 자료를 통일된 형식의 Kinetic-DB로 모으고, 적응형 자료 증강과 사전학습 모델로 입력 다양성과 특징 추출을 보완했습니다. 정보 분리 모듈로 공통·고유 특징을 포착하고, GAPEK에는 자료 밀도에 따른 오차 가중치를, GAPEK+에는 중요한 값 영역의 오차를 강조하는 SERA 학습 목적을 적용했습니다.",
+        "결과": "GAPEK과 GAPEK+는 기존 최상위 접근법보다 우수한 성능을 보였으며, 특히 극단적인 매개변수 범위에서 강점을 나타냈습니다. 초록에는 성능 차이를 나타내는 구체적인 수치가 없습니다.",
+        "결과에 대한 해석": "자료 불균형과 입력별 고유 정보를 함께 다루는 전략이 효소 매개변수 예측에 유용함을 시사합니다. 효소공학·합성생물학·신약 탐색에 대한 활용 가능성은 제시되지만, 실제 적용 성과는 초록에서 확인되지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02546",
+      "source_kind": "crossref",
+      "abstract_sha256": "faa2f3d7196f81f0f837cbbf92896d80cc974646d97c38e32503dae444b38107",
+      "verified_at": "2026-12-13T16:42:18.710563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:33+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02361": {
+      "title": "In-Context Learning Meets Small Molecule Property Prediction: Benchmarking Novel Machine Learning Approaches",
+      "review": {
+        "요약 및 설명": "표형 기반 모델(TFM)은 주로 합성 자료로 사전학습한 신경망으로, 학습 사례를 입력 문맥으로 받아 목표값을 예측합니다. 이 연구는 이러한 문맥 내 학습 방식이 작은 유기분자의 물성 예측에 얼마나 효과적인지 비교했습니다.",
+        "문제, 그게 왜 문제인지": "새롭게 등장한 표형 모델이 분자 물성 예측에서 기존 방법과 비교해 어떤 성능을 내는지 평가할 필요가 있었습니다. 자료 분할 방식과 비교 모델의 설정에 따라 결과가 달라질 수 있어 다양한 조건의 비교가 중요합니다.",
+        "해결방안": "최대 10,000개 분자를 포함하는 11개 자료에서 무작위 분할과 구조를 고려한 분할로 회귀 예측을 평가했습니다. 기존 모델의 설정값도 세심하게 조정했으며, 시험 분자와 유사한 학습 분자 500개만 골라 입력하는 검색 방식도 시험했습니다.",
+        "결과": "TFM은 XGBoost·CatBoost 등 분자 특징값 기반 방법보다 일관되게 우수했고, 그래프 기반 방법과 동등하거나 더 높은 정확도를 보였습니다. 일부 실험에서는 원자의 공간 좌표를 쓰는 Uni-Mol2가 소폭 앞섰고, 검색 방식은 비교적 큰 자료의 무작위 분할에서 추가 개선을 보였습니다.",
+        "결과에 대한 해석": "화학 자료 사전학습과 복잡한 특징 설계 없이도 좋은 성능을 낸 점은 특히 TabPFN 계열의 활용 가능성을 뒷받침합니다. 다만 일부 조건에서는 다른 모델이 앞섰으며, 검색 방식의 개선도 모든 평가 조건에서 확인된 것은 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02361",
+      "source_kind": "crossref",
+      "abstract_sha256": "c2708a5b7ca2314944e08e6790fd2210bae4cc8639f39ac8a441c293bdb30e3d",
+      "verified_at": "2026-12-13T16:42:18.709563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:33+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01332": {
+      "title": "MolSelector: A Machine Learning Framework for Interpretable Subset Selection from Molecular Science Data Sets",
+      "review": {
+        "요약 및 설명": "MolSelector는 분자 자료에서 대표적인 일부 사례를 골라 신경망 학습을 효율화하는 체계입니다. 분자가 자료 전체에서 얼마나 전형적이거나 비전형적인지 나타내는 Atypicality Score를 사용합니다.",
+        "문제, 그게 왜 문제인지": "전체 학습 자료를 사용하면 학습 시간과 메모리 부담이 커집니다. 일부 자료만 선택할 때 예측 오차가 커지면 계산 자원 절감의 실용적 가치가 낮아집니다.",
+        "해결방안": "Atypicality Score로 분자의 전형성을 평가하고 이를 바탕으로 대표 부분집합을 선정했습니다. 이 부분집합으로 여러 분자 물성 예측 신경망을 학습하고, 선택된 분자의 특성도 분석해 선정 근거를 해석했습니다.",
+        "결과": "선택한 부분집합은 전체 학습 자료를 사용했을 때와 가까운 시험 오차를 유지하면서 3× 이상의 학습 속도 향상을 달성했습니다. 메모리 요구량도 줄였지만 구체적인 감소 수치는 초록에 없습니다.",
+        "결과에 대한 해석": "대표성에 근거한 자료 선택으로 정확도를 크게 희생하지 않으면서 학습 부담을 줄일 수 있음을 보여줍니다. 다만 초록에는 과제별 오차와 부분집합 규모가 없어, 적용 조건에 따른 절감 효과를 세밀하게 판단하기는 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01332",
+      "source_kind": "crossref",
+      "abstract_sha256": "f0ecbcee0bc560b367051e5bf5762b49f40c5381b91ecf9b9a164aebadaee86b",
+      "verified_at": "2026-12-13T16:42:18.711586+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:33+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00947": {
+      "title": "Probe-Atom Distributions Obtained from Mixed-Solvent Molecular Dynamics Improve the Scoring of Docking Calculations",
+      "review": {
+        "요약 및 설명": "이 연구는 단백질과 화합물의 결합 배치를 계산하는 도킹의 점수 함수를 개선했습니다. 여러 용매와 탐침 분자의 움직임을 모사하는 혼합용매 분자동역학으로 유망한 약물 후보의 선별 정확도를 높이고자 했습니다.",
+        "문제, 그게 왜 문제인지": "도킹은 화합물 목록에서 후보를 고르는 구조 기반 가상 선별의 핵심 단계지만 정확도가 제한적입니다. 부정확한 순위는 유망한 후보를 효율적으로 찾아내는 데 방해가 됩니다.",
+        "해결방안": "여러 종류의 탐침 분자로 혼합용매 분자동역학을 수행하고, 관련 원자에서 얻은 격자별 자유에너지를 도킹 점수에 통합했습니다. 선택한 XS_types 원자 분류에 따라 점수 함수를 수정하고 여러 표적 단백질에서 평가했습니다.",
+        "결과": "상위 후보군에 활성물질이 얼마나 농축되는지 나타내는 EF1%의 평균값이 6.65에서 7.36으로 높아졌습니다. 초록은 표적별 개선 폭이나 통계적 불확실성을 제시하지 않습니다.",
+        "결과에 대한 해석": "탐침 원자 분포에서 얻은 정보를 도킹 점수에 반영하면 가상 선별의 평균 정확도를 개선할 수 있음을 보여줍니다. 실제 신약 개발의 성공률 향상은 가능성으로 제시되며, 이 평가만으로 검증된 것은 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00947",
+      "source_kind": "crossref",
+      "abstract_sha256": "3acd96fd0746a9d7f5d98cf2c4d716a963e6f1c64fdff35cfd9a4ee41e60b4ca",
+      "verified_at": "2026-12-13T16:42:18.711586+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:58:33+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02116": {
+      "title": "On-the-Fly Machine-Learned Force Fields for High-Fidelity Polymer Glass Transition Simulations",
+      "review": {
+        "요약 및 설명": "고분자의 유리전이온도(Tg: 분자 운동이 둔화되어 유리처럼 굳어지는 전이 온도)를 정밀하게 예측하는 계산법을 제시합니다.",
+        "문제, 그게 왜 문제인지": "전자구조를 직접 계산하는 제일원리 분자동역학(AIMD)은 수천 원자계의 장시간 냉각에 비용이 너무 커, 정밀한 Tg 예측이 어려웠습니다.",
+        "해결방안": "학습 모델이 확신하지 못하는 원자 배치에서만 제일원리 계산을 수행하여 기계학습 힘장, 즉 원자 사이 힘을 예측하는 모델을 적응적으로 구축했습니다. 이를 대규모 비정질 고분자의 장시간 냉각에 사용했습니다.",
+        "결과": "고분자당 ∼1000개의 AIMD 배치로 학습했으며, 12종 고분자의 예측이 실험과 매우 잘 일치했습니다. AIMD 대비 계산비용은 약 6자릿수 규모로 감소했습니다.",
+        "결과에 대한 해석": "시험한 고분자에서는 정밀도와 계산 효율을 함께 확보했습니다. 다른 복잡한 무질서 물질로의 확장은 유망하지만, 초록에는 물질별 오차나 적용 한계가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02116",
+      "source_kind": "crossref",
+      "abstract_sha256": "e5f3cb4d212f813cc743abed0fb543957c5a1b59b728f970f48454d9cdbfebe5",
+      "verified_at": "2026-12-13T16:42:18.705563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:04+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01921": {
+      "title": "TvTPPIMI: A Boundary-Aware Dual-View Framework for Predicting PPI-Modulator Interactions",
+      "review": {
+        "요약 및 설명": "단백질–단백질 상호작용(PPI)을 조절할 소분자 후보를 예측하는 TvTPPIMI를 제안합니다.",
+        "문제, 그게 왜 문제인지": "기존 모델의 단순화된 표현은 단백질 사슬 사이 경계와 세밀한 결합 양상을 놓쳐, 학습 자료와 다른 자료에서 예측의 견고성을 제한했습니다.",
+        "해결방안": "학습 가능한 경계 표지로 결합 상대를 구분하고, 원자와 아미노산 잔기 수준에서 상호작용을 표현했습니다. AURKA–TPX2 사례에서 후보를 선별한 뒤 결합 자세 예측, 반복 분자동역학, 결합 자유에너지 추정 등으로 물리적 타당성을 검토했습니다.",
+        "결과": "계산 분석은 선택 후보들의 안정적인 AURKA 결합을 뒷받침했으며, 시험한 후보 중 CE02–6266이 가장 유리했습니다. 정량적인 예측 성능이나 결합 수치는 제시되지 않았습니다.",
+        "결과에 대한 해석": "후보 탐색과 후속 구조 분석을 연결할 가능성을 보여줍니다. 다만 안정적인 결합에 대한 계산 근거가 실제 PPI 조절 효과의 실험적 입증을 뜻하지는 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01921",
+      "source_kind": "crossref",
+      "abstract_sha256": "ed4db8815b998fa55376fd91bb18e37c3218d2a75a948dd7dc23d1eb8e91e538",
+      "verified_at": "2026-12-13T16:42:18.703563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:04+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01847": {
+      "title": "Toward Imbalanced Molecular Property Regression: A Benchmark Study and Interval-Aware Mixture of Experts",
+      "review": {
+        "요약 및 설명": "분자 물성 회귀, 즉 연속적인 물성값 예측에서 자료의 불균형을 조사하고 구간별 전문가 혼합 모델(IA-MoE)을 제안합니다.",
+        "문제, 그게 왜 문제인지": "물성값이 특정 범위에 몰려 있어 자료가 드문 구간에 예측 오류가 집중됐습니다. 일반 회귀용 불균형 대응법도 분자 자료에서는 효과가 제한적이었습니다.",
+        "해결방안": "목표값 범위를 구간으로 나누고 각 구간을 담당하는 예측 모델의 전문화를 유도했습니다. 기존 분자 표현 모델의 내부 구조를 바꾸지 않고 결합할 수 있습니다.",
+        "결과": "다섯 물성 벤치마크와 네 그래프 신경망에서 자료가 부족한 구간의 예측 성능을 일관되게 개선하면서 전체 정확도를 유지하거나 높였습니다. 개선 폭의 수치는 초록에 없습니다.",
+        "결과에 대한 해석": "전체 정확도와 함께 드문 물성 구간의 성능을 평가해야 함을 보여줍니다. 구간별 학습의 유효성은 확인됐지만, 자료별 개선 크기는 초록만으로 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01847",
+      "source_kind": "crossref",
+      "abstract_sha256": "51bec093d1169870ca020b357b477083afb7b68366cc5906e41303c660d01719",
+      "verified_at": "2026-12-13T16:42:18.700563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:04+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01459": {
+      "title": "Molecular Determinants of Receptor-Specific Membrane Interactions in EphA1 and EphA2 from Coarse-Grained Simulations",
+      "review": {
+        "요약 및 설명": "세포 신호를 전달하는 Eph 수용체의 두 유형이 막에서 다르게 결합하는 분자적 원인을 시뮬레이션으로 조사했습니다.",
+        "문제, 그게 왜 문제인지": "막 인접 영역이 이량체화, 즉 수용체 두 분자의 결합을 어떻게 조절하는지 밝혀지지 않아 서로 다른 활성화 양상을 설명하기 어려웠습니다.",
+        "해결방안": "원자들을 묶어 표현하는 조대입자 시뮬레이션을 음전하 지질막에서 수행했습니다. 막관통부와 막 인접부, 세포외 도메인 구성을 비교해 결합 구조와 지질 접촉을 분석했습니다.",
+        "결과": "두 수용체는 서로 다른 접촉면으로 안정적인 막관통 이량체를 형성했습니다. 막에 가까운 피브로넥틴 도메인만 있으면 결합이 제한됐지만, 추가 도메인을 포함하면 결합이 회복되면서 수용체별로 다른 세포외 접촉면이 나타났습니다.",
+        "결과에 대한 해석": "도메인 연결부의 유연성과 막 접촉이 함께 결합 구조를 조절한다는 계산 모델을 제시합니다. 암과 신경퇴행 관련 신호의 이해에 활용할 수 있으나, 제안된 활성화 설명은 실험 검증이 필요합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01459",
+      "source_kind": "crossref",
+      "abstract_sha256": "6bf1dae661fa10e95778325220208766e66b48f447373d41ed84ca19f48771a7",
+      "verified_at": "2026-12-13T16:42:18.706563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:04+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01399": {
+      "title": "TCRspec: A Recognition Interface-Informed Multimodal Method for TCR–pMHC Specificity Prediction",
+      "review": {
+        "요약 및 설명": "T세포 수용체(TCR)가 펩타이드–주조직적합성복합체(pMHC)를 선택적으로 인식하는지 예측하는 TCRspec을 개발했습니다.",
+        "문제, 그게 왜 문제인지": "기존 모델은 주로 서열이나 개별 분자 구조에 의존해, 수용체·펩타이드·제시 분자가 이루는 복합체의 인식 접촉면을 충분히 반영하지 못했습니다.",
+        "해결방안": "서열, 유전자 사용 정보, 짧은 분자동역학으로 이완한 복합체 구조를 통합했습니다. 유사한 TCR 집단이 학습·시험 자료에 겹치지 않도록 분리하고 구성요소 제거 분석으로 구조 정보의 기여를 평가했습니다.",
+        "결과": "일곱 항원별 시험 자료에서 평균 AUROC는 0.896, AUPRC는 0.882로 비교 모델을 앞섰습니다. 두 지표는 각각 판별 능력과 정밀도·재현율 관계를 요약하며, 학습 분포 밖의 독립 자료에서도 판별력을 유지했습니다.",
+        "결과에 대한 해석": "복합체 구조와 구조 이완 정보가 예측에 기여함을 뒷받침합니다. 모델이 제시한 인식 관련 펩타이드 위치는 계산상 추론이며, 생물학적 인과관계의 입증과는 구분해야 합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01399",
+      "source_kind": "crossref",
+      "abstract_sha256": "49147ef0d52aa1b6005bc1af52dd1342442b2a3a52836dac12b9f22fb637b5d0",
+      "verified_at": "2026-12-13T16:42:18.702563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:04+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00858": {
+      "title": "UniPoseScore: A Unified Graphormer3D-Based Framework for Protein–Ligand Binding Pose Scoring and Refinement",
+      "review": {
+        "요약 및 설명": "단백질에 결합하는 분자인 리간드의 배치를 평가하고 보정하는 UniPoseScore를 제안합니다.",
+        "문제, 그게 왜 문제인지": "기존 점수 함수는 실제 결합 구조에 가까운 배치와 잘못된 후보를 구별하는 능력이 제한되어, 구조 기반 신약 탐색의 정확도를 떨어뜨립니다.",
+        "해결방안": "분자 구조를 처리하는 Graphormer3D 기반 모델이 기준 구조와의 위치 차이를 나타내는 RMSD와 원자별 이동 벡터를 함께 예측하여 배치를 보정합니다.",
+        "결과": "네 벤치마크 데이터셋에서 전반적으로 우수한 성능과 일반화 능력을 보였으며, 특히 RMSD 상관관계에서 강점이 나타났습니다. CASF-2016의 보정 성공률은 74.3%였습니다.",
+        "결과에 대한 해석": "학습된 표현의 시각화는 배치 정확도와 관련된 구조 특징을 포착했을 가능성을 시사합니다. 신약 탐색 활용 가능성은 제시되지만 실제 신약 개발 성과를 검증한 결과는 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00858",
+      "source_kind": "crossref",
+      "abstract_sha256": "1be680178e8ab3de91f51ab4c8245ab79e0b33dde268f81891eabde57288b010",
+      "verified_at": "2026-12-13T16:42:18.700563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:11+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00826": {
+      "title": "Improving Reliability of Machine Learning Interatomic Potentials with Physics-Informed Pretraining",
+      "review": {
+        "요약 및 설명": "원자 사이 상호작용을 학습하는 기계학습 원자간 퍼텐셜의 신뢰성을 물리 기반 사전학습으로 개선하는 연구입니다.",
+        "문제, 그게 왜 문제인지": "학습 데이터와 크게 다른 원자 배치에서는 비물리적 거동이 나타나, 원자 움직임을 추적하는 분자동역학 시뮬레이션이 불안정해질 수 있습니다.",
+        "해결방안": "주변 원자 환경을 반영하는 경험적 내장 원자 모형으로 생성한 정답을 먼저 학습한 뒤, 양자역학 기준 데이터로 미세조정합니다.",
+        "결과": "인, 실리카, Materials Project 일부 데이터와 CGCNN, M3GNet, TorchMD-NET에서 기준 모델보다 예측 정확도와 분자동역학 안정성이 일관되게 개선되었습니다.",
+        "결과에 대한 해석": "단순한 경험적 모형의 사전학습이 평가 범위에서 유용했습니다. 개선 폭의 수치와 다른 물질·모델에서도 같은 효과가 나타나는지는 초록만으로 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00826",
+      "source_kind": "crossref",
+      "abstract_sha256": "ff727aa4318470350d02a8109be39f68c0d7921ccbc7a14651a48f24459cd19f",
+      "verified_at": "2026-12-13T16:42:18.703563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:11+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00688": {
+      "title": "Automated Classification and Representation of sp2–sp2 Atropisomers in the MolBar Identifier",
+      "review": {
+        "요약 및 설명": "단일결합의 회전 제한으로 생기는 입체이성질 현상인 회전장애 이성질성을 분자 식별자 MolBar에서 자동 분류하고 표현합니다.",
+        "문제, 그게 왜 문제인지": "기존 자동 식별·표현 기능은 제한적이며, 안정한 이성질체를 판별하려면 많은 실험 작업이나 비용이 큰 양자화학 계산이 필요합니다.",
+        "해결방안": "평면형 결합 환경인 sp2 원자 사이 결합을 대상으로, 원자 간 공간적 방해를 다루는 물리 기반 분류기와 전자 효과를 다루는 그래프 신경망을 결합합니다.",
+        "결과": "회전 장벽이 20 kcal/mol 이상인 결합을 구조적으로 안정한 것으로 분류하고 절대 입체배치를 지정하는 기능을 MolBar에 통합했습니다. 정량적 분류 정확도는 초록에 없습니다.",
+        "결과에 대한 해석": "대규모 자동 주석과 입체이성질성을 반영한 기계학습을 지원합니다. 실제 신약 탐색 성능의 향상 정도는 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00688",
+      "source_kind": "crossref",
+      "abstract_sha256": "758c87f802c9bec6b033f6ec39006dab7d16ef8c9338e6b920f795979d319097",
+      "verified_at": "2026-12-13T16:42:18.704563+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:11+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00638": {
+      "title": "ChemLint: Conversational Cheminformatics with Large Language Models",
+      "review": {
+        "요약 및 설명": "ChemLint는 대규모 언어 모델과 로컬 화학정보학·기계학습 도구를 연결하는 공개 소프트웨어입니다. 도구 연결 규약인 MCP를 통해 대화형 데이터 처리를 제공합니다.",
+        "문제, 그게 왜 문제인지": "잘못된 분자 문자열 표기인 SMILES, 중복 데이터, 학습·평가 데이터 사이 정보 누출은 연구의 신뢰성을 해치지만 기존 언어 모델 기반 도구는 이를 충분히 다루지 못합니다.",
+        "해결방안": "검증된 라이브러리가 데이터 진단·분자 표준화·모델링을 결정론적으로 실행하며, 모든 작업을 프로젝트 기록에 남겨 처리 선택과 재현성을 추적합니다.",
+        "결과": "여러 사례에서 데이터 품질 문제 탐지, 데이터 분할 전략 평가, 원자료부터 평가까지의 전체 모델링 절차 실행을 보였습니다. 정량적 성능 비교는 제시되지 않았습니다.",
+        "결과에 대한 해석": "대화형 작업에서도 데이터 처리 과정을 명시적으로 관리할 수 있음을 보여줍니다. 사례를 넘어선 오류 감소나 예측력 개선의 크기는 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00638",
+      "source_kind": "crossref",
+      "abstract_sha256": "cc7743625545489d214518ff79155c5637b87a00d71b17dc1f92e233b2764657",
+      "verified_at": "2026-12-13T16:42:18.698615+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:11+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02380": {
+      "title": "Mechanism and Origin of Stereoselectivity of Halohydrin Dehalogenase-Catalyzed Ring-Expansion Reaction of Spiro-Epoxides",
+      "review": {
+        "요약 및 설명": "할로하이드린 탈할로겐화효소가 스피로 에폭사이드와 OCN–의 고리 확장 반응을 촉진하는 경로와 입체선택성을 계산으로 조사합니다. 스피로 구조는 두 고리가 원자 하나를 공유하는 구조입니다.",
+        "문제, 그게 왜 문제인지": "상세 반응 경로와 특정 입체배치가 선호되는 이유를 이해해야, 원하는 입체이성질체 합성을 위한 효소 설계에 근거를 제공할 수 있습니다.",
+        "해결방안": "분자 도킹과 분자동역학으로 결합 상태를 조사하고, 결합 에너지 추정법인 MM-PBSA와 양자역학·분자역학 결합 계산인 QM/MM으로 결합 선호도와 반응 장벽을 평가했습니다.",
+        "결과": "R 배치 기질이 S보다 높은 결합 친화도를 보였습니다. 친핵성 공격과 양성자 이동 후 고리가 닫히며, R 생성물로 이어지는 최유리 경로의 장벽은 17.1 kcal/mol로 실험 유래 18.1 kcal/mol에 가까웠습니다.",
+        "결과에 대한 해석": "계산 결과는 반응 경로와 입체선택성에 대한 이론적 설명을 제공합니다. 향후 효소 개량에 활용할 가능성이 있지만, 개량 효소의 합성 성능을 검증한 연구는 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02380",
+      "source_kind": "crossref",
+      "abstract_sha256": "57951073ee35ae9f79c697f63da3e5211a58cf48eaa5e97f5b8128c4abc12120",
+      "verified_at": "2026-12-13T16:42:18.695604+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:11+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02133": {
+      "title": "Multiscale Free-Energy Methods for Protonation-Coupled Light-Responsive Binding of Ionizable Photoswitchable eDHFR Inhibitors",
+      "review": {
+        "요약 및 설명": "빛에 따라 구조와 결합력이 변하는 광전환 리간드의 결합을 예측하는 다중 규모 자유에너지 계산법을 개발했습니다. 대장균 효소 eDHFR 억제제를 대상으로 실험 자료와 비교했습니다.",
+        "문제, 그게 왜 문제인지": "빛에 따른 이성질체 구조, 치환기, 결합 시 양성자화 상태 변화가 서로 얽혀 예측이 어렵습니다. 양성자화는 수소 이온의 결합 상태로, 이를 잘못 처리하면 결합력 예측이 어긋납니다.",
+        "해결방안": "분자동역학과 양자역학·분자역학 결합 계산으로 결합 전후 양성자화 변화를 분석했습니다. 열역학적 적분으로 자유에너지 차이를 계산하며 변환 경로와 양성자화 상태 설정을 비교했습니다.",
+        "결과": "환경에 따른 양성자화 상태를 명시한 cis-to-trans 직접 변환이 실험 경향을 가장 잘 재현했습니다. 화합물 사이 변환은 분자 상호작용 모형의 산해리상수 오차로 신뢰성이 낮았고, 양성자화 변화를 무시한 계산도 일관되게 재현하지 못했습니다.",
+        "결과에 대한 해석": "검증한 억제제에서는 결합에 따른 양성자화 변화의 명시적 처리가 중요했습니다. 다른 표적에서도 같은 성능을 보이는지는 초록만으로 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02133",
+      "source_kind": "crossref",
+      "abstract_sha256": "a9037033033c077f7938ec9a881e6165e6ca33a00b6efcfb9af82c46369ed865",
+      "verified_at": "2026-12-13T16:42:18.692609+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01562": {
+      "title": "Mimotope-Guided Molecular Dynamics Enables Precise Functional Epitope Mapping",
+      "review": {
+        "요약 및 설명": "항체가 인식하는 항원의 부위인 에피토프를 정밀하게 찾는 방법을 제시했습니다. 항체 인식을 모방하는 펩타이드인 미모토프의 동적 구조를 활용했습니다.",
+        "문제, 그게 왜 문제인지": "미모토프는 원래 항원과 서열이나 표면 모양이 달라도 상호작용을 보완해 결합할 수 있습니다. 따라서 서열 유사성이나 정적 구조에 의존하면 인식에 중요한 잔기를 놓칩니다.",
+        "해결방안": "파지 디스플레이로 선별한 미모토프의 항체 결합 구조를 마이크로초 규모 분자동역학으로 정제했습니다. 이후 Folddisco로 해당 구조를 항원에 대응시켰습니다.",
+        "결과": "결정구조로 확인된 네 항체–항원 계에서 위치 예측 정밀도는 60 to 100%였고, 검증된 핵심 잔기 회수율은 100%로 기존 비교법의 최대 25%보다 높았습니다. ChiLob 7/4에서는 PWVP 최소 펩타이드의 항체 인식을 웨스턴 블롯과 면역침강으로 검증했습니다.",
+        "결과에 대한 해석": "실험적 결합 정보와 동적 구조 정제를 함께 활용하는 접근의 유효성을 보여줍니다. 다만 평가한 계를 넘어선 일반화 성능은 초록에서 확인되지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01562",
+      "source_kind": "crossref",
+      "abstract_sha256": "d8009ba286b5976bb3b207c1b14a4600e86b0ed676cfab27a95f7987578378b9",
+      "verified_at": "2026-12-13T16:42:18.697564+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01404": {
+      "title": "PolluCarc-MFSE: A Multi-Fingerprint Stacking Ensemble Learning Model for Chemical Pollutant Carcinogenicity",
+      "review": {
+        "요약 및 설명": "화학 구조를 특징으로 표현한 분자 지문과 여러 예측기의 출력을 결합하는 스태킹으로 오염물질 발암성을 예측했습니다. 표적·경로 분석도 연결해 생물학적 관련성을 살폈습니다.",
+        "문제, 그게 왜 문제인지": "동물실험은 비용과 시간이 많이 들고 종 사이 결과 적용도 어렵습니다. 이 때문에 많은 오염물질의 발암 가능성이 밝혀지지 않아 위험 평가가 제한됩니다.",
+        "해결방안": "2356개 화합물로 여러 지문과 학습 모형을 비교해 PolluCarc-MFSE를 선정하고, 발암성이 알려지지 않은 179개 석유화학 오염물질에 적용했습니다. 암 관련 표적의 연결망과 관련 경로를 분석했습니다.",
+        "결과": "모형 예측 130개와 자료집 교차 확인 83개를 포함한 213개 발암성 화합물을 보고했습니다. 핵심 표적 29개와 암 관련 신호경로의 연관성을 제시했으며, 초록에는 예측 정확도 수치가 없습니다.",
+        "결과에 대한 해석": "위험 가능성이 높은 물질의 평가 우선순위를 정하는 데 활용할 수 있습니다. 계산상 발암성 예측과 표적·경로 연관성은 실제 인체 발암성이나 인과기전의 실험적 확증과 구분해야 합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01404",
+      "source_kind": "crossref",
+      "abstract_sha256": "6ad479805025751e878c3ae8c916f61e134c2b355e63210690247a15e606ea6f",
+      "verified_at": "2026-12-13T16:42:18.696619+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01333": {
+      "title": "Efficient, Few-Shot Directed Evolution with Energy Rank Alignment",
+      "review": {
+        "요약 및 설명": "변이와 실험적 선별을 반복하는 지향성 진화의 비용을 줄이는 방법입니다. 단백질 서열의 패턴을 학습한 언어모형을 소량의 실험 자료로 추가 학습했습니다.",
+        "문제, 그게 왜 문제인지": "매 실험 단계의 자료가 적어 기존 기계학습 접근은 매우 단순한 모형에 제한됩니다. 이는 가능한 서열 조합이 방대한 공간에서 유망한 변이를 선택하기 어렵게 합니다.",
+        "해결방안": "통계물리학에 기반한 추가 학습 알고리즘에 정량적 실험 순위를 반영했습니다. 자연 단백질 서열에서 학습한 경향을 활용해 성능이 높은 다양한 서열을 생성하도록 했습니다.",
+        "결과": "경쟁 방법보다 적은 자료로 다양한 고성능 서열을 생성했다고 보고했습니다. 조정된 모형을 해석해 우수한 서열의 생물물리학적 특성도 살폈으며, 구체적 성능 수치는 제시하지 않았습니다.",
+        "결과에 대한 해석": "적은 실험 자료를 활용한 단백질 탐색의 효율 개선 가능성을 보여줍니다. 초록에는 개별 평가 대상과 정량적 개선 폭이 없어 적용 범위를 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01333",
+      "source_kind": "crossref",
+      "abstract_sha256": "d3d39a3d1ff312cc3b6e7d1d6d88c32e147ca3816468fede29bb820421cd61d8",
+      "verified_at": "2026-12-13T16:42:18.690611+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01319": {
+      "title": "Exploring Protein Conformational Ensembles Using Evolutionary Conditional Diffusion",
+      "review": {
+        "요약 및 설명": "단백질이 취할 수 있는 구조와 그 분포인 구조 앙상블을 생성하는 DiffEnsemble을 제안했습니다. 정적 구조 자료에서 동적 정보를 학습하는 확산 모형을 사용했습니다.",
+        "문제, 그게 왜 문제인지": "동적 자료가 부족하면 실제 구조 분포와 물리적 타당성을 함께 재현하기 어렵습니다. 이는 단백질 기능과 조절을 이해하는 데 필요한 움직임의 묘사를 제한합니다.",
+        "해결방안": "Protein Data Bank의 정적 구조에서 잠재적 동적 표현을 학습했습니다. AlphaFold 구조 데이터베이스에서 얻은 구조 프로파일을 생성 과정의 조건으로 제공했습니다.",
+        "결과": "ATLAS 분자동역학 자료의 72개 표적에서 BioEmu와 AlphaFLOW를 포함한 기존 방법보다 우수했습니다. AlphaFLOW 대비 구조 간 차이와 위치 변동을 나타내는 지표의 피어슨 상관계수가 각각 28.9%와 7.5% 개선됐습니다.",
+        "결과에 대한 해석": "정적 구조에 담긴 정보가 동적 구조 분포 모델링을 지원할 수 있음을 보여줍니다. 제시된 검증은 분자동역학 자료와의 비교이며, 실제 생체 내 분포 재현 여부는 초록에서 확인되지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01319",
+      "source_kind": "crossref",
+      "abstract_sha256": "ec4aae7cc86eda644206dc96520953f7ed9515faf9130864239469aaad81889e",
+      "verified_at": "2026-12-13T16:42:18.691605+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00986": {
+      "title": "Halogen-Bonding-like Interactions Complement Hydrogen Bonding in a Human Flavin-Dependent Dehalogenase",
+      "review": {
+        "요약 및 설명": "인간 아이오도타이로신 탈아이오딘화효소에서 할로젠 결합과 수소 결합이 기질 인식·유지에 협력하는 양상을 조사했습니다. 할로젠 결합은 할로젠 원자가 관여하는 방향성 인력입니다.",
+        "문제, 그게 왜 문제인지": "정적 결정구조와 반응속도 자료만으로는 결합·이탈 중 일시적으로 생기는 상호작용을 놓칠 수 있어, 효소의 동적 기질 인식을 설명하기 어려웠습니다.",
+        "해결방안": "원자 움직임을 추적하는 분자동역학에 할로젠의 비등방적 전하 모형을 적용하고, 이탈 경로를 분석했습니다. 후보 상호작용은 양자역학 계산으로 검증했습니다.",
+        "결과": "단백질 표면 근처의 I-Tyr와 I-Phenol에서 0.5–2.0 kcal/mol의 할로젠 결합 유사 상호작용이 관찰됐습니다. Cl-Tyr는 구조 기준만 적용하면 거짓 양성이 많았으며, 기질 이탈은 주요 수소 결합과 염다리의 단계적 해체에 좌우됐습니다.",
+        "결과에 대한 해석": "계산 결과는 일시적 할로젠 결합 유사 상호작용과 지속적 수소 결합의 공존을 지지합니다. 대체 결합 부위로의 배향은 가능성으로 제시되며, 구조적 모양만으로 결합을 확정해서는 안 됩니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00986",
+      "source_kind": "crossref",
+      "abstract_sha256": "a56fabedf96c35eb28d96f542f8e264277d1681632cea56b048bac3f7b3e92db",
+      "verified_at": "2026-12-13T16:42:18.693603+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00136": {
+      "title": "Autogenerating a Domain-Specific Question-Answering Data Set to Enable High-Performing Language Models for Magnetic Materials",
+      "review": {
+        "요약 및 설명": "자성 재료 분야의 질문·답변 자료를 자동 생성해 언어모델을 추가 학습시키는 방법을 연구했습니다.",
+        "문제, 그게 왜 문제인지": "대규모 사전학습에는 많은 계산 자원이 필요하고, 전문 분야의 질문·답변 자료도 부족해 분야별 모델 개발이 어렵습니다.",
+        "해결방안": "168,080개의 질문·답변 쌍을 생성하고, 문맥을 양방향으로 학습하는 BERT의 추가 학습에 활용했습니다. 전문 문헌 사전학습 여부와 일반 질문·답변 자료 혼합 효과를 비교했습니다.",
+        "결과": "자동 생성 자료와 SQuAD v2를 혼합해 추가 학습한 기본 BERT가 가장 우수했습니다. 수작업으로 정답을 붙인 평가 자료에서 정밀도와 재현율의 조화평균인 F1은 78.43%, 완전일치율은 72.84%였습니다.",
+        "결과에 대한 해석": "충분한 전문 질문·답변 자료가 있으면 별도의 분야 적응 사전학습 없이도 좋은 성능을 얻을 수 있음을 보여줍니다. 이 결론의 확인 범위는 연구에서 평가한 자성 재료 질의응답입니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00136",
+      "source_kind": "crossref",
+      "abstract_sha256": "19c864a6243b09958c5f811993ddfe7ce2213ce3f900c5430aa307f74212b8c0",
+      "verified_at": "2026-12-13T16:42:18.694609+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01773": {
+      "title": "The Chemical Imitation Game: Navigating Spaces of Meaning in Language and Chemistry",
+      "review": {
+        "요약 및 설명": "화학과 언어가 기호에서 기하학적 표현 공간으로 발전한 공통점을 논하는 관점 논문입니다. 분자 성질을 구조에서 생기는 ‘화학적 의미’로 해석하는 틀을 제안합니다.",
+        "문제, 그게 왜 문제인지": "분자 인공지능을 예측·생성 알고리즘이나 표기 문법의 타당성만으로 평가하면, 화학적으로 의미 있는 추론을 충분히 다루기 어렵다는 문제를 제기합니다.",
+        "해결방안": "학습된 압축 표현인 잠재공간의 보간과, 분자 상태 사이의 자유에너지 차이를 계산하는 자유에너지 섭동을 연결해 설명합니다. 이를 바탕으로 ‘화학적 모방 게임’이라는 평가 개념을 제안합니다.",
+        "결과": "분자 생성 모델 사례를 통해 화학 공간 탐색의 가능성과 난점을 논의했습니다. 초록에는 정량적 성능 검증이나 제안한 평가 틀의 실증 결과가 없습니다.",
+        "결과에 대한 해석": "인간 직관과 기계 탐색을 상호 보완적으로 이해하는 개념적 제안입니다. 새로운 평가 체계의 유효성이 입증됐다는 뜻으로 해석해서는 안 됩니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01773",
+      "source_kind": "crossref",
+      "abstract_sha256": "7490e44d889ecf223524f635803b5d0df64aceb9a2c767718d7941943802a656",
+      "verified_at": "2026-12-13T16:42:18.689620+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:52+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01536": {
+      "title": "MolADR: Multi-Scale Complementary Learning of Dual-Granularity Molecules and Knowledge Graphs for ADR Prediction in Drug Combinations",
+      "review": {
+        "요약 및 설명": "약물 병용으로 발생하는 장기별 약물이상반응을 예측하는 MolADR을 제안했습니다.",
+        "문제, 그게 왜 문제인지": "생의학적 관계를 연결한 지식 그래프는 약물 간 구조적 상호작용을 충분히 표현하지 못하고, 기존 분자 표현은 위험의 화학적 근거를 설명하는 데 한계가 있었습니다.",
+        "해결방안": "연결 관계를 학습하는 그래프 신경망과, 두 세분화 수준의 분자 정보를 서로 참조하는 교차 주의 기법을 결합해 생의학적 연관성과 분자 상호작용 단서를 통합했습니다.",
+        "결과": "새롭게 등장하는 약물을 대상으로 한 설정에서 정밀도·재현율 곡선 아래 면적인 PR-AUC는 세 자료에서 각각 81.17 ± 3.97, 84.04 ± 4.67, 74.37 ± 9.90이었으며 기존 최고 수준 비교 모델들을 앞섰습니다.",
+        "결과에 대한 해석": "추가 분석은 예측의 견고함과 화학적으로 타당한 원자·작용기를 부각할 가능성을 뒷받침합니다. 이러한 단서가 실제 이상반응의 인과 기전임을 입증한 것은 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01536",
+      "source_kind": "crossref",
+      "abstract_sha256": "e31fc3694d1d438eeed3c3ee4efc0674b3aacf5a52446c2f9c85500b53200732",
+      "verified_at": "2026-12-13T16:42:18.687604+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:52+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01218": {
+      "title": "Which Metrics Best Capture Protein Structural Changes in Molecular Dynamics Simulations? Evaluating Score Combinations and Force-Field Effects",
+      "review": {
+        "요약 및 설명": "원자 움직임을 추적하는 분자동역학에서 단백질 구조 변화를 평가하는 점수들의 중복성과 계산 조건의 영향을 조사했습니다.",
+        "문제, 그게 왜 문제인지": "여러 구조 점수가 얼마나 중복되는지 불분명해, 대량 시뮬레이션에서 효율적이고 충분한 평가 조합을 선택하기 어려웠습니다.",
+        "해결방안": "268개의 다양한 단백질 시뮬레이션에서 구조 점수 간 관계를 분석하고, 원자 간 힘을 기술하는 힘장 등 계산 설정의 영향을 비교했습니다.",
+        "결과": "전체 구조 점수 하나 또는 QCS, 국소 구조 점수 하나, FlexE의 조합이 전체 점수 변동의 거의 90%를 설명했습니다. Amber ff19sb 설정은 CHARMM36m 기반 설정들과 체계적으로 다른 점수를 보였습니다.",
+        "결과에 대한 해석": "FlexE 변동의 일부가 시뮬레이션 무작위성에서 비롯돼, 저자들은 실용적으로 전체·국소 점수의 조합을 권고합니다. 점수 차이를 해석할 때 힘장 선택의 영향도 고려해야 합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01218",
+      "source_kind": "crossref",
+      "abstract_sha256": "93acf04c513633c26137f38515aaadb266d6693c14376084ac3302634a33f49d",
+      "verified_at": "2026-12-13T16:42:18.688611+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T01:59:52+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01826": {
+      "title": "Combining Device Information and Molecular Fingerprints into a Global Model for Reliable Prediction of Power Conversion Efficiency of Dye-Sensitized Solar Cells",
+      "review": {
+        "요약 및 설명": "염료감응 태양전지의 전력변환효율을 예측하기 위해 염료 구조와 소자 정보를 결합한 기계학습 모델을 개발했습니다.",
+        "문제, 그게 왜 문제인지": "효율은 염료와 소자 모두에 의존하므로 염료만으로는 성능 차이를 충분히 설명하기 어렵습니다. 데이터베이스의 중복 염료 항목도 구분할 필요가 있었습니다.",
+        "해결방안": "4426개 중 4351개 항목을 사용했습니다. 분자 부분구조를 부호화한 Morgan 지문과 소자 특성을 결합해 히스토그램 기반 그래디언트 부스팅 회귀로 효율을 예측하고, 예측 기여도를 설명하는 SHAP 분석을 수행했습니다.",
+        "결과": "100회 무작위 분할에서 시험 세트의 예측 성능은 Q2 = 0.73 ± 0.02, 평균절대오차는 0.97 ± 0.03이었습니다. 다양한 유기·금속유기 화합물과 염료 혼합물을 포괄했습니다.",
+        "결과에 대한 해석": "염료와 소자 정보를 함께 고려하는 접근의 유용성을 보여줍니다. 다만 보고된 근거는 데이터베이스 시험 세트의 예측 성능이며, 새 전지의 실험적 성능 개선은 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01826",
+      "source_kind": "crossref",
+      "abstract_sha256": "7ef3c1307e9d7c64770f9c5568d2f448c47397c8af47f468f893ea18ed663c9f",
+      "verified_at": "2026-12-13T16:42:18.686536+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:26+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01505": {
+      "title": "SSE-DDI: Selective Substructure Encoding with Bond-Centered Molecular Representations for Drug–Drug Interaction Prediction",
+      "review": {
+        "요약 및 설명": "약물 병용 시 효능이나 부작용을 바꾸는 약물 간 상호작용을 예측하는 SSE-DDI를 제안했습니다. 상호작용과 관련된 국소 분자구조를 선택적으로 학습합니다.",
+        "문제, 그게 왜 문제인지": "기존 원자 중심 정보 전달과 분자 전체 정보의 통합은 중요한 국소 구조를 흐릴 수 있습니다. 이는 병용 안전성을 위한 예측을 어렵게 합니다.",
+        "해결방안": "결합을 기본 단위로 삼아 인접 결합 사이의 정보를 선택적으로 전달하고, 그래프 트랜스포머로 표현을 정제했습니다. 부분구조를 부호화한 Morgan 지문의 유사도 정보도 정제해 잡음을 줄였습니다.",
+        "결과": "DrugBank와 Twosides에서 학습 시 알려진 약물 및 새로운 약물을 다루는 평가 모두에서 대표 비교 모델보다 여러 지표가 우수했습니다. 구성요소 제거 실험과 시각화도 선택적 인코딩의 효과를 뒷받침했으나 수치는 제공되지 않았습니다.",
+        "결과에 대한 해석": "국소 구조를 선택하는 방식의 예측상 이점을 보여줍니다. 실제 임상에서의 안전성 향상이나 상호작용 기전의 확증까지 입증한 결과는 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01505",
+      "source_kind": "crossref",
+      "abstract_sha256": "20869ffb03d152dce15c6fb6cc5c9bc953e6e720062c5aeab670f7a244aa7564",
+      "verified_at": "2026-12-13T16:42:18.687604+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:26+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01350": {
+      "title": "Ensemble-Based Reconstruction and Prioritization of Binding Sites in Influenza A Nucleoprotein",
+      "review": {
+        "요약 및 설명": "인플루엔자 A 핵단백질의 여러 형태를 분석해 약물 결합 후보 부위를 재구성했습니다. 핵단백질은 바이러스 RNA 결합과 단백질 복합체 조립에 관여합니다.",
+        "문제, 그게 왜 문제인지": "정적인 구조만으로는 단백질의 형태 변화에 따른 결합 공간의 생성과 접근성 변화를 충분히 파악하기 어렵습니다.",
+        "해결방안": "원자 움직임을 모사하는 분자동역학 시뮬레이션에서 얻은 753개 형태의 17,178개 결합 공간을 분석했습니다. 공간을 둘러싼 아미노산 잔기의 구성으로 묶고 반복 출현, 유연성, 조립 상태를 평가했습니다.",
+        "결과": "약물 표적화 가능성이 있는 여섯 부위를 추렸습니다. 안정적인 세 부위, RNA 인접 가변 영역 두 곳, E339 중심의 긴 홈이었으며, 네 부위는 기존 실험이나 구조 근거와 대응했습니다.",
+        "결과에 대한 해석": "후속 리간드 연구의 우선순위를 제공하며, 접근성은 형태와 조립 상태에 따라 달라질 수 있음을 보여줍니다. 후보 부위의 확인이 항바이러스 효과 입증을 뜻하지는 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01350",
+      "source_kind": "crossref",
+      "abstract_sha256": "8fa5e9e6118a0fcce6cf6fe29d212fe9273b230123da2b0bac8be3850ab86b4a",
+      "verified_at": "2026-12-13T16:42:18.685460+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:27+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01260": {
+      "title": "Mutation-Guided Recovery of Ligand-Compatible Holo-Like Conformations in Proteins with Cryptic Pockets",
+      "review": {
+        "요약 및 설명": "형태가 바뀌어야 드러나는 숨은 결합 공간을 돌연변이로 열어, 리간드가 결합할 수 있는 단백질 구조를 얻는 계산 방법을 제시했습니다.",
+        "문제, 그게 왜 문제인지": "기존 인공지능 예측은 관련 잔기를 찾아도 결합 가능한 구조를 직접 제공하지 못했습니다. 기존 공간 개방 방법도 비자연적 조건이나 결합 상태의 안정성 검증 부족이라는 한계가 있었습니다.",
+        "해결방안": "숨은 공간 형성 가능성이 높은 잔기를 변이시켜 구조 상태들의 상대적 안정성을 바꿨습니다. TEM-1 β-lactamase에서 분자 배치를 예측하는 도킹과 편향 없는 시뮬레이션으로 결합을 평가했습니다.",
+        "결과": "리간드 없이도 열린 상태가 형성됐고, 결합 후 원래 서열로 되돌려도 리간드가 안정적으로 유지됐습니다. LfrR, FtsZ, 누에 페로몬 결합 단백질에서도 결합 가능한 열린 구조를 얻었습니다.",
+        "결과에 대한 해석": "표적 잔기의 주된 역할은 직접 결합보다 열린 구조에 대한 접근을 촉진하는 것으로 나타났습니다. 계산 결과는 활용 가능성을 뒷받침하지만, 초록에는 실험 검증이 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01260",
+      "source_kind": "crossref",
+      "abstract_sha256": "cd9045c874ca444f0d6d409a948de7147c303d986e5774cef1c4ac7c83c65534",
+      "verified_at": "2026-12-13T16:42:18.684416+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:27+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01013": {
+      "title": "Generative Chemical Language Models for Energetic Materials Discovery",
+      "review": {
+        "요약 및 설명": "에너지를 방출하는 고에너지 물질의 탐색을 위해 분자 표현을 학습하고 생성하는 화학 언어모델을 개발했습니다.",
+        "문제, 그게 왜 문제인지": "고품질 데이터 부족이 새로운 물질 탐색을 제약합니다. 기존 화학 언어모델은 주로 의약 분자 영역에서 개발됐습니다.",
+        "해결방안": "대규모 분자 데이터로 사전학습한 모델을 선별된 고에너지 물질 데이터로 미세조정했습니다. 전자구조 계산법인 밀도범함수이론을 기준으로 예측 성능을 평가하고, 분자 조각 기반 표현의 이점을 논의했습니다.",
+        "결과": "미세조정 후 예측 폭굉 성능 분포에 완만한 변화가 나타났으며, 고에너지 물질 관련 구조 패턴도 관찰됐습니다. 변화 방향이나 정량 수치는 제시되지 않았습니다.",
+        "결과에 대한 해석": "데이터가 적은 분야로 사전학습 지식을 옮기는 접근의 가능성을 보여줍니다. 합성하기 쉬운 구조 생성의 이점은 논의됐지만, 실제 합성 성공이나 실험 성능 향상은 초록에서 확인되지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01013",
+      "source_kind": "crossref",
+      "abstract_sha256": "9d6ecaf580bc1053c58d77a0c11e7f80c9d2332304a0e750cb73a801cc9d8945",
+      "verified_at": "2026-12-13T16:42:18.683463+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:27+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01910": {
+      "title": "AutoMulti: An Integrated Graphical Platform for Computational Chemistry Analysis and Molecular Data Generation",
+      "review": {
+        "요약 및 설명": "AutoMulti는 분자 구성부터 계산 결과 분석과 데이터 생성까지 연결하는 그래픽 기반 데스크톱 플랫폼입니다.",
+        "문제, 그게 왜 문제인지": "기존에는 계산 입력 준비, 분석, 참고 데이터 검색과 분자 특성값 생성이 여러 프로그램에 흩어져 있어 수작업으로 연결해야 했습니다.",
+        "해결방안": "다이이민–니켈 촉매 사례에서 후보 생성, GFN2-xTB 근사 양자화학 계산, 분자 특성값 추출과 구조화된 데이터 내보내기를 수행했습니다.",
+        "결과": "내보낸 데이터를 별도의 그래프 신경망, 즉 분자 연결 관계를 학습하는 모델로 분석하여 GFN2-xTB에서 얻은 중간체와 전이상태 사이 에너지 차이 표지를 재현했습니다.",
+        "결과에 대한 해석": "계산 작업과 후속 학습용 데이터 생성을 연결한 사례입니다. 초록에는 정량적 예측 오차나 작업 효율 비교가 없어 정확도와 생산성 개선 규모는 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01910",
+      "source_kind": "crossref",
+      "abstract_sha256": "529a4143127f14e7a2495350ef61832d42b495a7c972fe0eaff07346b5b61a44",
+      "verified_at": "2026-12-13T16:42:18.682416+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:31+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01513": {
+      "title": "Is AI Capable of Real-World Drug Discovery?",
+      "review": {
+        "요약 및 설명": "이 글은 구조·생화학 데이터가 있는 두 사례를 통해 인공지능의 실제 신약 탐색 활용 조건을 검토합니다.",
+        "문제, 그게 왜 문제인지": "작은 분자 구조 변화가 큰 생물학적 차이를 만들고 데이터도 부족한 상황에서는 대규모 데이터로 학습한 인공지능이 잘 작동하지 않을 수 있습니다.",
+        "해결방안": "계산화학과 의약화학을 긴밀히 결합하고 분자 형태와 단백질 상호작용을 깊이 이해한 표적 지향 분자 설계 사례를 분석했습니다.",
+        "결과": "사례에서는 미세한 구조 변화에 비해 효능과 선택성이 크게 개선되었습니다. 구체적인 개선 수치나 인공지능과의 직접 비교 성능은 제시되지 않았습니다.",
+        "결과에 대한 해석": "저자들은 구조 변화가 생물학적 결과로 이어지는 작동 원리의 이해 또는 명시적 모사가 필요하다고 주장합니다. 현재 인공지능이 인간의 연구를 보완할 기회를 논의하며, 독립적인 신약 탐색 능력을 입증한 연구는 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01513",
+      "source_kind": "crossref",
+      "abstract_sha256": "d40f8b48dc56cb008f96da7d01f1b57efbd428f98aa64e6a4c7c0f2dd37cf722",
+      "verified_at": "2026-12-13T16:42:18.750821+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:31+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01330": {
+      "title": "Thermodynamics of Disassembly and Denaturation of Protein Crystals in Osmolyte Solutions",
+      "review": {
+        "요약 및 설명": "용액 첨가물이 단백질 결정의 해체와 단백질 접힘이 풀리는 변성에 미치는 열역학적 효과를 비교했습니다.",
+        "문제, 그게 왜 문제인지": "첨가물의 접힘 안정성 효과에 비해 단백질 집합체 조절 효과는 덜 밝혀져 있어, 개별 단백질의 구조를 보존하면서 집합체를 안정화할 조건을 찾기 어렵습니다.",
+        "해결방안": "수백 개 결정 구조에 첨가적 전달 모형을 적용해 자유에너지 변화를 추정하고, 첨가물 농도에 대한 민감도를 나타내는 m값과 노출 표면·아미노산 잔기 조성을 분석했습니다.",
+        "결과": "해체의 m값은 변성보다 약 한 차수 작았습니다. 해체는 단순한 노출 면적보다 접촉부 잔기 조성의 영향을 더 강하게 받았으며, 베타인과 프롤린은 조성에 따라 결정 해체를 촉진하는 경향을 보였습니다.",
+        "결과에 대한 해석": "집합체 안정성 예측에는 접촉면의 화학적 구성이 중요함을 보여줍니다. 계산 도구는 PDBTools.jl로 공개되었으며, 생물학적 기능 조절은 이 결과의 활용 방향으로 제시됩니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01330",
+      "source_kind": "crossref",
+      "abstract_sha256": "f8a9639ed5f2979fee7053c2364e9622690fbda8c3bade7d889c84153c0bf615",
+      "verified_at": "2026-12-13T16:42:18.832938+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:31+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01182": {
+      "title": "Data-Driven Critical Evaluation of the General Solubility Equation",
+      "review": {
+        "요약 및 설명": "녹는점과 옥탄올·물 분배계수로 고유 용해도를 예측하는 일반 용해도 방정식(GSE)의 적용 범위를 평가했습니다.",
+        "문제, 그게 왜 문제인지": "널리 쓰이는 간단한 식이지만 정확히 적용되는 조건이 엄밀히 검증되지 않아 분자 개발 과정에서 예측의 신뢰성을 판단하기 어려웠습니다.",
+        "해결방안": "2740개 화합물의 실험 자료와 분자 특성값을 분석하고, 분자 구조를 문자열로 표현한 SMILES만으로 GSE의 정확성 여부를 판별하는 지도학습 모델 GSESolver를 개발했습니다.",
+        "결과": "실험 불확실성 범위인 ±1 log S 단위 이내 예측과 관련된 요인을 분석해 분류 도구를 구축했습니다. 약물의 최대 흡수 가능 용량 예측과 농약 설계에 활용했으나 분류 정확도 수치는 초록에 없습니다.",
+        "결과에 대한 해석": "GSE를 적용할 분자를 선별하는 도구로 의미가 있습니다. 접근·재사용 등을 고려한 FAIR 원칙에 따라 Google Colab으로 제공되지만, 초록만으로 개별 적용 사례의 성능은 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01182",
+      "source_kind": "crossref",
+      "abstract_sha256": "d62592ab373ed48a6cf7e56a0938b97c813797474858960eed2813e4f975d9fc",
+      "verified_at": "2026-12-13T16:42:18.682416+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:31+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01919": {
+      "title": "Predicting Antibody–Antigen Mutation ΔΔG via Side-Specific Protein Language Models and Paired Geometric Graph Learning",
+      "review": {
+        "요약 및 설명": "AbAgMut-GNN은 항체·항원 결합에서 돌연변이에 따른 결합 자유에너지 변화(ΔΔG)를 예측하는 모델입니다.",
+        "문제, 그게 왜 문제인지": "항체와 항원의 서열 특성 차이, 접촉부에 집중된 변이 효과, 학습·평가 자료 사이 유사 복합체의 잔존이 예측과 평가를 어렵게 합니다.",
+        "해결방안": "서열 정보를 수치화하는 단백질 언어모델과 구조 관계를 학습하는 그래프 모델을 결합해 원래 복합체와 변이 복합체를 비교하고, 서로 다른 자료 분할 조건에서 검증했습니다.",
+        "결과": "복합체 군집별 분할에서 예측과 관측의 선형 연관성을 나타내는 피어슨 상관계수는 AB-Bind에서 0.5841, SKEMPI v2.0에서 0.5480이었습니다. 외부 바이러스 자료에서도 변이 효과의 상관 경향을 보였지만 절대오차 성능은 표적별로 달랐습니다.",
+        "결과에 대한 해석": "변이의 상대적 순위와 실험 전 후보 선정에 유용한 도구로 해석됩니다. 모델의 중요도 양상은 생물학적으로 관련된 접촉과 연관되지만, 정밀한 생물물리 측정을 대체할 수준으로 제시되지는 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01919",
+      "source_kind": "crossref",
+      "abstract_sha256": "8a74da38b827bef7e54840d957725830fe97714b840a298821c9bc9dde379980",
+      "verified_at": "2026-12-13T16:42:18.680414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:00:31+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01376": {
+      "title": "Structural Hierarchy and Maturation of Amyloid Fibrils Revealed by Interface Descriptor Analysis",
+      "review": {
+        "요약 및 설명": "단백질이 섬유처럼 응집한 아밀로이드의 구조와 성숙을 543개 구조에서 분석했습니다.",
+        "문제, 그게 왜 문제인지": "다양한 섬유 구조의 국소적인 맞물림과 전체 형태를 연결해야 구조적 다양성과 성숙 과정을 설명할 수 있습니다.",
+        "해결방안": "자동화된 ACWF로 잔기별 표면 상보성·매몰 면적·표면 세밀도를 측정하고, 서열 중첩을 반영한 구조 차이 지표로 군집화했습니다.",
+        "결과": "성숙 섬유에는 조밀한 영역과 느슨한 영역이 공존했습니다. 생체에서 추출한 섬유는 단기간 시험관에서 만든 섬유보다 곁사슬 매몰이 많고 표면 상보성은 대체로 낮았습니다.",
+        "결과에 대한 해석": "국소 접촉과 섬유 형태의 변화를 연결하는 분석 틀을 제시했습니다. 접근 가능한 영역을 탐색하지만 치료 효과를 입증한 결과는 아닙니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01376",
+      "source_kind": "crossref",
+      "abstract_sha256": "f3605d2ec014b277af1c5049f475a65ea9504da0670992684f3a5e60c2d19a74",
+      "verified_at": "2026-12-13T16:42:18.679414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01357": {
+      "title": "DASH: A Pocket-Aware and Objective-Aware Framework for Million-Scale Structure-Based Molecular Generation",
+      "review": {
+        "요약 및 설명": "DASH는 단백질 구조에 맞춰 분자를 만드는 확산 모델의 출력을 대규모 후보 라이브러리로 정리하는 체계입니다.",
+        "문제, 그게 왜 문제인지": "기존의 고정된 생성 설정과 부족한 목적별 평가·생산 통합은 대규모 후보 구축과 선별을 제한합니다.",
+        "해결방안": "결합 공간의 복잡도에 따라 생성 계산량을 조절하고, 목적별 분자 점수로 필터링·재정렬했습니다. GPU와 CPU의 비동기 처리로 생산 규모를 확장했습니다.",
+        "결과": "결합 공간별 계산 조절, 설계 목적별 순위 변경, 표준화된 라이브러리 생산을 보였습니다. EGFR 표적 사례에서는 계산 기반 후보 선별을 지원했습니다.",
+        "결과에 대한 해석": "분자 생성부터 후보 정리까지 연결한 실용적 체계입니다. 초록에는 정량적 성능 수치나 실험적 약효 검증 결과가 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01357",
+      "source_kind": "crossref",
+      "abstract_sha256": "574fac2a02bdb8314558bc472f775d804cb7030cbdc49aa94b4b81eae2af7dae",
+      "verified_at": "2026-12-13T16:42:18.678414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01920": {
+      "title": "AI-Driven Drug–Target Interaction Prediction: From Data Representation to Model Design",
+      "review": {
+        "요약 및 설명": "약물과 표적 단백질의 상호작용을 예측하는 인공지능 방법을 정리한 종설입니다.",
+        "문제, 그게 왜 문제인지": "학습·적용 데이터의 분포 차이, 단백질 형태 변화, 부족한 실험 검증은 실제 신약 개발에서 예측의 신뢰성을 제한합니다.",
+        "해결방안": "결합 이론과 예측 과제를 소개하고, 데이터 표현·모델 구조·상호작용 학습·일반화 조건 등 여러 축으로 방법들을 비교했습니다.",
+        "결과": "전통적인 도킹과 수작업 특징에서 데이터 기반 표현 학습으로의 전환을 정리했습니다. 표적 탐색과 가상 선별 등 활용 분야 및 미해결 과제를 제시했습니다.",
+        "결과에 대한 해석": "방법 선택과 연구 설계를 위한 체계적인 참고 자료입니다. 초록은 특정 모델의 정량적 우월성이나 새로운 실험 성과를 보고하지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01920",
+      "source_kind": "crossref",
+      "abstract_sha256": "45fade8bd5475437ed6014161904969b1ba5c0dc221f9a39cae79cbb73b73de9",
+      "verified_at": "2026-12-13T16:42:18.677414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01565": {
+      "title": "High-Throughput Multireference Calculations of Magnetic Properties of Lanthanide Complexes",
+      "review": {
+        "요약 및 설명": "란타넘족 분자 자석의 전자·자기 특성을 대량 계산하는 자동화 절차를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "여러 전자 배치를 함께 다루는 다중참조 계산은 정확하지만, 스핀과 궤도 운동의 결합에 포함할 상태를 수동 선택해야 해 대규모 적용이 어려웠습니다.",
+        "해결방안": "완전 활성 공간 파동함수에 상태 간 스핀–궤도 결합을 적용하고, 포함할 상태 집합을 반복적으로 구성했습니다.",
+        "결과": "기저상태보다 약 5 eV 위까지의 상태를 포함하면 실험적 리간드장 분할을 평균 절대 오차 100–200 cm–1로 재현했습니다. 299개 착물의 일관된 자기 특성 데이터를 생성했습니다.",
+        "결과에 대한 해석": "자동화와 재현성을 갖춘 대량 계산 기반을 마련했습니다. 오차 검증은 초록에 명시된 육염화물 기준이며, 자화 반전 장벽은 근삿값입니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01565",
+      "source_kind": "crossref",
+      "abstract_sha256": "da5372592a091888319a702c126c025326f1c23540d378e7684edc625b7e62c8",
+      "verified_at": "2026-12-13T16:42:18.675414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01378": {
+      "title": "Conformational Ensemble and Stabilization of Insulin by a Choline Ionic Liquid Elucidated through Markov State Models",
+      "review": {
+        "요약 및 설명": "인슐린이 오가는 여러 형태의 집합을 분석하고, 콜린 이수소인산염 이온성 액체인 CDHP의 안정화 효과를 연구했습니다.",
+        "문제, 그게 왜 문제인지": "용액 속 단백질의 형태 변화는 구조 안정성과 응집에 관여하므로, 안정화 효과를 이해하려면 개별 구조뿐 아니라 상태 간 이동도 살펴야 합니다.",
+        "해결방안": "분자동역학과 상태 전이 확률을 다루는 마르코프 상태 모델로 느린 움직임과 부분 풀림을 분석하고, 응집 저항성을 실험으로 확인했습니다.",
+        "결과": "CDHP는 나선 일부가 풀린 상태의 비중을 줄였으며, 실험에서도 응집 저항성을 높였습니다. 시뮬레이션은 이수소인산 음이온이 풀림 부위 주변 잔기와 우선적으로 상호작용함을 시사했습니다.",
+        "결과에 대한 해석": "형태 분포 조절을 통한 안정화를 뒷받침합니다. 음이온의 주도적 역할은 시뮬레이션에 근거한 해석이며, 효과 크기의 수치는 제공되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01378",
+      "source_kind": "crossref",
+      "abstract_sha256": "fdd9a604d90de28a23338db8f1ca4a69d53386810d31030fcf7db07de9efd0ac",
+      "verified_at": "2026-12-13T16:42:18.675414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:01+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00489": {
+      "title": "Leveraging the Condensed Graph of Reaction for Clustering Retrosynthetic Pathways",
+      "review": {
+        "요약 및 설명": "역합성은 목표 분자에서 출발물질을 거꾸로 찾는 설계 방식입니다. 이 연구는 반응의 결합 변화를 담는 축약 반응 그래프(CGR)로 합성 경로를 비교·군집화합니다.",
+        "문제, 그게 왜 문제인지": "계획 도구가 수백 개의 대안 경로를 제시하면 핵심 전략과 세부 변형을 구분하며 탐색하기 어렵습니다.",
+        "해결방안": "전체 경로를 나타내는 RouteCGR과 목표 원자만 남기는 SB-CGR을 만들었습니다. 핵심 결합 절단 양식으로 먼저 묶고, 그래프를 수치화한 Morgan 지문 기반 유사도로 출발물질과 부가 반응의 차이를 구분했습니다.",
+        "결과": "대규모 자료에서 계산량이 거의 선형으로 증가했습니다. 아파티닙 경로 분석에서 도구마다 결합 절단 전략이 달랐으며, 서로 다른 목표 분자 사이에서도 재사용 가능한 경로군을 찾았습니다.",
+        "결과에 대한 해석": "여러 도구를 결합하면 탐색할 경로의 다양성을 넓힐 수 있음을 보여줍니다. 다만 초록에는 계산 성능의 구체적 수치나 제안 경로의 실험적 합성 검증이 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00489",
+      "source_kind": "crossref",
+      "abstract_sha256": "d132b8a36abc2f89503d5128a6ebba0e0288fd73b92430385aa74971268d7295",
+      "verified_at": "2026-12-13T16:42:18.676414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:13+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02094": {
+      "title": "Biasing Conformational Sampling in AlphaFold 3 and Boltz-2 via Pair Representation Scaling",
+      "review": {
+        "요약 및 설명": "단백질 구조 예측에서 서로 다른 기능적 형태를 얻도록 유도하는 방법입니다. 잔기 쌍 관계를 담는 내부 표현에 배율을 적용합니다.",
+        "문제, 그게 왜 문제인지": "기존 예측기는 주로 지배적인 형태를 반환하고 대안 상태를 조절하기 어려워, 기능과 관련된 구조 다양성을 놓칠 수 있습니다.",
+        "해결방안": "추론 중 Pairformer 처리부 직전의 쌍 표현에 단일 배율을 곱했습니다. 재학습이나 보조 모델, 추가 순전파 계산 없이 AlphaFold 3와 Boltz-2에 적용했습니다.",
+        "결과": "두 상태를 갖는 86개 표적에서 예측 구조군이 넓어지고 기본 설정이 놓친 대안 상태를 회복했습니다. 효과는 AlphaFold 3에서 가장 컸으며, 학습 기준일 이후 등록된 표적과 다중 서열 정렬이 없는 조건에서도 나타났습니다.",
+        "결과에 대한 해석": "예측 거리 분포가 실험적 대안 상태 쪽으로 이동해, 무작위 교란보다 방향성 있는 조절이라는 해석을 뒷받침합니다. 정렬 기반 방법에 근접한 회복 성능을 보였지만 정확한 개선 폭은 초록에 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02094",
+      "source_kind": "crossref",
+      "abstract_sha256": "dfdd59f2690137dacdfda84a874d55da3324d249726c7af42a6e47fd1cc985fc",
+      "verified_at": "2026-12-13T16:42:18.671414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:13+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01300": {
+      "title": "PPsAMP: A Novel Computational Framework for Short Antimicrobial Peptide Identification by Fusing Fine-Tuned Semantic and Physicochemical Features via Cross-Attention",
+      "review": {
+        "요약 및 설명": "PPsAMP는 짧은 항균 펩타이드, 즉 미생물 억제 활성을 지닌 짧은 아미노산 사슬을 식별하는 예측 모델입니다.",
+        "문제, 그게 왜 문제인지": "기존 모델은 주로 중간·긴 펩타이드로 학습되어 짧은 펩타이드의 특징을 표현하고 구별하는 정확도가 제한됩니다. 이는 새로운 항균 후보 탐색을 어렵게 합니다.",
+        "해결방안": "단백질 서열 패턴을 학습한 ProtBert-BFD를 짧은 항균·비항균 펩타이드로 미세조정했습니다. 서로 다른 특징의 관련성을 반영하는 교차 주의 기제로 서열 표현과 물리화학적 특징을 결합하고 추가 특징 학습을 수행했습니다.",
+        "결과": "짧은 항균 펩타이드 식별에서 최신 비교 모델보다 유의하게 우수했습니다. 환경 미생물군의 유전정보에서 후보 14,839개를 찾았으며 대부분은 이전에 보고되지 않았습니다.",
+        "결과에 대한 해석": "미생물 증식을 억제하는 최소 농도인 MIC의 예측값은 후보들의 항균 가능성을 시사합니다. 초록에는 실제 항균 실험 결과나 정확도 개선 수치가 없어 효능이 검증되었다고 볼 수는 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01300",
+      "source_kind": "crossref",
+      "abstract_sha256": "21c2a331efb34839d77603afc7915ec368e93f18380ce172ebf323f4c92e4991",
+      "verified_at": "2026-12-13T16:42:18.674414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:13+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01024": {
+      "title": "To ML-Predict or Not to ML-Predict: The Impact of Machine Learning-Predicted Protein Structures on FEP Accuracy and Data Augmentation",
+      "review": {
+        "요약 및 설명": "결합 자유에너지 차이를 계산하는 자유에너지 섭동(FEP)에 기계학습 예측 구조를 사용할 수 있는지 평가했습니다.",
+        "문제, 그게 왜 문제인지": "예측 단백질·리간드 복합체를 FEP의 출발 구조로 바로 사용할 준비가 되었는지 충분히 검증되지 않았습니다. 출발 구조가 부적절하면 약물 후보의 결합력 예측 신뢰성이 떨어질 수 있습니다.",
+        "해결방안": "cSrc 효소를 표적으로 하는 유사 화합물 133개에 대해 1400회를 넘는 FEP 계산을 수행했습니다. 결정 구조·상동성 모델·기계학습 구조에 동일한 준비 절차와 최소 최적화를 적용해 구조 출처의 영향을 비교했습니다.",
+        "결과": "실험 구조와 예측 구조 모두에서 성능 편차가 나타났습니다. 예측 신뢰성을 좌우한 것은 구조 출처보다 국소적·전체적 형태 상태의 차이였습니다.",
+        "결과에 대한 해석": "실험 구조라는 이유만으로 성능을 보장하거나 예측 구조를 일괄 배제하기 어렵다는 결과입니다. 다만 단일 표적의 유사 화합물군과 최소 최적화 조건에서 얻은 결과이므로 적용 범위를 넓힐 때 검증이 필요합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01024",
+      "source_kind": "crossref",
+      "abstract_sha256": "9da3a5a456ab527dba9385137cb011b15e8fa35c994da35f2733fb2d83b6bbbb",
+      "verified_at": "2026-12-13T16:42:18.672414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:13+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c00526": {
+      "title": "Residue Interaction Network Reveals Allosteric Pathways Linking Orthosteric and Intracellular Sites in Class A GPCRs",
+      "review": {
+        "요약 및 설명": "주 결합 부위와 떨어진 곳의 결합이 기능에 영향을 주는 알로스테리의 전달 경로를 분석했습니다. 대상은 세포 신호를 전달하는 클래스 A G단백질 결합 수용체(GPCR) 네 종류입니다.",
+        "문제, 그게 왜 문제인지": "얕은 나선 외부 결합 부위는 단백질 움직임을 고려해야 포착할 수 있습니다. 기존 알로스테릭 소통망 분석은 출력이 복잡해 전문가의 해석이 필요했습니다.",
+        "해결방안": "총 45 μs의 분자동역학 모사, 즉 원자 움직임을 계산한 자료를 분석했습니다. 아미노산 잔기 사이의 상호작용망에서 주 리간드 결합 부위와 G단백질 결합 부위를 잇는 최단 전달 경로에 집중했습니다.",
+        "결과": "후향 분석에서 경로상의 잔기 상호작용은 수용체 상태와 신호 편향 리간드에 따라 달랐습니다. 칸나비노이드 수용체의 EC21a 예측 결합 부위를 중심으로 돌연변이 분석에 우선할 잔기 두 개를 선정했습니다.",
+        "결과에 대한 해석": "복잡한 소통망에서 실험으로 확인할 후보를 좁히는 데 도움이 됩니다. 선정 잔기의 전달 기여는 가능성으로 제시되었으며, 초록에는 돌연변이 실험으로 확인한 결과가 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00526",
+      "source_kind": "crossref",
+      "abstract_sha256": "8d293943a51379fec349b2e044e7a777abb48aa848b4660b1add8cfcec99c6f2",
+      "verified_at": "2026-12-13T16:42:18.673414+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-14T02:01:13+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-14T01:57:39+09:00"
+  "updated_at": "2026-12-14T02:01:13+09:00"
 }
