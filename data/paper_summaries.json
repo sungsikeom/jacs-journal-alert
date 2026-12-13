@@ -273,15 +273,15 @@
         "요약 및 설명": "분자 운동을 모사하는 분자동역학과 분자 연결 구조를 학습하는 그래프 신경망을 결합해, 리간드의 양자역학적 전자 상호작용 에너지를 예측하고 후보의 우선순위를 정했습니다.",
         "문제, 그게 왜 문제인지": "양자역학 수준의 계산 정확도와 대량 후보 처리 사이의 간극이 있어, 다양한 결합 상태를 효율적으로 평가하기 어렵습니다.",
         "해결방안": "단백질–리간드 구조를 그래프로 바꾸고 사전학습 모델로 에너지를 예측했습니다. 예측 불확실성을 이용해 추가 양자계산이 필요한 상태를 선별했습니다.",
-        "결과": "시험한 유사 구조 화합물군에서 예측 에너지와 실험 효능의 순위가 연관되었습니다. 양자계산 기준값을 낮은 오차로 재현하면서 계산량을 줄였으나, 구체적인 수치는 제시되지 않았습니다.",
-        "결과에 대한 해석": "엄밀한 자유에너지 계산과 실험에 앞선 후보 선별에 유용함을 시사합니다. 확인된 순위 연관성이 다른 화합물군의 효능 예측까지 보장하지는 않습니다."
+        "결과": "시험한 유사 구조 화합물군에서 예측 에너지와 실험에서 측정한 효력의 순위가 연관되었습니다. 양자계산 기준값을 낮은 오차로 재현하면서 계산량을 줄였으나, 초록에는 구체적인 수치가 제시되지 않았습니다.",
+        "결과에 대한 해석": "엄밀한 자유에너지 계산과 실험에 앞선 후보 선별에 유용함을 시사합니다. 확인된 순위 연관성이 다른 화합물군의 효력 예측까지 보장하지는 않습니다."
       },
       "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c04163",
       "source_kind": "crossref",
       "abstract_sha256": "f6fe8618913d862446476d09bed977054d1abdf7ac526689043a2c231ea4be89",
       "verified_at": "2026-12-13T16:42:20.699084+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T01:43:22+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -308,8 +308,8 @@
     "10.1021/acs.jcim.6c02923": {
       "title": "Coarse-Grained Neural Network Potentials for P3HT in Solution: Capturing Local Structure, Chain Conformation, and Early-Stage Aggregation Dynamics",
       "review": {
-        "요약 및 설명": "여러 원자를 묶어 계산하는 조립질 모델로, 아니솔 용액 속 공액 고분자의 구조와 초기 응집을 모사했습니다.",
-        "문제, 그게 왜 문제인지": "기존 조립질 모델은 중요한 구조와 상호작용 정보를 잃을 수 있습니다. 용액에서의 사전 응집은 고체 형태와 광전자 성능에 영향을 줍니다.",
+        "요약 및 설명": "여러 원자를 묶어 계산하는 조대화(coarse-grained) 모델로, 아니솔 용액 속 공액 고분자의 구조와 초기 응집을 모사했습니다.",
+        "문제, 그게 왜 문제인지": "기존 조대화 모델은 중요한 구조와 상호작용 정보를 잃을 수 있습니다. 용액에서의 사전 응집은 고체 형태와 광전자 성능에 영향을 줍니다.",
         "해결방안": "물리 기반 기본 퍼텐셜에 남은 힘의 차이를 학습하는 그래프 신경망을 결합했습니다. 분산된 사슬과 약하게 결합한 작은 집합체의 전원자 궤적으로 학습했습니다.",
         "결과": "결합 길이·각도 분포와 사슬 크기를 재현했고, 굽힘 강성의 척도인 지속 길이는 약 3.89 nm였습니다. 빠른 사슬 합체 뒤 느린 내부 압축·재배열이 나타났으며, 시간 보정 전 사슬 확산은 약 3배 빨랐습니다.",
         "결과에 대한 해석": "구조 특징을 보존하면서 계산 효율을 높일 가능성을 보여줍니다. 시간 보정 전 확산 가속을 실제 물리적 확산 속도와 동일하게 해석해서는 안 됩니다."
@@ -319,7 +319,7 @@
       "abstract_sha256": "dd5a0af468783b77e9a300a861a07878ddbf3b3138bd3d0c399d715f8d430b8f",
       "verified_at": "2026-12-13T16:42:20.698084+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T01:43:22+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -330,7 +330,7 @@
         "요약 및 설명": "펩타이드를 구성하는 단위체의 화학적 다양성을 넓히기 위해 가상 라이브러리 VIPER를 구축했습니다.",
         "문제, 그게 왜 문제인지": "비표준 아미노산은 펩타이드 약물의 성질 개선에 중요하지만, 포괄적인 단위체 목록이 없어 새로운 화학 공간 탐색이 제한됩니다.",
         "해결방안": "외부 화합물 목록 탐색, 기존 단위체 변형의 체계적 열거, 생성형 분자 설계를 결합했습니다. 단계별 필터로 약물에 유리한 성질을 갖추고 문제가 되는 작용기가 없는 후보를 추렸습니다.",
-        "결과": "1 million개가 넘는 단위체를 포함하며 화학 구조와 물성의 다양성이 확장된 라이브러리를 만들었습니다.",
+        "결과": "1 million(백만) 개가 넘는 단위체를 포함하며 화학 구조와 물성의 다양성이 확장된 라이브러리를 만들었습니다.",
         "결과에 대한 해석": "펩타이드 후보 설계·선별·최적화에 활용할 자원을 제공합니다. 초록에는 실제 합성 성공률이나 약효 개선의 실험 검증은 제시되지 않았습니다."
       },
       "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02581",
@@ -338,7 +338,7 @@
       "abstract_sha256": "fc6dd11520771efc337b1a0036be4767ef7c84b5034418b374ade7bc20b8d426",
       "verified_at": "2026-12-13T16:42:20.700084+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T01:43:22+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -350,14 +350,14 @@
         "문제, 그게 왜 문제인지": "각 조각이 단백질과 잘 상호작용하더라도 조각끼리의 기하학적 배치가 맞지 않으면 원래 분자로 재조립할 수 없습니다.",
         "해결방안": "이진 변수의 이차 목적함수를 최적화하는 QUBO에 조각–단백질 상호작용과 조각 내·간 기하 조건을 함께 반영했습니다.",
         "결과": "773개 재조립 사례에서 상위 5개·10개 후보의 복원 성공률은 90.6%·98.1%였습니다. 거리 조건을 제외하면 67.4%·80.3%, 거리로 먼저 거른 뒤 상호작용으로 순위를 매기면 61.4%·72.7%였습니다.",
-        "결과에 대한 해석": "거리 필터만 적용하는 것보다 기하 조건과 상호작용을 함께 최적화하는 전략이 유리했습니다. 검증 범위는 두 조각 재조립의 후향적 평가이며, 더 복잡한 분자나 실험 성능은 확인되지 않았습니다."
+        "결과에 대한 해석": "거리 필터만 적용하는 것보다 기하 조건과 상호작용을 함께 최적화하는 전략이 유리했습니다. 초록에서 보고한 검증 범위는 두 조각 재조립의 후향적 평가입니다. 초록만으로는 더 복잡한 분자나 실험에서의 성능까지 판단할 수 없습니다."
       },
       "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c04161",
       "source_kind": "crossref",
       "abstract_sha256": "69742c4fb8198671f85ce6832670a1ceccf1a5c52736d4e7adea82f8095913c5",
       "verified_at": "2026-12-13T16:42:20.697084+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T01:43:22+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -3255,7 +3255,7 @@
       "review": {
         "요약 및 설명": "DrugBank의 기존 약물에서 알츠하이머병 치료를 겨냥한 CASP4 억제 후보를 계산적으로 선별했습니다.",
         "문제, 그게 왜 문제인지": "기존 약물 중 유망한 후보의 우선순위를 정하는 것이 연구 과제입니다. 초록은 기존 방법의 구체적인 실패나 비교 한계는 설명하지 않습니다.",
-        "해결방안": "분자 문자열을 수치 특징으로 바꾸는 ChemBERTa와 물성 정보를 결합해 활성 여부와 효능을 예측했습니다. 도킹, 약물의 체내 거동·효과 평가, 원자 운동 모사와 MM/PBSA 결합 자유에너지 추정으로 후보를 좁혔습니다.",
+        "해결방안": "분자 문자열을 수치 특징으로 바꾸는 ChemBERTa와 물성 정보를 결합해 활성 여부와 억제 효력을 예측했습니다. 도킹, 약물의 체내 거동·효과 평가, 원자 운동 모사와 MM/PBSA 결합 자유에너지 추정으로 후보를 좁혔습니다.",
         "결과": "분류 정확도는 ∼95%, ROC–AUC는 0.73이었고 상위 후보의 활성 물질 농축은 ∼3.5배였습니다. DB05316과 DB00519의 결합 자유에너지는 각각 −21.4 및 −20.9 kcal/mol로, 기준 약물 donepezil보다 유리하다고 보고합니다.",
         "결과에 대한 해석": "두 물질은 후속 검증을 우선할 계산상 후보입니다. 초록에 실험적 억제 활성이나 치료 효과 검증은 제시되지 않아 실제 효능으로 해석할 수 없습니다."
       },
@@ -3264,7 +3264,7 @@
       "abstract_sha256": "81b49967f9d8cdd9de242e3757fd8de0f26b7c5272bd9f2274809f411823b41f",
       "verified_at": "2026-12-13T16:42:18.753821+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T01:54:41+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -5043,14 +5043,14 @@
         "문제, 그게 왜 문제인지": "관련 질환의 신약 개발에는 강력하면서 다른 유사 효소와 구별되는 억제제가 필요합니다. 다만 초록은 기존 예측 모델의 구체적인 실패 원인을 설명하지 않습니다.",
         "해결방안": "481개 화합물로 여러 크기의 구조 특징과 중요도를 학습하는 신경망을 구축했습니다. 분자 골격별 데이터 분할로 일반화 능력을 평가하고, SHAP이라는 예측 기여도 분석으로 주요 구조 특징을 조사했습니다.",
         "결과": "시험 데이터에서 예측 설명력을 나타내는 R2가 0.924로 다른 모델보다 높았습니다. 선택성 구분 모델과 예측 도구도 개발했습니다.",
-        "결과에 대한 해석": "억제 활성 예측과 선택성 관련 구조 특징 탐색에 활용할 가능성이 있습니다. 데이터 규모가 제한적이고 실험 검증이 없어 실제 효능과 선택성은 추가 확인이 필요합니다."
+        "결과에 대한 해석": "억제 활성 예측과 선택성 관련 구조 특징 탐색에 활용할 가능성이 있습니다. 데이터 규모가 제한적이고 실험 검증이 없어 실제 억제 활성과 선택성은 추가 확인이 필요합니다."
       },
       "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01234",
       "source_kind": "crossref",
       "abstract_sha256": "0def64bf24b31d06f6643a71a9626d9a98162f99620f63afe93a1b479fc89d2b",
       "verified_at": "2026-12-13T16:42:18.670414+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T02:01:59+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -5289,7 +5289,7 @@
         "요약 및 설명": "예측에 대한 입력의 기여도를 배분하는 샤플리 값을 화학적 분자 조각 수준에서 정확히 계산하는 설명법입니다.",
         "문제, 그게 왜 문제인지": "기존 표본추출 근사와 추상적 특성 중심 설명은 기여도의 안정성과 화학적 해석 및 활용을 제한합니다.",
         "해결방안": "분자를 조각으로 나누고 표본추출이나 특성값 대체 없이 기여도를 계산하여 랜덤 포레스트와 그래프 합성곱 모델에 사후 적용했습니다.",
-        "결과": "수용해도·돌연변이 유발성·항바이러스 효능 과제에서 알려진 화학적 경향과 독성 관련 구조를 찾아내고 분자 최적화를 지원했습니다.",
+        "결과": "수용해도·돌연변이 유발성·항바이러스 효력 예측 과제에서 알려진 화학적 경향과 독성 관련 구조를 찾아내고 분자 최적화를 지원했습니다.",
         "결과에 대한 해석": "모델 검증과 적용 가능 범위 파악에 유용하지만, 정확한 기여도 계산이 모델 예측의 정확성이나 화학적 인과관계를 보장하지는 않습니다."
       },
       "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01425",
@@ -5297,7 +5297,7 @@
       "abstract_sha256": "7154ac6d4608166eb450d22ea037062ea1a0cf2eb6a665194d53c69869620817",
       "verified_at": "2026-12-13T16:42:18.655258+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T02:02:33+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -7360,15 +7360,15 @@
         "요약 및 설명": "IFPGen은 여러 목표를 함께 고려해 분자를 생성하는 방법입니다. 결합 상대와의 상호작용을 표현한 지문을 생성 조건으로 사용합니다.",
         "문제, 그게 왜 문제인지": "구조 기반 분자 생성은 발전했지만 여러 목표의 균형을 맞추는 최적화 방법은 부족합니다. 이는 원하는 특성을 함께 갖춘 후보 탐색을 제한합니다.",
         "해결방안": "잡음을 점차 제거해 분자를 만드는 조건부 확산 모델을 반복 최적화에 결합합니다. 기준 결합 분자와 상호작용 패턴을 동적으로 갱신해 탐색을 유도합니다.",
-        "결과": "시험 자료에서 기준 분자의 상호작용 패턴을 닮은 분자 생성이 비교 모델보다 우수했습니다. 인간 글루타미닐 고리화효소 억제제 최적화에서 새 억제제들을 찾았고, 가장 강력한 후보의 효능이 크게 개선됐습니다.",
-        "결과에 대한 해석": "상호작용을 유도하는 생성과 반복 갱신의 활용 가능성을 보여줍니다. 효능 개선이 사전에 정한 수소결합 때문이라는 설명은 추정이며, 개선 폭의 수치는 없습니다."
+        "결과": "시험 자료에서 기준 분자의 상호작용 패턴을 닮은 분자 생성이 비교 모델보다 우수했습니다. 인간 글루타미닐 고리화효소 억제제 최적화에서 새 억제제들을 찾았고, 가장 강력한 후보의 억제 효력이 크게 개선됐습니다.",
+        "결과에 대한 해석": "상호작용을 유도하는 생성과 반복 갱신의 활용 가능성을 보여줍니다. 억제 효력 개선이 사전에 정한 수소결합 때문이라는 설명은 추정이며, 초록에는 개선 폭의 수치가 제시되지 않았습니다."
       },
       "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c00955",
       "source_kind": "crossref",
       "abstract_sha256": "2189b92e92df5570b283a2bfd376d1ac677412c64e41a3c40f81b6521fe99a43",
       "verified_at": "2026-12-13T16:42:18.553872+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T02:10:38+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -9011,7 +9011,7 @@
       "title": "Finding Balance: Multiobjective Optimization in Molecular Generative Modeling",
       "review": {
         "요약 및 설명": "여러 목표를 함께 조정하는 다목적 최적화와 분자 생성 모델을 결합하여, 상충하는 약물 특성이 균형을 이루는 새 소분자를 설계했습니다.",
-        "문제, 그게 왜 문제인지": "효능·안전성·대사 안정성을 동시에 충족하기 어렵고, 여러 표적에 작용하도록 설계하면 요구 조건이 더 복잡해집니다.",
+        "문제, 그게 왜 문제인지": "효력·안전성·대사 안정성을 동시에 충족하기 어렵고, 여러 표적에 작용하도록 설계하면 요구 조건이 더 복잡해집니다.",
         "해결방안": "생성 모델로 새로운 분자 구조를 제안하고, 다목적 최적화로 상충하는 약리 특성을 함께 조정했습니다.",
         "결과": "세 가지 사례에서 제한된 공개 데이터로 학습해도 원하는 특성의 균형과 여러 표적에 대한 잠재적 결합력을 갖춘 것으로 예측되는 분자를 생성했습니다.",
         "결과에 대한 해석": "복합적인 약물 설계 조건을 다루는 전략을 제시합니다. 다만 결과는 예측에 근거하며, 실제 효능과 안전성의 실험 검증은 초록에 제시되지 않았습니다."
@@ -9021,7 +9021,7 @@
       "abstract_sha256": "ad87039e870be08fdfc4625494877cb47bfa6315406b99465b85a9616f0d286c",
       "verified_at": "2026-12-13T16:42:29.909843+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T02:17:03+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -12871,14 +12871,14 @@
         "문제, 그게 왜 문제인지": "유사 단백질 사이의 작은 결합 에너지 차이를 정확히 구별하기 어려워 선택적 억제제 설계를 제한합니다.",
         "해결방안": "분자역학·연속 용매 기반 근사법인 MM/PBSA, 절대 결합 자유에너지 계산인 ABFE, 반응 경로를 나누어 표본화하는 우산 샘플링을 비교했습니다. 단백질과 약물의 접촉 연결 양상도 분석했습니다.",
         "결과": "MM/PBSA는 빠른 정성적 정보를 제공했지만 선택한 정적 구조에 민감했습니다. 용매 분자를 직접 표현한 ABFE와 우산 샘플링은 실험과 더 잘 일치했고, ABFE가 결합 자유에너지 차이와 가장 높은 정량적 상관을 보였습니다.",
-        "결과에 대한 해석": "접촉 연결 양상과 선택성의 관계는 약물 구조 개선의 단서를 제공합니다. 다만 구체적 상관계수나 제안된 구조 변경의 효능 검증은 초록에 없습니다."
+        "결과에 대한 해석": "접촉 연결 양상과 선택성의 관계는 약물 구조 개선의 단서를 제공합니다. 다만 구체적 상관계수나 제안된 구조 변경에 따른 억제 효력 검증은 초록에 없습니다."
       },
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41999312/",
       "source_kind": "pubmed",
       "abstract_sha256": "3a1dc70ead611d9602e258b7c3c5a0d61223dd7531f1c30ce7a9627f5da981da",
       "verified_at": "2026-12-13T16:42:33.410201+00:00",
       "abstract_quality": "standard_complete",
-      "reviewed_at": "2026-12-14T02:32:26+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
@@ -18981,7 +18981,292 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01268": {
+      "title": "Correction to “Investigation of Electrostatic Effects on Enzyme Catalysis: Insights from Computational Simulations of Monoamine Oxidase A Pathological Variants Leading to the Brunner Syndrome”",
+      "review": {
+        "공지 요약": "원논문의 저자 소속과 제목의 오탈자를 바로잡는 정정 공지입니다.",
+        "정정 내용": "Martina Rajić의 누락된 류블랴나대학교 약학부 소속을 주 소속으로 추가하고 기존 소속은 유지합니다. 제목의 ‘Enyzme’를 ‘Enzyme’로 수정합니다.",
+        "영향 범위": "저자들은 이번 정정이 논문의 과학적 결론에 영향을 주지 않는다고 명시했습니다. 이 요약은 정정 공지 본문에 근거합니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "pmc",
+      "source_sha256": "b4339096ed666405ae61e6db4aa122e75dd833d85b0fb3b9d1b43367e5a5173d",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213824/",
+      "verified_at": "2026-12-14T01:52:51+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified",
+      "original_doi": "10.1021/acs.jcim.4c01698"
+    },
+    "10.1021/acs.jcim.6c01969": {
+      "title": "Correction to “AstraMEV (AI-Guided Structural Assembly of Multi-Epitope Vaccines) Against Infectious Bronchitis Virus”",
+      "review": {
+        "공지 요약": "AstraMEV 원논문의 연구비 정보와 보충자료 표시 형식을 바로잡는 정정 공지입니다.",
+        "정정 내용": "연구비 수혜 번호를 #2242763으로 수정하고, 보충표 2의 표시 형식을 정리했습니다. 보충자료에 남아 있던 작성자 의견도 삭제했습니다.",
+        "영향 범위": "공지에 따르면 제목·저자·소속·결과·해석·결론에는 변화가 없습니다. 이 요약은 공지 본문을 확인한 것으로, 연결된 보충자료 PDF의 변경 내용까지 독립적으로 검증한 것은 아닙니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "pmc",
+      "source_sha256": "8cc1f53dcb0c71d0cc20c3300292b160ea326677e584f2f033ea402f1f82cfba",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13370765/",
+      "verified_at": "2026-12-14T01:52:51+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified",
+      "original_doi": "10.1021/acs.jcim.5c01809"
+    },
+    "10.1021/acs.jcim.6c01684": {
+      "title": "Correction to “Deep GIST: Deep Learning Models for Predicting the Distribution of Hydration Thermodynamics around Proteins”",
+      "review": {
+        "공지 요약": "Deep GIST 원논문의 그림 3 설명문에 적힌 표시 범위를 바로잡는 정정 공지입니다.",
+        "정정 내용": "설명문의 범위를 ‘G_W(r) ≤ −0.07 kcal/mol’에서 ‘G_W(r) ≤ −0.08 kcal/mol’로 수정했습니다. 공지에 따르면 그림 자체는 이미 수정된 더 엄격한 범위로 작성되었습니다.",
+        "영향 범위": "저자들은 원자료·분석·결론이 영향을 받지 않는다고 명시했습니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "pmc",
+      "source_sha256": "1641fd4cf63e55587fa417fe49aa6094c2ef310acd5eb37f5698cee190e22d6e",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13292193/",
+      "verified_at": "2026-12-14T01:52:51+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified",
+      "original_doi": "10.1021/acs.jcim.5c02389"
+    },
+    "10.1021/acs.jcim.6c02461": {
+      "title": "Correction to “Sequence-Derived and Molecular Descriptors for Interpretable Modeling of Molecular Systems: Insights from Peptide Hemolysis”",
+      "review": {
+        "공지 요약": "원논문의 저자 이름에 있는 철자 오류를 바로잡는 정정 공지입니다.",
+        "정정 내용": "‘Anfisa Bodganova’로 잘못 표기된 이름을 ‘Anfisa Bogdanova’로 수정합니다.",
+        "영향 범위": "공지에서 명시한 변경 사항은 저자명 철자 수정입니다. 연구 결과나 결론의 변경 여부에 대한 별도 설명은 제공되지 않았습니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "pmc",
+      "source_sha256": "6b97557c9eaf389df982806ca3b7a4a6ad63c4cfc388e312afcb9eea1bf36e32",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13508758/",
+      "verified_at": "2026-12-14T01:52:51+09:00",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified",
+      "original_doi": "10.1021/acs.jcim.6c01031"
+    },
+    "10.1021/acs.jcim.5c03161": {
+      "title": "Correction to “ROSHAMBO2: Accelerating Molecular Alignment for Large Chemical Libraries with GPU Optimization and Algorithmic Advances”",
+      "review": {
+        "공지 요약": "ROSHAMBO2 논문의 분자 중첩 계산식에서 지수 표기 오류를 바로잡은 정정 공지입니다.",
+        "정정 내용": "식 4에 잘못 인쇄된 지수 3/2를 2/3으로 수정했습니다.",
+        "영향 범위": "저자들에 따르면 오류는 논문 본문에만 있었고 구현 코드의 식은 정확했으므로 보고된 결과·그림·결론은 바뀌지 않습니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "publisher",
+      "source_sha256": "b163540efe54b183e1fdc7e6e58bc921963879637c1c58af3aefce02c9aed127",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/1/808/5080322/Correction-to-ROSHAMBO2-Accelerating-Molecular",
+      "verified_at": "2026-12-13T17:34:35.725Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified",
+      "original_doi": "10.1021/acs.jcim.5c01322"
+    },
+    "10.1021/acs.jcim.5c03230": {
+      "title": "Beyond Summary: Reviews That Shape the Field of Computational Molecular Sciences",
+      "review": {
+        "내용 요약": "JCIM에 투고하는 리뷰가 문헌을 비판적으로 통합·해석하도록 요구하는 편집 지침을 설명한 사설입니다.",
+        "핵심 내용": "저자들은 방법과 증거의 강점·한계, 상충하는 결과, 향후 연구 방향을 전문가가 직접 평가해야 한다고 강조합니다. AI 도구는 문헌 검색과 정리 등의 보조 작업에 쓰되 사용을 공개하고 정확성·독창성에 대한 책임은 저자가 져야 한다고 설명합니다.",
+        "해석 범위": "이 요약은 사설에 제시된 JCIM 리뷰 원고 기준을 다룹니다. 저자들은 사설의 견해가 ACS의 견해와 반드시 같지는 않다고 명시합니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "editorial",
+      "source_kind": "publisher",
+      "source_sha256": "bbb5747706ec91d257bb1f832558d92ec8e021b685119cd86d2db901342a6a40",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/2/809/5080190/Beyond-Summary-Reviews-That-Shape-the-Field-of",
+      "verified_at": "2026-12-13T17:35:48.171Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
+    },
+    "10.1021/acs.jcim.6c00292": {
+      "title": "Retraction of “The Use of DeepQSAR Models for The Discovery of Peptides with Enhanced Antimicrobial and Antibiofilm Potential”",
+      "review": {
+        "공지 요약": "DeepQSAR로 항균·항바이오필름 펩타이드를 탐색한 원논문을 저자들이 철회한다는 공지입니다.",
+        "철회 내용": "합성 펩타이드 일부가 같은 실험 출처에서 평가됐지만 독립된 계산 체계로 생성된 펩타이드와 중복된 사실이 확인되어, 데이터셋의 펩타이드 보고에 부정확성이 있었다고 설명합니다.",
+        "영향 범위": "저자들은 모델 벤치마킹과 펩타이드 검증에 관한 성능 지표·요약 통계·표·그림·관련 설명을 크게 재평가해야 한다고 밝혔습니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "retraction",
+      "source_kind": "publisher",
+      "source_sha256": "8be42db94e8acaaf3761548d121335e3cf950ba8951d1198f6f3683069626b0d",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/4/2426/5071539/Retraction-of-The-Use-of-DeepQSAR-Models-for-The",
+      "verified_at": "2026-12-13T17:37:35.781Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified",
+      "original_doi": "10.1021/acs.jcim.5c02138"
+    },
+    "10.1021/acs.jcim.6c01719": {
+      "title": "Mapping the Molecular Universe: Exploring Chemical Compound Space by Multiscale High-Throughput Screening and Machine Learning",
+      "review": {
+        "내용 요약": "다중 규모 고속 스크리닝과 기계학습을 이용한 화합물 공간 탐색 특집의 연구 흐름을 연결하는 사설입니다.",
+        "핵심 내용": "분자 표현·데이터셋·유사도와 다양성 지표·생성모델에서 신약·소재 탐색과 시뮬레이션으로 이어지는 방법들을 정리합니다. 저자들은 계산 효율, 불확실성 평가, 탐색 범위와 예측 정밀도의 균형, 데이터 품질·출처·재사용성을 공통 과제로 제시합니다.",
+        "해석 범위": "이 요약은 특집 연구들의 연결점과 저자들의 전망을 정리합니다. 사설에 실린 성능·적용 사례는 각 인용 연구에 대한 설명으로 읽어야 합니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "editorial",
+      "source_kind": "publisher",
+      "source_sha256": "1a8854f7489dd9789054379d57b9a5caf9c314110efe91668e787f6e5ea12352",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/12/6809/5162560/Mapping-the-Molecular-Universe-Exploring-Chemical",
+      "verified_at": "2026-12-13T17:38:13.964Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
+    },
+    "10.1021/acs.jcim.6c02047": {
+      "title": "Artificial Intelligence for Chemistry",
+      "review": {
+        "내용 요약": "화학·분자과학에서 AI의 연구 범위를 정리하고 JCIM의 관련 투고 방향을 제시하는 사설입니다.",
+        "핵심 내용": "분자 설계와 표현 학습, 생체분자·소재 예측, 시뮬레이션, 합성 계획과 자율 실험으로 이어지는 활용을 소개합니다. 저자들은 데이터 편향과 외삽의 한계, 불확실성·재현성·출처 관리, 물리·화학 지식 및 사람의 감독과의 결합을 주요 과제로 강조합니다.",
+        "해석 범위": "이 글은 연구 동향과 편집 방향에 관한 저자들의 견해를 담고 있습니다. 소개된 응용 사례와 전망은 함께 제시한 데이터·일반화·안전성의 한계 안에서 해석해야 합니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "editorial",
+      "source_kind": "publisher",
+      "source_sha256": "52e07adc32e8ca796d41ed4358ce621941e814ee1cc7105a007ff9823f7efbb2",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/14/7801/5234190/Artificial-Intelligence-for-Chemistry",
+      "verified_at": "2026-12-13T17:39:50.464Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
+    },
+    "10.1021/acs.jcim.6c02051": {
+      "title": "Correction to “Computational Insights into the N-Migration and Oxidative Rearrangement Involved in the N-Nitrosourea Formation Catalyzed by the Cupin Domain of Multidomain Metalloenzyme SznF",
+      "review": {
+        "공지 요약": "원논문의 감사의 글에서 누락된 연구 지원 프로그램을 추가한 정정 공지입니다.",
+        "정정 내용": "산둥중의약대학교의 박사후연구 프로그램을 지원 목록에 추가했습니다.",
+        "영향 범위": "공지에 따르면 기존에 열거된 지원 내역은 그대로 유지되며, 정정 대상은 감사의 글의 지원 목록입니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "publisher",
+      "source_sha256": "398c8ae33322e5cc7cdfee9c58d25220b2ffad6532e55b3017b503455d041672",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/14/8678/5207588/Correction-to-Computational-Insights-into-the-N",
+      "verified_at": "2026-12-13T17:39:56.759Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
+    },
+    "10.1021/acs.jcim.6c02614": {
+      "title": "Correction to “Molecular Mechanism of Beta-Amyloid Aggregation Inhibition by KLVFF”",
+      "review": {
+        "공지 요약": "베타아밀로이드 응집 억제를 다룬 KLVFF 논문의 감사의 글을 수정한 공지입니다.",
+        "정정 내용": "Universidad Andrés Bello의 학업·박사과정 장학 지원, Universidad de Concepción VRID의 박사후연구 지원, FONDEQUIP의 원형 이색성 장비 이용 지원을 명시했습니다.",
+        "영향 범위": "정정문에 명시된 변경 범위는 학업 지원·장학금·연구비·장비 이용에 대한 감사 표시입니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "publisher",
+      "source_sha256": "b358c8c48844e8d21893736f4647548c39b4db7070f295ebf7c9b01c053cd0f9",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/17/11542/5272368/Correction-to-Molecular-Mechanism-of-Beta-Amyloid",
+      "verified_at": "2026-12-13T17:40:01.152Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
+    },
+    "10.1021/acs.jcim.6c02729": {
+      "title": "Application Notes in JCIM: A Home for Data, Software, and Web-Based Services in Cheminformatics and Molecular Modeling",
+      "review": {
+        "내용 요약": "JCIM의 Application Note를 데이터베이스·벤치마크·소프트웨어·웹 서비스·통합 플랫폼을 소개하는 원고 유형으로 설명한 사설입니다.",
+        "핵심 내용": "저자들은 공동체가 실제로 이용할 수 있는 자원, 문서화·검증·접근성·재현성·지속 가능성을 주요 심사 기준으로 제시합니다. 독립 실행형 도구의 공개 개발 이력과 웹 서비스의 호스팅·재배포 계획 등 장기 유지 조건도 구체화합니다.",
+        "해석 범위": "요약의 적용 범위는 사설에 제시된 JCIM Application Note의 투고·심사 기준입니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "editorial",
+      "source_kind": "publisher",
+      "source_sha256": "c76ceed1dbb92a6ae63be09a929c12bccd2dd6e46786544eff43ac7ff3ff0972",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/17/10447/5429468/Application-Notes-in-JCIM-A-Home-for-Data-Software",
+      "verified_at": "2026-12-13T17:40:21.873Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
+    },
+    "10.1021/acs.jcim.6c03051": {
+      "title": "Correction to “PoseidonQ: A Free Machine Learning Platform for the Development, Analysis, and Validation of Efficient and Portable QSAR Models for Drug Discovery”",
+      "review": {
+        "공지 요약": "PoseidonQ 논문에서 누락된 공동 기여 설명을 보완하는 정정 공지입니다.",
+        "정정 내용": "Muzammil Kabier와 Nicola Gambacorta가 동등하게 기여했다는 문장을 저자 기여 항목에 추가합니다.",
+        "영향 범위": "저자 목록에는 동등 기여를 나타내는 기호가 이미 있었으며, 이번 정정은 그 의미를 설명하는 각주를 보충합니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "publisher",
+      "source_sha256": "1a195133b4b03b69e216c109e976ec2ff1765cebb8de59e7031f4b8971c1f8e4",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/19/13018/5437341/Correction-to-PoseidonQ-A-Free-Machine-Learning",
+      "verified_at": "2026-12-13T17:40:26.288Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
+    },
+    "10.1021/acs.jcim.6c03353": {
+      "title": "Correction to “Enhanced Regioselectivity Prediction of sp2 C–H Halogenation via Negative Data Augmentation and Multimodel Integration”",
+      "review": {
+        "공지 요약": "할로젠화 반응의 위치선택성 예측 논문에 관한 이해충돌 진술을 바로잡은 공지입니다.",
+        "정정 내용": "K.L.이 AIChemEco Inc.의 창립자이자 최고과학책임자이며 회사 지분을 보유하고 있음을 명시했습니다.",
+        "영향 범위": "공지에서 수정 대상으로 밝힌 내용은 저자의 기업 내 역할과 재정적 이해관계에 대한 공개입니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "publisher",
+      "source_sha256": "3414068a06fb61df6b71e278a3948d6802c4da15ebd51166b14a3722ce549d7c",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/20/13702/5445634/Correction-to-Enhanced-Regioselectivity-Prediction",
+      "verified_at": "2026-12-13T17:40:32.168Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
+    },
+    "10.1021/acs.jcim.6c03953": {
+      "title": "Correction to “Validating and Correcting Graph Neural Network Attention for Drug-Induced Liver Injury Prediction”",
+      "review": {
+        "공지 요약": "ACS 정책에 맞지 않았던 약물 유발 간손상 예측 논문의 목차용 그림을 교체한 정정 공지입니다.",
+        "정정 내용": "저자들은 Python/matplotlib으로 새 그림을 작성하고 표시된 수치를 원논문 결과와 대조했다고 설명합니다. 정정문은 분자 구조와 막대 그림이 도식임을 밝히고, GAT·앙상블·랜덤 포리스트의 비교 기준도 설명합니다.",
+        "영향 범위": "공지에 따르면 목차용 그림 외에 논문의 본문·그림·표·보충자료와 과학적 내용·데이터·결론은 바뀌지 않습니다. 이 요약은 정정문 본문에 근거하며 교체 이미지의 모든 요소를 별도로 검증한 것은 아닙니다."
+      },
+      "basis": "notice_full_text",
+      "generated_by": "journal-pulse-notice-v1",
+      "notice_type": "correction",
+      "source_kind": "publisher",
+      "source_sha256": "8575de8fc4169ad24613cfcfe7a40b36fabe3672019d027545e86dad1be7eb7d",
+      "source_url": "https://pubs.acs.org/jcisd8/article/66/22/14856/5469049/Correction-to-Validating-and-Correcting-Graph",
+      "verified_at": "2026-12-13T17:42:12.621Z",
+      "reviewed_at": "2026-12-14T02:55:59+09:00",
+      "status": "source_verified"
     }
   },
-  "updated_at": "2026-12-14T02:54:59+09:00"
+  "updated_at": "2026-12-14T02:55:59+09:00",
+  "notice_last_run": {
+    "at": "2026-12-14T02:55:59+09:00",
+    "basis": "notice_full_text",
+    "prepared": 15,
+    "imported": 15,
+    "already_available": 0,
+    "dois": [
+      "10.1021/acs.jcim.5c03161",
+      "10.1021/acs.jcim.5c03230",
+      "10.1021/acs.jcim.6c00292",
+      "10.1021/acs.jcim.6c01268",
+      "10.1021/acs.jcim.6c01684",
+      "10.1021/acs.jcim.6c01719",
+      "10.1021/acs.jcim.6c01969",
+      "10.1021/acs.jcim.6c02047",
+      "10.1021/acs.jcim.6c02051",
+      "10.1021/acs.jcim.6c02461",
+      "10.1021/acs.jcim.6c02614",
+      "10.1021/acs.jcim.6c02729",
+      "10.1021/acs.jcim.6c03051",
+      "10.1021/acs.jcim.6c03353",
+      "10.1021/acs.jcim.6c03953"
+    ]
+  }
 }
