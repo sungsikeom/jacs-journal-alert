@@ -70,6 +70,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_prepare_journal_sources.py' -v
           python -m unittest discover -s tests -p 'test_journal_summary_backfill.py' -v
           python -m unittest discover -s tests -p 'test_summarize_notices.py' -v
+          python -m unittest discover -s tests -p 'test_abstract_sources.py' -v
           node tests/ai-policy.test.cjs
           node --test tests/data-client.test.cjs
 

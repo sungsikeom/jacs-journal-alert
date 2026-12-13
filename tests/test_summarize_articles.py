@@ -115,6 +115,25 @@ class GeneralSummaries(unittest.TestCase):
         self.assertIn('numerical value', report['failed'][0]['reason'])
         self.assertFalse((self.data / 'paper_summaries.json').exists())
 
+    def test_quarantined_prepared_source_cannot_reach_model_or_public_feed(self):
+        self.run_summary(prepare_only=True)
+        path = self.root / 'diagnostics' / 'paper-summaries' / 'checkpoint.json'
+        checkpoint = reviews.read(path, {})
+        row = checkpoint['items']['10.1021/example']['source']
+        row.update(source_kind='openalex', source_url='https://api.openalex.org/works/W1')
+        reviews.write(path, checkpoint)
+        defect = {('10.1021/example', 'openalex', row['abstract_sha256']): 'incomplete body fixture'}
+        with patch.dict(sources.SOURCE_QUARANTINE, defect, clear=True):
+            report = summaries.run(self.data, cached_only=True,
+                fetch=lambda *_: self.fail('cached-only source must not fetch'),
+                generate=lambda *_: self.fail('quarantined evidence reached model'),
+                today=dt.date(2026, 12, 13))
+        self.assertEqual(report['summarized'], 0)
+        self.assertEqual(report['prepared'], 0)
+        self.assertEqual(len(report['failed']), 1)
+        self.assertIn('quarantined abstract source', report['failed'][0]['reason'])
+        self.assertFalse((self.data / 'paper_summaries.json').exists())
+
     def test_newest_exact_dates_only_and_limits_are_real(self):
         rows = [article('10.1021/old', '2026-01-01'), article('10.1021/new', '2026-12-12'),
                 article('10.1021/newer', '2026-12-13'), article('10.1021/future', '2026-12-14'),

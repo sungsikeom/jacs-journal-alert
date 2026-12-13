@@ -19,6 +19,30 @@ PUBLISHERS = ('nature.com','acs.org','science.org','wiley.com','rsc.org','spring
 API_HOSTS = ('api.crossref.org','www.ebi.ac.uk','eutils.ncbi.nlm.nih.gov','pubmed.ncbi.nlm.nih.gov','pmc.ncbi.nlm.nih.gov','api.openalex.org','api.semanticscholar.org','doi.org')
 BLOCK = re.compile(r'verify (?:that )?you are human|enable javascript and cookies|access denied|just a moment|captcha|security check|checking your browser|graphical abstract|table of contents (?:image|entry)|read (?:the )?full abstract|show (?:the )?full abstract',re.I)
 
+# Exact, manually inspected source defects only. Do not generalize this to
+# keywords or headings: legitimate structured abstracts can contain both.
+# A corrected source with different text remains eligible for normal checks.
+SOURCE_QUARANTINE = {
+    ('10.1021/acs.jcim.6c02729', 'openalex',
+     '061ea78108171a49830ca33de70e09f82877482905ee90cc96f7265885f287d1'):
+        'incomplete editorial body excerpt in the OpenAlex abstract field',
+}
+
+
+def check_source_policy(doi, source_kind, abstract):
+    """Reject an exact known source defect; otherwise return None.
+
+    Compute the digest from the supplied text so a claimed hash cannot bypass
+    the policy. Callers remain responsible for DOI/title and completeness
+    checks; this does not verify arbitrary source text.
+    """
+    key = (str(doi or '').strip().lower(),
+           str(source_kind or '').strip().lower(),
+           hashlib.sha256(abstract.encode('utf-8')).hexdigest())
+    reason = SOURCE_QUARANTINE.get(key)
+    if reason:
+        raise ValueError('quarantined abstract source: ' + reason)
+
 def clean(s):
     s = re.sub(r'<[^>]*>', ' ', str(s or ''))
     return re.sub(r'\s+', ' ', html.unescape(s)).strip()
@@ -111,6 +135,7 @@ def publisher_html(markup, article, url):
     raise ValueError('explicit complete publisher abstract not accessible')
 
 def evidence(article,text,url,kind,publisher):
+    check_source_policy(article['doi'],kind,text)
     expected={'10.1039/':'royal society of chemistry','10.1021/':'american chemical society','10.1038/':'springer','10.1126/':'american association','10.1002/':'wiley'}
     if kind=='crossref':
         for prefix,name in expected.items():
@@ -125,6 +150,7 @@ def fetch_abstract(article, cache=None):
             complete(cache['abstract'], allow_short=True)
             if hashlib.sha256(cache['abstract'].encode()).hexdigest()!=cache.get('abstract_sha256'):raise ValueError('cache hash mismatch')
             if not allowed(cache['source_url']):raise ValueError('cache source not allowed')
+            check_source_policy(doi,cache.get('source_kind'),cache['abstract'])
             cache['abstract_quality'] = abstract_quality(cache['abstract'])
             return cache
         except (ValueError,KeyError):pass

@@ -125,6 +125,7 @@ def validate_source(article, evidence):
         raise ValueError('source content hash mismatch')
     if not sources.allowed(evidence.get('source_url', '')) or evidence.get('source_kind') not in SOURCE_KINDS:
         raise ValueError('unapproved summary source')
+    sources.check_source_policy(article['doi'], evidence['source_kind'], abstract)
     try:
         verified_at = dt.datetime.fromisoformat(evidence.get('verified_at', '').replace('Z', '+00:00'))
         if verified_at.tzinfo is None:

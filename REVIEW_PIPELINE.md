@@ -312,6 +312,13 @@ Valid notices count as completed summaries in later whole-JCIM scans. Entries
 without a verified abstract or complete notice remain pending source access.
 An absent abstract does not establish that the full text is unavailable.
 
+Known source defects can be quarantined by an exact DOI/source-kind/content-hash
+tuple. The OpenAlex field for JCIM `10.1021/acs.jcim.6c02729` was manually found
+to contain an incomplete editorial-body excerpt, despite passing the generic
+length and punctuation checks. Only that observed version is blocked. Fresh
+retrievals, reusable abstract caches and prepared summary checkpoints all apply
+the same check; corrected text and independent sources remain eligible.
+
 On Windows, `tests/python-resolution.test.ps1` exercises both runners' actual
 executable-resolution expressions against multiple Python candidates and a
 missing executable, then runs only the harmless selected `python --version`.
