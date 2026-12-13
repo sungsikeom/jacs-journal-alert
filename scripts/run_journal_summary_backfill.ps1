@@ -25,7 +25,7 @@ $transcriptStarted = $false
 try {
     Start-Transcript -Path (Join-Path $logDir ('summary-backfill-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log'))
     $transcriptStarted = $true
-    $pythonExe = (Get-Command python -CommandType Application -ErrorAction Stop).Source
+    $pythonExe = (Get-Command python -CommandType Application -ErrorAction Stop | Select-Object -First 1).Source
     $pythonArgs = @('scripts/journal_summary_backfill.py', '--journal', $Journal,
         '--batch-size', [string]$BatchSize, '--workers', [string]$Workers, '--max-waves', [string]$MaxWaves)
     if ($PrepareSources) { $pythonArgs += '--prepare-sources' }

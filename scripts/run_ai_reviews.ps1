@@ -31,7 +31,7 @@ function Save-ReviewCheckpoint {
 try {
     Start-Transcript -Path (Join-Path $logDir ('review-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log'))
     $transcriptStarted = $true
-    $pythonExe = (Get-Command python -CommandType Application -ErrorAction Stop).Source
+    $pythonExe = (Get-Command python -CommandType Application -ErrorAction Stop | Select-Object -First 1).Source
     $markerPath = Join-Path $logDir 'collection-success.json'
     if (!(Test-Path -LiteralPath $markerPath)) { throw 'Successful collection/publication marker missing; waiting for the collector.' }
     $marker = Get-Content -LiteralPath $markerPath -Raw -Encoding UTF8 | ConvertFrom-Json
