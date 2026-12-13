@@ -71,12 +71,24 @@ npm run collect:angew
 ## 로컬 점검
 
 ```bash
-python scripts/update_journals.py --fixture tests/fixtures/crossref_sample.json
 python -m unittest discover -s tests
-python -m http.server 8000
+node tests/ai-policy.test.cjs
+node --test tests/data-client.test.cjs
+python scripts/build_site.py --output diagnostics/site
+python -m http.server 8000 --directory diagnostics/site
 ```
 
-브라우저에서 `http://localhost:8000`을 엽니다. 실제 기준선을 만들기 전에는 테스트 후 `data/articles.json`과 `data/seen_dois.json`을 원래 초기값으로 되돌려야 합니다.
+브라우저에서 `http://localhost:8000`을 엽니다. 사이트 빌드는 기존 논문 목록과 기준선을 수정하지 않습니다. 브라우저 회귀 검증은 `tests/browser-loading.mjs`에서 수행하며, 모든 외부 API를 시험용 응답으로 바꾸므로 실제 댓글이나 사용자 설정을 변경하지 않습니다. 실행 가능한 Chrome 경로는 `CHROMIUM_EXECUTABLE`, Playwright 모듈 경로는 `PLAYWRIGHT_MODULE`로 지정할 수 있습니다.
+
+## 빠른 로딩과 연결 복구
+
+첫 화면은 `data/bootstrap.json`의 최신 100편과 전체 통계만 받고 50편을 표시합니다. 제목·DOI 전체 검색, 기간 또는 범위 필터, 추가 목록 요청 때 필요한 목록을 받으며, 저널을 선택하면 해당 저널과 연도의 파일을 받습니다. 일부 목록만 받은 상태에서는 전체 검색이 끝난 것처럼 표시하지 않습니다.
+
+배포용 목록은 `scripts/build_site.py`가 생성합니다. 콘텐츠 해시가 붙은 파일은 브라우저 캐시를 재사용하고, 최초 목록은 접속할 때 최신 정보를 확인합니다. 마지막으로 확인한 공개 목록은 Cache Storage에 보관하며 연결 실패 시 저장된 목록과 확인 시각을 표시합니다. 캐시는 최대 40MiB, 180개 파일로 제한합니다. 처음 방문한 페이지나 아직 받지 않은 논문 데이터까지 오프라인으로 사용할 수 있는 것은 아닙니다.
+
+정적 데이터와 GET 요청은 제한 시간과 최대 한 번의 재시도를 적용합니다. 댓글·관심·저장 등의 변경 요청은 자동으로 중복 전송하지 않습니다. 댓글은 해당 논문의 댓글 버튼을 열 때 `?doi=`로 조회하며, 다른 아이디의 뒤늦은 댓글 응답은 반영하지 않습니다. 개인 프로필 상태와 댓글은 공개 데이터 캐시에 저장하지 않습니다.
+
+원본 `data/articles.json`과 `data/ai_reviews.json`은 기존 수집·검증 도구의 호환성을 위해 계속 제공합니다. 새 화면에서는 이 두 파일을 첫 접속 때 내려받지 않습니다.
 
 ## 저널 추가 위치
 
@@ -86,8 +98,10 @@ Crossref 기반 저널은 `scripts/update_journals.py`의 `JOURNALS` 목록에 �
 
 Article inclusion and displayed metadata are collected from official publisher result pages in a user's local Chrome. This is an independent literature alert service and is not affiliated with or endorsed by the monitored publishers. Journal names and article titles belong to their respective owners.
 
-## AI 간단 리뷰 (별도 데이터)
+## 논문 요약과 AI 관심 분류
 
-상단 설정에서 현재 아이디의 리뷰 및 AI 관심 분류 표시를 각각 켜거나 끌 수 있습니다. 기본값은 OFF이며 현재 브라우저의 아이디별 저장입니다. 공유 댓글 서버 또는 수동 관심·저장·살펴봄 기록에는 쓰지 않습니다. AI 제안은 공유 댓글이 이미 있는 논문에는 표시하지 않습니다. OFF는 표시 제어이며 전역 리뷰 생성 작업 자체를 중단하지 않습니다.
+상단 설정에서 현재 아이디의 요약 및 AI 관심 분류 표시를 각각 켜거나 끌 수 있습니다. 저장된 설정이 없는 경우 요약은 ON, AI 관심 분류는 OFF입니다. 기존에 명시적으로 저장한 OFF 설정은 유지합니다. 설정은 현재 브라우저의 아이디별로 보관합니다.
 
-Desktop01의 독립 작업용 복제본에서 scripts/run_ai_reviews.ps1을 예약 실행합니다. 최초 실행은 정확한 발행일이 오늘 또는 어제인 논문을 대상으로 하며 이후에는 이전 인벤토리에 없었던 DOI와 미처리 대기열을 대상으로 합니다. 사이트 NEW 배지(최근 발행/색인 기준)와 실제 신규 DOI는 별도로 관리합니다. DOI 출판사 페이지에서 명시적 Abstract를 읽지 못하면 리뷰를 생성하지 않고 보류합니다. 댓글 조회 실패 시에도 생성하지 않습니다. Nature 계열은 모두, 나머지는 관심 분야만 다섯 항목 한국어 리뷰를 작성합니다. Codex CLI 로그인과 Desktop01 사용자 세션이 필요합니다. 기본 한 번에 20편, 실패 DOI는 재시도됩니다. 공개 데이터에는 개인 프로필, 댓글 원문, Abstract 원문 또는 인증 정보가 들어가지 않습니다.
+논문 카드에는 출처가 확인된 초록에 기반한 한국어 요약과 출처 링크를 표시합니다. 상세 항목은 펼칠 때 받습니다. 댓글 서버가 느리거나 일반 댓글이 있어도 요약을 표시하며, 같은 AI 리뷰 댓글의 중복 표시는 줄입니다. `요약 있는 논문` 필터로 제공 중인 요약을 모아 볼 수 있습니다. 요약이 없는 논문은 내용이나 연구 결과를 추측하여 채우지 않습니다.
+
+기존 Desktop01의 `scripts/run_ai_reviews.ps1` 예약 작업은 Nature 계열과 관심 분야의 신규 논문·미처리 대기열에 대한 리뷰를 계속 생성합니다. 이 리뷰도 사이트 빌드 때 요약으로 반영됩니다. 별도의 `scripts/summarize_articles.py`는 관심 분야에 관계없이 최신 논문의 요약을 정해진 수만큼 보완합니다. 이 별도 명령은 댓글을 게시하거나 기존 리뷰 기준선을 바꾸지 않습니다. 실행 방법과 출처 검증, 재개 정책은 [REVIEW_PIPELINE.md](REVIEW_PIPELINE.md)에 기록되어 있습니다.
