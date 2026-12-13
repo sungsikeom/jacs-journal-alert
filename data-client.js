@@ -21,6 +21,7 @@
         if (!response.ok) {
           const data = await response.json().catch(() => ({}));
           const error = new Error(data.error || `서버 응답을 받지 못했습니다 (${response.status}).`);
+          error.status = response.status;
           error.retryable = response.status === 429 || response.status >= 500;
           throw error;
         }
@@ -72,6 +73,7 @@
       this.memory = new Map();
       this.pending = new Map();
       this.manifest = null;
+      this.manifestRefresh = null;
     }
 
     url(path) {
@@ -116,15 +118,28 @@
       } catch { /* Storage quota or private browsing must not block reading papers. */ }
     }
 
+    async refreshManifest() {
+      if (this.manifestRefresh) return this.manifestRefresh;
+      const promise = (async () => {
+        const url = this.url('data/bootstrap.json');
+        const data = await requestJSON(url, { cache: 'no-cache', timeoutMs: 6500, retries: 1 });
+        if (!validBootstrap(data)) throw new Error('논문 목록 형식을 확인하지 못했습니다.');
+        this.manifest = data;
+        await this.writeCache(url, data);
+        return data;
+      })().finally(() => {
+        if (this.manifestRefresh === promise) this.manifestRefresh = null;
+      });
+      this.manifestRefresh = promise;
+      return promise;
+    }
+
     async bootstrap(onCached = () => {}) {
       const url = this.url('data/bootstrap.json');
       const cached = await this.readCache(url, validBootstrap);
       if (cached) { this.manifest = cached; onCached(cached); }
       try {
-        const data = await requestJSON(url, { cache: 'no-cache', timeoutMs: 6500, retries: 1 });
-        if (!validBootstrap(data)) throw new Error('논문 목록 형식을 확인하지 못했습니다.');
-        this.manifest = data;
-        await this.writeCache(url, data);
+        const data = await this.refreshManifest();
         return { data, cached: false, stale: false };
       } catch (error) {
         if (!cached) throw error;
@@ -132,7 +147,7 @@
       }
     }
 
-    async load(descriptor, validate = validRows) {
+    async load(descriptor, validate = validRows, { cache = 'force-cache' } = {}) {
       const path = typeof descriptor === 'string' ? descriptor : descriptor?.path;
       if (!validAssetPath(path)) throw new Error('논문 데이터 경로를 확인하지 못했습니다.');
       const url = this.url(path);
@@ -146,7 +161,7 @@
       const promise = (async () => {
         const cached = await this.readCache(url, complete);
         if (cached) { this.memory.set(url, cached); return cached; }
-        const data = await requestJSON(url, { cache: 'force-cache', timeoutMs: 12000, retries: 1 });
+        const data = await requestJSON(url, { cache, timeoutMs: 12000, retries: 1 });
         checked(data);
         this.memory.set(url, data);
         await this.writeCache(url, data);
@@ -156,27 +171,50 @@
       return promise;
     }
 
-    async catalog({ journals = [], year = 'all', summaries = false } = {}) {
-      const manifest = this.manifest;
-      if (!manifest) throw new Error('먼저 최근 논문 목록을 불러와 주세요.');
-      if (summaries) return (await this.load(manifest.summaries)).articles;
-      if (!journals.length && year === 'all') return (await this.load(manifest.catalog)).articles;
-      let shards = manifest.shards.filter(shard => (!journals.length || journals.includes(shard.journal))
+    catalogDescriptors(manifest, { journals = [], year = 'all', summaries = false } = {}) {
+      if (summaries) return [manifest.summaries];
+      if (!journals.length && year === 'all') return [manifest.catalog];
+      const shards = manifest.shards.filter(shard => (!journals.length || journals.includes(shard.journal))
         && (year === 'all' || String(shard.year) === year));
       // One large request is cheaper than dozens of separate requests for a global year.
       if (!journals.length && (shards.length > 8 || shards.reduce((sum, shard) => sum + shard.bytes, 0) > manifest.catalog.bytes * 0.8)) {
-        return (await this.load(manifest.catalog)).articles;
+        return [manifest.catalog];
       }
+      return shards;
+    }
+
+    async loadCatalog(descriptors, reload = false) {
       const rows = [];
       let cursor = 0;
+      let failed = false;
       const worker = async () => {
-        while (cursor < shards.length) {
-          const shard = shards[cursor++];
-          rows.push(...(await this.load(shard)).articles);
+        while (!failed && cursor < descriptors.length) {
+          const descriptor = descriptors[cursor++];
+          try {
+            rows.push(...(await this.load(descriptor, validRows, { cache: reload ? 'reload' : 'force-cache' })).articles);
+          } catch (error) {
+            failed = true;
+            throw error;
+          }
         }
       };
-      await Promise.all(Array.from({ length: Math.min(3, shards.length) }, worker));
+      await Promise.all(Array.from({ length: Math.min(3, descriptors.length) }, worker));
       return rows;
+    }
+
+    async catalog(options = {}, onManifest = () => {}) {
+      if (!this.manifest) throw new Error('먼저 최근 논문 목록을 불러와 주세요.');
+      try {
+        return await this.loadCatalog(this.catalogDescriptors(this.manifest, options));
+      } catch (error) {
+        if (error.status !== 404) throw error;
+        // Pages deployments replace content-addressed files. An open tab can
+        // still reference a removed file; refresh once and replay the same query.
+        // A second 404 propagates rather than starting another refresh loop.
+        const fresh = await this.refreshManifest();
+        onManifest(fresh);
+        return this.loadCatalog(this.catalogDescriptors(fresh, options), true);
+      }
     }
 
     async detail(article) {

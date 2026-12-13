@@ -57,8 +57,9 @@ function asset(rows, prefix = 'catalog') {
     bytes: Buffer.byteLength(serialized), sha256 } };
 }
 
-function fixture() {
-  const rows = [article('10.1021/a'), article('10.1021/b', 'JACS', '2025'), article('10.1038/c', 'Nat Chem')];
+function fixture(revision = '') {
+  const rows = [article('10.1021/a'), article('10.1021/b', 'JACS', '2025'), article('10.1038/c', 'Nat Chem')]
+    .map(row => ({ ...row, title: row.title + revision }));
   const full = asset(rows);
   const summary = asset([rows[2]], 'summarized');
   const parts = rows.map(row => asset([row], 'catalogs/part'));
@@ -108,11 +109,11 @@ test('GET retries only transient HTTP statuses and network failures', async t =>
 
 test('POST PATCH and DELETE are each attempted once after network or HTTP failure', async t => {
   for (const method of ['POST', 'PATCH', 'DELETE']) {
-    for (const network of [false, true]) {
-      await t.test(`${method} ${network ? 'network' : 'HTTP'}`, async () => {
+    for (const failure of [404, 503, 'network']) {
+      await t.test(`${method} ${failure}`, async () => {
         const api = harness(async () => {
-          if (network) throw new TypeError('Lost response after request may have committed');
-          return response({ error: 'Server unavailable' }, 503);
+          if (failure === 'network') throw new TypeError('Lost response after request may have committed');
+          return response({ error: 'Server unavailable' }, failure);
         });
         await assert.rejects(api.requestJSON('/mutation', { method, retries: 3, body: '{"id":"same"}' }));
         assert.equal(api.calls.length, 1);
@@ -336,4 +337,208 @@ test('cache unavailable or storage quota error never blocks a successful read', 
   cache.put = async () => { throw new Error('Quota exceeded'); };
   const quota = harness(async () => response(f.full.data), cache);
   assert.equal((await new quota.Store().load(f.full.descriptor)).articles.length, 3);
+});
+
+test('removed journal/year shard refreshes the manifest and replays the same selection once', async () => {
+  const old = fixture(' old');
+  const fresh = fixture(' new');
+  const oldURL = base + old.parts[1].descriptor.path;
+  const newURL = base + fresh.parts[1].descriptor.path;
+  const api = harness(async url => {
+    if (url === oldURL) return response({ error: 'Removed by deployment' }, 404);
+    if (url === base + 'data/bootstrap.json') return response(fresh.manifest);
+    assert.equal(url, newURL, 'replay must retain both journal and year');
+    return response(fresh.parts[1].data);
+  });
+  const store = new api.Store();
+  store.manifest = old.manifest;
+  const selection = { journals: ['JACS'], year: '2025' };
+  const updates = [];
+  const rows = await store.catalog(selection, data => updates.push(data));
+  assert.deepEqual(plain(rows), [fresh.rows[1]]);
+  assert.deepEqual(selection, { journals: ['JACS'], year: '2025' });
+  assert.deepEqual(api.calls.map(call => call.url), [oldURL, base + 'data/bootstrap.json', newURL]);
+  assert.equal(api.calls[2].options.cache, 'reload', 'avoid a cached HTTP 404 during deployment propagation');
+  assert.equal(updates.length, 1);
+  assert.equal(store.manifest, updates[0]);
+  assert.equal(store.manifest.catalog.path, fresh.manifest.catalog.path);
+  assert.equal(api.cache.values.has(oldURL), false, 'a failed response must not enter the public cache');
+});
+
+test('removed full and summary catalogs use the same bounded recovery', async t => {
+  for (const [name, options] of [['full', {}], ['summary', { summaries: true }]]) {
+    await t.test(name, async () => {
+      const old = fixture(' old');
+      const fresh = fixture(' new');
+      const oldURL = base + old[name].descriptor.path;
+      const freshURL = base + fresh[name].descriptor.path;
+      const api = harness(async url => {
+        if (url === oldURL) return response({}, 404);
+        if (url === base + 'data/bootstrap.json') return response(fresh.manifest);
+        assert.equal(url, freshURL);
+        return response(fresh[name].data);
+      });
+      const store = new api.Store();
+      store.manifest = old.manifest;
+      assert.deepEqual(plain(await store.catalog(options)), fresh[name].data.articles);
+      assert.equal(api.calls.length, 3);
+    });
+  }
+});
+
+test('a second 404 stops recovery for unchanged and changed manifests', async t => {
+  for (const changed of [false, true]) {
+    await t.test(changed ? 'new asset also missing' : 'manifest unchanged', async () => {
+      const old = fixture(' old');
+      const fresh = changed ? fixture(' new') : old;
+      const api = harness(async url => url === base + 'data/bootstrap.json'
+        ? response(fresh.manifest) : response({ error: 'Still missing' }, 404));
+      const store = new api.Store();
+      store.manifest = old.manifest;
+      await assert.rejects(store.catalog({ journals: ['JACS'], year: '2025' }), error => error.status === 404);
+      assert.deepEqual(api.calls.map(call => call.url), [
+        base + old.parts[1].descriptor.path, base + 'data/bootstrap.json', base + fresh.parts[1].descriptor.path,
+      ]);
+      assert.equal(api.calls[2].options.cache, 'reload');
+      assert.equal(store.manifestRefresh, null);
+      assert.equal(store.pending.size, 0);
+    });
+  }
+});
+
+test('offline manifest recovery retains the last valid cache and readable cached catalog', async () => {
+  const old = fixture(' old');
+  const cache = new MockCache();
+  cache.seed(base + 'data/bootstrap.json', old.manifest);
+  cache.seed(base + old.full.descriptor.path, old.full.data);
+  const api = harness(async url => {
+    if (url === base + old.parts[1].descriptor.path) return response({}, 404);
+    assert.equal(url, base + 'data/bootstrap.json');
+    throw new TypeError('Offline during manifest refresh');
+  }, cache);
+  const store = new api.Store();
+  store.manifest = old.manifest;
+  let updates = 0;
+  await assert.rejects(store.catalog({ journals: ['JACS'], year: '2025' }, () => { updates += 1; }), /Offline/);
+  assert.equal(updates, 0);
+  assert.equal(store.manifest, old.manifest);
+  assert.equal(cache.writes.length, 0);
+  assert.equal(cache.deleted.length, 0);
+  assert.deepEqual(await (await cache.match(base + 'data/bootstrap.json')).json(), old.manifest);
+  const requestCount = api.calls.length;
+  assert.deepEqual(plain(await store.catalog()), old.full.data.articles);
+  assert.equal(api.calls.length, requestCount, 'cached catalog remains available without another network call');
+  assert.equal(store.manifestRefresh, null);
+});
+
+test('concurrent removed shards share a single manifest refresh', async () => {
+  const old = fixture(' old');
+  const fresh = fixture(' new');
+  let release;
+  const barrier = new Promise(resolve => { release = resolve; });
+  let sawRefresh;
+  const refreshStarted = new Promise(resolve => { sawRefresh = resolve; });
+  const oldURLs = new Set(old.parts.map(part => base + part.descriptor.path));
+  const api = harness(async url => {
+    if (oldURLs.has(url)) return response({}, 404);
+    if (url === base + 'data/bootstrap.json') {
+      sawRefresh();
+      await barrier;
+      return response(fresh.manifest);
+    }
+    assert.ok(fresh.files.has(url), 'unexpected replay URL');
+    return response(fresh.files.get(url));
+  });
+  const store = new api.Store();
+  store.manifest = old.manifest;
+  const first = store.catalog({ journals: ['JACS'], year: '2025' });
+  const second = store.catalog({ journals: ['Nat Chem'], year: '2026' });
+  await refreshStarted;
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(api.calls.filter(call => call.url === base + 'data/bootstrap.json').length, 1);
+  release();
+  const [firstRows, secondRows] = await Promise.all([first, second]);
+  assert.deepEqual(plain(firstRows), [fresh.rows[1]]);
+  assert.deepEqual(plain(secondRows), [fresh.rows[2]]);
+  assert.equal(api.calls.filter(call => call.url === base + 'data/bootstrap.json').length, 1);
+});
+
+const appSource = fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8');
+function appFunction(start, next) {
+  const begin = appSource.indexOf(start);
+  const end = appSource.indexOf(next, begin + start.length);
+  assert.ok(begin >= 0 && end > begin, 'test must execute the actual application function');
+  return appSource.slice(begin, end);
+}
+
+test('rollover metadata update preserves the active controls and profile without recursive refresh', () => {
+  const old = fixture(' old');
+  const fresh = fixture(' new');
+  fresh.manifest.years = ['2026'];
+  fresh.manifest.review_meta = { summary_count: 12 };
+  const fields = new Map();
+  const visibleRows = old.rows;
+  const profileState = { read: ['10.1021/a'], saved: { '10.1021/b': 'group1' } };
+  const activeJournals = new Set(['JACS']);
+  let refreshes = 0;
+  const context = {
+    bootstrapData: old.manifest, payload: { ...old.manifest, articles: visibleRows },
+    newDois: new Set(), journalNames: [], journalMetadata: {}, activeYear: '2025',
+    activeMonth: '12', activeFilter: 'summary', activeJournals,
+    search: { value: 'older DOI' }, activeProfile: { id: 'profile1' }, profileState,
+    yearFilter: { innerHTML: '', value: '2025' }, aiFeed: {}, aiFeedAvailable: false, catalogKey: 'old',
+    document: { querySelector: selector => {
+      if (!fields.has(selector)) fields.set(selector, { textContent: '' });
+      return fields.get(selector);
+    } },
+    escapeHtml: String, renderJournalGroups() {}, updateAIStatus() {},
+    refreshArticles() { refreshes += 1; },
+  };
+  vm.createContext(context);
+  vm.runInContext(appFunction('function applyBootstrap(', 'async function loadSiteData('), context);
+  context.applyBootstrap(fresh.manifest, { refresh: false });
+  assert.equal(refreshes, 0, 'metadata callback must not restart the query already in progress');
+  assert.equal(context.activeYear, '2025');
+  assert.equal(context.yearFilter.value, '2025');
+  assert.match(context.yearFilter.innerHTML, /value="2025"/);
+  assert.equal(context.activeMonth, '12');
+  assert.equal(context.activeFilter, 'summary');
+  assert.equal(context.activeJournals, activeJournals);
+  assert.equal(context.search.value, 'older DOI');
+  assert.equal(context.activeProfile.id, 'profile1');
+  assert.equal(context.profileState, profileState);
+  assert.equal(context.payload.articles, visibleRows, 'keep visible papers until the replay completes');
+  assert.equal(context.bootstrapData, fresh.manifest);
+  assert.equal(context.newDois.has(fresh.rows[0].doi), true);
+  assert.equal(fields.get('#summary-count').textContent, '12');
+});
+
+test('an obsolete application query cannot apply rollover metadata or replace newer results', async () => {
+  const f = fixture();
+  let release;
+  let metadataCallback;
+  const barrier = new Promise(resolve => { release = resolve; });
+  let metadataUpdates = 0;
+  let resultUpdates = 0;
+  let renders = 0;
+  const context = {
+    bootstrapData: f.manifest, catalogKey: '', catalogError: '', catalogLoading: false,
+    catalogComplete: false, catalogGeneration: 0, search: { value: 'query' }, retryConnection: { hidden: true },
+    currentDataset: () => ({ key: 'JACS2025', latest: false, journals: ['JACS'], year: '2025' }),
+    render() { renders += 1; },
+    setArticleRows() { resultUpdates += 1; },
+    applyBootstrap() { metadataUpdates += 1; },
+    dataStore: { catalog: async (_spec, onManifest) => { metadataCallback = onManifest; await barrier; return f.rows; } },
+  };
+  vm.createContext(context);
+  vm.runInContext(appFunction('async function refreshArticles(', 'function applyBootstrap('), context);
+  const pending = context.refreshArticles();
+  assert.equal(context.catalogGeneration, 1);
+  context.catalogGeneration += 1; // A newer filter/search has started while the old request was pending.
+  metadataCallback(f.manifest);
+  release();
+  await pending;
+  assert.equal(metadataUpdates, 0);
+  assert.equal(resultUpdates, 0);
+  assert.equal(renders, 1, 'only the initial loading render belongs to the obsolete query');
 });

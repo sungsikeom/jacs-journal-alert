@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import abstract_sources as sources
 import review_journals as reviews
 import summarize_articles as summaries
+import summarize_notices as notices
 
 
 TEXT = ('We investigate molecular electronic structure using density functional theory. '
@@ -140,6 +141,35 @@ class GeneralSummaries(unittest.TestCase):
         self.assertEqual(report['attempted'], 0)
         self.assertFalse((self.data / 'paper_summaries.json').exists())
         self.assertEqual((self.data / 'ai_reviews.json').read_bytes(), original)
+
+    def test_verified_notice_is_complete_without_requeue_or_classification_changes(self):
+        row = {**article('10.1021/acs.jcim.6c00231', journal='JCIM'),
+               'title': 'Correction to Electronic Structure Predictions'}
+        self.inventory([row])
+        entry = {'title': row['title'], 'review': {h: '정정 공지에서 확인한 변경 사항을 설명합니다.' for h in notices.HEADINGS},
+                 'basis': notices.BASIS, 'generated_by': notices.GENERATOR, 'status': 'source_verified',
+                 'notice_type': 'correction', 'source_kind': 'pmc', 'source_sha256': 'b' * 64,
+                 'source_url': 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12345678/',
+                 'original_doi': '10.1021/acs.jcim.5c00123',
+                 'verified_at': '2026-12-13T06:00:00+09:00', 'reviewed_at': '2026-12-13T06:01:00+09:00'}
+        reviews.write(self.data / 'paper_summaries.json', {'version': 1, 'items': {row['doi']: entry}})
+        reviews.write(self.data / 'ai_reviews.json', {'version': 1, 'items': {row['doi']: {'interesting': False, 'categories': []}}})
+        original = (self.data / 'ai_reviews.json').read_bytes()
+        report = summaries.run(self.data, journal='JCIM', all_existing=True,
+                               fetch=lambda *_: self.fail('notice refetched'),
+                               generate=lambda *_: self.fail('notice regenerated'), today=dt.date(2026, 12, 13))
+        self.assertEqual(report['already_available'], 1)
+        self.assertEqual(report['remaining'], 0)
+        self.assertEqual(report['attempted'], 0)
+        self.assertEqual(self.public()['items'][row['doi']], entry)
+        self.assertEqual((self.data / 'ai_reviews.json').read_bytes(), original)
+        self.assertFalse(summaries.existing_verified(entry, row, legacy=True))
+        for changes in ({'source_kind': 'crossref'}, {'source_sha256': 'not-a-hash'}, {'notice_type': 'editorial'},
+                        {'basis': 'abstract'}, {'basis': None}, {'abstract_sha256': 'a' * 64},
+                        {'basis': 'abstract', 'generated_by': summaries.GENERATOR,
+                         'review': generate([row])['items'][0]['review'], 'abstract_sha256': 'a' * 64}):
+            with self.subTest(changes=changes):
+                self.assertFalse(summaries.existing_verified({**entry, **changes}, row))
 
     def test_wrong_model_dois_fail_entire_batch_and_retry_uses_valid_cache(self):
         self.inventory([article('10.1021/one'), article('10.1021/two')])

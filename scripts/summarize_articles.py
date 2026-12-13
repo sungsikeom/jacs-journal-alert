@@ -141,6 +141,12 @@ def validate_source(article, evidence):
 def existing_verified(entry, article, *, legacy=False):
     if not isinstance(entry, dict):
         return False
+    import summarize_notices as notices
+    if entry.get('basis') == notices.BASIS:
+        return not legacy and notices.valid_entry(entry, article)
+    if entry.get('generated_by') == notices.GENERATOR or any(
+            field in entry for field in ('notice_type', 'original_doi', 'source_sha256')):
+        return False
     review = entry.get('review')
     if not isinstance(review, dict) or set(review) != set(reviews.HEADINGS):
         return False

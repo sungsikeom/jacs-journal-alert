@@ -8,6 +8,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import build_site as builder
+import summarize_notices as notices
 
 
 def article(doi="10.1021/jacs.example", *, title="Exact title: α, β & CO₂", journal="JACS", date="2026-12-13"):
@@ -33,6 +34,17 @@ def review(row, *, separate=False, text="연구진은 계산 방법을 비교했
         value.update(title=row["title"], generated_by="journal-pulse-summary-v1", status="source_verified", basis="abstract")
         value.pop("publication_status")
     return value
+
+
+def notice(row):
+    return {
+        "title": row["title"], "review": {heading: "공개된 정정 공지에서 확인한 변경 사항입니다." for heading in notices.HEADINGS},
+        "basis": notices.BASIS, "generated_by": notices.GENERATOR, "status": "source_verified",
+        "notice_type": "correction", "source_kind": "pmc", "source_sha256": "b" * 64,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345678/",
+        "original_doi": "10.1021/acs.jcim.5c00123",
+        "verified_at": "2026-12-13T06:00:00+09:00", "reviewed_at": "2026-12-13T06:01:00+09:00",
+    }
 
 
 class BuildSite(unittest.TestCase):
@@ -151,6 +163,53 @@ class BuildSite(unittest.TestCase):
         self.assertEqual(shown["ai"]["comment_id"], original["comment_id"])
         self.assertEqual(bootstrap["review_meta"]["legacy_comment_ids"], ["legacy-only"])
         self.assertEqual(self.asset(bootstrap["review_meta"]["comment_ids"])["ids"], ["existing-ai-comment", "legacy-only"])
+
+    def test_notice_is_explicit_in_catalog_and_detail_without_changing_classification(self):
+        row = article("10.1021/acs.jcim.6c00231", title="Correction to Electronic Structure Predictions", journal="JCIM")
+        fresh = notice(row)
+        classification = {"interesting": True, "categories": ["분자동역학"], "comment_id": "existing-ai-comment"}
+        self.fixtures([row], summaries={row["doi"]: fresh}, reviews={row["doi"]: classification})
+        original = (self.root / "data/ai_reviews.json").read_bytes()
+        bootstrap = builder.build(self.root, self.output)
+        shown = self.asset(bootstrap["catalog"])["articles"][0]
+        self.assertEqual(shown["summary_status"], "ready")
+        self.assertEqual(shown["ai"], classification)
+        self.assertEqual((self.root / "data/ai_reviews.json").read_bytes(), original)
+        self.assertEqual(shown["summary"]["basis"], notices.BASIS)
+        self.assertEqual(shown["summary"]["headings"], list(notices.HEADINGS))
+        self.assertEqual(shown["summary"]["original_doi"], fresh["original_doi"])
+        self.assertEqual(shown["summary"]["preview"], fresh["review"][notices.HEADINGS[0]])
+        detail = json.loads((self.output / shown["summary"]["path"]).read_text())
+        self.assertEqual(detail["review"], fresh["review"])
+        self.assertEqual(detail["headings"], list(notices.HEADINGS))
+        self.assertEqual(detail["basis"], notices.BASIS)
+        self.assertEqual(detail["source_sha256"], fresh["source_sha256"])
+        self.assertEqual(detail["original_doi"], fresh["original_doi"])
+        self.assertEqual(detail["notice_type"], "correction")
+        for private in ("abstract", "abstract_sha256", "source_body", "source_text", "body"):
+            self.assertNotIn(private, detail)
+            self.assertNotIn(private, shown["summary"])
+        self.assertFalse(builder.valid_summary(fresh, row, separate=False))
+
+    def test_notice_invalid_provenance_cannot_be_exported_as_notice_or_abstract(self):
+        row = article("10.1021/acs.jcim.6c00231", title="Correction to Electronic Structure Predictions", journal="JCIM")
+        cases = [
+            {"source_url": "https://pmc.ncbi.nlm.nih.gov.attacker.example/articles/PMC12345678/"},
+            {"source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345678"},
+            {"source_sha256": "invalid-hash"}, {"source_kind": "crossref"},
+            {"notice_type": "editorial"}, {"basis": "abstract"}, {"basis": None},
+            {"original_doi": row["doi"]}, {"abstract_sha256": "a" * 64},
+            {"source_body": "PRIVATE NOTICE TEXT MUST NOT BE EXPORTED"},
+            {"basis": "abstract", "generated_by": "journal-pulse-summary-v1",
+             "review": review(row)["review"], "abstract_sha256": "a" * 64},
+        ]
+        for changes in cases:
+            with self.subTest(changes=changes):
+                self.fixtures([row], summaries={row["doi"]: {**notice(row), **changes}})
+                bootstrap = builder.build(self.root, self.output)
+                self.assertEqual(bootstrap["articles"][0]["summary_status"], "unavailable")
+                self.assertNotIn("summary", bootstrap["articles"][0])
+                self.assertEqual(bootstrap["summaries"]["count"], 0)
 
     def test_pending_does_not_invent_a_summary(self):
         row = article()

@@ -276,3 +276,43 @@ static summary pass. This pass is independent of personal interest labels,
 existing comments and the older review admission baseline. It executes even if
 the comment-review command reports a failure; successful static summaries are
 checkpointed and published. `-VerifyOnly` plans both passes without model calls.
+
+### Correction notices without abstracts
+
+Some JCIM records are correction notices with no abstract. When an official PMC
+full notice is available, `scripts/summarize_notices.py` provides a separate,
+bounded import path. It does not infer the original study's findings from a
+correction title, and it does not pass notice text off as an abstract.
+
+```powershell
+python scripts/summarize_notices.py --prepare-only
+# After the main backfill has finished and the notice drafts are reviewed:
+python scripts/summarize_notices.py --import-results diagnostics/jcim-notices/results.json
+```
+
+Preparation verifies the cached official PMC XML's request/response provenance,
+DOI, title, JCIM journal/ISSN, PMC identifier, `correction` document type,
+`corrected-article` DOI relation, complete body and content hash. The import
+validates the entire batch before writing, acquires the shared review runner and
+JCIM queue locks, and refuses to replace a different existing entry. Repeating
+the same import preserves already saved notices. There are no model calls or
+network requests in this importer; input drafts must be checked against the
+private verified evidence first.
+
+Public notices use `basis: notice_full_text`,
+`generated_by: journal-pulse-notice-v1`, `notice_type: correction` and
+`source_kind: pmc`. They carry `source_sha256` for the notice body and
+`original_doi` for the corrected paper. Neither an `abstract_sha256` field nor
+source text is accepted in this public schema. Three Korean sections explain
+`공지 요약`, `정정 내용` and `영향 범위`. The UI labels them as correction notices,
+links both the official notice and the original DOI, and makes the source scope
+explicit. Ordinary abstracts keep their existing five-section format.
+
+Valid notices count as completed summaries in later whole-JCIM scans. Entries
+without a verified abstract or complete notice remain pending source access.
+An absent abstract does not establish that the full text is unavailable.
+
+On Windows, `tests/python-resolution.test.ps1` exercises both runners' actual
+executable-resolution expressions against multiple Python candidates and a
+missing executable, then runs only the harmless selected `python --version`.
+It does not launch either runner, generate summaries or change scheduled tasks.

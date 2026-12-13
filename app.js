@@ -117,6 +117,15 @@ const aiReviewCheckbox = document.querySelector('#ai-show-review');
 const aiInterestCheckbox = document.querySelector('#ai-show-interest');
 const aiSettingsButton = document.querySelector('#ai-settings-button');
 const AI_HEADINGS = ['요약 및 설명', '문제, 그게 왜 문제인지', '해결방안', '결과', '결과에 대한 해석'];
+const NOTICE_HEADINGS = ['공지 요약', '정정 내용', '영향 범위'];
+
+function summaryHeadings(article) {
+  return article.summary?.basis === 'notice_full_text' ? NOTICE_HEADINGS : AI_HEADINGS;
+}
+
+function summarySections(detail, article) {
+  return summaryHeadings(article).map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(detail.review[h]) + '</p></section>').join('');
+}
 
 function aiSettings() {
   if (!activeProfile) return {review: true, interest: false};
@@ -152,8 +161,15 @@ function aiArticleMarkup(article, settings = aiSettings()) {
     return classification + '<p class="summary-unavailable">' + status + '</p>';
   }
   const detail = summaryDetails.get(article.doi);
-  const sections = detail ? AI_HEADINGS.map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(detail.review[h]) + '</p></section>').join('') : '<p class="summary-detail-status" role="status">상세 요약을 불러오고 있습니다…</p>';
-  return classification + '<section class="paper-summary" data-doi="' + escapeHtml(article.doi) + '"><div class="summary-heading"><strong>논문 요약</strong><span>AI · 검증된 초록 기반</span></div><p class="summary-preview">' + escapeHtml(article.summary.preview) + '</p><a class="summary-source" href="' + escapeHtml(article.summary.source_url) + '" target="_blank" rel="noopener noreferrer">초록 출처 확인 ↗</a><details class="summary-details" data-doi="' + escapeHtml(article.doi) + '"' + (openSummaryDois.has(article.doi) ? ' open' : '') + '><summary>연구 배경·방법·결과 자세히 보기</summary><div class="summary-detail-body">' + sections + '</div><p class="ai-review-note">초록에 근거한 AI 요약입니다. 논문 전체의 검토를 대신하지 않습니다.</p></details></section>';
+  const notice = article.summary.basis === 'notice_full_text';
+  const sections = detail ? summarySections(detail, article) : '<p class="summary-detail-status" role="status">상세 요약을 불러오고 있습니다…</p>';
+  const title = notice ? '정정 공지 요약' : '논문 요약';
+  const basis = notice ? 'AI · 공지 원문 기반' : 'AI · 검증된 초록 기반';
+  const source = notice ? '정정 공지 원문 확인 ↗' : '초록 출처 확인 ↗';
+  const detailsLabel = notice ? '정정 내용·영향 범위 자세히 보기' : '연구 배경·방법·결과 자세히 보기';
+  const scope = notice ? '정정 공지 원문에 근거한 AI 요약입니다. 공지에서 확인되는 변경 사항과 영향 범위를 설명하며, 원 논문 전체의 검토를 대신하지 않습니다.' : '초록에 근거한 AI 요약입니다. 논문 전체의 검토를 대신하지 않습니다.';
+  const original = notice ? '<p><a class="summary-source" href="https://doi.org/' + escapeHtml(article.summary.original_doi) + '" target="_blank" rel="noopener noreferrer">정정 대상 논문: ' + escapeHtml(article.summary.original_doi) + ' ↗</a></p>' : '';
+  return classification + '<section class="paper-summary" data-doi="' + escapeHtml(article.doi) + '"><div class="summary-heading"><strong>' + title + '</strong><span>' + basis + '</span></div><p class="summary-preview">' + escapeHtml(article.summary.preview) + '</p><a class="summary-source" href="' + escapeHtml(article.summary.source_url) + '" target="_blank" rel="noopener noreferrer">' + source + '</a>' + original + '<details class="summary-details" data-doi="' + escapeHtml(article.doi) + '"' + (openSummaryDois.has(article.doi) ? ' open' : '') + '><summary>' + detailsLabel + '</summary><div class="summary-detail-body">' + sections + '</div><p class="ai-review-note">' + scope + '</p></details></section>';
 }
 aiSettingsButton.addEventListener('click', () => {
   if (!activeProfile) return;
@@ -576,7 +592,9 @@ async function refreshArticles(force = false) {
   catalogComplete = false;
   render(search.value);
   try {
-    const rows = await dataStore.catalog(spec);
+    const rows = await dataStore.catalog(spec, data => {
+      if (generation === catalogGeneration) applyBootstrap(data, { refresh: false });
+    });
     if (generation !== catalogGeneration) return;
     setArticleRows(rows);
     catalogKey = spec.key;
@@ -593,14 +611,16 @@ async function refreshArticles(force = false) {
   }
 }
 
-function applyBootstrap(data) {
+function applyBootstrap(data, { refresh = true } = {}) {
   const changed = bootstrapData?.catalog?.path !== data.catalog.path;
   bootstrapData = data;
   newDois = new Set(data.new_dois || []);
   journalNames = Object.keys(data.journal_counts);
   journalMetadata = data.journal_groups || {};
-  yearFilter.innerHTML = '<option value="all">모든 연도</option>' + data.years.map(year => `<option value="${escapeHtml(year)}">${escapeHtml(year)}년</option>`).join('');
-  if (data.years.map(String).includes(activeYear)) yearFilter.value = activeYear;
+  const years = data.years.map(String);
+  if (!refresh && activeYear !== 'all' && !years.includes(activeYear)) years.push(activeYear);
+  yearFilter.innerHTML = '<option value="all">모든 연도</option>' + years.map(year => `<option value="${escapeHtml(year)}">${escapeHtml(year)}년</option>`).join('');
+  if (years.includes(activeYear)) yearFilter.value = activeYear;
   else activeYear = yearFilter.value = 'all';
   renderJournalGroups();
   document.querySelector('#journal-count').textContent = journalNames.length.toLocaleString('ko-KR');
@@ -614,8 +634,8 @@ function applyBootstrap(data) {
   updateAIStatus();
   if (changed) catalogKey = '';
   // Replacing a manifest must also replace its NEW flags and summary references.
-  if (!changed && payload.articles.length) payload = { ...data, articles: payload.articles };
-  refreshArticles(changed);
+  if (payload.articles.length) payload = { ...data, articles: payload.articles };
+  if (refresh) refreshArticles(changed);
 }
 
 async function loadSiteData() {
@@ -662,9 +682,17 @@ async function showSummaryDetail(details) {
   const body = details.querySelector('.summary-detail-body');
   try {
     const detail = await dataStore.detail(article);
-    if (!AI_HEADINGS.every(heading => typeof detail.review[heading] === 'string')) throw new Error('상세 요약 형식을 확인하지 못했습니다.');
+    const headings = summaryHeadings(article);
+    const notice = article.summary.basis === 'notice_full_text';
+    if ((detail.basis || 'abstract') !== (article.summary.basis || 'abstract')
+      || !detail.review || Object.keys(detail.review).length !== headings.length
+      || !headings.every(heading => typeof detail.review[heading] === 'string' && detail.review[heading].trim())
+      || (notice && (detail.notice_type !== 'correction' || detail.original_doi !== article.summary.original_doi
+        || !Array.isArray(detail.headings) || detail.headings.join('|') !== NOTICE_HEADINGS.join('|')))) {
+      throw new Error('상세 요약 형식을 확인하지 못했습니다.');
+    }
     summaryDetails.set(article.doi, detail);
-    if (body.isConnected) body.innerHTML = AI_HEADINGS.map(h => '<section><h4>' + escapeHtml(h) + '</h4><p>' + escapeHtml(detail.review[h]) + '</p></section>').join('');
+    if (body.isConnected) body.innerHTML = summarySections(detail, article);
   } catch (error) {
     if (body.isConnected) {
       body.innerHTML = '<p class="summary-detail-status">' + escapeHtml(error.message) + '</p><button type="button" class="summary-retry">다시 불러오기</button>';
@@ -925,7 +953,10 @@ savedLibraryButton.addEventListener('click', async () => {
     const profileId = activeProfile?.id;
     savedLibrarySummary.textContent += ' · 저장된 논문 정보를 불러오는 중…';
     try {
-      const articles = await dataStore.catalog();
+      const generation = catalogGeneration;
+      const articles = await dataStore.catalog({}, data => {
+        if (generation === catalogGeneration) applyBootstrap(data, { refresh: false });
+      });
       for (const article of articles) articleIndex.set(article.doi.toLowerCase(), article);
       if (activeProfile?.id === profileId && savedLibraryDialog.open) renderSavedLibrary();
     } catch {

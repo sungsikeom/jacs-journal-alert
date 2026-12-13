@@ -18,6 +18,7 @@ import tempfile
 from typing import Any
 
 from abstract_sources import allowed, matches_title
+import summarize_notices as notices
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -59,6 +60,12 @@ def valid_summary(entry: Any, article: dict, *, separate: bool) -> bool:
     """Check recorded source verification; this is not scientific peer review."""
     if not isinstance(entry, dict):
         return False
+    if entry.get("basis") == notices.BASIS:
+        return separate and notices.valid_entry(entry, article)
+    if entry.get("generated_by") == notices.GENERATOR or any(
+        field in entry for field in ("notice_type", "original_doi", "source_sha256")
+    ):
+        return False
     if separate:
         if entry.get("status") != "source_verified" or entry.get("generated_by") != "journal-pulse-summary-v1":
             return False
@@ -96,17 +103,19 @@ def valid_summary(entry: Any, article: dict, *, separate: bool) -> bool:
 
 
 def summary_detail(article: dict, entry: dict) -> dict:
+    notice = entry.get("basis") == notices.BASIS
+    headings = notices.HEADINGS if notice else HEADINGS
     fields = (
-        "source_url", "source_kind", "abstract_sha256", "abstract_quality",
-        "generated_by", "reviewed_at", "verified_at",
-    )
+        "source_url", "source_kind", "generated_by", "reviewed_at", "verified_at",
+    ) + (("notice_type", "original_doi", "source_sha256") if notice else ("abstract_sha256", "abstract_quality"))
     return {
         "version": VERSION,
         "doi": article["doi"],
         "title": article["title"],
-        "review": {heading: entry["review"][heading] for heading in HEADINGS},
-        "basis": "abstract",
+        "review": {heading: entry["review"][heading] for heading in headings},
+        "basis": notices.BASIS if notice else "abstract",
         "status": "source_verified",
+        **({"headings": list(headings)} if notice else {}),
         **{field: entry[field] for field in fields if entry.get(field)},
     }
 
@@ -173,12 +182,15 @@ def create_feeds(root: Path, destination: Path, initial_count: int) -> dict:
         if entry:
             detail = summary_detail(original, entry)
             asset = write_asset(destination, "summaries/review", detail, 1)
+            notice = detail["basis"] == notices.BASIS
             row["summary"] = {
-                "preview": entry["review"][HEADINGS[0]][:400],
+                "preview": entry["review"][(notices.HEADINGS if notice else HEADINGS)[0]][:400],
                 "source_url": entry["source_url"],
                 "source_kind": entry["source_kind"],
                 "path": asset["path"],
-                "basis": "abstract",
+                "basis": detail["basis"],
+                **({"notice_type": entry["notice_type"], "original_doi": entry["original_doi"],
+                    "headings": list(notices.HEADINGS)} if notice else {}),
             }
             row["summary_status"] = "ready"
         else:
