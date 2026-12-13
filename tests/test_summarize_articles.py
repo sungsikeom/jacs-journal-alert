@@ -186,6 +186,39 @@ class GeneralSummaries(unittest.TestCase):
                                    import_results=imported, today=dt.date(2026, 12, 13))
         self.assertEqual(result['summarized'], 2)
         self.assertEqual(len(self.public()['items']), 2)
+        before = (self.data / 'paper_summaries.json').read_bytes()
+        repeated = summaries.run(self.data, fetch=lambda *_: self.fail('unexpected network'),
+                                 generate=lambda *_: self.fail('unexpected model'), cached_only=True,
+                                 import_results=imported, today=dt.date(2026, 12, 13))
+        self.assertEqual(repeated['summarized'], 0)
+        self.assertEqual(repeated['already_available'], 2)
+        self.assertEqual((self.data / 'paper_summaries.json').read_bytes(), before)
+
+    def test_import_resumes_partial_public_write_and_rejects_changed_completed_content(self):
+        self.inventory([article('10.1021/one'), article('10.1021/two')])
+        self.run_summary(prepare_only=True, export_evidence=True)
+        rows = reviews.read(self.root / 'diagnostics' / 'paper-summaries' / 'evidence.json', {})['items']
+        imported = self.root / 'diagnostics' / 'generated.json'
+        outputs = generate(rows)
+        reviews.write(imported, outputs)
+        first = rows[0]
+        existing = summaries.public_entry(article(first['doi']), first, outputs['items'][0])
+        reviews.write(self.data / 'paper_summaries.json', {'version': 1, 'items': {first['doi']: existing}})
+        before = (self.data / 'paper_summaries.json').read_bytes()
+        changed = json.loads(json.dumps(outputs))
+        changed['items'][0]['review']['결과'] = '이미 저장된 요약을 변경하려고 합니다.'
+        reviews.write(imported, changed)
+        with self.assertRaises(ValueError):
+            summaries.run(self.data, cached_only=True, import_results=imported, today=dt.date(2026, 12, 13))
+        self.assertEqual((self.data / 'paper_summaries.json').read_bytes(), before)
+        reviews.write(imported, outputs)
+        result = summaries.run(self.data, fetch=lambda *_: self.fail('unexpected network'),
+                               generate=lambda *_: self.fail('unexpected model'), cached_only=True,
+                               import_results=imported, today=dt.date(2026, 12, 13))
+        self.assertEqual(result['summarized'], 1)
+        self.assertEqual(result['already_available'], 1)
+        self.assertEqual(self.public()['items'][first['doi']], existing)
+        self.assertEqual(len(self.public()['items']), 2)
 
     def test_bad_import_is_rejected_before_any_public_or_checkpoint_write(self):
         self.inventory([article('10.1021/one'), article('10.1021/two')])

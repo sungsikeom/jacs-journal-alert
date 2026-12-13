@@ -111,7 +111,9 @@ Imported results use the existing model schema (`items` list with DOI,
 classification, supporting evidence and five-section `review`). They must match
 all selected prepared DOIs exactly. The entire imported batch and its cached
 sources are validated before the first public write; this mode cannot make a
-source request or invoke a model.
+source request or invoke a model. Repeating the same imported file after an
+interruption skips only already saved entries with identical validated content
+and provenance; changed completed entries are rejected instead of overwritten.
 
 Public output is `data/paper_summaries.json`, with `version: 1` and DOI-keyed
 `items`. Each item has `title`, `review` (the five Korean sections), `source_url`,

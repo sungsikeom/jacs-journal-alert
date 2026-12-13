@@ -160,14 +160,27 @@ def run(data, *, latest=50, limit=10, today=None, fetch=sources.fetch_abstract,
         if not isinstance(outputs, list) or any(not isinstance(item, dict) for item in outputs):
             raise ValueError('invalid imported summary results')
         indexed = {reviews.key(item.get('doi')): item for item in outputs}
-        if len(outputs) != len(candidates) or len(indexed) != len(outputs) or set(indexed) != {a['doi'] for a in candidates}:
+        selected_by_doi = {article['doi']: article for article in selected}
+        pending_dois = {article['doi'] for article in candidates}
+        if (len(outputs) > limit or len(indexed) != len(outputs) or not pending_dois.issubset(indexed)
+                or not set(indexed).issubset(selected_by_doi)):
             raise ValueError('imported results must match all selected prepared DOIs exactly')
         # Validate the entire imported set before writing even the first public
         # summary. A malformed DOI, source or numerical claim cannot partially
         # publish an externally authored batch or trigger a model call.
-        for article in candidates:
-            row = validate_source(article, checkpoint['items'][article['doi']]['source'])
-            public_entry(article, row, indexed[article['doi']])
+        for doi, result in indexed.items():
+            article = selected_by_doi[doi]
+            source = checkpoint['items'].get(doi, {}).get('source')
+            row = validate_source(article, source)
+            entry = public_entry(article, row, result)
+            if doi not in pending_dois:
+                previous = feed['items'].get(doi)
+                # Resume after a partial write, or repeat an already completed
+                # import, only when its verified content/provenance is identical.
+                # Never interpret an unrelated extra DOI as a harmless replay.
+                if (not existing_verified(previous, article)
+                        or any(previous.get(field) != value for field, value in entry.items() if field != 'reviewed_at')):
+                    raise ValueError('imported extra DOI is not an identical already saved summary')
         def imported_generator(rows):
             return {'items': [indexed[row['doi']] for row in rows]}
         generate = imported_generator
