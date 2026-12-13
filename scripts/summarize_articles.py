@@ -5,6 +5,7 @@ Only generated summaries and provenance enter data/paper_summaries.json. Sources
 retry state and optional evidence exports remain under ignored diagnostics/.
 """
 import argparse
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 import datetime as dt
 import hashlib
 import json
@@ -23,8 +24,8 @@ MAX_LIMIT = 50
 BATCH_SIZE = 5
 
 
-def check_bounds(latest, limit):
-    if not 1 <= latest <= MAX_LATEST:
+def check_bounds(latest, limit, *, all_existing=False):
+    if not all_existing and not 1 <= latest <= MAX_LATEST:
         raise ValueError(f'latest must be between 1 and {MAX_LATEST}')
     if not 1 <= limit <= MAX_LIMIT:
         raise ValueError(f'limit must be between 1 and {MAX_LIMIT}; unlimited runs are not supported')
@@ -54,7 +55,59 @@ def eligible_articles(payload, today, latest):
             continue
         articles[doi] = {**article, 'doi': doi}
     ordered = sorted(articles.values(), key=lambda a: (a['published_date'], a['doi']), reverse=True)
-    return ordered[:latest], excluded
+    return (ordered if latest is None else ordered[:latest]), excluded
+
+
+def journal_identity(article):
+    return tuple(' '.join(str(article.get(field, '')).split()).casefold() for field in ('journal_short', 'journal'))
+
+
+def select_articles(payload, today, latest, *, journal=None, all_existing=False):
+    """Resolve one exact journal and report its complete eligible inventory."""
+    if not isinstance(payload, dict) or not isinstance(payload.get('articles'), list):
+        raise ValueError('missing article inventory')
+    if all_existing and not journal:
+        raise ValueError('all-existing requires an explicit journal')
+    rows = payload['articles']
+    resolved = None
+    if journal is not None:
+        requested = ' '.join(str(journal).split()).casefold()
+        if not requested:
+            raise ValueError('journal must be an exact nonempty name or abbreviation')
+        matches = {journal_identity(article) for article in rows if requested in journal_identity(article)}
+        if not matches:
+            raise ValueError('unknown journal; use an exact journal name or abbreviation from the inventory')
+        if len(matches) != 1:
+            raise ValueError('ambiguous journal; use an unambiguous exact journal name')
+        identity = matches.pop()
+        rows = [article for article in rows if journal_identity(article) == identity]
+        resolved = {'journal': rows[0].get('journal_short') or rows[0].get('journal'),
+                    'journal_name': rows[0].get('journal') or rows[0].get('journal_short')}
+    eligible, excluded = eligible_articles({'articles': rows}, today, None)
+    if resolved:
+        # Explicit journal runs honor the site's existing publication scope.
+        # The ordinary latest-article default retains its previous behavior.
+        scoped = []
+        excluded['outside_scope'] = 0
+        cutoffs = payload.get('journal_scope_starts', {})
+        for article in eligible:
+            cutoff = cutoffs.get(article.get('journal_short'), payload.get('scope_start', '2026-01-01'))
+            if article['published_date'] < cutoff:
+                excluded['outside_scope'] += 1
+            else:
+                scoped.append(article)
+        eligible = scoped
+    scope = {'total': len(rows), 'eligible': len(eligible), 'journal': None, 'journal_name': None,
+             'all_existing': all_existing, **(resolved or {})}
+    return (eligible if all_existing else eligible[:latest]), excluded, scope
+
+
+def private_directory(data, checkpoint_dir=None):
+    base = (Path(data).parent / 'diagnostics').resolve()
+    directory = Path(checkpoint_dir).resolve() if checkpoint_dir is not None else base / 'paper-summaries'
+    if directory == base or not directory.is_relative_to(base):
+        raise ValueError('checkpoint-dir must be a subdirectory of the project diagnostics directory')
+    return directory
 
 
 def validate_source(article, evidence):
@@ -114,26 +167,43 @@ def public_entry(article, row, result):
     }
 
 
+def model_summaries(rows):
+    """Reuse the existing transport, without irrelevant personal classification."""
+    result = reviews.model(rows, classify=False)
+    if not isinstance(result, dict) or not isinstance(result.get('items'), list):
+        raise ValueError('invalid static summary model response')
+    if any(not isinstance(item, dict) or item.get('interesting') is not False
+           or item.get('categories') != [] or item.get('evidence') != {} for item in result['items']):
+        raise ValueError('static summary mode requires fixed empty classification fields')
+    return result
+
+
 def run(data, *, latest=50, limit=10, today=None, fetch=sources.fetch_abstract,
-        generate=reviews.model, prepare_only=False, export_evidence=False,
-        cached_only=False, retry_now=False, plan_only=False, import_results=None):
-    check_bounds(latest, limit)
+        generate=model_summaries, prepare_only=False, export_evidence=False,
+        cached_only=False, retry_now=False, plan_only=False, import_results=None,
+        journal=None, all_existing=False, checkpoint_dir=None, workers=1):
+    check_bounds(latest, limit, all_existing=all_existing)
+    if workers not in (1, 2):
+        raise ValueError('workers must be 1 or 2')
+    if workers == 2 and (not cached_only or prepare_only or import_results is not None):
+        raise ValueError('workers=2 requires cached-only generation and cannot be used with preparation or imports')
     if import_results is not None and (not cached_only or prepare_only or plan_only):
         raise ValueError('import-results requires cached-only and cannot be combined with prepare-only or plan')
     data = Path(data)
     today = today or dt.datetime.now(reviews.SEOUL).date()
-    selected, excluded = eligible_articles(reviews.read(data / 'articles.json', {}), today, latest)
+    selected, excluded, scope = select_articles(reviews.read(data / 'articles.json', {}), today, latest,
+                                               journal=journal, all_existing=all_existing)
     public_path = data / 'paper_summaries.json'
     feed = reviews.read(public_path, {'version': 1, 'items': {}})
     if feed.get('version') != 1 or not isinstance(feed.get('items'), dict):
         raise ValueError('invalid public summaries file; refusing to replace it')
     legacy = reviews.read(data / 'ai_reviews.json', {'items': {}}).get('items', {})
-    private_dir = data.parent / 'diagnostics' / 'paper-summaries'
+    private_dir = private_directory(data, checkpoint_dir)
     checkpoint_path = private_dir / 'checkpoint.json'
     checkpoint = reviews.read(checkpoint_path, {'version': 1, 'items': {}})
     if checkpoint.get('version') != 1 or not isinstance(checkpoint.get('items'), dict):
         raise ValueError('invalid summary checkpoint; refusing to replace it')
-    report = {'at': reviews.now(), 'latest': latest, 'limit': limit, 'selected': len(selected),
+    report = {'at': reviews.now(), 'latest': None if all_existing else latest, 'limit': limit, 'workers': workers, **scope, 'selected': len(selected),
               'attempted': 0, 'prepared': 0, 'summarized': 0, 'already_available': 0,
               'deferred': 0, 'uncached': 0, 'excluded': excluded, 'failed': []}
     candidates = []
@@ -150,7 +220,11 @@ def run(data, *, latest=50, limit=10, today=None, fetch=sources.fetch_abstract,
             report['uncached'] += 1
             continue
         candidates.append(article)
-    candidates = candidates[:limit]
+    report['remaining'] = len(selected) - report['already_available']
+    report['actionable'] = len(candidates)
+    actionable = candidates
+    candidates = actionable[:limit]
+    report['batch_size'] = len(candidates)
     if plan_only:
         return {**report, 'candidates': [{k: article.get(k) for k in ('doi', 'title', 'journal_short', 'published_date')}
                                        for article in candidates]}
@@ -161,6 +235,12 @@ def run(data, *, latest=50, limit=10, today=None, fetch=sources.fetch_abstract,
             raise ValueError('invalid imported summary results')
         indexed = {reviews.key(item.get('doi')): item for item in outputs}
         selected_by_doi = {article['doi']: article for article in selected}
+        if all_existing:
+            # An explicit whole-journal run may import a frozen bounded batch.
+            # Later queue entries must not displace a partially saved batch on
+            # recovery. Unknown/out-of-journal/changed entries still fail below.
+            candidates = [article for article in actionable if article['doi'] in indexed]
+            report['batch_size'] = len(candidates)
         pending_dois = {article['doi'] for article in candidates}
         if (len(outputs) > limit or len(indexed) != len(outputs) or not pending_dois.issubset(indexed)
                 or not set(indexed).issubset(selected_by_doi)):
@@ -189,6 +269,7 @@ def run(data, *, latest=50, limit=10, today=None, fetch=sources.fetch_abstract,
     batch = []
 
     def save_checkpoint():
+        report['remaining'] = len(selected) - report['already_available'] - report['summarized']
         checkpoint['last_run'] = report
         reviews.write(checkpoint_path, checkpoint)
 
@@ -201,23 +282,20 @@ def run(data, *, latest=50, limit=10, today=None, fetch=sources.fetch_abstract,
         report['failed'].append({'doi': doi, 'reason': str(exc)[:1800]})
         save_checkpoint()
 
-    def generate_batch():
-        if not batch:
-            return
+    def accept_batch(current_batch, result):
+        """Only the calling main thread validates results and writes state."""
         try:
-            result = generate([row for _, row in batch])
             outputs = result.get('items') if isinstance(result, dict) else None
             if not isinstance(outputs, list) or any(not isinstance(item, dict) for item in outputs):
                 raise ValueError('invalid model batch')
             indexed = {reviews.key(item.get('doi')): item for item in outputs}
-            if len(outputs) != len(batch) or set(indexed) != {a['doi'] for a, _ in batch}:
+            if len(outputs) != len(current_batch) or set(indexed) != {a['doi'] for a, _ in current_batch}:
                 raise ValueError('model batch DOI mismatch')
         except Exception as exc:
-            for article, _ in batch:
+            for article, _ in current_batch:
                 failure(article, exc)
-            batch.clear()
             return
-        for article, row in batch:
+        for article, row in current_batch:
             doi = article['doi']
             try:
                 entry = public_entry(article, row, indexed[doi])
@@ -235,7 +313,17 @@ def run(data, *, latest=50, limit=10, today=None, fetch=sources.fetch_abstract,
             for key in ('error', 'next_retry_at'):
                 state.pop(key, None)
             save_checkpoint()
-        batch.clear()
+
+    def generate_batch(current_batch):
+        if not current_batch:
+            return
+        try:
+            result = generate([row for _, row in current_batch])
+        except Exception as exc:
+            for article, _ in current_batch:
+                failure(article, exc)
+            return
+        accept_batch(current_batch, result)
 
     for article in candidates:
         doi = article['doi']
@@ -261,11 +349,42 @@ def run(data, *, latest=50, limit=10, today=None, fetch=sources.fetch_abstract,
             save_checkpoint()
             if not prepare_only:
                 batch.append((article, row))
-                if len(batch) == BATCH_SIZE:
-                    generate_batch()
+                if workers == 1 and len(batch) == BATCH_SIZE:
+                    generate_batch(batch)
+                    batch.clear()
         except Exception as exc:
             failure(article, exc)
-    generate_batch()
+    if workers == 1:
+        generate_batch(batch)
+    elif batch:
+        # All sources above are validated and checkpointed before queueing. Only
+        # model calls run in the two workers; completed batches are consumed and
+        # saved by this main thread, with at most two calls in flight.
+        chunks = iter([batch[index:index + BATCH_SIZE] for index in range(0, len(batch), BATCH_SIZE)])
+        with ThreadPoolExecutor(max_workers=workers, thread_name_prefix='summary-model') as pool:
+            inflight = {}
+
+            def fill_workers():
+                while len(inflight) < workers:
+                    current_batch = next(chunks, None)
+                    if current_batch is None:
+                        break
+                    future = pool.submit(generate, [row for _, row in current_batch])
+                    inflight[future] = current_batch
+
+            fill_workers()
+            while inflight:
+                finished, _ = wait(inflight, return_when=FIRST_COMPLETED)
+                for future in finished:
+                    current_batch = inflight.pop(future)
+                    try:
+                        result = future.result()
+                    except Exception as exc:
+                        for article, _ in current_batch:
+                            failure(article, exc)
+                    else:
+                        accept_batch(current_batch, result)
+                fill_workers()
     if export_evidence:
         # Fixed ignored destination: callers cannot accidentally publish sources
         # by choosing data/ or the site output as the evidence export path.
@@ -281,6 +400,10 @@ def main():
     parser.add_argument('--data', type=Path, default=ROOT / 'data')
     parser.add_argument('--latest', type=int, default=50, help='Latest exact-date articles to consider (1-500)')
     parser.add_argument('--limit', type=int, default=10, help='Maximum source attempts in this run (1-50)')
+    parser.add_argument('--journal', help='Exact inventory journal name or abbreviation (for example JCIM)')
+    parser.add_argument('--all-existing', action='store_true', help='Consider the complete in-scope inventory of the explicit journal; ignore latest')
+    parser.add_argument('--checkpoint-dir', type=Path, help='Private checkpoint subdirectory under project diagnostics/')
+    parser.add_argument('--workers', type=int, choices=(1, 2), default=1, help='Concurrent model batches; 2 requires cached-only generation')
     parser.add_argument('--prepare-only', action='store_true', help='Verify/cache sources without generation or public writes')
     parser.add_argument('--export-evidence', action='store_true', help='Export verified sources only under ignored diagnostics/')
     parser.add_argument('--cached-only', action='store_true', help='Generate only from already prepared sources; no source requests')
@@ -289,16 +412,20 @@ def main():
     parser.add_argument('--plan', action='store_true', help='List bounded candidates without network calls or file writes')
     args = parser.parse_args()
     try:
-        check_bounds(args.latest, args.limit)
+        check_bounds(args.latest, args.limit, all_existing=args.all_existing)
+        if args.all_existing and not args.journal:
+            raise ValueError('all-existing requires --journal')
+        private_dir = private_directory(args.data, args.checkpoint_dir)
     except ValueError as exc:
         parser.error(str(exc))
     options = dict(latest=args.latest, limit=args.limit, prepare_only=args.prepare_only,
                    export_evidence=args.export_evidence, cached_only=args.cached_only,
-                   retry_now=args.retry_now, plan_only=args.plan, import_results=args.import_results)
+                   retry_now=args.retry_now, plan_only=args.plan, import_results=args.import_results,
+                   journal=args.journal, all_existing=args.all_existing, checkpoint_dir=private_dir, workers=args.workers)
     if args.plan:
         report = run(args.data, **options)
     else:
-        with reviews.exclusive_lock(args.data.parent / 'diagnostics' / 'paper-summaries' / '.lock'):
+        with reviews.exclusive_lock(private_dir / '.lock'):
             report = run(args.data, **options)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 2 if report['failed'] else 0

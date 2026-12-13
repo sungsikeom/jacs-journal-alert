@@ -11,23 +11,27 @@ $lock = $null
 try { $lock = [IO.File]::Open((Join-Path $logDir 'runner.lock'), 'OpenOrCreate', 'ReadWrite', 'None') }
 catch { Write-Output 'Another review runner is active; duplicate execution skipped.'; exit 0 }
 $exitCode = 0
-Start-Transcript -Path (Join-Path $logDir ('review-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log'))
+$transcriptStarted = $false
 function Save-ReviewCheckpoint {
-    $allowed = @('data/ai_reviews.json', 'data/review-state.json')
+    $allowed = @('data/ai_reviews.json', 'data/review-state.json', 'data/paper_summaries.json')
     $dirty = @(git status --porcelain)
     foreach ($line in $dirty) {
         $file = $line.Substring(3).Trim('"')
         if ($file -notin $allowed) { throw "Unrelated change preserved: $file" }
     }
-    git add -- data/ai_reviews.json data/review-state.json
+    $existing = @($allowed | Where-Object { Test-Path -LiteralPath $_ })
+    git add -- @existing
     if ($LASTEXITCODE -ne 0) { throw 'Review staging failed.' }
     git diff --cached --quiet
     if ($LASTEXITCODE -eq 1) {
-        git commit -m 'Checkpoint verified AI journal review processing'
+        git commit -m 'Checkpoint verified AI journal review processing [skip journal notification]'
         if ($LASTEXITCODE -ne 0) { throw 'Checkpoint commit failed.' }
     } elseif ($LASTEXITCODE -ne 0) { throw 'Checkpoint comparison failed.' }
 }
 try {
+    Start-Transcript -Path (Join-Path $logDir ('review-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log'))
+    $transcriptStarted = $true
+    $pythonExe = (Get-Command python -CommandType Application -ErrorAction Stop).Source
     $markerPath = Join-Path $logDir 'collection-success.json'
     if (!(Test-Path -LiteralPath $markerPath)) { throw 'Successful collection/publication marker missing; waiting for the collector.' }
     $marker = Get-Content -LiteralPath $markerPath -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -47,7 +51,7 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Cannot verify GitHub Pages publication.' }
         $published = @(Get-VerifiedJournalPublications -Json ($runs -join "`n") -Commit $marker.commit -NotBefore $marker.at)
         if ($published.Count) {
-            & python scripts/publication_gate.py
+            & $pythonExe scripts/publication_gate.py
             if ($LASTEXITCODE -eq 0) { break }
         }
         if ((Get-Date) -ge $deadline) { throw 'Collection publication has not succeeded; queue retained.' }
@@ -66,8 +70,20 @@ try {
     $previousErrorAction = $ErrorActionPreference
     try {
         $ErrorActionPreference = 'Continue'
-        & python @pythonArgs 2>&1 | ForEach-Object { Write-Host $_.ToString() }
+        & $pythonExe @pythonArgs 2>&1 | ForEach-Object { Write-Host $_.ToString() }
         $reviewExit = $LASTEXITCODE
+    } finally { $ErrorActionPreference = $previousErrorAction }
+    # JCIM general summaries cover the complete published inventory, including
+    # records outside the personal review baseline or with an existing comment.
+    # The shared outer runner.lock also excludes the one-time backfill runner.
+    $summaryArgs = @('scripts/summarize_articles.py', '--journal', 'JCIM', '--all-existing',
+        '--limit', '50', '--checkpoint-dir', 'diagnostics/jcim-summaries')
+    if ($VerifyOnly) { $summaryArgs += '--plan' }
+    $previousErrorAction = $ErrorActionPreference
+    try {
+        $ErrorActionPreference = 'Continue'
+        & $pythonExe @summaryArgs 2>&1 | ForEach-Object { Write-Host $_.ToString() }
+        $summaryExit = $LASTEXITCODE
     } finally { $ErrorActionPreference = $previousErrorAction }
     Save-ReviewCheckpoint
     git fetch origin main
@@ -77,11 +93,13 @@ try {
     git -c credential.interactive=never push origin HEAD:main
     if ($LASTEXITCODE -ne 0) { throw 'Review push failed; local commit retained.' }
     if ($reviewExit -ne 0) { throw "Review preflight failed (exit $reviewExit); see persistent queue and log." }
+    if ($summaryExit -eq 2) { Write-Output 'Some JCIM summaries remain pending; successful summaries were checkpointed and published.' }
+    elseif ($summaryExit -ne 0) { throw "JCIM summary processing failed (exit $summaryExit); checkpoint retained." }
 } catch {
     Write-Error -ErrorRecord $_ -ErrorAction Continue
     $exitCode = 1
 } finally {
-    Stop-Transcript
-    if ($lock) { $lock.Dispose() }
+    try { if ($transcriptStarted) { Stop-Transcript -ErrorAction Continue } }
+    finally { if ($lock) { $lock.Dispose() } }
 }
 exit $exitCode

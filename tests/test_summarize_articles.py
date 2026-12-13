@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+import threading
 import unittest
 from unittest.mock import patch
 
@@ -19,9 +20,10 @@ TEXT = ('We investigate molecular electronic structure using density functional 
         'predictions and indicate limitations of the investigated approach.')
 
 
-def article(doi='10.1021/example', date='2026-12-12'):
+def article(doi='10.1021/example', date='2026-12-12', journal='JACS'):
     return {'doi': doi, 'title': 'Electronic structure predictions', 'published_date': date,
-            'journal': 'Journal of the American Chemical Society', 'journal_short': 'JACS'}
+            'journal': {'JACS': 'Journal of the American Chemical Society', 'JCIM': 'Journal of Chemical Information and Modeling'}.get(journal, journal),
+            'journal_short': journal}
 
 
 def evidence(row, cache=None):
@@ -242,6 +244,209 @@ class GeneralSummaries(unittest.TestCase):
             self.assertEqual(checkpoint.read_bytes(), before)
         with self.assertRaises(ValueError):
             self.run_summary(import_results=imported)
+
+    def test_whole_journal_plan_is_not_truncated_at_500_but_run_stays_bounded(self):
+        self.inventory([article('10.1021/jcim-' + str(i), journal='JCIM') for i in range(605)] + [article()])
+        plan = self.run_summary(journal='JCIM', all_existing=True, latest=9000, limit=50, plan_only=True)
+        self.assertEqual((plan['total'], plan['eligible'], plan['selected'], plan['remaining']), (605, 605, 605, 605))
+        self.assertEqual(plan['actionable'], 605)
+        self.assertEqual(plan['batch_size'], 50)
+        self.assertEqual(len(plan['candidates']), 50)
+        self.assertIsNone(plan['latest'])
+        ordinary = self.run_summary(journal='JCIM', plan_only=True)
+        self.assertEqual(ordinary['selected'], 50)
+        self.assertEqual(ordinary['eligible'], 605)
+        self.assertFalse((self.data / 'paper_summaries.json').exists())
+        with self.assertRaises(ValueError):
+            self.run_summary(journal='JCIM', all_existing=True, limit=51)
+
+    def test_whole_journal_requires_known_unambiguous_exact_identity(self):
+        self.inventory([article('10.1021/jcim', journal='JCIM'), article()])
+        for options in ({'all_existing': True}, {'journal': 'JCI', 'all_existing': True},
+                        {'journal': 'unknown', 'all_existing': True}):
+            with self.assertRaises(ValueError):
+                self.run_summary(plan_only=True, **options)
+        plan = self.run_summary(journal='Journal of Chemical Information and Modeling', all_existing=True, plan_only=True)
+        self.assertEqual(plan['journal'], 'JCIM')
+        self.assertEqual(plan['total'], 1)
+        self.inventory([article('10.1021/jcim', journal='JCIM'),
+                        {**article('10.1021/ambiguous', journal='JCIM'), 'journal': 'Journal of Other Modeling'}])
+        with self.assertRaisesRegex(ValueError, 'ambiguous'):
+            self.run_summary(journal='JCIM', all_existing=True, plan_only=True)
+        full = self.run_summary(journal='Journal of Chemical Information and Modeling', all_existing=True, plan_only=True)
+        self.assertEqual(full['total'], 1)
+
+    def test_whole_journal_honors_existing_scope_and_reports_exclusions(self):
+        rows = [article('10.1021/jcim-current', journal='JCIM'), article('10.1021/jcim-old', '2025-12-12', 'JCIM'),
+                article('10.1021/jcim-future', '2026-12-14', 'JCIM'),
+                {**article('10.1021/jcim-uncertain', journal='JCIM'), 'date_note': 'Issue date'},
+                article('10.1021/jacs-old', '2025-12-12')]
+        reviews.write(self.data / 'articles.json', {'articles': rows, 'scope_start': '2026-01-01',
+                                                  'journal_scope_starts': {'JACS': '2025-01-01'}})
+        plan = self.run_summary(journal='JCIM', all_existing=True, plan_only=True)
+        self.assertEqual((plan['total'], plan['eligible'], plan['remaining']), (4, 1, 1))
+        self.assertEqual(plan['excluded']['outside_scope'], 1)
+        self.assertEqual(plan['excluded']['future_date'], 1)
+        self.assertEqual(plan['excluded']['unverified_date'], 1)
+        jacs = self.run_summary(journal='JACS', all_existing=True, plan_only=True)
+        self.assertEqual(jacs['eligible'], 1)
+
+    def test_whole_journal_bounded_batches_progress_past_failures_and_resume(self):
+        self.inventory([article('10.1021/jcim-' + str(i), journal='JCIM') for i in range(4)] + [article()])
+        def partly_blocked(row, cache=None):
+            if row['doi'].endswith('3'):
+                raise ValueError('source unavailable')
+            return evidence(row, cache)
+        first = summaries.run(self.data, journal='JCIM', all_existing=True, limit=2, fetch=partly_blocked,
+                              generate=generate, today=dt.date(2026, 12, 13))
+        self.assertEqual((first['summarized'], first['remaining']), (1, 3))
+        second = self.run_summary(journal='JCIM', all_existing=True, limit=2)
+        self.assertEqual((second['summarized'], second['already_available'], second['deferred'], second['remaining']), (2, 1, 1, 1))
+        final_plan = self.run_summary(journal='JCIM', all_existing=True, plan_only=True)
+        self.assertEqual((final_plan['actionable'], final_plan['remaining'], final_plan['deferred']), (0, 1, 1))
+        retry = self.run_summary(journal='JCIM', all_existing=True, retry_now=True)
+        self.assertEqual((retry['summarized'], retry['remaining']), (1, 0))
+        self.assertEqual(len(self.public()['items']), 4)
+        self.assertNotIn('10.1021/example', self.public()['items'])
+
+    def test_private_journal_checkpoint_and_frozen_import_resume_ignore_later_batch(self):
+        papers = [article('10.1021/jcim-' + str(i), journal='JCIM') for i in range(5)]
+        self.inventory(papers + [article()])
+        private_dir = self.root / 'diagnostics' / 'jcim-backfill'
+        source_rows = {paper['doi']: {**evidence(paper), 'force_review': True} for paper in papers}
+        reviews.write(private_dir / 'checkpoint.json', {'version': 1, 'journal': 'JCIM', 'items': {
+            doi: {'status': 'source_verified', 'source': row} for doi, row in source_rows.items()}})
+        batch = [source_rows[papers[1]['doi']], source_rows[papers[3]['doi']]]
+        results = generate(batch)
+        imported = private_dir / 'batch.json'
+        reviews.write(imported, results)
+        saved = summaries.public_entry(papers[1], batch[0], results['items'][0])
+        reviews.write(self.data / 'paper_summaries.json', {'version': 1, 'items': {papers[1]['doi']: saved}})
+        result = summaries.run(self.data, journal='JCIM', all_existing=True, limit=2, checkpoint_dir=private_dir,
+                               cached_only=True, import_results=imported, fetch=lambda *_: self.fail('unexpected source'),
+                               generate=lambda *_: self.fail('unexpected model'), today=dt.date(2026, 12, 13))
+        self.assertEqual((result['summarized'], result['already_available'], result['remaining']), (1, 1, 3))
+        self.assertEqual(set(self.public()['items']), {papers[1]['doi'], papers[3]['doi']})
+        self.assertEqual(reviews.read(private_dir / 'checkpoint.json', {})['journal'], 'JCIM')
+        repeat = self.run_summary(journal='JCIM', all_existing=True, limit=2, checkpoint_dir=private_dir,
+                                  cached_only=True, import_results=imported)
+        self.assertEqual(repeat['summarized'], 0)
+        self.assertEqual(repeat['remaining'], 3)
+        self.assertFalse((self.root / 'diagnostics' / 'paper-summaries').exists())
+        with self.assertRaises(ValueError):
+            self.run_summary(journal='JCIM', all_existing=True, checkpoint_dir=self.data)
+
+    def prepare_journal_cache(self, count):
+        papers = [article('10.1021/jcim-' + str(i).zfill(2), journal='JCIM') for i in range(count)]
+        self.inventory(papers)
+        directory = self.root / 'diagnostics' / 'jcim-backfill'
+        reviews.write(directory / 'checkpoint.json', {'version': 1, 'items': {
+            paper['doi']: {'status': 'source_verified', 'source': evidence(paper)} for paper in papers}})
+        return papers, directory
+
+    def test_static_model_mode_omits_personal_classification_and_keeps_validation(self):
+        row = {**evidence(article()), 'force_review': True}
+        with patch.object(reviews, 'model', return_value=generate([row])) as transport:
+            result = summaries.model_summaries([row])
+        transport.assert_called_once_with([row], classify=False)
+        self.assertIsNotNone(summaries.public_entry(article(), row, result['items'][0])['review'])
+        changed = generate([row])
+        changed['items'][0]['interesting'] = True
+        with patch.object(reviews, 'model', return_value=changed):
+            with self.assertRaisesRegex(ValueError, 'empty classification'):
+                summaries.model_summaries([row])
+        invented = generate([row])
+        invented['items'][0]['review']['결과'] = '정확도가 99999배 향상되었습니다.'
+        with patch.object(reviews, 'model', return_value=invented):
+            result = summaries.model_summaries([row])
+        with self.assertRaisesRegex(ValueError, 'numerical value'):
+            summaries.public_entry(article(), row, result['items'][0])
+
+    def test_two_workers_overlap_model_batches_but_all_public_writes_are_serial(self):
+        papers, directory = self.prepare_journal_cache(12)
+        guard = threading.Lock()
+        first_pair = threading.Barrier(2)
+        seen = {'active': 0, 'maximum': 0, 'calls': 0, 'sizes': []}
+        main_thread = threading.get_ident()
+        writer_threads = []
+        original_write = reviews.write
+        def writing(path, value):
+            writer_threads.append(threading.get_ident())
+            self.assertEqual(threading.get_ident(), main_thread)
+            return original_write(path, value)
+        def parallel_model(rows):
+            with guard:
+                seen['active'] += 1
+                seen['maximum'] = max(seen['maximum'], seen['active'])
+                seen['calls'] += 1
+                call = seen['calls']
+                seen['sizes'].append(len(rows))
+            try:
+                if call <= 2:
+                    first_pair.wait(timeout=3)
+                return generate(rows)
+            finally:
+                with guard:
+                    seen['active'] -= 1
+        with patch.object(reviews, 'write', side_effect=writing):
+            report = summaries.run(self.data, journal='JCIM', all_existing=True, limit=50,
+                                   checkpoint_dir=directory, cached_only=True, workers=2,
+                                   fetch=lambda *_: self.fail('workers fetched a source'), generate=parallel_model,
+                                   today=dt.date(2026, 12, 13))
+        self.assertEqual(seen['maximum'], 2)
+        self.assertEqual(sorted(seen['sizes']), [2, 5, 5])
+        self.assertTrue(writer_threads)
+        self.assertEqual(set(writer_threads), {main_thread})
+        self.assertEqual((report['summarized'], report['remaining']), (12, 0))
+        self.assertEqual(set(self.public()['items']), {paper['doi'] for paper in papers})
+
+    def test_concurrent_batch_failure_and_bad_paper_leave_durable_successes_for_retry(self):
+        papers, directory = self.prepare_journal_cache(10)
+        def faulty(rows):
+            if any(row['doi'].endswith('09') for row in rows):
+                raise RuntimeError('model transport timed out')
+            result = generate(rows)
+            for item in result['items']:
+                if item['doi'].endswith('04'):
+                    item['review']['결과'] = '정확도가 99999배 향상되었습니다.'
+            return result
+        report = summaries.run(self.data, journal='JCIM', all_existing=True, limit=50,
+                               checkpoint_dir=directory, cached_only=True, workers=2, generate=faulty,
+                               fetch=lambda *_: self.fail('unexpected source'), today=dt.date(2026, 12, 13))
+        self.assertEqual((report['summarized'], report['remaining'], len(report['failed'])), (4, 6, 6))
+        saved = self.public()['items']
+        checkpoint = reviews.read(directory / 'checkpoint.json', {})
+        self.assertEqual(sum(row.get('status') == 'failed' for row in checkpoint['items'].values()), 6)
+        deferred = self.run_summary(journal='JCIM', all_existing=True, checkpoint_dir=directory,
+                                   cached_only=True, workers=2, plan_only=True)
+        self.assertEqual((deferred['actionable'], deferred['deferred'], deferred['remaining']), (0, 6, 6))
+        retry = self.run_summary(journal='JCIM', all_existing=True, checkpoint_dir=directory,
+                                cached_only=True, workers=2, retry_now=True, limit=50)
+        self.assertEqual((retry['summarized'], retry['remaining']), (6, 0))
+        self.assertEqual(len(self.public()['items']), 10)
+        for doi, entry in saved.items():
+            self.assertEqual(self.public()['items'][doi], entry)
+
+    def test_parallel_queue_accepts_only_validated_cached_sources_and_valid_worker_mode(self):
+        papers, directory = self.prepare_journal_cache(3)
+        checkpoint_path = directory / 'checkpoint.json'
+        checkpoint = reviews.read(checkpoint_path, {})
+        invalid_doi = papers[1]['doi']
+        checkpoint['items'][invalid_doi]['source']['abstract_sha256'] = '0' * 64
+        reviews.write(checkpoint_path, checkpoint)
+        model_dois = []
+        def checked_model(rows):
+            model_dois.extend(row['doi'] for row in rows)
+            return generate(rows)
+        report = summaries.run(self.data, journal='JCIM', all_existing=True, checkpoint_dir=directory,
+                               cached_only=True, workers=2, generate=checked_model,
+                               fetch=lambda *_: self.fail('unexpected source'), today=dt.date(2026, 12, 13))
+        self.assertNotIn(invalid_doi, model_dois)
+        self.assertEqual((report['summarized'], len(report['failed'])), (2, 1))
+        for options in ({'workers': 3}, {'workers': 2}, {'workers': 2, 'cached_only': True, 'prepare_only': True},
+                        {'workers': 2, 'cached_only': True, 'import_results': directory / 'unused.json'}):
+            with self.assertRaises(ValueError):
+                self.run_summary(**options)
 
 
 if __name__ == '__main__':

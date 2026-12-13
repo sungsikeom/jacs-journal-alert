@@ -35,6 +35,16 @@ AI classifications are a separate feed and manual choices take precedence.
 AI settings control display per profile. Turning off reviews filters only
 explicitly identified AI comments; ordinary comments remain visible.
 
+JCIM (`Journal of Chemical Information and Modeling`) now always receives a
+five-section review when a verified source is available, regardless of its AI
+interest classification. The existing Nature-family rule is unchanged. Other
+journals retain the interest-based review policy. An `interesting: false` JCIM
+classification remains false; requiring a summary does not overwrite a manual
+or AI interest decision. Pending JCIM entries with a cached classification but
+no review are regenerated with the full-review requirement. Existing comments
+remain protected; the independent static summary path below covers papers even
+when the comment publisher must skip them.
+
 ## Abstract sources
 
 The retriever tries publisher HTML, publisher-deposited Crossref abstracts,
@@ -125,3 +135,144 @@ Full abstracts, errors, retry state and optional evidence exports stay in ignore
 `diagnostics/paper-summaries/`. The original private abstract cache may be read
 but is never changed by this script. The static site build exports only validated
 summary text and provenance, not the private source or checkpoint files.
+
+## Complete existing JCIM inventory
+
+An explicit whole-journal run selects every eligible paper already in the
+inventory, including papers older than the personal review baseline and papers
+previously classified outside the interest categories. It reuses existing
+verified reviews or summaries and never resets `known_dois`, the review baseline,
+comment history, or profile state.
+
+```powershell
+# Plan the complete current JCIM inventory without source or model calls.
+python scripts/summarize_articles.py --journal JCIM --all-existing --limit 50 --checkpoint-dir diagnostics/jcim-backfill --plan
+
+# Generate a bounded batch using two workers and independently prepared sources.
+python scripts/summarize_articles.py --journal JCIM --all-existing --limit 50 --checkpoint-dir diagnostics/jcim-backfill --cached-only --workers 2
+
+# Import a frozen batch of prepared results without invoking a model.
+python scripts/summarize_articles.py --journal JCIM --all-existing --limit 50 --checkpoint-dir diagnostics/jcim-backfill --cached-only --import-results diagnostics/jcim-backfill/batch-results.json
+```
+
+`--all-existing` requires `--journal`. The journal must match an exact inventory
+abbreviation or full name, ignoring letter case and redundant spaces; unknown or
+ambiguous names are rejected. This mode ignores `--latest` and has no 500-paper
+selection ceiling. Each invocation still attempts at most 50 papers, and
+generation batches remain at most five. The site's existing journal-specific
+publication cutoffs, date-verification requirements and future-date exclusions
+apply without changing the cutoffs of other journals. Ordinary commands without
+`--all-existing` keep the default latest-50, limit-10 behavior.
+
+Static summaries use the existing model transport with personal classification
+disabled. The schema's `interesting: false`, empty `categories`, and empty
+`evidence` are fixed placeholders, not decisions about a reader's interests;
+they are not exported or written to the AI classification feed. Every paper
+still receives the full five-section review, with the same source identity,
+evidence and numerical-claim validation. The comment review pipeline keeps its
+existing classification mode by default.
+
+`--workers 2` is available only for `--cached-only` generation, not preparation
+or imported results. All source records are validated and checkpointed before
+model batches are queued. At most two batches of at most five papers run
+concurrently. A single main thread validates completed outputs and writes public
+summaries and private checkpoints, so worker completion order cannot overwrite
+another worker's saved records. Completed results are saved as each batch
+finishes; failed batches and individual invalid papers retain retry state.
+The default worker count remains one.
+
+Plan and run reports provide these counts:
+
+| Field | Meaning |
+| --- | --- |
+| `total` | Records in the selected journal inventory before date/scope exclusions |
+| `eligible` | Unique DOI records with verified, nonfuture dates within the existing site scope |
+| `selected` | Eligible records considered; equals `eligible` in whole-journal mode |
+| `already_available` | Selected records with an existing verified review or static summary at run start |
+| `remaining` | Selected records still lacking a summary, including deferred or uncached records |
+| `deferred` | Missing summaries whose retry delay has not expired |
+| `uncached` | Records without a prepared source when `--cached-only` is used |
+| `actionable` | Missing records currently eligible for this mode, before the per-run limit |
+| `batch_size` | Records selected for this bounded invocation |
+
+Repeated successful batches progress through the complete eligible inventory.
+`remaining` reaches zero only when every selected record has a verified summary.
+An empty actionable batch with a positive remaining count means unresolved work,
+not completion. Failed sources retain their retry state and source checks;
+`--retry-now` never substitutes an unverifiable summary. `--prepare-only` stores
+source evidence and does not count as summary completion.
+
+`--checkpoint-dir` may select another subdirectory under the project's ignored
+`diagnostics/` directory. A journal backfill can therefore keep its private
+sources separate from a latest-article batch. Its `checkpoint.json` uses the same
+version-1 DOI-keyed `items` schema; each prepared item has `source` containing the
+verified evidence record. Source preparers and summary runners must share the
+directory's `.lock` or run sequentially. Additional journal/plan metadata is
+preserved. Public summaries still go only to `data/paper_summaries.json`.
+
+In whole-journal mode, imported results identify a frozen batch of at most the
+requested limit within the selected journal. They may resume after a partial
+save without later queue entries entering that batch. Every imported DOI must
+have a validated prepared source, and already saved entries must have identical
+content and provenance; out-of-journal, changed, duplicate or mismatched records
+are rejected before any public write.
+
+### Durable Desktop01 backfill
+
+Use a dedicated, clean clone on `main` with the normal authenticated GitHub and
+Codex CLI accounts. Copy the existing review checkout's repository-local Git
+author configuration when creating this clone; a global identity is not assumed.
+
+```powershell
+# First run: prepare sources in bulk, then process/publish finite waves.
+.\scripts\run_journal_summary_backfill.ps1 -Journal JCIM -PrepareSources
+
+# Resume after interruption; the completed DOI summaries are reused.
+.\scripts\run_journal_summary_backfill.ps1 -Journal JCIM
+```
+
+The optional `-CacheImport` supplies a private, validated source-cache export.
+`-ImportResults` reuses a frozen model-output JSON batch through the ordinary
+source and result validators. Neither option copies full abstracts into public
+data. The source preparer queries Crossref and PubMed in bounded bulk requests,
+checks DOI/title/journal identity, and records the canonical source URL and the
+actual bulk retrieval URL separately. Its private unavailable-record CSV records
+the DOI, title, source link and publication type of records without abstracts.
+Rechecking an unchanged verified source preserves a model failure's retry state.
+
+The PowerShell wrapper holds the same
+`$HOME\journal-pulse-review-logs\runner.lock` used by the daily reviewer.
+Different summary checkpoint directories alone do not protect the shared public
+feed, so do not run summary commands concurrently outside this wrapper. A busy
+outer lock exits with code 75 and leaves the backfill available for retry.
+
+The Python driver checks that the current inventory is already published, saves
+each accepted DOI immediately, and commits/pushes only
+`data/paper_summaries.json` after each wave of at most 50 articles. It rebases
+against concurrent inventory updates and uses ordinary fast-forward pushes.
+Unexpected local edits and merge conflicts stop the run with existing changes
+preserved. Summary commits include `[skip journal notification]` so a backfill
+does not create a new-paper notification issue. Source data and progress remain
+under `diagnostics/jcim-backfill/`; `runner-status.json` reports published progress
+and the last commit, while `checkpoint.json` retains individual DOI results.
+
+The default run is finite: at most 40 waves, with two model batches of at most
+five papers in flight. A whole failed wave stops further calls, preserving
+successful earlier work. Failed papers retain their delay before retry. The
+optional `-RetryNow` permits only one additional bounded recovery wave after
+ordinary work, rather than repeatedly calling the same failed papers.
+
+Exit 0 means the pass has exhausted currently prepared work. Check its state:
+`completed` means no eligible summaries remain; `completed_with_source_gaps`
+means explicitly counted records still lack a verified source. Exit 2 means
+generation retries or additional bounded waves remain. Neither source gaps nor
+model failures are reported as full journal coverage. A one-time Windows task
+may use a logon trigger to recover after power loss. When passed its exact owned
+task name, `Journal Pulse JCIM Summary Backfill`, the wrapper disables that
+recovery trigger after the finite pass finishes successfully.
+
+The existing daily review runner also runs a bounded complete-inventory JCIM
+static summary pass. This pass is independent of personal interest labels,
+existing comments and the older review admission baseline. It executes even if
+the comment-review command reports a failure; successful static summaries are
+checkpointed and published. `-VerifyOnly` plans both passes without model calls.

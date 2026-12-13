@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import review_journals as r
 import abstract_sources as a
@@ -67,6 +68,63 @@ class Reviews(unittest.TestCase):
         self.assertEqual(self.run_pipeline()['verified_published'],1)
     def test_nature_sister_policy(self):
         self.assertTrue(r.nature({'journal':'Nature Physics'}));self.assertFalse(r.nature({'journal':'Nature-inspired Materials'}))
+    def test_jcim_always_review_policy_preserves_nature_and_exact_identity(self):
+        for row in ({'journal_short':'JCIM'}, {'journal':'Journal of Chemical Information and Modeling'},
+                    {'journal':' journal OF chemical information and modeling '}, {'journal':'Nature Physics'}):
+            self.assertTrue(r.always_review(row))
+        for row in ({'journal_short':'JACS'}, {'journal_short':'JCIM Letters'},
+                    {'journal':'Journal of Chemical Information and Modeling Research'}, {'journal':'Nature-inspired Materials'}):
+            self.assertFalse(r.always_review(row))
+    def test_model_classification_default_and_static_mode_share_existing_transport(self):
+        prompts=[]
+        def transport(command, *, input_text, cwd, timeout):
+            prompts.append(input_text)
+            output=Path(command[command.index('--output-last-message')+1])
+            output.write_text('{"items":[]}',encoding='utf8')
+            self.assertEqual(timeout,240)
+            self.assertNotIn('--model',command)
+            return 0,'',''
+        with patch.object(r.shutil,'which',return_value='codex'),patch.object(r,'run_process_tree',side_effect=transport):
+            self.assertEqual(r.model([]),{'items':[]})
+            self.assertEqual(r.model([],classify=False),{'items':[]})
+        self.assertIn('Clearly satisfying ANY criterion means interesting=true',prompts[0])
+        self.assertIn('categories=[], evidence={}',prompts[1])
+        self.assertIn('not interest decisions',prompts[1])
+        self.assertNotIn('Clearly satisfying ANY criterion',prompts[1])
+        for prompt in prompts:
+            self.assertIn('Every Arabic numerical value must appear verbatim in the source',prompt)
+    def test_noninteresting_jcim_and_nature_get_reviews_without_changing_classification(self):
+        self.inventory([article('10.1021/jcim-policy',journal='JCIM'),article('10.1021/nature-policy',journal='Nature'),article('10.1021/jacs-policy')])
+        seen={}
+        def uninterested(rows):
+            results=[]
+            for row in rows:
+                seen[row['journal_short']]=row['force_review']
+                results.append({'doi':row['doi'],'interesting':False,'categories':[],'evidence':{},
+                                'review':{h:'검증된 초록에서 연구 방법과 결과를 설명합니다.' for h in r.HEADINGS} if row['force_review'] else None})
+            return {'items':results}
+        report=r.run(self.p,generate=uninterested,fetch=evidence,client=self.server.client(),today=dt.date(2026,12,8),ignore_backoff=True)
+        self.assertEqual(seen,{'Nature':True,'JACS':False,'JCIM':True})
+        self.assertEqual(report['verified_published'],2)
+        feed=r.read(self.p/'ai_reviews.json',{})['items']
+        self.assertFalse(feed['10.1021/jcim-policy']['interesting'])
+        self.assertIsNotNone(feed['10.1021/jcim-policy']['review'])
+        self.assertIsNone(feed['10.1021/jacs-policy']['review'])
+    def test_pending_jcim_classification_only_cache_is_upgraded_to_full_review(self):
+        paper=article('10.1021/jcim-cached',journal='JCIM');self.inventory([paper])
+        row={**evidence(paper),'force_review':False}
+        old=r.validate(row,{'doi':paper['doi'],'interesting':False,'categories':[],'evidence':{},'review':None})
+        r.write(self.p/'ai_reviews.json',{'version':1,'items':{paper['doi']:old}})
+        r.write(self.p/'review-state.json',{'initialized':True,'baseline_date':'2026-12-07','known_dois':[paper['doi']],
+                                         'history':{},'pending':{paper['doi']:{'stage':'generated','attempts':0}}})
+        calls=[]
+        def regenerate(rows):
+            calls.extend(rows)
+            return {'items':[{'doi':v['doi'],'interesting':False,'categories':[],'evidence':{},
+                              'review':{h:'검증된 초록에서 연구 방법과 결과를 설명합니다.' for h in r.HEADINGS}} for v in rows]}
+        report=r.run(self.p,generate=regenerate,fetch=evidence,client=self.server.client(),today=dt.date(2026,12,8),ignore_backoff=True)
+        self.assertEqual(len(calls),1);self.assertTrue(calls[0]['force_review']);self.assertEqual(report['verified_published'],1)
+        self.assertFalse(r.read(self.p/'ai_reviews.json',{})['items'][paper['doi']]['interesting'])
     def test_batching_still_verifies_each_saved_comment(self):
         self.inventory([article('10.1021/batch'+str(i)) for i in range(5)])
         batches=[]

@@ -104,4 +104,6 @@ Article inclusion and displayed metadata are collected from official publisher r
 
 논문 카드에는 출처가 확인된 초록에 기반한 한국어 요약과 출처 링크를 표시합니다. 상세 항목은 펼칠 때 받습니다. 댓글 서버가 느리거나 일반 댓글이 있어도 요약을 표시하며, 같은 AI 리뷰 댓글의 중복 표시는 줄입니다. `요약 있는 논문` 필터로 제공 중인 요약을 모아 볼 수 있습니다. 요약이 없는 논문은 내용이나 연구 결과를 추측하여 채우지 않습니다.
 
-기존 Desktop01의 `scripts/run_ai_reviews.ps1` 예약 작업은 Nature 계열과 관심 분야의 신규 논문·미처리 대기열에 대한 리뷰를 계속 생성합니다. 이 리뷰도 사이트 빌드 때 요약으로 반영됩니다. 별도의 `scripts/summarize_articles.py`는 관심 분야에 관계없이 최신 논문의 요약을 정해진 수만큼 보완합니다. 이 별도 명령은 댓글을 게시하거나 기존 리뷰 기준선을 바꾸지 않습니다. 실행 방법과 출처 검증, 재개 정책은 [REVIEW_PIPELINE.md](REVIEW_PIPELINE.md)에 기록되어 있습니다.
+Desktop01의 `scripts/run_ai_reviews.ps1` 예약 작업은 Nature 계열·JCIM과 관심 분야의 신규 논문·미처리 대기열에 대한 리뷰를 생성합니다. **JCIM은 관심 분야 분류와 관계없이 전체 논문을 요약 대상으로 삼습니다.** 같은 작업의 별도 요약 단계가 기존 JCIM 목록까지 확인하므로, 과거 리뷰 기준선이나 기존 댓글 때문에 빠진 논문도 보완합니다. 검증된 초록을 확보하지 못한 항목은 내용을 추정하지 않고 대기 상태로 유지합니다.
+
+대량의 기존 JCIM 요약은 `scripts/run_journal_summary_backfill.ps1`로 재개할 수 있습니다. 논문마다 결과를 저장하고 최대 50편씩 공개 저장소에 반영하며, 일상 리뷰 작업과 같은 실행 잠금을 사용합니다. 요약용 원본 초록과 중간 기록은 비공개 `diagnostics/`에 남습니다. 사이트에는 검증된 요약과 출처만 반영됩니다. 실행 방법과 출처 검증, 재개 정책은 [REVIEW_PIPELINE.md](REVIEW_PIPELINE.md)에 기록되어 있습니다.
