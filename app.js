@@ -117,10 +117,41 @@ const aiReviewCheckbox = document.querySelector('#ai-show-review');
 const aiInterestCheckbox = document.querySelector('#ai-show-interest');
 const aiSettingsButton = document.querySelector('#ai-settings-button');
 const AI_HEADINGS = ['요약 및 설명', '문제, 그게 왜 문제인지', '해결방안', '결과', '결과에 대한 해석'];
-const NOTICE_HEADINGS = ['공지 요약', '정정 내용', '영향 범위'];
+const NOTICE_TYPES = {
+  correction: {
+    title: '정정 공지 요약', basis: 'AI · 공지 원문 기반', source: '정정 공지 원문 확인 ↗',
+    details: '정정 내용·영향 범위 자세히 보기', target: '정정 대상 논문',
+    scope: '정정 공지 원문에 근거한 AI 요약입니다. 공지에서 확인되는 변경 사항과 영향 범위를 설명하며, 원 논문 전체의 검토를 대신하지 않습니다.'
+  },
+  retraction: {
+    title: '철회 공지 요약', basis: 'AI · 공지 원문 기반', source: '철회 공지 원문 확인 ↗',
+    details: '철회 내용·영향 범위 자세히 보기', target: '철회 대상 논문',
+    scope: '철회 공지 원문에 근거한 AI 요약입니다. 공지에서 확인되는 철회 내용과 영향 범위를 설명합니다.'
+  },
+  editorial: {
+    title: '사설 요약', basis: 'AI · 원문 기반', source: '사설 원문 확인 ↗',
+    details: '핵심 내용·해석 범위 자세히 보기', target: '관련 논문',
+    scope: '사설 원문에 근거한 AI 요약입니다. 저자의 논지와 제안, 글에 명시된 근거를 정리합니다.'
+  },
+  reply: {
+    title: '답변 글 요약', basis: 'AI · 원문 기반', source: '답변 글 원문 확인 ↗',
+    details: '주요 답변·해석 범위 자세히 보기', target: '답변 대상 논문',
+    scope: '답변 글 원문에 근거한 AI 요약입니다. 저자의 답변과 근거, 해당 글에서 확인되는 해석 범위를 설명합니다.'
+  }
+};
+
+function noticePresentation(article) {
+  const type = article.summary?.notice_type;
+  return Object.prototype.hasOwnProperty.call(NOTICE_TYPES, type) ? NOTICE_TYPES[type] : null;
+}
 
 function summaryHeadings(article) {
-  return article.summary?.basis === 'notice_full_text' ? NOTICE_HEADINGS : AI_HEADINGS;
+  if (article.summary?.basis !== 'notice_full_text') return AI_HEADINGS;
+  const headings = article.summary.headings;
+  // The builder obtains this ordered tuple from the shared source validator.
+  return noticePresentation(article) && Array.isArray(headings) && headings.length === 3
+    && headings.every(h => typeof h === 'string' && h === h.trim() && h.length <= 40 && /[가-힣]/.test(h) && !/[\r\n]/.test(h))
+    && new Set(headings).size === headings.length ? headings : [];
 }
 
 function summarySections(detail, article) {
@@ -162,13 +193,17 @@ function aiArticleMarkup(article, settings = aiSettings()) {
   }
   const detail = summaryDetails.get(article.doi);
   const notice = article.summary.basis === 'notice_full_text';
+  const presentation = notice ? noticePresentation(article) : null;
+  if (notice && (!presentation || !summaryHeadings(article).length)) {
+    return classification + '<p class="summary-unavailable">요약 형식을 확인하지 못했습니다.</p>';
+  }
   const sections = detail ? summarySections(detail, article) : '<p class="summary-detail-status" role="status">상세 요약을 불러오고 있습니다…</p>';
-  const title = notice ? '정정 공지 요약' : '논문 요약';
-  const basis = notice ? 'AI · 공지 원문 기반' : 'AI · 검증된 초록 기반';
-  const source = notice ? '정정 공지 원문 확인 ↗' : '초록 출처 확인 ↗';
-  const detailsLabel = notice ? '정정 내용·영향 범위 자세히 보기' : '연구 배경·방법·결과 자세히 보기';
-  const scope = notice ? '정정 공지 원문에 근거한 AI 요약입니다. 공지에서 확인되는 변경 사항과 영향 범위를 설명하며, 원 논문 전체의 검토를 대신하지 않습니다.' : '초록에 근거한 AI 요약입니다. 논문 전체의 검토를 대신하지 않습니다.';
-  const original = notice ? '<p><a class="summary-source" href="https://doi.org/' + escapeHtml(article.summary.original_doi) + '" target="_blank" rel="noopener noreferrer">정정 대상 논문: ' + escapeHtml(article.summary.original_doi) + ' ↗</a></p>' : '';
+  const title = notice ? presentation.title : '논문 요약';
+  const basis = notice ? presentation.basis : 'AI · 검증된 초록 기반';
+  const source = notice ? presentation.source : '초록 출처 확인 ↗';
+  const detailsLabel = notice ? presentation.details : '연구 배경·방법·결과 자세히 보기';
+  const scope = notice ? presentation.scope : '초록에 근거한 AI 요약입니다. 논문 전체의 검토를 대신하지 않습니다.';
+  const original = notice && article.summary.original_doi ? '<p><a class="summary-source" href="https://doi.org/' + escapeHtml(article.summary.original_doi) + '" target="_blank" rel="noopener noreferrer">' + presentation.target + ': ' + escapeHtml(article.summary.original_doi) + ' ↗</a></p>' : '';
   return classification + '<section class="paper-summary" data-doi="' + escapeHtml(article.doi) + '"><div class="summary-heading"><strong>' + title + '</strong><span>' + basis + '</span></div><p class="summary-preview">' + escapeHtml(article.summary.preview) + '</p><a class="summary-source" href="' + escapeHtml(article.summary.source_url) + '" target="_blank" rel="noopener noreferrer">' + source + '</a>' + original + '<details class="summary-details" data-doi="' + escapeHtml(article.doi) + '"' + (openSummaryDois.has(article.doi) ? ' open' : '') + '><summary>' + detailsLabel + '</summary><div class="summary-detail-body">' + sections + '</div><p class="ai-review-note">' + scope + '</p></details></section>';
 }
 aiSettingsButton.addEventListener('click', () => {
@@ -684,11 +719,13 @@ async function showSummaryDetail(details) {
     const detail = await dataStore.detail(article);
     const headings = summaryHeadings(article);
     const notice = article.summary.basis === 'notice_full_text';
-    if ((detail.basis || 'abstract') !== (article.summary.basis || 'abstract')
+    if (!headings.length || (detail.basis || 'abstract') !== (article.summary.basis || 'abstract')
       || !detail.review || Object.keys(detail.review).length !== headings.length
       || !headings.every(heading => typeof detail.review[heading] === 'string' && detail.review[heading].trim())
-      || (notice && (detail.notice_type !== 'correction' || detail.original_doi !== article.summary.original_doi
-        || !Array.isArray(detail.headings) || detail.headings.join('|') !== NOTICE_HEADINGS.join('|')))) {
+      || (notice && (detail.notice_type !== article.summary.notice_type || detail.original_doi !== article.summary.original_doi
+        || detail.source_kind !== article.summary.source_kind || detail.source_url !== article.summary.source_url
+        || !Array.isArray(detail.headings) || detail.headings.length !== headings.length
+        || !headings.every((heading, index) => detail.headings[index] === heading && detail.review[heading].length <= 2000)))) {
       throw new Error('상세 요약 형식을 확인하지 못했습니다.');
     }
     summaryDetails.set(article.doi, detail);

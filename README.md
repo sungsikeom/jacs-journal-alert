@@ -1,6 +1,6 @@
 # Chemistry & Science Journal Alert
 
-JACS, Science Research Articles, Nature, Nature Communications, Nature Machine Intelligence, Nature Chemistry, Journal of Computational Chemistry, JCTC, JCIM, The Journal of Physical Chemistry Letters(JPCL), Angewandte Chemie International Edition, Chemical Science를 DOI 기준으로 확인하는 정적 웹사이트입니다. 논문 제목과 DOI, 공식 DOI 링크만 표시하며 초록과 본문은 수집하지 않습니다.
+JACS, Science Research Articles, Nature, Nature Communications, Nature Machine Intelligence, Nature Chemistry, Journal of Computational Chemistry, JCTC, JCIM, The Journal of Physical Chemistry Letters(JPCL), Angewandte Chemie International Edition, Chemical Science를 DOI 기준으로 확인하는 정적 웹사이트입니다. 공식 인벤토리의 논문 제목·DOI·발행일과 출처가 확인된 한국어 요약을 표시합니다. 요약에 사용한 초록·본문 원문은 공개 파일에 포함하지 않습니다.
 
 사이트에서는 전체 논문과 이번 실행에서 새로 발견된 논문을 구분해 볼 수 있고, 제목·DOI 검색과 50편 단위 더 보기를 지원합니다.
 
@@ -108,6 +108,6 @@ Article inclusion and displayed metadata are collected from official publisher r
 
 Desktop01의 `scripts/run_ai_reviews.ps1` 예약 작업은 Nature 계열·JCIM과 관심 분야의 신규 논문·미처리 대기열에 대한 리뷰를 생성합니다. **JCIM은 관심 분야 분류와 관계없이 전체 논문을 요약 대상으로 삼습니다.** 같은 작업의 별도 요약 단계가 기존 JCIM 목록까지 확인하므로, 과거 리뷰 기준선이나 기존 댓글 때문에 빠진 논문도 보완합니다. 검증할 자료를 확보하지 못한 항목은 내용을 추정하지 않고 대기 상태로 유지합니다.
 
-공식 PMC 원문을 확인한 정정 공지는 **공지 원문 기반**으로 따로 표시합니다. 정정 내용·영향 범위·정정 대상 논문·공지 출처를 제공하며, 일반 논문의 초록 요약과 구분합니다.
+공식 PMC 또는 출판사 원문을 확인한 정정·철회 공지, 사설, 답변 글은 **원문 기반**으로 표시합니다. 문서 유형에 맞는 세 항목으로 내용과 해석 범위를 설명하고 출처를 제공합니다. 대상 논문의 DOI는 출처에서 관계를 확인한 경우에만 연결합니다. 일반 논문은 검증된 초록을 바탕으로 기존 다섯 항목을 제공합니다.
 
 대량의 기존 JCIM 요약은 `scripts/run_journal_summary_backfill.ps1`로 재개할 수 있습니다. 논문마다 결과를 저장하고 최대 50편씩 공개 저장소에 반영하며, 일상 리뷰 작업과 같은 실행 잠금을 사용합니다. 요약용 원본 초록과 중간 기록은 비공개 `diagnostics/`에 남습니다. 사이트에는 검증된 요약과 출처만 반영됩니다. 실행 방법과 출처 검증, 재개 정책은 [REVIEW_PIPELINE.md](REVIEW_PIPELINE.md)에 기록되어 있습니다.

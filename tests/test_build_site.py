@@ -36,13 +36,14 @@ def review(row, *, separate=False, text="연구진은 계산 방법을 비교했
     return value
 
 
-def notice(row):
+def notice(row, *, notice_type="correction", source_kind="pmc", original_doi="10.1021/acs.jcim.5c00123"):
     return {
-        "title": row["title"], "review": {heading: "공개된 정정 공지에서 확인한 변경 사항입니다." for heading in notices.HEADINGS},
+        "title": row["title"], "review": {heading: "공개된 원문에서 확인한 내용을 설명합니다." for heading in notices.headings_for(notice_type)},
         "basis": notices.BASIS, "generated_by": notices.GENERATOR, "status": "source_verified",
-        "notice_type": "correction", "source_kind": "pmc", "source_sha256": "b" * 64,
-        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345678/",
-        "original_doi": "10.1021/acs.jcim.5c00123",
+        "notice_type": notice_type, "source_kind": source_kind, "source_sha256": "b" * 64,
+        "source_url": ("https://pmc.ncbi.nlm.nih.gov/articles/PMC12345678/" if source_kind == "pmc"
+                       else "https://pubs.acs.org/doi/" + row["doi"]),
+        **({"original_doi": original_doi} if original_doi is not None else {}),
         "verified_at": "2026-12-13T06:00:00+09:00", "reviewed_at": "2026-12-13T06:01:00+09:00",
     }
 
@@ -210,6 +211,44 @@ class BuildSite(unittest.TestCase):
                 self.assertEqual(bootstrap["articles"][0]["summary_status"], "unavailable")
                 self.assertNotIn("summary", bootstrap["articles"][0])
                 self.assertEqual(bootstrap["summaries"]["count"], 0)
+
+    def test_each_publisher_fulltext_type_uses_its_shared_headings_without_inventing_a_target(self):
+        for index, kind in enumerate(("correction", "retraction", "editorial", "reply")):
+            with self.subTest(notice_type=kind):
+                row = article(f"10.1021/acs.jcim.6c0023{index}", title=kind.title() + " about Electronic Structure Predictions", journal="JCIM")
+                fresh = notice(row, notice_type=kind, source_kind="publisher", original_doi=None)
+                self.fixtures([row], summaries={row["doi"]: fresh})
+                bootstrap = builder.build(self.root, self.output)
+                shown = bootstrap["articles"][0]["summary"]
+                detail = json.loads((self.output / shown["path"]).read_text())
+                self.assertEqual(shown["basis"], notices.BASIS)
+                self.assertEqual(shown["notice_type"], kind)
+                self.assertEqual(shown["headings"], list(notices.headings_for(kind)))
+                self.assertEqual(shown["preview"], fresh["review"][notices.headings_for(kind)[0]])
+                self.assertEqual(shown["source_url"], fresh["source_url"])
+                self.assertEqual(detail["headings"], shown["headings"])
+                self.assertEqual(detail["review"], fresh["review"])
+                self.assertEqual(detail["source_kind"], "publisher")
+                self.assertNotIn("original_doi", shown)
+                self.assertNotIn("original_doi", detail)
+                self.assertNotIn("abstract_sha256", detail)
+
+    def test_publisher_fulltext_rejects_unknown_type_wrong_headings_bounds_and_source_identity(self):
+        row = article("10.1021/acs.jcim.6c00231", title="Editorial about Electronic Structure Predictions", journal="JCIM")
+        fresh = notice(row, notice_type="editorial", source_kind="publisher", original_doi=None)
+        cases = [
+            {"notice_type": "news"},
+            {"review": notice(row)["review"]},
+            {"review": {**fresh["review"], notices.headings_for("editorial")[0]: "가" * 2001}},
+            {"source_url": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c99999"},
+            {"source_url": "https://pubs.acs.org.attacker.example/doi/" + row["doi"]},
+        ]
+        for changes in cases:
+            with self.subTest(changes=changes):
+                self.fixtures([row], summaries={row["doi"]: {**fresh, **changes}})
+                bootstrap = builder.build(self.root, self.output)
+                self.assertEqual(bootstrap["articles"][0]["summary_status"], "unavailable")
+                self.assertNotIn("summary", bootstrap["articles"][0])
 
     def test_pending_does_not_invent_a_summary(self):
         row = article()

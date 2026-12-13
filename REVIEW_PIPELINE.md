@@ -277,36 +277,56 @@ existing comments and the older review admission baseline. It executes even if
 the comment-review command reports a failure; successful static summaries are
 checkpointed and published. `-VerifyOnly` plans both passes without model calls.
 
-### Correction notices without abstracts
+### Full-text articles without abstracts
 
-Some JCIM records are correction notices with no abstract. When an official PMC
-full notice is available, `scripts/summarize_notices.py` provides a separate,
-bounded import path. It does not infer the original study's findings from a
-correction title, and it does not pass notice text off as an abstract.
+Some JCIM records are corrections, retractions, editorials or replies with no
+abstract. When their complete official text is available,
+`scripts/summarize_notices.py` provides a separate, bounded import path for up to
+20 records. The explicit publisher article type determines the presentation;
+titles alone never establish the type or the original study's findings.
 
 ```powershell
 python scripts/summarize_notices.py --prepare-only
-# After the main backfill has finished and the notice drafts are reviewed:
+# A union of cached PMC XML and scoped public ACS article captures:
+python scripts/summarize_notices.py --publisher-sources diagnostics/jcim-publisher-notices/sources.json --prepare-only
+# After the main backfill has finished and every draft is reviewed:
 python scripts/summarize_notices.py --import-results diagnostics/jcim-notices/results.json
+python scripts/summarize_notices.py --publisher-sources diagnostics/jcim-publisher-notices/sources.json --import-results diagnostics/jcim-notices/union-results.json
 ```
 
 Preparation verifies the cached official PMC XML's request/response provenance,
 DOI, title, JCIM journal/ISSN, PMC identifier, `correction` document type,
-`corrected-article` DOI relation, complete body and content hash. The import
-validates the entire batch before writing, acquires the shared review runner and
-JCIM queue locks, and refuses to replace a different existing entry. Repeating
-the same import preserves already saved notices. There are no model calls or
-network requests in this importer; input drafts must be checked against the
-private verified evidence first.
+`corrected-article` DOI relation, complete body and content hash. Publisher inputs
+must have a matching DOI/title/journal, an explicit supported article type,
+official ACS observed and canonical URLs, a timestamp with timezone, a complete
+visible body and matching hash, plus the observer's completeness record. Scoped
+DOM boundaries are checked when included. Security-check pages and visibly
+truncated bodies are rejected. Original-paper links require an explicitly
+verified DOI relationship; missing links are omitted.
+
+The union is validated before any public write. The importer acquires the
+shared review runner and JCIM queue locks and refuses to replace a different
+existing entry. Repeating the same import preserves already saved notices.
+There are no model calls or network requests in this importer; input drafts
+must be checked against the private verified evidence first.
 
 Public notices use `basis: notice_full_text`,
-`generated_by: journal-pulse-notice-v1`, `notice_type: correction` and
-`source_kind: pmc`. They carry `source_sha256` for the notice body and
-`original_doi` for the corrected paper. Neither an `abstract_sha256` field nor
-source text is accepted in this public schema. Three Korean sections explain
-`공지 요약`, `정정 내용` and `영향 범위`. The UI labels them as correction notices,
-links both the official notice and the original DOI, and makes the source scope
-explicit. Ordinary abstracts keep their existing five-section format.
+`generated_by: journal-pulse-notice-v1`, a supported `notice_type`, and
+`source_kind: pmc` or `publisher`. They carry `source_sha256` for the full text
+and an optional verified `original_doi`. Neither an `abstract_sha256` field nor
+source text is accepted in this public schema. The shared validator supplies
+the ordered headings to both catalog and detail files:
+
+| Type | Korean sections |
+| --- | --- |
+| `correction` | 공지 요약 · 정정 내용 · 영향 범위 |
+| `retraction` | 공지 요약 · 철회 내용 · 영향 범위 |
+| `editorial` | 내용 요약 · 핵심 내용 · 해석 범위 |
+| `reply` | 내용 요약 · 주요 답변 · 해석 범위 |
+
+The UI names each article type, links its official source, and verifies that
+detail metadata and headings match the catalog. Ordinary abstracts keep their
+existing five-section format.
 
 Valid notices count as completed summaries in later whole-JCIM scans. Entries
 without a verified abstract or complete notice remain pending source access.

@@ -51,6 +51,29 @@ def result(row):
     }}
 
 
+def publisher_capture(row, kind='Editorial', body=BODY, relations=None):
+    return {
+        'doi': row['doi'], 'title': row['title'], 'journal': row['journal'],
+        'issn': '1549-9596', 'source_kind': 'publisher', 'publisher_article_type': kind,
+        'observed_url': 'https://pubs.acs.org/doi/' + row['doi'],
+        'canonical_url': 'https://pubs.acs.org/doi/' + row['doi'],
+        'captured_at': '2026-12-14T03:00:00+09:00', 'body_text': body,
+        'body_html': '<section><p>' + html.escape(body) + '</p></section>',
+        'source_sha256': hashlib.sha256(body.encode()).hexdigest(),
+        'complete': True,
+        'completeness_observation': 'The scoped article body was visible from its first paragraph through its final paragraph.',
+        'relations': relations or [],
+    }
+
+
+def typed_result(row, kind):
+    return {'doi': row['doi'], 'review': dict(zip(notices.headings_for(kind), [
+        '원문이 다루는 내용을 정리한 요약입니다.',
+        '작성자가 제시한 설명과 논점을 정리했습니다.',
+        '해석은 해당 원문에서 명시한 내용으로 한정합니다.',
+    ]))}
+
+
 class NoticeSummaries(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -126,7 +149,7 @@ class NoticeSummaries(unittest.TestCase):
     def test_bounded_batch_and_private_path_boundaries(self):
         row = article()
         self.setup_records([row])
-        for limit in (0, 11):
+        for limit in (0, 21):
             with self.assertRaises(ValueError):
                 notices.run(self.root, prepare_only=True, limit=limit)
         with self.assertRaises(ValueError):
@@ -232,6 +255,166 @@ class NoticeSummaries(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'entire prepared'):
                 self.run_import(outputs)
         self.assertEqual(path.read_bytes(), before)
+
+    def test_explicit_type_heading_contract_and_unknown_types(self):
+        expected = {
+            'correction': ('공지 요약', '정정 내용', '영향 범위'),
+            'retraction': ('공지 요약', '철회 내용', '영향 범위'),
+            'editorial': ('내용 요약', '핵심 내용', '해석 범위'),
+            'reply': ('내용 요약', '주요 답변', '해석 범위'),
+        }
+        for kind, headings in expected.items():
+            self.assertEqual(notices.headings_for(kind), headings)
+            self.assertEqual(notices.headings_for({'notice_type': kind}), headings)
+        for bad in ('research-article', None, {}, []):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                notices.headings_for(bad)
+
+    def test_all_publisher_types_preserve_full_text_basis_without_invented_original(self):
+        row = article('10.1021/acs.jcim.6c00010')
+        for kind in notices.TYPE_HEADINGS:
+            with self.subTest(kind=kind):
+                raw_capture = {'version': 1, 'sources': {
+                    row['doi']: publisher_capture(row, kind.title())}}
+                source = notices.extract_publisher_sources(raw_capture, {row['doi']: row})[row['doi']]
+                entry = notices.public_entry(row, source, typed_result(row, kind))
+                self.assertTrue(notices.valid_entry(entry, row))
+                self.assertEqual(entry['source_kind'], 'publisher')
+                self.assertEqual(entry['notice_type'], kind)
+                self.assertEqual(tuple(entry['review']), notices.headings_for(kind))
+                self.assertNotIn('original_doi', entry)
+                self.assertNotIn('source_body', entry)
+                self.assertNotIn('body_html', entry)
+                self.assertNotIn('abstract_sha256', entry)
+                wrong_heading = {**entry, 'review': result(row)['review']}
+                if kind != 'correction':
+                    self.assertFalse(notices.valid_entry(wrong_heading, row))
+
+    def test_publisher_capture_requires_identity_explicit_type_hash_and_completeness(self):
+        row = article('10.1021/acs.jcim.6c00010')
+        capture = publisher_capture(row)
+        mutations = [
+            {'doi': '10.1021/acs.jcim.different'}, {'title': 'Unrelated title'},
+            {'journal': 'Another journal'}, {'issn': '0000-0000'},
+            {'publisher_article_type': 'Research Article'}, {'publisher_article_type': ''},
+            {'source_kind': 'pmc'}, {'complete': False},
+            {'body_text': 'Access denied. Verify that you are human.'},
+            {'body_text': 'The full body was truncated...'},
+            {'source_sha256': 'a' * 64}, {'captured_at': '2026-12-14T03:00:00'},
+            {'completeness_observation': ''},
+            {'body_html': '<script>unscoped page state</script>'},
+            {'canonical_url': 'https://pubs.acs.org.evil.example/doi/' + row['doi']},
+            {'canonical_url': 'https://pubs.acs.org/doi/10.1021/acs.jcim.other'},
+            {'observed_url': 'https://pubs.acs.org/doi/' + row['doi'] + '?session=private'},
+        ]
+        for change in mutations:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                notices.extract_publisher_sources(
+                    {'version': 1, 'sources': {row['doi']: {**capture, **change}}},
+                    {row['doi']: row})
+
+    def test_explicit_publisher_relation_is_optional_but_cannot_be_invented(self):
+        row = article('10.1021/acs.jcim.6c00010')
+        original = '10.1021/acs.jcim.5c00010'
+        relation = {'relation_type': 'retracts', 'doi': original,
+                    'url': 'https://doi.org/' + original,
+                    'evidence_text': 'This notice retracts the explicitly linked original article.'}
+        captured = {'version': 1, 'sources': {
+            row['doi']: publisher_capture(row, 'Retraction', relations=[relation])}}
+        source = notices.extract_publisher_sources(captured, {row['doi']: row})[row['doi']]
+        entry = notices.public_entry(row, source, typed_result(row, 'retraction'))
+        self.assertEqual(entry['original_doi'], original)
+        self.assertTrue(notices.valid_entry(entry, row))
+        with self.assertRaisesRegex(ValueError, 'verified relation'):
+            notices.public_entry(row, {**source, 'original_doi': '10.1021/acs.jcim.5c99999'},
+                                 typed_result(row, 'retraction'))
+        for change in ({'evidence_text': ''}, {'doi': row['doi']},
+                       {'url': 'https://unapproved.example/' + original}):
+            bad = copy.deepcopy(captured)
+            bad['sources'][row['doi']]['relations'][0].update(change)
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                notices.extract_publisher_sources(bad, {row['doi']: row})
+
+    def test_scoped_dom_capture_boundaries_must_match_the_whole_body(self):
+        row = article('10.1021/acs.jcim.6c00010')
+        capture = publisher_capture(row)
+        del capture['body_html']
+        capture['body_dom'] = {
+            'selector': '.widget-ArticleFulltext', 'tag': 'DIV', 'visible_text_field': 'body_text',
+            'visible_text_length': len(BODY.encode('utf-16-le')) // 2,
+            'nodes': [{'tag': 'P', 'start': 0, 'length': len(BODY)}],
+        }
+        raw_capture = {'version': 1, 'sources': {row['doi']: capture}}
+        source = notices.extract_publisher_sources(raw_capture, {row['doi']: row})[row['doi']]
+        self.assertEqual(source['source_body'], BODY)
+        self.assertIn('body_dom_sha256', source)
+        for change in ({'visible_text_length': len(BODY) - 1}, {'selector': 'body'},
+                       {'nodes': [{'tag': 'P', 'start': len(BODY), 'length': 1}]}):
+            bad = copy.deepcopy(raw_capture)
+            bad['sources'][row['doi']]['body_dom'].update(change)
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                notices.extract_publisher_sources(bad, {row['doi']: row})
+
+    def test_canonical_acs_journal_route_is_supported_but_other_routes_are_rejected(self):
+        doi = '10.1021/acs.jcim.6c00010'
+        self.assertTrue(notices.publisher_url(
+            'https://pubs.acs.org/jcisd8/article/66/1/1/3100000/Example-Editorial', doi))
+        for url in (
+            'http://pubs.acs.org/doi/' + doi,
+            'https://user:password@pubs.acs.org/doi/' + doi,
+            'https://pubs.acs.org/jcisd8/article/../../account',
+            'https://pubs.acs.org/doi/pdf/' + doi,
+            'https://pubs.acs.org/journal/jcisd8',
+        ):
+            self.assertFalse(notices.publisher_url(url, doi))
+
+    def test_mixed_pmc_publisher_batch_is_atomic_and_repeatable(self):
+        pmc_row = article()
+        publisher_row = {**article('10.1021/acs.jcim.6c00010'), 'title': 'Editorial on synthetic resources'}
+        self.setup_records([pmc_row])
+        notices.reviews.write(self.root / 'data/articles.json', {'articles': [pmc_row, publisher_row]})
+        captures = self.root / 'diagnostics/jcim-publisher-notices/sources.json'
+        notices.reviews.write(captures, {'version': 1, 'sources': {
+            publisher_row['doi']: publisher_capture(publisher_row)}})
+        public_path = self.root / 'data/paper_summaries.json'
+        before = public_path.read_bytes()
+        with patch.object(notices.sources, 'request', side_effect=AssertionError('network forbidden')), patch.object(notices.reviews, 'model', side_effect=AssertionError('model forbidden')):
+            prepared = notices.run(self.root, prepare_only=True, publisher_sources=captures)
+        self.assertEqual(prepared['prepared'], 2)
+        self.assertEqual(public_path.read_bytes(), before)
+        results = self.private / 'results.json'
+        outputs = [result(pmc_row), typed_result(publisher_row, 'editorial')]
+        bad = copy.deepcopy(outputs)
+        bad[1]['review']['핵심 내용'] = '실제 원문에 없는 수치 999999가 있습니다.'
+        notices.reviews.write(results, {'items': bad})
+        with self.assertRaisesRegex(ValueError, 'numerical'):
+            notices.run(self.root, publisher_sources=captures, import_results=results, runner_lock=self.runner_lock)
+        self.assertEqual(public_path.read_bytes(), before)
+        notices.reviews.write(results, {'items': outputs})
+        imported = notices.run(self.root, publisher_sources=captures, import_results=results, runner_lock=self.runner_lock)
+        self.assertEqual(imported['imported'], 2)
+        after = public_path.read_bytes()
+        repeated = notices.run(self.root, publisher_sources=captures, import_results=results, runner_lock=self.runner_lock)
+        self.assertEqual(repeated['imported'], 0)
+        self.assertEqual(repeated['already_available'], 2)
+        self.assertEqual(public_path.read_bytes(), after)
+
+    def test_union_limit_duplicates_and_publisher_private_path_are_enforced(self):
+        row = article()
+        self.setup_records([row])
+        captures = self.root / 'diagnostics/jcim-publisher-notices/sources.json'
+        notices.reviews.write(captures, {'version': 1, 'sources': {
+            row['doi']: publisher_capture(row, 'Correction')}})
+        with self.assertRaisesRegex(ValueError, 'duplicate'):
+            notices.run(self.root, publisher_sources=captures, prepare_only=True)
+        other = article('10.1021/acs.jcim.6c00010')
+        notices.reviews.write(self.root / 'data/articles.json', {'articles': [row, other]})
+        notices.reviews.write(captures, {'version': 1, 'sources': {
+            other['doi']: publisher_capture(other)}})
+        with self.assertRaisesRegex(ValueError, 'union'):
+            notices.run(self.root, publisher_sources=captures, prepare_only=True, limit=1)
+        with self.assertRaises(ValueError):
+            notices.run(self.root, publisher_sources=self.root / 'data/sources.json', prepare_only=True)
 
 
 if __name__ == '__main__':

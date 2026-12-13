@@ -104,7 +104,7 @@ def valid_summary(entry: Any, article: dict, *, separate: bool) -> bool:
 
 def summary_detail(article: dict, entry: dict) -> dict:
     notice = entry.get("basis") == notices.BASIS
-    headings = notices.HEADINGS if notice else HEADINGS
+    headings = notices.headings_for(entry) if notice else HEADINGS
     fields = (
         "source_url", "source_kind", "generated_by", "reviewed_at", "verified_at",
     ) + (("notice_type", "original_doi", "source_sha256") if notice else ("abstract_sha256", "abstract_quality"))
@@ -184,13 +184,13 @@ def create_feeds(root: Path, destination: Path, initial_count: int) -> dict:
             asset = write_asset(destination, "summaries/review", detail, 1)
             notice = detail["basis"] == notices.BASIS
             row["summary"] = {
-                "preview": entry["review"][(notices.HEADINGS if notice else HEADINGS)[0]][:400],
+                "preview": entry["review"][detail.get("headings", HEADINGS)[0]][:400],
                 "source_url": entry["source_url"],
                 "source_kind": entry["source_kind"],
                 "path": asset["path"],
                 "basis": detail["basis"],
-                **({"notice_type": entry["notice_type"], "original_doi": entry["original_doi"],
-                    "headings": list(notices.HEADINGS)} if notice else {}),
+                **({"notice_type": entry["notice_type"], "headings": detail["headings"],
+                    **({"original_doi": entry["original_doi"]} if entry.get("original_doi") else {})} if notice else {}),
             }
             row["summary_status"] = "ready"
         else:
