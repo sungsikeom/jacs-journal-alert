@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-15T07:54:25+09:00",
+  "checked_at": "2026-12-15T20:01:36+09:00",
   "journal_count": 38,
-  "new_count": 135,
-  "total_count": 44405,
+  "new_count": 140,
+  "total_count": 44410,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -166,6 +166,66 @@
     }
   },
   "articles": [
+    {
+      "doi": "10.1002/anie.8919170",
+      "title": "El Agente Estructural: An Artificially Intelligent Molecular Editor",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-15",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.8919170",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.4229714",
+      "title": "Dynamic Electrostatic Control of Proton Pathways at the Bottleneck of Photosystem II Water Oxidation",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-15",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.4229714",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.3792108",
+      "title": "Unveiling Near-Infrared Photothermal Conversion Mechanism From Au42 and Au60 Quantum Rods: Roles of Triplet Yield and Nonradiative Relaxation",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-15",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.3792108",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70602",
+      "title": "Electric Double‐Layer Formation and Field‐Tuneable Valence‐Selective Ion Confinement in Buckled Silicene Nanochannels",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-14",
+      "indexed_at": "2026-12-15T08:03:55Z",
+      "url": "https://doi.org/10.1002/jcc.70602",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70598",
+      "title": "Life and Death of a Pseudoatom: Interacting Quantum Atoms Energetics Across the Mg(I)–Mg(I) Non‐Nuclear Attractor Window",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-14",
+      "indexed_at": "2026-12-15T07:06:45Z",
+      "url": "https://doi.org/10.1002/jcc.70598",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
     {
       "doi": "10.1039/d6sc08132k",
       "title": "Beyond Strain-Release Functionalization: Deconstructive Strategies in Bicyclo[1.1.0]butane Chemistry",
@@ -550510,6 +550570,11 @@
     }
   ],
   "new_dois": [
+    "10.1002/anie.8919170",
+    "10.1002/anie.4229714",
+    "10.1002/anie.3792108",
+    "10.1002/jcc.70602",
+    "10.1002/jcc.70598",
     "10.1039/d6sc08132k",
     "10.1039/d6sc07359j",
     "10.1039/d6sc07349b",
