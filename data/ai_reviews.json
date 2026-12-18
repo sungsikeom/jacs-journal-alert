@@ -120407,43 +120407,109 @@
       "abstract_sha256": "2250f64acc80ae5c1daa6a6d9a12ae4a5c64cb55b69a9099e2d0e63e4d3fcd31",
       "reviewed_at": "2026-12-18T07:02:20+09:00",
       "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1038/s42256-026-01344-3": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "Protein language models"
+      },
+      "review": {
+        "요약 및 설명": "단백질 언어 모델은 아미노산 서열의 패턴을 학습하는 인공지능 모델입니다. 이 연구는 예측된 구조 정보를 사전학습 목표에 반영하는 ProteinSage를 제안하며, 추론 시에는 서열만 입력받습니다.",
+        "문제, 그게 왜 문제인지": "기존의 구조 유도가 없는 학습 목표는 서열상 멀리 떨어진 잔기 사이의 구조적 의존성을 비효율적으로 학습할 수 있습니다. 이는 단백질 구조와 관련된 관계를 학습하는 데 필요한 데이터와 계산 부담을 높일 수 있습니다.",
+        "해결방안": "AFDB의 예측 구조에서 얻은 잔기 간 근접성 정보를 학습의 사전 지식으로 활용했습니다. 공간적으로 가깝지만 서열상 먼 잔기를 가리는 마스킹과, 잔기 쌍의 방향성 의존성을 예측하는 구조적 인과 학습을 결합했습니다.",
+        "결과": "구조 관련 및 일반 단백질 벤치마크에서 훨씬 적은 학습 데이터와 계산으로 경쟁력 있거나 향상된 성능을 보였습니다. 메타유전체 규모의 다중 막관통 단백질 탐색에서는 기존에 특성이 규명되지 않은 로돕신 유사 후보 여섯 개를 선별했고, 이들이 빛으로 구동되는 양성자 펌프임을 검증했습니다.",
+        "결과에 대한 해석": "예측 구조 정보를 학습 목표에 반영하면 추론 시 구조 입력 없이도 학습 효율과 다른 과제로의 전이 성능을 높일 수 있음을 뒷받침합니다. 다만 공급된 초록에는 데이터·계산 절감률, 개별 벤치마크 수치와 실험 검증 조건이 제시되지 않아 개선 폭과 적용 범위를 정밀하게 평가하기는 어렵습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01344-3?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "0bb2b62c289d6904fca9ffcceb21951bc509a1e6bc9a3349caefced9d76b5092",
+      "reviewed_at": "2026-12-19T06:30:55+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "0afbae6c-89a1-540b-a046-060f4448d011",
+      "comment_sha256": "043c494a3dc2b6f599f8e12bc63e49c07ce57acb7586691a025dfaea48d8a3d7",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-18T21:30:56.717Z",
+      "verified_at": "2026-12-19T06:30:57+09:00"
+    },
+    "10.1039/d6sc07424c": {
+      "interesting": false,
+      "abstract_quality": "short_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1039/d6sc07424c",
+      "source_kind": "crossref",
+      "abstract_sha256": "96770d1e3231095b96890bedb96bf4ffd9410d4b2221c0af61914c82af317677",
+      "reviewed_at": "2026-12-19T06:48:28+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.9731976": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Radiative Efficiency"
+      ],
+      "evidence": {
+        "Radiative Efficiency": "the photoluminance quantum yields exceed 90% even at 20 wt% doping concentration"
+      },
+      "review": {
+        "요약 및 설명": "다중 공명 열활성 지연 형광(MR‐TADF, 다중 공명 구조와 열활성화에 기반한 지연 형광)을 이용한 청색 유기 발광 다이오드(OLED) 연구입니다. 나선형 발광 분자 설계로 높은 도핑 농도에서도 좁은 발광 대역과 높은 발광 효율을 유지하고자 했습니다.",
+        "문제, 그게 왜 문제인지": "도핑 농도가 높아지면 분자 간 상호작용과 여기자 소광, 즉 들뜬 상태의 발광이 억제되는 현상을 줄이면서 좁은 발광 대역을 보존하기 어렵습니다. 이는 고농도 청색 OLED의 효율과 색 순도를 함께 확보하는 데 걸림돌입니다.",
+        "해결방안": "다환 방향족 탄화수소 골격에 인데노카바졸 단위를 도입하여 MR 중심부가 나선형 구조를 이루도록 설계했습니다. 개념 검증용 발광체 DT‐BON1은 31.8°의 비틀림각을 보였으며, 도핑 농도에 따른 발광 특성과 소자 효율을 평가했습니다.",
+        "결과": "도핑 농도가 1 wt%에서 20 wt%로 변해도 발광 피크와 반치폭, 즉 발광 스펙트럼의 폭은 사실상 변하지 않았습니다. 20 wt%에서도 광발광 양자수율은 90%를 초과했으며, OLED의 최대 외부 양자효율, 즉 주입 전하 대비 외부로 방출되는 광자의 비율은 30%를 초과했습니다. 최대 외부 양자효율은 10 wt%에서 29.2%, 20 wt%에서 27.3%였습니다.",
+        "결과에 대한 해석": "이 결과는 제안된 나선형 분자 설계가 고농도에서 소광을 억제하면서 좁은 청색 발광 대역과 높은 효율을 유지하는 데 유용함을 뒷받침합니다. 초록은 높은 도핑 농도의 청색 MR‐TADF 소자에서 기록적인 효율이라고 보고하지만, 장기 작동 안정성은 제공된 초록만으로 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.9731976",
+      "source_kind": "crossref",
+      "abstract_sha256": "948c4a449188fec7c52f104f4dca27c14646b069716fd05063ea44289d6a5bdf",
+      "reviewed_at": "2026-12-19T06:49:08+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "5cd470f4-7b70-56ad-81dd-d2b4264bbcce",
+      "comment_sha256": "73a46da44c1f21a7d30a1dbcdc3ddcc0b61e51d462d166118b089774dc75d29b",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-18T21:49:10.827Z",
+      "verified_at": "2026-12-19T06:49:11+09:00"
+    },
+    "10.1039/d6sc06149d": {
+      "interesting": false,
+      "abstract_quality": "short_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1039/d6sc06149d",
+      "source_kind": "crossref",
+      "abstract_sha256": "c13bc8b1e37ba38a673f30a56b37c047a78641176bb7f4e15bd54d222ee1e1d6",
+      "reviewed_at": "2026-12-19T06:49:09+09:00",
+      "generated_by": "journal-pulse-ai-v2"
     }
   },
   "last_run": {
-    "at": "2026-12-18T06:30:18+09:00",
-    "checked": 475,
-    "abstract_successes": 28,
+    "at": "2026-12-19T06:30:08+09:00",
+    "checked": 449,
+    "abstract_successes": 5,
     "interesting": [
       {
-        "doi": "10.1038/s41563-026-02819-9",
-        "title": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb3Bi"
+        "doi": "10.1038/s42256-026-01344-3",
+        "title": "From implicit learning to explicit structural constraints for efficient protein language modeling"
       },
       {
-        "doi": "10.1038/s41586-026-11314-9",
-        "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors"
-      },
-      {
-        "doi": "10.1038/s41586-026-11398-3",
-        "title": "Computational design of a zero-radius proximity labelling enzyme"
-      },
-      {
-        "doi": "10.1038/s41586-026-11440-4",
-        "title": "Conformational ensemble prediction for multidomain proteins and complexes"
+        "doi": "10.1002/anie.9731976",
+        "title": "Helical Multi-Resonance Thermally Activated Delayed Fluorescence Emitters for High-Performance Anti-Quenching Narrowband Blue OLEDs"
       }
     ],
-    "not_interesting": 22,
-    "reviews": 23,
-    "verified_published": 23,
+    "not_interesting": 2,
+    "reviews": 2,
+    "verified_published": 2,
     "verified_recovered": 0,
     "skipped_comments": 0,
     "failed": [
       {
         "doi": "10.1038/s41928-026-01740-y",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
-      },
-      {
-        "doi": "10.1038/s42256-026-01344-3",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s42256-026-01348-z",
@@ -121175,7 +121241,7 @@
       },
       {
         "doi": "10.1038/s44286-026-00456-2",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: HTTP 503; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s44286-026-00457-1",
@@ -121211,7 +121277,7 @@
       },
       {
         "doi": "10.1038/s44286-026-00467-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s44286-026-00472-2",
@@ -121338,10 +121404,6 @@
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
-        "doi": "10.1039/d6sc07424c",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
         "doi": "10.1039/d6sc08106a",
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
       },
@@ -121351,7 +121413,7 @@
       },
       {
         "doi": "10.1126/science.aeo7900",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: HTTP 429; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1126/science.aeo8538",
@@ -121374,16 +121436,8 @@
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
-        "doi": "10.1039/d6sc06149d",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
         "doi": "10.1039/d6sc06912f",
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1002/anie.9731976",
-        "reason": "classification lacks source evidence"
       },
       {
         "doi": "10.1002/anie.anie-26-25801",
@@ -122175,7 +122229,7 @@
       },
       {
         "doi": "10.1126/science.aeo0221",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: HTTP 502; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
       },
       {
         "doi": "10.1126/science.aeo0222",
@@ -122235,53 +122289,28 @@
       }
     ],
     "per_journal": {
-      "Nat Chem": {
-        "checked": 1,
-        "abstract_success": 1,
-        "not_interesting": 1,
-        "verified_published": 1
-      },
-      "Nature Materials": {
-        "checked": 26,
-        "abstract_success": 2,
-        "interesting": 1,
-        "verified_published": 2,
-        "not_interesting": 1,
-        "failed": 24
-      },
-      "Nature Photonics": {
-        "checked": 29,
-        "abstract_success": 1,
-        "not_interesting": 1,
-        "verified_published": 1,
-        "failed": 28
-      },
-      "Nature": {
-        "checked": 19,
-        "abstract_success": 17,
-        "interesting": 3,
-        "verified_published": 17,
-        "not_interesting": 14,
-        "failed": 2
-      },
       "Nature Electronics": {
         "checked": 17,
         "failed": 17
       },
       "Nat Mach Intell": {
         "checked": 7,
-        "failed": 7
+        "abstract_success": 1,
+        "failed": 6,
+        "interesting": 1,
+        "verified_published": 1
       },
       "Nature Chemical Engineering": {
-        "checked": 29,
-        "abstract_success": 2,
-        "not_interesting": 2,
-        "verified_published": 2,
+        "checked": 27,
         "failed": 27
       },
       "Nature Catalysis": {
         "checked": 20,
         "failed": 20
+      },
+      "Nature Photonics": {
+        "checked": 28,
+        "failed": 28
       },
       "Nature Reviews Materials": {
         "checked": 21,
@@ -122296,6 +122325,10 @@
         "checked": 19,
         "failed": 19
       },
+      "Nature Materials": {
+        "checked": 24,
+        "failed": 24
+      },
       "Nature Nanotechnology": {
         "checked": 19,
         "failed": 19
@@ -122303,6 +122336,10 @@
       "Nature Reviews Chemistry": {
         "checked": 5,
         "failed": 5
+      },
+      "Nature": {
+        "checked": 2,
+        "failed": 2
       },
       "Nature Reviews Physics": {
         "checked": 18,
@@ -122313,10 +122350,10 @@
         "failed": 11
       },
       "Chem. Sci.": {
-        "checked": 102,
-        "failed": 99,
-        "abstract_success": 3,
-        "not_interesting": 3
+        "checked": 99,
+        "failed": 97,
+        "abstract_success": 2,
+        "not_interesting": 2
       },
       "JCIM": {
         "checked": 3,
@@ -122340,8 +122377,10 @@
       },
       "Angew. Chem. Int. Ed.": {
         "checked": 4,
-        "failed": 4,
-        "abstract_success": 1
+        "failed": 3,
+        "abstract_success": 1,
+        "interesting": 1,
+        "verified_published": 1
       },
       "J. Comput. Chem.": {
         "checked": 1,
@@ -122376,7 +122415,7 @@
         "failed": 1
       }
     },
-    "pending": 449
+    "pending": 445
   },
   "legacy_comment_ids": [
     "0002647f-c2ab-58ea-9021-a90a42808a17",
@@ -122409,6 +122448,7 @@
     "01cd0cc8-0d6f-5b8d-9f40-e8274857b759",
     "01d12967-fe16-50e0-ac5f-fd3d31013c90",
     "0201f430-3b0a-5ee7-987e-ed88f153b1df",
+    "02128553-02c0-5748-82bb-d1f0d6357b93",
     "0213dca9-fa03-5a09-8163-259ef877b197",
     "023488f5-aaca-5dec-9a70-db73d97e951c",
     "0244b2dd-d5c4-56ad-9cdb-f4ef70a58611",
@@ -122573,6 +122613,7 @@
     "0d6866a5-c164-5eca-8678-633bf77e0725",
     "0d6ac3e1-e511-52e3-97ef-2d300a128322",
     "0d7f20df-e024-575e-aec8-aa06325ffcdf",
+    "0d8eb51f-1496-5497-8b01-bdecf9678bb1",
     "0d90e195-2da0-5168-aad3-07df3ec5e1d1",
     "0d91c0de-16ef-5853-84a5-e24ad87a4e76",
     "0d957c83-5fd0-5cee-b849-23408ab0e86e",
@@ -122729,6 +122770,7 @@
     "1830626d-0cc4-56b7-9e88-a26518f626c3",
     "18475861-d9b5-5274-8efa-7d675b68e2bc",
     "185500dc-fdeb-520d-b4a2-7f740df88263",
+    "18613a3a-9356-5364-a8da-df5e3988fca6",
     "186912bb-49e7-547a-a052-55fc2c91ef54",
     "187f040e-e7d8-55db-b9f9-a0444e27baf3",
     "187fd482-fb12-5199-adb1-9d67297d43ab",
@@ -123011,6 +123053,7 @@
     "2b050404-e606-5926-a5d1-39f158a485ce",
     "2b05618b-3c1b-554f-a289-560e2590ac34",
     "2b0eaf8f-055e-5012-9a7d-590ab48b239e",
+    "2b182707-c8e8-502a-ab8c-d9aea316c6dc",
     "2b323757-9244-5e73-b185-ab17920367f9",
     "2ba3a5ac-fbc9-5681-8245-eb6948b7606d",
     "2babed8d-39de-54f0-a098-2baf3da36c2b",
@@ -123115,6 +123158,7 @@
     "318c1a09-2205-5f80-9ce4-5902b436fafe",
     "3194ce3c-751f-56f4-8bb0-e58e7719e0e0",
     "31a14e5c-2d0a-5706-8f4a-bc5961647804",
+    "31c88303-02ad-5da2-af54-3999fa74a80a",
     "31e7f45e-0403-5167-8ed5-e520b79c508b",
     "31f95709-5cc1-5f64-b81a-b7cc196ffde1",
     "32283b55-0f5c-5f15-aacd-b46fb7f6d0ea",
@@ -123181,6 +123225,7 @@
     "35fc6062-affa-5fa8-937e-9e7ef5454798",
     "362ea58c-3202-5223-ab8a-6b3dd104e071",
     "365acc02-5cfb-5c74-a591-9fc68877b5b8",
+    "366f996b-732c-5101-92bf-b69d2ece7103",
     "367be595-17d3-590b-83df-fb5431f39bf7",
     "3692e8e3-a64d-5282-b391-431dcb75fe33",
     "3693eda6-dca9-58c7-9d67-bf84e84143ef",
@@ -123270,6 +123315,7 @@
     "3c40ccf0-c8ce-534e-bf09-03fe7b53515d",
     "3c41814b-6f29-5dff-811a-f3f114d26a82",
     "3c47716e-6099-5a92-8d42-b50dcf44e0fe",
+    "3c49bfed-5832-5b4e-9688-4d975fa1d07a",
     "3c52899a-0c70-56f1-9961-ac4c2bdd83a1",
     "3c6a3df8-ab1d-54e6-8f75-c70ec8615e88",
     "3c6ac5fb-1f8f-53eb-a2a4-10fdc815e9bf",
@@ -123303,6 +123349,7 @@
     "3eb14207-25b8-5618-b1ff-8c8aa48aeb72",
     "3eb487b0-cc83-5744-9f81-20277a9a869e",
     "3ec714f4-c476-5fac-81f0-c25483cd5c15",
+    "3ecf0c5b-d8fc-51d6-ad06-89ca62774a1c",
     "3ed60370-a81a-50eb-bad7-8d1704e43ba8",
     "3ef957a0-db9b-53e2-bc16-8d04ab5cf73f",
     "3efdf678-b27a-5ffa-b880-bcc80aaeb256",
@@ -123445,6 +123492,7 @@
     "49ee1342-e4c7-50c1-9ea1-ea09492f72e0",
     "49f02b3e-6aa2-5f1a-bb45-30ef3d62c9a6",
     "49f907e2-1292-5e27-8f95-130bf19feb30",
+    "4a11a2b1-4734-5354-8069-f2df16746c38",
     "4a18d33b-3805-5b3e-8f7d-fc28c04616fa",
     "4a1b6adf-d225-52c4-96b7-e546852c26f7",
     "4a2aa624-0c4a-5585-9daa-c1edcef8d43a",
@@ -123489,6 +123537,7 @@
     "4ceef405-c6e8-583e-87f9-ce205410b8f5",
     "4cf4d329-4c8c-5652-9151-fd20166c8969",
     "4cf89757-f8d9-5f44-8950-3bf9850c1693",
+    "4d0e92a3-cb7d-532f-a7dd-cd1a416637d0",
     "4d10ae07-57b4-5d0a-bc79-2c372cecac81",
     "4d14ac77-1767-5518-9343-9ef25659e589",
     "4d2259f8-4a12-57e0-b0c9-1c9709a938c7",
@@ -123867,6 +123916,7 @@
     "68f8cec7-f88d-589a-8d38-2287f5c0e066",
     "6943e3fe-e3d3-5a45-964e-3a6bf0d52264",
     "695384c0-1858-51be-95f8-cf08ac44a064",
+    "69593430-1937-55a7-bb4d-5eb755f78892",
     "695a77dc-80cc-5dbb-b42c-4baca170ea65",
     "695d991e-428f-582b-80ec-4fce89846188",
     "6969aa27-a1ad-5c3a-a09d-68a37f6813e2",
@@ -123932,6 +123982,7 @@
     "6cefe7bb-7d70-540f-81ac-0c68701b7fa8",
     "6cf5cb6f-5f74-5f41-a3c6-e6781dad4da8",
     "6d14f478-ea7d-5367-9050-ccfa56c03641",
+    "6d22dedc-484e-582b-9289-a4c47a79c987",
     "6d2f3f6d-ef01-52ac-bf5f-5ee1abf16f09",
     "6d3f2c2f-eb75-50a4-8eb8-aec8bb475be5",
     "6d42bd4e-9b42-56a9-8fbc-1dc6704ee0de",
@@ -124082,6 +124133,7 @@
     "75852703-3d8a-596a-987b-2382b4f90659",
     "759a35ca-e4a3-59e7-bdad-16d99d35972b",
     "75a8b54e-5a8c-5704-b760-19e7a88d0ee5",
+    "75db774a-562b-520d-9bd5-7e9f8a6f4dfc",
     "75e465fa-3fc4-5f59-8936-ce9a3a65a997",
     "75e5992b-2e93-5ce8-abf9-0a49c7131c31",
     "762287dd-9a7a-54de-aa58-0575e8f40d5d",
@@ -124111,6 +124163,7 @@
     "778dfc68-6519-5da0-8734-ade97a496e5e",
     "77abc5ac-8955-500c-b3bf-614e70711cf9",
     "77ac7d08-44aa-5539-b25f-92ef3a6239c4",
+    "77bfb75f-e956-5af4-b71f-d16a30f8918a",
     "77c353e8-6c15-5cc6-ac92-58e645d5f85b",
     "77c6b81a-1abb-57a0-92df-ea648db8aa5a",
     "77ddb2cb-c330-5313-8104-65dcb7518458",
@@ -124480,6 +124533,7 @@
     "913e3812-a928-5892-9dec-160e6dc7cbc8",
     "9144fd83-4b0e-5477-b915-21d39d628297",
     "9147a384-26e0-51d6-9cb3-a2fd60d1d21d",
+    "91648859-6b5c-5366-b819-f920cdd328fc",
     "916cc0ba-0ae0-5787-963a-896c7595b27a",
     "917733e4-fbc3-5664-882b-c225d95a08bd",
     "918e0cb3-0d85-5ff5-8160-0f8137046b4b",
@@ -124524,10 +124578,12 @@
     "94f0e394-cad6-5405-ba53-c8ba16a890b5",
     "94fc9f4b-b366-51df-8314-36221c14b314",
     "950efd3b-a7d3-5b3d-892f-f007aa92d0f8",
+    "951ac45c-691c-5426-acc7-44618f0d370d",
     "951fe9a3-f124-5ea5-9c72-7f8d1b061f62",
     "954b4d1b-4341-50b7-903f-92635e0d83a1",
     "955c5fce-0635-54c3-a8d8-cc86bab75e2d",
     "9568964f-9ddd-55da-a09d-a5b21e7f9afe",
+    "9570bd2a-7bb2-5647-867e-512807de6e92",
     "957809da-f013-53fa-8896-3e4c379eb3c6",
     "95984bbc-4cf7-5b21-a06a-e6d0c483c3f3",
     "95b14e48-6236-53e3-9a40-b52e8e0c877d",
@@ -124754,10 +124810,12 @@
     "a4d5fe73-519d-5794-ba16-3b9e837aaeda",
     "a4dad6ef-8428-525a-8a07-7696a0817a69",
     "a4dff003-fa40-4824-8750-835b246bffda",
+    "a4e96817-6d31-59b2-a4ea-abcb406d70d4",
     "a4ecebb5-675a-5d9c-956b-77f0db4dca2d",
     "a4f99b6a-5315-5c65-95ce-3438312c6eb1",
     "a50d7e26-0e3c-5779-8723-19ac256bb8d4",
     "a52e8b0e-039d-5257-ac35-34e0bbfe5bca",
+    "a53e5d96-d039-568b-a197-05159220dded",
     "a542c6f8-bb04-5e8f-8d5f-78b35cd6daba",
     "a56cee61-bd67-5868-b89c-812fa10b3cba",
     "a57a709b-5e2a-52f9-a62f-1c604a89eec1",
@@ -124960,6 +125018,7 @@
     "b42f0d4a-9588-5f12-a364-34bd9b16a32d",
     "b43a83f6-2b21-507f-9611-81316bba461f",
     "b43f7ee9-acc8-5c55-a9dd-2c142937859d",
+    "b44e313b-9327-5920-84ba-abc122b17365",
     "b453ff14-19db-5185-990c-dce04b49b560",
     "b45cb668-cc0c-5247-b709-96abbda6ea35",
     "b45d8e19-b24b-54d6-9bf9-0975bde97da8",
@@ -125863,6 +125922,7 @@
     "f48b43c2-c47b-5c12-bd12-9d8cea991121",
     "f4b65528-f4cb-55e9-a76e-65defebb3a22",
     "f4b7a7d9-7d83-54c4-ab1e-9902de4e53fb",
+    "f4fd252f-c52b-544d-8448-ce538c80304d",
     "f50ff891-1abb-54ae-bed9-e07919e074f5",
     "f516fa6d-811a-55db-bafe-9c46aacb428a",
     "f51d6bfb-2136-5c8c-81c5-bc595352e9eb",
@@ -125930,6 +125990,7 @@
     "fa69d5ff-cf72-5234-a1d2-5c343fa789d9",
     "fa7b5ad5-ae11-5dc8-8d89-1300fa26338a",
     "fa7c1153-4cf2-5462-a113-32ecc580dd7e",
+    "fa8491f6-6b89-548a-ad76-126dc965f519",
     "fa852adc-7582-5fa8-8337-e29ee23f0b65",
     "fa972f5d-26ef-5b7a-8118-377cacb899fe",
     "fa9ad29b-81c1-5c66-a858-01ee48daafed",
@@ -125959,6 +126020,7 @@
     "fc0589a9-f5d9-5967-b5f5-c8dca19ad311",
     "fc1b31a1-d928-5f62-a025-d7114d52e255",
     "fc209506-90a7-50b7-837f-b9cd9f245954",
+    "fc265a52-2301-5f3f-92fc-61d9bcd95148",
     "fc26c3f2-b5f5-5ef1-9c45-efbac151ea11",
     "fc2c1738-68b5-5a7e-a8d7-012d20026166",
     "fc45e3aa-a0ce-5b72-9cea-722ab5858ef0",
