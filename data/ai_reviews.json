@@ -120488,28 +120488,19 @@
     }
   },
   "last_run": {
-    "at": "2026-12-19T06:30:08+09:00",
-    "checked": 449,
-    "abstract_successes": 5,
-    "interesting": [
-      {
-        "doi": "10.1038/s42256-026-01344-3",
-        "title": "From implicit learning to explicit structural constraints for efficient protein language modeling"
-      },
-      {
-        "doi": "10.1002/anie.9731976",
-        "title": "Helical Multi-Resonance Thermally Activated Delayed Fluorescence Emitters for High-Performance Anti-Quenching Narrowband Blue OLEDs"
-      }
-    ],
-    "not_interesting": 2,
-    "reviews": 2,
-    "verified_published": 2,
+    "at": "2026-12-20T06:30:08+09:00",
+    "checked": 445,
+    "abstract_successes": 1,
+    "interesting": [],
+    "not_interesting": 0,
+    "reviews": 0,
+    "verified_published": 0,
     "verified_recovered": 0,
     "skipped_comments": 0,
     "failed": [
       {
         "doi": "10.1038/s41928-026-01740-y",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s42256-026-01348-z",
@@ -121241,7 +121232,7 @@
       },
       {
         "doi": "10.1038/s44286-026-00456-2",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: HTTP 503; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s44286-026-00457-1",
@@ -121277,7 +121268,7 @@
       },
       {
         "doi": "10.1038/s44286-026-00467-z",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: The read operation timed out; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s44286-026-00472-2",
@@ -121413,7 +121404,7 @@
       },
       {
         "doi": "10.1126/science.aeo7900",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: HTTP 429; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1126/science.aeo8538",
@@ -121434,10 +121425,6 @@
       {
         "doi": "10.1002/anie.2026-m1611053000",
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc06912f",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1002/anie.anie-26-25801",
@@ -122229,7 +122216,7 @@
       },
       {
         "doi": "10.1126/science.aeo0221",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: HTTP 502; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
       },
       {
         "doi": "10.1126/science.aeo0222",
@@ -122286,6 +122273,10 @@
       {
         "doi": "10.1002/adma.75676",
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06912f",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
       }
     ],
     "per_journal": {
@@ -122294,11 +122285,8 @@
         "failed": 17
       },
       "Nat Mach Intell": {
-        "checked": 7,
-        "abstract_success": 1,
-        "failed": 6,
-        "interesting": 1,
-        "verified_published": 1
+        "checked": 6,
+        "failed": 6
       },
       "Nature Chemical Engineering": {
         "checked": 27,
@@ -122350,10 +122338,8 @@
         "failed": 11
       },
       "Chem. Sci.": {
-        "checked": 99,
-        "failed": 97,
-        "abstract_success": 2,
-        "not_interesting": 2
+        "checked": 97,
+        "failed": 97
       },
       "JCIM": {
         "checked": 3,
@@ -122376,11 +122362,8 @@
         "failed": 5
       },
       "Angew. Chem. Int. Ed.": {
-        "checked": 4,
-        "failed": 3,
-        "abstract_success": 1,
-        "interesting": 1,
-        "verified_published": 1
+        "checked": 3,
+        "failed": 3
       },
       "J. Comput. Chem.": {
         "checked": 1,
@@ -122575,6 +122558,7 @@
     "0a5bcb6c-d310-5c3f-a949-d08b2a5779ac",
     "0ac04fa1-7be2-5869-bbd8-17774e2d03ed",
     "0ae184c5-82fc-5c09-88ca-132c53e6276f",
+    "0afbae6c-89a1-540b-a046-060f4448d011",
     "0b06ed94-8c45-5b23-936c-4dead7aabbb8",
     "0b1e2492-c6de-5e42-beda-764741ef1dc6",
     "0b4311ab-e372-5ed3-a057-508544de74ca",
@@ -123747,6 +123731,7 @@
     "5ccb6e68-4a20-5680-b541-b89659477642",
     "5cd221cd-0e67-58e5-a4f1-0b4612d493b6",
     "5cd294b1-3b16-58a0-9c8f-0e291dd75a2b",
+    "5cd470f4-7b70-56ad-81dd-d2b4264bbcce",
     "5cd99bc6-5cf7-5f2e-8b91-6ed3d6516266",
     "5cdb6c1e-a039-521d-8ac6-22c6b98d3212",
     "5ce283d7-9372-5da3-9e48-bda80c04aeca",
