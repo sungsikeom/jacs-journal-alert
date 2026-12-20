@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-20T08:14:10+09:00",
+  "checked_at": "2026-12-20T20:01:31+09:00",
   "journal_count": 38,
-  "new_count": 68,
-  "total_count": 44951,
+  "new_count": 69,
+  "total_count": 44952,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -390,6 +390,18 @@
       "published_date": "2026-12-19",
       "indexed_at": null,
       "url": "https://doi.org/10.1002/anie.7394783",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.5974856",
+      "title": "Hydrogen-Bonding Isoindigo-Based Covalent Organic Frameworks for O2-Tolerant Electrochemical CO2 Capture",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.5974856",
       "sources": [
         "publisher"
       ]
@@ -557307,6 +557319,7 @@
     "10.1002/anie.8217962",
     "10.1002/anie.7529418",
     "10.1002/anie.7394783",
+    "10.1002/anie.5974856",
     "10.1002/anie.5452777",
     "10.1002/anie.5045168",
     "10.1002/anie.3226413",
