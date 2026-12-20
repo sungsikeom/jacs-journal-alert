@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-20T20:01:31+09:00",
+  "checked_at": "2026-12-21T05:12:47+09:00",
   "journal_count": 38,
-  "new_count": 69,
-  "total_count": 44952,
+  "new_count": 25,
+  "total_count": 45103,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-20",
+  "scope_end": "2026-12-21",
   "source_mode": "publisher-with-expansion",
   "journal_groups": {
     "ACM Computing Surveys": {
@@ -166,6 +166,721 @@
     }
   },
   "articles": [
+    {
+      "doi": "10.1038/s41467-026-81329-3",
+      "title": "Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81329-3",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81307-9",
+      "title": "Lewis acidity engineering on catalyst surfaces promotes electrochemical hydrogenation of α-H-free aromatic aldehydes",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81307-9",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81268-z",
+      "title": "Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81268-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81262-5",
+      "title": "Ultrasonically controlled hydrogen therapy of myocardial infarction via heterojunction-enhanced piezocatalysis",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81262-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81239-4",
+      "title": "Behavioral state dynamically scales innate defense behavior through an antagonistic midbrain circuit",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81239-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81236-7",
+      "title": "Structural change in the global maritime network 1880-2020",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81236-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81037-y",
+      "title": "Genome sequencing and interspecies complementation tests uncover genetic bases of pigment pattern diversity in Danio fishes",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81037-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80964-0",
+      "title": "Longitudinal machine learning and snRNA-seq reveal stroke-specific behavioral and transcriptional signatures in mice",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80964-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80959-x",
+      "title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80959-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80874-1",
+      "title": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80874-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80847-4",
+      "title": "Catalytic Z-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80847-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80808-x",
+      "title": "Nuclear pH sensing by TFEB condensate interfaces governs autophagy-lysosome flux",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80808-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80807-y",
+      "title": "Caloric restriction extends reproductive lifespan through DUB-associated proteome remodeling in oocytes",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80807-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80748-6",
+      "title": "AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80748-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80707-1",
+      "title": "Meta-analysis reveals that phylogenetic constraints influence the conservative C:N:P stoichiometry of global forest ecosystems",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80707-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80697-0",
+      "title": "RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80697-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80604-7",
+      "title": "Polymeric electron donor-acceptor complex-catalysis",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80604-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80596-4",
+      "title": "Direct visualisation of post-replication gap formation at the bacterial RRS",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80596-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80546-0",
+      "title": "Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80546-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80490-z",
+      "title": "Contrasting effects of maternal natural killer cell receptor genotypes on preeclampsia risk in Ugandan women",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80490-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80460-5",
+      "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80460-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80275-4",
+      "title": "EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80275-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80113-7",
+      "title": "A framework for assessing distributive justice and fairness in energy systems",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80113-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79936-1",
+      "title": "Molecular basis of glucosinolate binding and translocation in plant GTR1/NPF2.10",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79936-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79585-4",
+      "title": "Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-20",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79585-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81291-0",
+      "title": "Scalable nanoengineering of large-area polyethylene films with uniformly high in-plane thermal conductivity via a homogeneous nanocrystalline skeleton",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81291-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81269-y",
+      "title": "HERCULES: a Bayesian framework for cross-ancestry polygenic risk prediction with functional annotations",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81269-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81246-5",
+      "title": "Integrated signal-autonomous costimulation with CD3ζ-CD28 chimeras optimizes the antitumor efficacy of tumor-infiltrating lymphocytes-based immunotherapy",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81246-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81245-6",
+      "title": "Genome-wide dual mapping unveils novel self-cleaving ribozymes in the human genome",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81245-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81238-5",
+      "title": "Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81238-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81235-8",
+      "title": "Cryo-EM captures opening of ryanodine receptors by polychlorinated biphenyl binding to the pore domain",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81235-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81217-w",
+      "title": "A DNA-based autoinhibitory switch enables conditional receptor agonism",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81217-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81157-5",
+      "title": "Cu2+-mediated Pt1Cu nanocluster alloy for anaerobic photoconversion of propane",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81157-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81149-5",
+      "title": "Insight into α-synuclein pathogenicity by a human cell model lacking NatB-mediated N-terminal acetylation",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81149-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81131-1",
+      "title": "Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81131-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81105-3",
+      "title": "Dynamics of ribosomal RNA transcription and abundance in normal and leukemic hematopoiesis",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81105-3",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81005-6",
+      "title": "Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81005-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80998-4",
+      "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80998-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80989-5",
+      "title": "Selective methanol amination to monomethylamine over cage-based small-pore zeolites",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80989-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80858-1",
+      "title": "Hydrothermal mobilization of marine dissolved black carbon from deep subsurface sediments",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80858-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80814-z",
+      "title": "Scalable and cost-effective crystal violet lactam mechanophores with tunable mechanochromism and reversibility",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80814-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80752-w",
+      "title": "Physiological viscosity enhances cell metabolism and migration via LAT1/mTORC1",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80752-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80714-2",
+      "title": "Reversible molecular zipper strategy for synergistic material adhesion, toughness, and strength",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80714-2",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80693-4",
+      "title": "Polar groups and supramolecular order enable charge injection and long-range conductivity in organic materials without radical centers or extended π-systems",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80693-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80599-1",
+      "title": "Viral disruption of iron–sulfur homeostasis triggers ferroptosis to enhance plant susceptibility",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80599-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80566-w",
+      "title": "Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80566-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80536-2",
+      "title": "Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80536-2",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80466-z",
+      "title": "Selective small molecule Kv1.3 inhibitors stabilize the channel in a C-type inactive conformation",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80466-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80459-y",
+      "title": "Massively parallel reporter assays for CYP3A4 enhancer variants alongside their native promoter",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80459-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80281-6",
+      "title": "CRF1 couples light perception to DNA repair and ABA response during Arabidopsis thaliana seed germination",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80281-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80223-2",
+      "title": "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80223-2",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80154-y",
+      "title": "Mechanical control of tissue growth during limb regeneration",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80154-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80068-9",
+      "title": "DNAzyme chimera-catalyzed interpeptides’ dityrosine bonding for customized DNA/Peptide assembly",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80068-9",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79891-x",
+      "title": "Polarizable atomic multipoles for learning long-range electrostatics",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79891-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79419-3",
+      "title": "Rapid Clearance of Carbapenem-Resistant Acinetobacter baumannii Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-19",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79419-3",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
     {
       "doi": "10.1021/jacs.6c21974",
       "title": "Modular Synthesis of Trisubstituted Allylamines via Iron-Catalyzed Transfer Hydroalumination of Propargylamines",
@@ -443,6 +1158,545 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76053",
+      "title": "Over 95% Optical Reflectance From Structurally Modulated All‐Biopolymer Multilayers (Adv. Mater. 71/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.76053",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76052",
+      "title": "Remote‐Controlled Genetic Circuits: Light, Ultrasound, and Magnetic Fields for Programmable Gene Regulation (Adv. Mater. 71/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.76052",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76051",
+      "title": "Sub‐nm2 Ferroelectric Domains via Charged 180° Walls in ZrO2 (Adv. Mater. 71/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.76051",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76050",
+      "title": "Direct Visualization of Polarity‐Driven Carrier Redistribution in Two‐Dimensional In/CdS (Adv. Mater. 71/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.76050",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76049",
+      "title": "Hypoxia‐Tolerant Supramolecular Nanomicelles for Pyroptosis‐Enhanced NIR‐II Phototheranostics (Adv. Mater. 71/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.76049",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75861",
+      "title": "Ultrastable Chromium Pyrazolate Polyhedra With Amorphization‐Enhanced Microporosity for Corrosive Guest Capture",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75861",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75855",
+      "title": "Ultrasound Rechargeable Bioelectronics With Acoustic Metamaterial‐Enhanced Triboelectric Energy Harvesting",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75855",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75847",
+      "title": "Reaction‐Pathway Regulation for Degradation‐Insensitive Direct Regeneration of Spent LiNi0.5Co0.2Mn0.3O2 Cathode Materials",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75847",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75836",
+      "title": "High‐Efficiency Solution‐Processed Sensitized OLEDs With Low Roll‐Off Enabled by Near‐Ultraviolet Emissive Thermally Activated Delayed Fluorescent Polysiloxanes",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75836",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75835",
+      "title": "Interfacial Electronic‐Structural Coupling Suppresses Jahn‐Teller Instability in NASICON Cathode Casting Long Cycling Life",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75835",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75833",
+      "title": "Chiral Bobbers in the Room‐Temperature Magnet Co8Zn10Mn2",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75833",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75824",
+      "title": "Dynamic Commercial Silicones Toward Sustainable, Task‐Reconfigurable Suction Gripping",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75824",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75823",
+      "title": "Steric Effect of Branch Grafting Enables Highly Soluble and Stable Phenazines in Aqueous Organic Flow Batteries",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75823",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75821",
+      "title": "Nonpolar Micro‐Environment‐Induced Solvation Field Engineering Enables 600 Wh Kg−1 High‐Voltage Lithium Metal Pouch Cells",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75821",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75820",
+      "title": "Synergistic Salt‐Bridge and Hydrophobic Interaction‐Driven Supramolecular Adhesives Enable Ultrastrong Dry/Underwater Bonding and Broad Harsh‐Condition Adaptability: Polyelectrolyte‐Templated Multi‐Promoting Effects",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75820",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75819",
+      "title": "Reconstructing Structural Dynamic Cooperativity Suppresses Conduction Loss in Linear Aliphatic Polymer Dielectrics at Elevated Temperatures",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75819",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75818",
+      "title": "Electronic Polarization in Covalent Organic Frameworks With Alternating Hetero‐Linkages for High‐Performance H2O2 Photosynthesis",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75818",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75817",
+      "title": "N‐Type Organic Ultraviolet Sensor",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75817",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75815",
+      "title": "Enhanced Molecular‐Structure Dual‐Recognition by Enzyme‐Embedded Metal‐Phenolic Networks for Wearable Plant Sensing of Pesticides",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75815",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75814",
+      "title": "A Spin‐Crossover Neutral‐Site Perovskite Ferroelectric",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75814",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75813",
+      "title": "Gradient‐Engineered Hole‐Selective Contact Layers via Spatially Confined Annealing for Efficient Tin–Lead and All‐Perovskite Tandem Solar Cells",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75813",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75809",
+      "title": "Understanding Activation Energies of Dark Currents in Shortwave Infrared Organic Photodiodes",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75809",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75805",
+      "title": "Spontaneous Emulsification of Long‐Chain Alkanes to Form Oil‐in‐Water Nano‐Emulsions",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75805",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75802",
+      "title": "Coupling Macrophage Reeducation With Mechanical Remodeling of the Tumor Extracellular Matrix to Enhance Pancreatic Cancer Immunotherapy",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75802",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75798",
+      "title": "Self‐Assembled Nanoplatform for Modulating the ATP‐Adenosine Pathway and CD8+ T Cell Metabolism to Potentiate Radiotherapy‐Mediated Antitumor Immunity",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75798",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75795",
+      "title": "Size‐Dependent Photoelectric and Photothermal Effects in Plasmon‐Induced Hydrogen Evolution Reaction",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75795",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75794",
+      "title": "Charge Escape Mechanism and Lifetime Prediction of Non‐Contact Triboelectric Sensors",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75794",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75790",
+      "title": "Tuning σ‐Type Ni─O Orbital Hybridization for Stable Ultrahigh‐Ni Cathodes",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75790",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75788",
+      "title": "Synthetic Control of Oxygen Transport in Ultra‐Low Density Amorphous Thin Films",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75788",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75783",
+      "title": "Metal‐Chelating Molecule‐Enabled Multidentate Molecular Bridge Engineering of the Buried Interface for High‐Performance Fully Printed Carbon‐Based Perovskite Solar Modules",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75783",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75772",
+      "title": "Strain‐Inversion Strategy Enables MOCVD Growth of 53 µm Ultra‐Thick, Stress‐Free, Buffer‐Free III‐Nitride Heteroepitaxial Films",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75772",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75762",
+      "title": "A Perspective on Hydrothermal Catalysis for Chemical Recycling of Polyolefin‐Rich Plastic Waste",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75762",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75758",
+      "title": "Topology‐Encoded Polymer Networks for Thermo‐Responsive Wrinkling With Dynamic Diffraction Tunability",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75758",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75750",
+      "title": "Correction to “Soft Lithographic Patterning of Hyaluronic Acid on Hydrophilic Substrates Using Molding and Printing”",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75750",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75722",
+      "title": "Materials Control of Nitric Oxide in Cancer Immunotherapy",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75722",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75711",
+      "title": "Ni‐Embedded Carbon Fibers Enable Synergistic Confinement and Catalytic Conversion of Iodine Species for Zn–I2 Batteries",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75711",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75702",
+      "title": "Advancements in Multi‐Dimensional Hexagonal Boron Nitride‐Based Thermal Management Materials: A Review",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75702",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75696",
+      "title": "Direct Visualization of Polarity‐Driven Carrier Redistribution in Two‐Dimensional In/CdS",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75696",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75666",
+      "title": "Dual‐Asymmetric Giant Molecule Acceptors Featuring Asymmetric Terminals and Flexible Alkyl‐Flank Architecture for Efficient and Robust Non‐Halogen Solvent‐Processed Binary and Ternary Organic Solar Cells",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75666",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75639",
+      "title": "Injectable Self‐Healing Microspheres Enable In Situ Assembly of Dynamic Porous Scaffolds for Tissue Repair",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75639",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75624",
+      "title": "Octahedral Co3+ Spin‐State Regulation in W‐Doped Co3O4 for Accelerated Sulfur Redox Kinetics",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75624",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75619",
+      "title": "Rate Capability of Lithium‐Rich Manganese‐Based Oxide Cathodes: Charge–Discharge Kinetics, Multiscale Bottlenecks, and Dynamic Rate‐Determining Steps",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75619",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75617",
+      "title": "Multiscale Characterizations Toward Energy Storage Carbon Materials From Precursors to Electrodes",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75617",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75473",
+      "title": "Over 95% Optical Reflectance From Structurally Modulated All‐Biopolymer Multilayers",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75473",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75395",
+      "title": "Hypoxia‐Tolerant Supramolecular Nanomicelles for Pyroptosis‐Enhanced NIR‐II Phototheranostics",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75395",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75387",
+      "title": "Dual Twisted Interfaces Enable Tunable Second Harmonic Generation in Chemical Vapor Deposition Grown Trilayer MoS2",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75387",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75338",
+      "title": "Remote‐Controlled Genetic Circuits: Light, Ultrasound, and Magnetic Fields for Programmable Gene Regulation",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75338",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75144",
+      "title": "Sub‐nm2 Ferroelectric Domains via Charged 180° Walls in ZrO2",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.75144",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.202505302",
+      "title": "Colloidal Photonic Crystals Toward Scalable Manufacturing and Reliable Functions",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-19",
+      "url": "https://doi.org/10.1002/adma.202505302",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1039/d6sc08010c",
       "title": "Confining efficient OV-Pt-Cu electron transport domain for selfaccelerating Fenton-like reaction",
       "journal": "Chemical Science",
@@ -577,6 +1831,929 @@
         "publisher-expansion"
       ],
       "article_type": "Perspective"
+    },
+    {
+      "doi": "10.1038/s41467-026-81304-y",
+      "title": "Mitochondrial protein synthesis aberrations drive metabolic rewiring and stress signalling in ageing and disease",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81304-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81280-3",
+      "title": "Reverse stress testing for supply chain risk and resilience",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81280-3",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81275-0",
+      "title": "Trade-off between anaerobic methane oxidation and nitrogen removal in terrestrial and coastal soils and sediments",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81275-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81259-0",
+      "title": "UBR3 defines a distinct branch of the mammalian N-degron pathway",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81259-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81257-2",
+      "title": "Conformation-Induced Dipole Polarization Engineering in Polyimides for High-Temperature Electrostatic Energy Storage",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81257-2",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81253-6",
+      "title": "Antiphase boundary-engineered ferroelectric domain wall hopping and electronic transport",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81253-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81244-7",
+      "title": "Acoustic cavity engineering of coherent tunable terahertz emission in multiferroic BiFeO₃",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81244-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81243-8",
+      "title": "Covariation between jaw adductor musculature and temporal fenestration patterns in lepidosaurs",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81243-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81241-w",
+      "title": "Chromatin and transcriptomic landscape of POMC neurons in obesity uncover Hdac11 as key regulator of insulin sensitivity and secretion",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81241-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81234-9",
+      "title": "Data-efficient and interpretable nanopore signal prediction via nucleobase-level mapping of atomic-level spatio-temporal translocation dynamics",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81234-9",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81231-y",
+      "title": "Time-ordered impact stiffening and energy dissipation enable superior impact-resistant elastomers",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81231-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81223-y",
+      "title": "Molecular basis for the role of Ripr in Plasmodium falciparum invasion of human erythrocytes",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81223-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81220-1",
+      "title": "SWI/SNF and RNA polymerase II drive distinct routes to chromatin accessibility during zygotic genome activation",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81220-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81215-y",
+      "title": "Active propagation of magmatism into the Colorado Plateau interior",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81215-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81212-1",
+      "title": "Discovery of hALPL agonists for osteogenesis from a selenium-containing DNA-encoded natural product library with validation in male mice",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81212-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81198-w",
+      "title": "Local habitat quality and landscape effects on plant-pollinator network functioning and robustness across Europe",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81198-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81197-x",
+      "title": "Periodic zigzag Cu-O-Pd connectivity in CuPdO2 steers reactive hydrogen for selective acetonitrile hydrogenation",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81197-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81190-4",
+      "title": "Structure of the human KEOPS/tRNA complex and characterization of pathogenic variants causing Galloway Mowat syndrome",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81190-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81151-x",
+      "title": "All-solution-processed tandem quantum-dot light-emitting diodes with exceptional efficiency and stability",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81151-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81150-y",
+      "title": "EvoPlantMeth reveals DNA methylation patterns and functional relevance in plants through interpretable deep learning",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81150-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81148-6",
+      "title": "Temporal shifts in human perception of automated vehicles",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81148-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81144-w",
+      "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81144-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81139-7",
+      "title": "Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81139-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81136-w",
+      "title": "Ecosystem feedbacks constrain carbon dioxide removal via enhanced rock weathering in early reforestation",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81136-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81133-z",
+      "title": "Electroencephalographic activity patterns distinguish interdigitated default and frontoparietal networks",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81133-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81117-z",
+      "title": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81117-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81115-1",
+      "title": "A context-aware single-cell proteomics analysis pipeline",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81115-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81103-5",
+      "title": "History-aware text representations for polymer property prediction from literature-derived records",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81103-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81097-0",
+      "title": "NO2 drives para-selective oxidative nitration of phenol in droplets",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81097-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80920-y",
+      "title": "Energy-transfer-driven photopolymerization with transient-persistent radical pairs for high-precision 3D printing",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80920-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80821-0",
+      "title": "pH-Responsive interfacial microenvironment switches proton-electron coupling and oxygen reduction pathways at carbon interfaces",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80821-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80734-y",
+      "title": "Quantifying competing lattice-oxygen and direct metal-site pathways in CO oxidation",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80734-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80698-z",
+      "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80698-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80682-7",
+      "title": "High-rate single-crystal Ni-rich positive electrodes via uniform lithium distribution for lithium-ion batteries",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80682-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80656-9",
+      "title": "Polytetrafluoroethylene-inspired intrinsically moisture-resistant semiconductor for gas sensing",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80656-9",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80639-w",
+      "title": "Cation-anion vacancy filling and nanocrystallization facilitate electrical and thermal transport decoupling in N-type SnSe",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80639-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80622-5",
+      "title": "Volcanic sulphur forcing of marine phosphorus cycling and redox dynamics during Earth’s middle age",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80622-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80621-6",
+      "title": "Climate change reshapes landfill methane dynamics",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80621-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80611-8",
+      "title": "Photoredox-catalyzed 18F/19F-arene deoxyfluorination via traceless nucleofuges",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80611-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80605-6",
+      "title": "Photocatalyzed tail-to-tail olefin cross-coupling",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80605-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80580-y",
+      "title": "Cardiac contractions maintain endocardial identity by locally repressing venous fate",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80580-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80574-w",
+      "title": "CD62L enrichment generates an early-memory CAR-T product with superior persistence and antimyeloma activity",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80574-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80529-1",
+      "title": "4’-fluorouridine is a potent inhibitor of Oropouche virus in vitro and in animal infection models",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80529-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80497-6",
+      "title": "Extrinsic cues unlock cross-germ layer differentiation potential of CNS stem cells during regeneration",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80497-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80474-z",
+      "title": "Targeted delivery of selective BET inhibitors",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80474-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80472-1",
+      "title": "AI-enhanced skin-conformal integrated patch for physiological monitoring and heart disease diagnosis in intensive care units",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80472-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80418-7",
+      "title": "A Shiga toxin-encoding prophage interferes with the induction of co-hosted prophages",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80418-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80370-6",
+      "title": "Anthropogenic emissions amplify global soil moisture seasonality",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80370-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80317-x",
+      "title": "Dynamic hydration shell gating for precision separation of associated metal ion pairs",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80317-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80278-1",
+      "title": "Structural basis for catalysis across the human N4BP2 polynucleotide kinase family",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80278-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80271-8",
+      "title": "Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80271-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80220-5",
+      "title": "Loss of Paneth cell contact starts a WNT differentiation timer in intestinal crypts",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80220-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80163-x",
+      "title": "Transcriptional bridge converts DNA lesion geometries into polarized R-loop transcripts",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80163-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80091-w",
+      "title": "Compressive Fourier-domain intensity coupling enables near-millimeter deep imaging in the intact mouse brain in vivo",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80091-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80088-5",
+      "title": "3D genome remodeling during in vitro human hematopoietic development is linked to disease trait genetics",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80088-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80072-z",
+      "title": "Engineered nanobodies target endogenous digitalis-like substances to enhance antitumour immunity and inhibit metastasis in mice",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80072-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80069-8",
+      "title": "More equable past and future warm climates in unprecedented high-resolution simulations",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80069-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80052-3",
+      "title": "Direct capture of the electron cycle in water under extreme proton dose-rates",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80052-3",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80013-w",
+      "title": "Multi omics characterization of CDK4 and hTERT immortalized ovine satellite cells for cultivated meat",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80013-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79978-5",
+      "title": "Minute-scale volatile responses to volcanic conduit processes revealed by apatite",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79978-5",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79930-7",
+      "title": "Marine silica cycle perturbations reflecting vigorous and variable ocean overturning during the early Paleogene Hothouse",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79930-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79921-8",
+      "title": "Urban sanitation improvements reduce enteric infections and stunting in children in Mozambique",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79921-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79914-7",
+      "title": "Room-temperature in situ phase transformation enables inorganic tin-based perovskite nanocrystals with enhanced photophysical properties",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79914-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79912-9",
+      "title": "The BRCA1- RAD51 axis regulates SCAI/REV3 dependent replication fork maintenance",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79912-9",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79898-4",
+      "title": "Mapping inter-metabolite relationships in the human brain using multi-site, multi-modal magnetic resonance spectroscopy",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79898-4",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79833-7",
+      "title": "Machine learning the two-electron reduced density matrix in molecules and condensed phases",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79833-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79795-w",
+      "title": "Disruption of shared neural representations of self and others’ aversive experiences in the ventromedial prefrontal cortex of Shank3-deficient mice",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79795-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79645-9",
+      "title": "Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79645-9",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79638-8",
+      "title": "Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79638-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79490-w",
+      "title": "Conserved RGN effectors from Phytophthora spp. target plant autophagic pathways to promote pathogenicity",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79490-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79226-w",
+      "title": "Spectral scaling of natural-terrain-induced fatigue risk",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-18",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79226-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1021/jacs.6c24239",
@@ -1704,6 +3881,58 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-81184-2",
+      "title": "GLORI-DUO reveals differential demethylation activity of FTO toward m6A and m6Am",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81184-2",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81180-6",
+      "title": "Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of diversity",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81180-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81175-3",
+      "title": "A monoclonal antibody targeting the conserved equatorial epitope on the viral neuraminidase from an H5N1 influenza survivor",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81175-3",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-81124-0",
+      "title": "Decoupling ionic transfer kinetics via undercoordinated constraints for energy-efficient and high-quality zinc electrowinning",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-81124-0",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-81119-x",
       "title": "TRF2 mediates force-resistant bridging of distal telomeric DNA repeats",
       "journal": "Nature Communications",
@@ -1769,6 +3998,19 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-80673-8",
+      "title": "Interfacial Distortion of Nanoprecipitates Enables Cryogenic Strength-Ductility Synergy in Complex Concentrated Alloy",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80673-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-80660-z",
       "title": "All-in-one dual-band crosstalk-free thermal meta-emitter for infrared anticounterfeiting and security",
       "journal": "Nature Communications",
@@ -1776,6 +4018,19 @@
       "published_date": "2026-12-17",
       "indexed_at": null,
       "url": "https://doi.org/10.1038/s41467-026-80660-z",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80592-8",
+      "title": "Agricultural carbon sequestration lowers climate mitigation costs but yields uneven economic benefits",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80592-8",
       "sources": [
         "publisher"
       ],
@@ -1834,6 +4089,19 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-80477-w",
+      "title": "CHIP regulates Hsp70 and Hsp90 chaperone activity to promote conformation-selective client ubiquitylation",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80477-w",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-80422-x",
       "title": "Zinc finger protein 469 (ZNF469) deletion attenuates inflammation and fibrosis in mice",
       "journal": "Nature Communications",
@@ -1841,6 +4109,58 @@
       "published_date": "2026-12-17",
       "indexed_at": null,
       "url": "https://doi.org/10.1038/s41467-026-80422-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80410-1",
+      "title": "3D imaging of the biphoton spatiotemporal wave packet",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80410-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80406-x",
+      "title": "Targeting of diazepam binding inhibitor reduces seizure in epilepsy and increases survival in glioma",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80406-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80391-1",
+      "title": "Forest thinning and wildfire do not increase surface-water diversions in California",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80391-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80383-1",
+      "title": "Type I IFN reprograms CD4⁺ T cell lipid metabolism as an antiviral effector mechanism during acute HIV/SIV infection",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80383-1",
       "sources": [
         "publisher"
       ],
@@ -1873,6 +4193,71 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-80337-7",
+      "title": "Lessons for constructing and deconstructing giant viruses from the structure of Frog virus 3",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80337-7",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80336-8",
+      "title": "Warhead verification with neutron beams and an analog information barrier",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80336-8",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80333-x",
+      "title": "RBM15-dependent SBNO1 condensates regulate transcription during the mitosis-to-meiosis transition in spermatogenesis",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80333-x",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80324-y",
+      "title": "The structure-function of Best4 and its regulation by glutamate dehydrogenase",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80324-y",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80321-1",
+      "title": "Metabolic plasticity of lipid storage and utilization governs fungal persister formation within macrophages",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80321-1",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-80320-2",
       "title": "Host-derived arginine promotes Klebsiella pneumoniae colonization and dissemination through ArtP–ArgR–capsule signaling",
       "journal": "Nature Communications",
@@ -1880,6 +4265,19 @@
       "published_date": "2026-12-17",
       "indexed_at": null,
       "url": "https://doi.org/10.1038/s41467-026-80320-2",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80214-3",
+      "title": "Targeting STK39 ameliorates cardiac remodeling by improving mitochondrial function through degradation of IFIT3",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80214-3",
       "sources": [
         "publisher"
       ],
@@ -1899,6 +4297,19 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s41467-026-80106-6",
+      "title": "Trap-stabilized SnO2/MXene heterostructure for low-cost, durable and industrial-scale formate electrosynthesis",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80106-6",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41467-026-80061-2",
       "title": "High-performance wavelength division multiplexers enabled by co-optimized inverse design",
       "journal": "Nature Communications",
@@ -1906,6 +4317,19 @@
       "published_date": "2026-12-17",
       "indexed_at": null,
       "url": "https://doi.org/10.1038/s41467-026-80061-2",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-80051-4",
+      "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-80051-4",
       "sources": [
         "publisher"
       ],
@@ -1997,6 +4421,19 @@
       "published_date": "2026-12-17",
       "indexed_at": null,
       "url": "https://doi.org/10.1038/s41467-026-79869-9",
+      "sources": [
+        "publisher"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41467-026-79857-z",
+      "title": "Self-organized neural integrators in noisy spiking networks",
+      "journal": "Nature Communications",
+      "journal_short": "Nat Commun",
+      "published_date": "2026-12-17",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1038/s41467-026-79857-z",
       "sources": [
         "publisher"
       ],
@@ -34658,18 +37095,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75819",
-      "title": "Reconstructing Structural Dynamic Cooperativity Suppresses Conduction Loss in Linear Aliphatic Polymer Dielectrics at Elevated Temperatures",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-24T11:13:54Z",
-      "url": "https://doi.org/10.1002/adma.75819",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75826",
       "title": "AI‐Driven Intelligent ECM‐Mimetic Hydrogel Scaffolds for Brain Organoid Engineering",
       "journal": "Advanced Materials",
@@ -34706,18 +37131,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75861",
-      "title": "Ultrastable Chromium Pyrazolate Polyhedra With Amorphization‐Enhanced Microporosity for Corrosive Guest Capture",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-24T09:13:11Z",
-      "url": "https://doi.org/10.1002/adma.75861",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75829",
       "title": "Oxygen‐Stacking Reconstruction of Spent LiCoO 2 for Fast Li‐Ion Kinetics and High‐Voltage Stability",
       "journal": "Advanced Materials",
@@ -34730,30 +37143,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75824",
-      "title": "Dynamic Commercial Silicones Toward Sustainable, Task‐Reconfigurable Suction Gripping",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-24T09:12:43Z",
-      "url": "https://doi.org/10.1002/adma.75824",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75833",
-      "title": "Chiral Bobbers in the Room‐Temperature Magnet Co 8 Zn 10 Mn 2",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-24T09:12:27Z",
-      "url": "https://doi.org/10.1002/adma.75833",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75800",
       "title": "Medium‐Entropy Metallene Enables Sequential Hot‐Carrier Nanocatalytic Triaptosis Induction for Suppressing Tumor Growth and Metastasis",
       "journal": "Advanced Materials",
@@ -34761,30 +37150,6 @@
       "published_date": "2026-11-24",
       "indexed_at": "2026-11-24T09:11:40Z",
       "url": "https://doi.org/10.1002/adma.75800",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75835",
-      "title": "Interfacial Electronic‐Structural Coupling Suppresses Jahn‐Teller Instability in NASICON Cathode Casting Long Cycling Life",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-24T09:11:25Z",
-      "url": "https://doi.org/10.1002/adma.75835",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75624",
-      "title": "Octahedral Co 3+ Spin‐State Regulation in W‐Doped Co 3 O 4 for Accelerated Sulfur Redox Kinetics",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-24T09:11:15Z",
-      "url": "https://doi.org/10.1002/adma.75624",
       "sources": [
         "crossref-expansion"
       ]
@@ -34821,18 +37186,6 @@
       "published_date": "2026-11-24",
       "indexed_at": "2026-11-24T09:11:04Z",
       "url": "https://doi.org/10.1002/adma.75831",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75855",
-      "title": "Ultrasound Rechargeable Bioelectronics With Acoustic Metamaterial‐Enhanced Triboelectric Energy Harvesting",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-24T09:10:40Z",
-      "url": "https://doi.org/10.1002/adma.75855",
       "sources": [
         "crossref-expansion"
       ]
@@ -35954,114 +38307,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75802",
-      "title": "Coupling Macrophage Reeducation With Mechanical Remodeling of the Tumor Extracellular Matrix to Enhance Pancreatic Cancer Immunotherapy",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:13:37Z",
-      "url": "https://doi.org/10.1002/adma.75802",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75790",
-      "title": "Tuning σ ‐Type Ni─O Orbital Hybridization for Stable Ultrahigh‐Ni Cathodes",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:13:29Z",
-      "url": "https://doi.org/10.1002/adma.75790",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75847",
-      "title": "Reaction‐Pathway Regulation for Degradation‐Insensitive Direct Regeneration of Spent LiNi 0.5 Co 0.2 Mn 0.3 O 2 Cathode Materials",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:13:25Z",
-      "url": "https://doi.org/10.1002/adma.75847",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75795",
-      "title": "Size‐Dependent Photoelectric and Photothermal Effects in Plasmon‐Induced Hydrogen Evolution Reaction",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:13:16Z",
-      "url": "https://doi.org/10.1002/adma.75795",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75794",
-      "title": "Charge Escape Mechanism and Lifetime Prediction of Non‐Contact Triboelectric Sensors",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:13:11Z",
-      "url": "https://doi.org/10.1002/adma.75794",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75639",
-      "title": "Injectable Self‐Healing Microspheres Enable In Situ Assembly of Dynamic Porous Scaffolds for Tissue Repair",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:13:10Z",
-      "url": "https://doi.org/10.1002/adma.75639",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75750",
-      "title": "Correction to “Soft Lithographic Patterning of Hyaluronic Acid on Hydrophilic Substrates Using Molding and Printing”",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:12:42Z",
-      "url": "https://doi.org/10.1002/adma.75750",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75762",
-      "title": "A Perspective on Hydrothermal Catalysis for Chemical Recycling of Polyolefin‐Rich Plastic Waste",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:12:36Z",
-      "url": "https://doi.org/10.1002/adma.75762",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75666",
-      "title": "Dual‐Asymmetric Giant Molecule Acceptors Featuring Asymmetric Terminals and Flexible Alkyl‐Flank Architecture for Efficient and Robust Non‐Halogen Solvent‐Processed Binary and Ternary Organic Solar Cells",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-24T08:12:32Z",
-      "url": "https://doi.org/10.1002/adma.75666",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75776",
       "title": "Multiscale Engineering of Three‐Phase Interfaces for Proton Exchange Membrane Fuel Cells",
       "journal": "Advanced Materials",
@@ -36122,30 +38367,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75815",
-      "title": "Enhanced Molecular‐Structure Dual‐Recognition by Enzyme‐Embedded Metal‐Phenolic Networks for Wearable Plant Sensing of Pesticides",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-23T11:20:04Z",
-      "url": "https://doi.org/10.1002/adma.75815",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75783",
-      "title": "Metal‐Chelating Molecule‐Enabled Multidentate Molecular Bridge Engineering of the Buried Interface for High‐Performance Fully Printed Carbon‐Based Perovskite Solar Modules",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-23T11:19:58Z",
-      "url": "https://doi.org/10.1002/adma.75783",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75781",
       "title": "Bioinspired Membrane Fusion–Gated Hydrogel Biosensor for Extraction‐Free Viral RNA Detection of Infectious Influenza Virus",
       "journal": "Advanced Materials",
@@ -36153,18 +38374,6 @@
       "published_date": "2026-11-23",
       "indexed_at": "2026-11-23T11:15:19Z",
       "url": "https://doi.org/10.1002/adma.75781",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75798",
-      "title": "Self‐Assembled Nanoplatform for Modulating the ATP‐Adenosine Pathway and CD8 + T Cell Metabolism to Potentiate Radiotherapy‐Mediated Antitumor Immunity",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-23T11:15:07Z",
-      "url": "https://doi.org/10.1002/adma.75798",
       "sources": [
         "crossref-expansion"
       ]
@@ -36189,18 +38398,6 @@
       "published_date": "2026-11-23",
       "indexed_at": "2026-11-23T11:13:54Z",
       "url": "https://doi.org/10.1002/adma.75740",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75758",
-      "title": "Topology‐Encoded Polymer Networks for Thermo‐Responsive Wrinkling With Dynamic Diffraction Tunability",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-23",
-      "indexed_at": "2026-11-23T11:13:45Z",
-      "url": "https://doi.org/10.1002/adma.75758",
       "sources": [
         "crossref-expansion"
       ]
@@ -37377,30 +39574,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75823",
-      "title": "Steric Effect of Branch Grafting Enables Highly Soluble and Stable Phenazines in Aqueous Organic Flow Batteries",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-22",
-      "indexed_at": "2026-12-07T07:03:11Z",
-      "url": "https://doi.org/10.1002/adma.75823",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75813",
-      "title": "Gradient‐Engineered Hole‐Selective Contact Layers via Spatially Confined Annealing for Efficient Tin–Lead and All‐Perovskite Tandem Solar Cells",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-22",
-      "indexed_at": "2026-11-26T07:10:42Z",
-      "url": "https://doi.org/10.1002/adma.75813",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1021/acs.chemrev.6c00476",
       "title": "Good Practices and Common Pitfalls in the Research and Development of New Electrolytes for Flow Batteries",
       "journal": "Chemical Reviews",
@@ -37413,54 +39586,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75836",
-      "title": "High‐Efficiency Solution‐Processed Sensitized OLEDs With Low Roll‐Off Enabled by Near‐Ultraviolet Emissive Thermally Activated Delayed Fluorescent Polysiloxanes",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-22",
-      "indexed_at": "2026-11-23T07:14:26Z",
-      "url": "https://doi.org/10.1002/adma.75836",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75809",
-      "title": "Understanding Activation Energies of Dark Currents in Shortwave Infrared Organic Photodiodes",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-22",
-      "indexed_at": "2026-11-23T07:13:51Z",
-      "url": "https://doi.org/10.1002/adma.75809",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75805",
-      "title": "Spontaneous Emulsification of Long‐Chain Alkanes to Form Oil‐in‐Water Nano‐Emulsions",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-22",
-      "indexed_at": "2026-11-23T07:13:40Z",
-      "url": "https://doi.org/10.1002/adma.75805",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75788",
-      "title": "Synthetic Control of Oxygen Transport in Ultra‐Low Density Amorphous Thin Films",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-22",
-      "indexed_at": "2026-11-23T07:13:18Z",
-      "url": "https://doi.org/10.1002/adma.75788",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75840",
       "title": "Porous Organic Frameworks for Overall Photosynthesis H 2 O 2",
       "journal": "Advanced Materials",
@@ -37468,18 +39593,6 @@
       "published_date": "2026-11-22",
       "indexed_at": "2026-11-23T07:13:09Z",
       "url": "https://doi.org/10.1002/adma.75840",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75814",
-      "title": "A Spin‐Crossover Neutral‐Site Perovskite Ferroelectric",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-22",
-      "indexed_at": "2026-11-23T07:13:00Z",
-      "url": "https://doi.org/10.1002/adma.75814",
       "sources": [
         "crossref-expansion"
       ]
@@ -38470,30 +40583,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75820",
-      "title": "Synergistic Salt‐Bridge and Hydrophobic Interaction‐Driven Supramolecular Adhesives Enable Ultrastrong Dry/Underwater Bonding and Broad Harsh‐Condition Adaptability: Polyelectrolyte‐Templated Multi‐Promoting Effects",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-20",
-      "indexed_at": "2026-11-21T07:15:15Z",
-      "url": "https://doi.org/10.1002/adma.75820",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75821",
-      "title": "Nonpolar Micro‐Environment‐Induced Solvation Field Engineering Enables 600 Wh Kg −1 High‐Voltage Lithium Metal Pouch Cells",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-20",
-      "indexed_at": "2026-11-21T07:15:07Z",
-      "url": "https://doi.org/10.1002/adma.75821",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75744",
       "title": "A Route to High‐Temperature Creep Resistant Ultra‐High Molecular Weight Polyethylene",
       "journal": "Advanced Materials",
@@ -38501,54 +40590,6 @@
       "published_date": "2026-11-20",
       "indexed_at": "2026-11-21T07:15:02Z",
       "url": "https://doi.org/10.1002/adma.75744",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75817",
-      "title": "N‐Type Organic Ultraviolet Sensor",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-20",
-      "indexed_at": "2026-11-21T07:14:59Z",
-      "url": "https://doi.org/10.1002/adma.75817",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75711",
-      "title": "Ni‐Embedded Carbon Fibers Enable Synergistic Confinement and Catalytic Conversion of Iodine Species for Zn–I 2 Batteries",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-20",
-      "indexed_at": "2026-11-21T07:14:55Z",
-      "url": "https://doi.org/10.1002/adma.75711",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75772",
-      "title": "Strain‐Inversion Strategy Enables MOCVD Growth of 53 µm Ultra‐Thick, Stress‐Free, Buffer‐Free III‐Nitride Heteroepitaxial Films",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-20",
-      "indexed_at": "2026-11-21T07:14:53Z",
-      "url": "https://doi.org/10.1002/adma.75772",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75818",
-      "title": "Electronic Polarization in Covalent Organic Frameworks With Alternating Hetero‐Linkages for High‐Performance H 2 O 2 Photosynthesis",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-20",
-      "indexed_at": "2026-11-21T07:14:51Z",
-      "url": "https://doi.org/10.1002/adma.75818",
       "sources": [
         "crossref-expansion"
       ]
@@ -43208,18 +45249,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75702",
-      "title": "Advancements in Multi‐Dimensional Hexagonal Boron Nitride‐Based Thermal Management Materials: A Review",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-17",
-      "indexed_at": "2026-11-17T13:22:01Z",
-      "url": "https://doi.org/10.1002/adma.75702",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75749",
       "title": "Ultra‐Strong, Leak‐Proof Bio‐Based Polyurethane Ionic Fibers for Sustainable Smart Wearables",
       "journal": "Advanced Materials",
@@ -45529,18 +47558,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75617",
-      "title": "Multiscale Characterizations Toward Energy Storage Carbon Materials From Precursors to Electrodes",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-15",
-      "indexed_at": "2026-11-16T06:18:50Z",
-      "url": "https://doi.org/10.1002/adma.75617",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1038/s41467-026-79813-x",
       "title": "An optimized PanFlu-IOA-based mRNA vaccine targeting hemagglutinin confers broad-spectrum protection against heterosubtypic influenza viruses in mice",
       "journal": "Nature Communications",
@@ -45846,18 +47863,6 @@
       "published_date": "2026-11-14",
       "indexed_at": "2026-11-15T04:19:13Z",
       "url": "https://doi.org/10.1002/adma.75716",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75722",
-      "title": "Materials Control of Nitric Oxide in Cancer Immunotherapy",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-14",
-      "indexed_at": "2026-11-15T04:18:54Z",
-      "url": "https://doi.org/10.1002/adma.75722",
       "sources": [
         "crossref-expansion"
       ]
@@ -46722,18 +48727,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.202505302",
-      "title": "Colloidal Photonic Crystals Toward Scalable Manufacturing and Reliable Functions",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-13",
-      "indexed_at": "2026-11-14T03:23:54Z",
-      "url": "https://doi.org/10.1002/adma.202505302",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75652",
       "title": "Design Principles of Bioadhesives for Wearable and Implantable Bioelectronics",
       "journal": "Advanced Materials",
@@ -46741,18 +48734,6 @@
       "published_date": "2026-11-13",
       "indexed_at": "2026-11-14T02:30:58Z",
       "url": "https://doi.org/10.1002/adma.75652",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75696",
-      "title": "Direct Visualization of Polarity‐Driven Carrier Redistribution in Two‐Dimensional In/CdS",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-13",
-      "indexed_at": "2026-11-14T02:29:40Z",
-      "url": "https://doi.org/10.1002/adma.75696",
       "sources": [
         "crossref-expansion"
       ]
@@ -51365,18 +53346,6 @@
       "published_date": "2026-11-09",
       "indexed_at": "2026-11-10T04:25:23Z",
       "url": "https://doi.org/10.1002/adma.75650",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75619",
-      "title": "Rate Capability of Lithium‐Rich Manganese‐Based Oxide Cathodes: Charge–Discharge Kinetics, Multiscale Bottlenecks, and Dynamic Rate‐Determining Steps",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-09",
-      "indexed_at": "2026-11-10T04:24:53Z",
-      "url": "https://doi.org/10.1002/adma.75619",
       "sources": [
         "crossref-expansion"
       ]
@@ -57108,18 +59077,6 @@
       "published_date": "2026-11-03",
       "indexed_at": "2026-11-04T07:29:20Z",
       "url": "https://doi.org/10.1002/adma.75575",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75473",
-      "title": "Over 95% Optical Reflectance From Structurally Modulated All‐Biopolymer Multilayers",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-03",
-      "indexed_at": "2026-11-04T01:27:11Z",
-      "url": "https://doi.org/10.1002/adma.75473",
       "sources": [
         "crossref-expansion"
       ]
@@ -72405,18 +74362,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75144",
-      "title": "Sub‐nm 2 Ferroelectric Domains via Charged 180° Walls in ZrO 2",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-10-21",
-      "indexed_at": "2026-10-27T00:32:47Z",
-      "url": "https://doi.org/10.1002/adma.75144",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75365",
       "title": "Advanced Nanomedicines for Cancer Metabolic Therapy",
       "journal": "Advanced Materials",
@@ -81017,18 +82962,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75387",
-      "title": "Dual Twisted Interfaces Enable Tunable Second Harmonic Generation in Chemical Vapor Deposition Grown Trilayer MoS 2",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-10-14",
-      "indexed_at": "2026-10-15T07:47:26Z",
-      "url": "https://doi.org/10.1002/adma.75387",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1021/acs.chemrev.6c00782",
       "title": "Introduction: Insertion and Folding of Membrane Proteins and Peptides",
       "journal": "Chemical Reviews",
@@ -86379,18 +88312,6 @@
       "published_date": "2026-10-10",
       "indexed_at": "2026-11-20T13:23:03Z",
       "url": "https://doi.org/10.1002/adma.75339",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75338",
-      "title": "Remote‐Controlled Genetic Circuits: Light, Ultrasound, and Magnetic Fields for Programmable Gene Regulation",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-10-10",
-      "indexed_at": "2026-10-14T06:51:09Z",
-      "url": "https://doi.org/10.1002/adma.75338",
       "sources": [
         "crossref-expansion"
       ]
@@ -96617,18 +98538,6 @@
       "published_date": "2026-10-01",
       "indexed_at": "2026-10-21T15:54:16Z",
       "url": "https://doi.org/10.1016/j.joule.2026.102485",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75395",
-      "title": "Hypoxia‐Tolerant Supramolecular Nanomicelles for Pyroptosis‐Enhanced NIR‐II Phototheranostics",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-10-01",
-      "indexed_at": "2026-10-15T09:44:39Z",
-      "url": "https://doi.org/10.1002/adma.75395",
       "sources": [
         "crossref-expansion"
       ]
@@ -557300,74 +559209,30 @@
     }
   ],
   "new_dois": [
-    "10.1021/jacs.6c21974",
-    "10.1021/jacs.6c18779",
-    "10.1021/jacs.6c18735",
-    "10.1021/jacs.6c17891",
-    "10.1021/jacs.6c17757",
-    "10.1021/acs.jpclett.6c03814",
-    "10.1021/acs.jpclett.6c03812",
-    "10.1021/acs.jctc.6c01839",
-    "10.1021/acs.jctc.6c01778",
-    "10.1021/acs.jcim.6c03863",
-    "10.1021/acs.jcim.6c03428",
-    "10.1021/acs.jcim.6c02662",
-    "10.1021/acs.jcim.6c01407",
-    "10.1002/jcc.70605",
-    "10.1002/jcc.70596",
-    "10.1002/anie.9709191",
-    "10.1002/anie.8217962",
-    "10.1002/anie.7529418",
-    "10.1002/anie.7394783",
-    "10.1002/anie.5974856",
-    "10.1002/anie.5452777",
-    "10.1002/anie.5045168",
-    "10.1002/anie.3226413",
-    "10.1039/d6sc08010c",
-    "10.1039/d6sc07609b",
-    "10.1039/d6sc06679h",
-    "10.1039/d6sc06235k",
-    "10.1039/d6sc08094d",
-    "10.1039/d6sc07967a",
-    "10.1039/d6sc07826e",
-    "10.1039/d6sc07812e",
-    "10.1039/d6sc07323a",
-    "10.1039/d6sc05600h",
-    "10.1039/d6sc05551f",
-    "10.1039/d6sc07884b",
-    "10.1039/d6sc07819b",
-    "10.1039/d6sc07646g",
-    "10.1039/d6sc07549e",
-    "10.1039/d6sc07518e",
-    "10.1039/d6sc07425a",
-    "10.1039/d6sc07403k",
-    "10.1039/d6sc07200c",
-    "10.1039/d6sc07093k",
-    "10.1039/d6sc06869c",
-    "10.1039/d6sc06865k",
-    "10.1039/d6sc06816b",
-    "10.1039/d6sc06723a",
-    "10.1039/d6sc06709c",
-    "10.1039/d6sc06601a",
-    "10.1039/d6sc06368c",
-    "10.1039/d6sc06365a",
-    "10.1039/d6sc06254g",
-    "10.1039/d6sc06234b",
-    "10.1039/d6sc06137k",
-    "10.1039/d6sc06136b",
-    "10.1039/d6sc06065j",
-    "10.1039/d6sc05991k",
-    "10.1039/d6sc05905h",
-    "10.1039/d6sc05423d",
-    "10.1039/d6sc04715g",
-    "10.1039/d6sc04306b",
-    "10.1039/d6sc03816f",
-    "10.1039/d6sc02804g",
-    "10.1039/d6sc07820f",
-    "10.1039/d6sc07761g",
-    "10.1039/d6sc07301h",
-    "10.1039/d6sc06851k",
-    "10.1039/d6sc04660f",
-    "10.1039/d6sc07452a"
+    "10.1038/s41467-026-81329-3",
+    "10.1038/s41467-026-81307-9",
+    "10.1038/s41467-026-81268-z",
+    "10.1038/s41467-026-81262-5",
+    "10.1038/s41467-026-81239-4",
+    "10.1038/s41467-026-81236-7",
+    "10.1038/s41467-026-81037-y",
+    "10.1038/s41467-026-80964-0",
+    "10.1038/s41467-026-80959-x",
+    "10.1038/s41467-026-80874-1",
+    "10.1038/s41467-026-80847-4",
+    "10.1038/s41467-026-80808-x",
+    "10.1038/s41467-026-80807-y",
+    "10.1038/s41467-026-80748-6",
+    "10.1038/s41467-026-80707-1",
+    "10.1038/s41467-026-80697-0",
+    "10.1038/s41467-026-80604-7",
+    "10.1038/s41467-026-80596-4",
+    "10.1038/s41467-026-80546-0",
+    "10.1038/s41467-026-80490-z",
+    "10.1038/s41467-026-80460-5",
+    "10.1038/s41467-026-80275-4",
+    "10.1038/s41467-026-80113-7",
+    "10.1038/s41467-026-79936-1",
+    "10.1038/s41467-026-79585-4"
   ]
 }
