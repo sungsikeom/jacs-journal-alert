@@ -19394,9 +19394,85 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c03863": {
+      "title": "Complementary Roles of Bond-Restricted Attention and Geometry-Aware Message Passing in Transition-Metal Complex Property Prediction",
+      "review": {
+        "요약 및 설명": "전이금속 착물의 물성 예측에서 분자 연결 정보와 입체 구조의 기여를 비교했습니다. SMILES는 분자 구조를 문자열로 나타내는 표기이며, 이를 사용하는 그래프 주의 신경망과 입체 구조 기반 모델을 평가했습니다.",
+        "문제, 그게 왜 문제인지": "모델별 입력 전하 정보가 다르면 성능 차이를 구조 학습 방식의 차이로 오해할 수 있습니다. 여러 물성을 합친 점수도 개별 물성의 큰 오차를 가릴 수 있습니다.",
+        "해결방안": "90,377개 착물과 공통 시험 집합 13,556개를 사용했습니다. 결합 길이와 Wiberg 결합차수라는 전자적 결합 지표를 추가하고, 전하 입력·오차 상쇄·계산 조건 간 전이를 분석했습니다.",
+        "결과": "SMILES 앙상블의 전체 물성 평균 R2는 0.905였고, 구조·결합차수 추가 시 0.912였습니다. 결합차수의 개선은 유의했으나 결합 길이만의 개선은 유의하지 않았으며, DimeNet++에 총전하를 제공하자 경계 분자궤도 에너지의 성능 열세가 사라졌습니다.",
+        "결과에 대한 해석": "경계 분자궤도는 점유·비점유 영역의 경계에 있는 전자 상태이며, 해당 비교에서는 신경망 구조보다 입력 정보가 차이를 설명했습니다. 결과는 폐각, 즉 전자가 모두 짝지어진 tmQM 착물의 빠른 선별을 지지하지만, 절대 예측값은 계산 조건에 의존합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c03863",
+      "source_kind": "crossref",
+      "abstract_sha256": "bd584763fbfa581348efde72fbb2328066c8e2053678b1adf6fbae4b5f1fff59",
+      "verified_at": "2026-12-20T21:57:37.037328+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-21T06:58:30+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c03428": {
+      "title": "Discovery of Succinate-Bound Piperazine Bis-Triazolones for the Selective Inhibition of Glutathione Reductase via Enhanced-Sampling",
+      "review": {
+        "요약 및 설명": "글루타티온 환원효소인 GR을 억제하도록 두 결합 팔을 가진 유도체를 합성하고, 효소 실험과 원자 수준 모델링으로 평가했습니다.",
+        "문제, 그게 왜 문제인지": "표적을 낮은 농도에서 억제하는 효력과 다른 효소를 피하는 선택성이 함께 확보되어야 합니다. 가장 강한 GR 억제제가 다른 효소도 억제하면 표적 선택이 어려워집니다.",
+        "해결방안": "효소별 IC50, 즉 활성을 절반으로 낮추는 농도를 비교했습니다. 분자동역학과 드문 구조 변화를 탐색하는 메타다이내믹스로 결합 팔·연결부·결합 위치 이탈을 살피고, 막 모사도 수행했습니다.",
+        "결과": "모든 화합물이 GR을 억제했으며 IC50은 1.228–3.258 μM였습니다. Z4는 GR IC50이 가장 낮았지만 아세틸콜린에스터레이스도 억제했고, Z5는 해당 효소 및 요소분해효소와 각각 &gt;722배, 81.49배의 시험별 IC50 비율 차이를 보였습니다.",
+        "결과에 대한 해석": "시험한 효소군에서는 효력과 선택성 사이의 상충이 나타났습니다. 모사 결과는 구조 최적화의 근거이지만, 확립된 억제 기전이나 세포 내 노출을 입증하지는 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c03428",
+      "source_kind": "crossref",
+      "abstract_sha256": "a483742467a70ccc83cd15c5ca3805c0a928e45877c92320525f67b2b589c564",
+      "verified_at": "2026-12-20T21:57:38.259756+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-21T06:58:30+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c02662": {
+      "title": "Openclatura – An Open-Source Nomenclature Framework for Rule-Based Molecule Naming",
+      "review": {
+        "요약 및 설명": "Openclatura는 분자 구조에서 국제 표준인 IUPAC 명칭을 생성하는 공개 규칙 기반 도구입니다.",
+        "문제, 그게 왜 문제인지": "이름을 구조로 바꾸는 공개 도구는 성숙했지만, 반대 방향의 체계적 변환은 여전히 어려워 공개 명명 도구의 공백이 있었습니다.",
+        "해결방안": "에이전트 기반 작업 흐름으로 규칙을 구성하고, 생성한 이름을 OPSIN으로 다시 구조로 바꾸는 왕복 검증을 적용했습니다. 각 명칭의 결정 과정을 확인할 수 있게 했습니다.",
+        "결과": "벤치마크에서 왕복 검증을 통과한 비율은 98%로 STOUT의 95%보다 높았고, 단일 CPU 코어에서 약 40배 빨랐습니다. 분자 그래프 분석을 자연어로 설명하는 확장 기능도 제공합니다.",
+        "결과에 대한 해석": "시험 범위에서는 속도와 구조 복원 정확도가 개선되었습니다. 다만 왕복 검증 통과만으로 모든 명명 규칙의 준수까지 보장되는지는 초록만으로 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02662",
+      "source_kind": "crossref",
+      "abstract_sha256": "171c8839116878377b14876c35b63264c8f798f6aad0c5d57c36202f263fb963",
+      "verified_at": "2026-12-20T21:57:39.462118+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-21T06:58:30+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1021/acs.jcim.6c01407": {
+      "title": "GSGE: Group-SELFIES Graph Embeddings for Cyclic Peptide Membrane Permeability",
+      "review": {
+        "요약 및 설명": "GSGE는 고리형 펩타이드의 막 투과성을 예측하는 공개 프레임워크입니다. 분자 문자열인 SMILES에서 조각 어휘를 학습하고, 조각의 연결 관계를 그래프로 표현합니다.",
+        "문제, 그게 왜 문제인지": "기존 접근은 사람이 정한 단량체 목록과 독점적 분자 특성값에 의존해, 다양한 화학 구조로 옮겨 적용하기 어려웠습니다.",
+        "해결방안": "조각 그래프의 연결 정보를 학습하는 그래프 합성곱 신경망에 공개 분자 특성값을 결합했습니다. 인공막 투과성 시험인 PAMPA 자료로 학습하고 다른 투과성 측정에도 전이 평가했습니다.",
+        "결과": "6,889개 고리형 펩타이드 벤치마크에서 시험 집합 평균절대오차는 0.329 log10 단위, R2는 0.802로 CycPeptMP 기준 모델보다 개선되었습니다. 그래프·순환 신경망은 트랜스포머보다 일관되게 우수했고, 다른 투과성 측정으로의 전이도 경쟁력 있게 나타났습니다.",
+        "결과에 대한 해석": "공개 특성값과 데이터 기반 조각 표현으로 재현 가능한 예측을 지원합니다. 다만 전이 평가의 구체적 수치와 화학적 적용 범위의 한계는 제공된 초록에 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01407",
+      "source_kind": "crossref",
+      "abstract_sha256": "b96aef2edd8c0591234474c3218264723cdd0904b5d9f044b768b2ed2c9b136d",
+      "verified_at": "2026-12-20T21:57:40.512132+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-21T06:58:30+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-19T07:00:05+09:00",
+  "updated_at": "2026-12-21T06:58:30+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",

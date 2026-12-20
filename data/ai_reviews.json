@@ -120485,16 +120485,48 @@
       "abstract_sha256": "c13bc8b1e37ba38a673f30a56b37c047a78641176bb7f4e15bd54d222ee1e1d6",
       "reviewed_at": "2026-12-19T06:49:09+09:00",
       "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1038/s41467-026-78739-8": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "artificial intelligence-assisted liquid-based cytology (AI-LBC)"
+      },
+      "review": {
+        "요약 및 설명": "인공지능 보조 액상세포검사(AI-LBC, 액체에 보존한 세포를 인공지능으로 판독하는 검사)와 고위험 인유두종바이러스(HR-HPV) 검사를 조합한 자궁경부암 선별 전략을 비교했습니다. 중국 우한의 지역사회 검진에 참여한 여성 284,002명의 자료로 병변 검출 성능과 질확대경 검사 의뢰 부담을 평가했습니다.",
+        "문제, 그게 왜 문제인지": "두 검사를 결합한 선별 전략을 대규모 인구에서 비교한 근거가 제한적이었습니다. 병변을 잘 찾아내는 것과 추가 검사 의뢰를 줄이는 것 사이의 균형이 검진 전략 선택에 중요합니다.",
+        "해결방안": "가정한 아홉 가지 선별 전략에서 중등도 이상의 자궁경부 상피내종양 검출 성능과 의뢰율을 비교하고, 확진 여부에 따라 평가가 달라지는 검증 편향을 보정했습니다. 단독 검사, 첫 검사 결과에 따른 후속 검사, 두 검사의 병행 전략을 평가했습니다.",
+        "결과": "HR-HPV 단독 검사는 AI-LBC 단독 검사보다 민감도, 즉 병변이 있는 사람을 찾아내는 비율이 높았지만(94.93% 대 83.88%), 의뢰율도 높았습니다(9.05% 대 5.49%). HR-HPV 유전자형 검사 후 AI-LBC를 시행하는 전략은 민감도 92.68%, 의뢰율 3.34%였고, 병행 검사는 민감도 96.37%, 의뢰율 3.70%와 함께 민감도와 특이도를 종합하는 유덴 지수에서 가장 높은 값인 0.932를 보였습니다.",
+        "결과에 대한 해석": "결과는 AI-LBC를 단독 검사뿐 아니라 후속 검사나 병행 검사에 활용할 가능성을 뒷받침합니다. HR-HPV 유전자형 검사가 가능할 때는 검출 성능과 의뢰 부담을 고려해 전략을 선택할 수 있으나, 초록만으로는 다른 지역에서의 재현성이나 장기적인 암 예방 효과를 판단할 수 없습니다."
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108105/",
+      "source_kind": "pubmed",
+      "abstract_sha256": "521c6ea88261546efa7e875eebed444e4f89cdd19744bb750e79cab67776eb3e",
+      "reviewed_at": "2026-12-21T06:31:28+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "33cb378f-e386-5f76-8d4c-a842c915b5a5",
+      "comment_sha256": "9baf990c78279405251ca1ae8a3c629e5531b97d2f565c4681c70ce6979ee7b0",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-20T21:31:31.653Z",
+      "verified_at": "2026-12-21T06:31:32+09:00"
     }
   },
   "last_run": {
-    "at": "2026-12-20T06:30:08+09:00",
+    "at": "2026-12-21T06:30:09+09:00",
     "checked": 445,
     "abstract_successes": 1,
-    "interesting": [],
+    "interesting": [
+      {
+        "doi": "10.1038/s41467-026-78739-8",
+        "title": "Performance of artificial intelligence-assisted cytology and high-risk human papillomavirus testing for cervical cancer screening"
+      }
+    ],
     "not_interesting": 0,
-    "reviews": 0,
-    "verified_published": 0,
+    "reviews": 1,
+    "verified_published": 1,
     "verified_recovered": 0,
     "skipped_comments": 0,
     "failed": [
@@ -120540,7 +120572,7 @@
       },
       {
         "doi": "10.1038/s41563-026-02820-2",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: HTTP 429; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s41565-026-02305-y",
@@ -120549,10 +120581,6 @@
       {
         "doi": "10.1038/s41566-026-02052-5",
         "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1038/s41467-026-78739-8",
-        "reason": "section must have 1 to 3 sentences"
       },
       {
         "doi": "10.1038/s41467-026-79352-5",
@@ -121356,7 +121384,7 @@
       },
       {
         "doi": "10.1039/d6sc06314d",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: <urlopen error _ssl.c:993: The handshake operation timed out>; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1039/d6sc06630e",
@@ -122307,7 +122335,9 @@
       "Nat Commun": {
         "checked": 3,
         "abstract_success": 1,
-        "failed": 3
+        "interesting": 1,
+        "verified_published": 1,
+        "failed": 2
       },
       "Nature Energy": {
         "checked": 19,
@@ -122398,7 +122428,7 @@
         "failed": 1
       }
     },
-    "pending": 445
+    "pending": 444
   },
   "legacy_comment_ids": [
     "0002647f-c2ab-58ea-9021-a90a42808a17",
