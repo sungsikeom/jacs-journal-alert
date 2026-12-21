@@ -1,9 +1,481 @@
 {
   "source": "Nature Communications Research Articles",
-  "collected_at": "2026-12-20T20:07:16.789Z",
+  "collected_at": "2026-12-21T20:04:32.830Z",
   "scope_start": "2026-01-01",
-  "article_count": 12008,
+  "article_count": 12067,
   "articles": [
+    {
+      "doi": "10.1038/s41467-026-81373-z",
+      "title": "Structural and evolutionary insights into FcαμR recognition of polymeric immunoglobulins",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81373-z"
+    },
+    {
+      "doi": "10.1038/s41467-026-81328-4",
+      "title": "Spectral insights into grain boundary self-diffusivity in polycrystals",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81328-4"
+    },
+    {
+      "doi": "10.1038/s41467-026-81318-6",
+      "title": "Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81318-6"
+    },
+    {
+      "doi": "10.1038/s41467-026-81310-0",
+      "title": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81310-0"
+    },
+    {
+      "doi": "10.1038/s41467-026-81293-y",
+      "title": "A disordered region of human poly(A) polymerase plays a key role in the selection of mRNA polyadenylation sites",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81293-y"
+    },
+    {
+      "doi": "10.1038/s41467-026-81288-9",
+      "title": "VIP interneurons control hippocampal place cell remapping through transient disinhibition in novel environments",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81288-9"
+    },
+    {
+      "doi": "10.1038/s41467-026-81283-0",
+      "title": "Protonation-guided design and evaluation of selective PET tracers for light chain cardiac amyloidosis",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81283-0"
+    },
+    {
+      "doi": "10.1038/s41467-026-81273-2",
+      "title": "Health risks of living alone and loneliness vary systematically across 58 nations",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81273-2"
+    },
+    {
+      "doi": "10.1038/s41467-026-81256-3",
+      "title": "An ultrasound-driven biphasic stimulator based on acoustic gratings for biomedical applications",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81256-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-81183-3",
+      "title": "Neural signatures representing threats along the predatory imminence continuum during dynamic predator-prey interaction",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81183-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-81181-5",
+      "title": "Coexpression between gene families improves prediction of stress response across angiosperms",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81181-5"
+    },
+    {
+      "doi": "10.1038/s41467-026-81179-z",
+      "title": "Antibody-mediated human coronavirus HKU1 neutralization by glycan receptor mimicry",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81179-z"
+    },
+    {
+      "doi": "10.1038/s41467-026-81171-7",
+      "title": "Rheb trafficking along the endosome-to-lysosome network mediates Group I mGluR activation of mTORC1 in neuronal dendrites",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-81171-7"
+    },
+    {
+      "doi": "10.1038/s41467-026-80888-9",
+      "title": "Predicting unprecedented hot temperature extreme occurrences up to a year in advance",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80888-9"
+    },
+    {
+      "doi": "10.1038/s41467-026-80880-3",
+      "title": "Thermoregulatory roles of preoptic area histamine H1 receptor-expressing neurons",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80880-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-80849-2",
+      "title": "Synergistic catalysis enables chemoselective asymmetric carbene N–H insertion of functionalized anilines",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80849-2"
+    },
+    {
+      "doi": "10.1038/s41467-026-80840-x",
+      "title": "Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80840-x"
+    },
+    {
+      "doi": "10.1038/s41467-026-80790-4",
+      "title": "Solar-driven arene cleavage with CO2 consumption for wastewater treatment",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80790-4"
+    },
+    {
+      "doi": "10.1038/s41467-026-80789-x",
+      "title": "Phase transformation for spin-coated epitaxial tin perovskite light-emitting diodes",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80789-x"
+    },
+    {
+      "doi": "10.1038/s41467-026-80780-6",
+      "title": "Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80780-6"
+    },
+    {
+      "doi": "10.1038/s41467-026-80735-x",
+      "title": "Genome-wide profiling of RNA 2’-O-methylation in neurons and identification of putative orphan snoRNA targets",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80735-x"
+    },
+    {
+      "doi": "10.1038/s41467-026-80718-y",
+      "title": "Comprehensive analysis of complete Asian wild boar genome provides insight into domestication",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80718-y"
+    },
+    {
+      "doi": "10.1038/s41467-026-80709-z",
+      "title": "Custom-synthesized corannulene supramolecular dimer as a multifunctional interlayer for scalable n-i-p perovskite solar modules",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80709-z"
+    },
+    {
+      "doi": "10.1038/s41467-026-80705-3",
+      "title": "Photon-energy-programmable subnanometric electron birth-site control",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80705-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-80672-9",
+      "title": "Human gaze-based attention during natural reading enhances language model-brain alignment of sentence-level semantic representations",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80672-9"
+    },
+    {
+      "doi": "10.1038/s41467-026-80658-7",
+      "title": "OnSight Pathology as a real time platform agnostic computational pathology companion for histopathology",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80658-7"
+    },
+    {
+      "doi": "10.1038/s41467-026-80642-1",
+      "title": "Decoupling interfacial vibration and acoustothermal mechanisms in heterogeneous ice nucleation on acousto-dynamic surfaces",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80642-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-80615-4",
+      "title": "Reduced global atmospheric microplastic emissions from size-harmonized observations",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80615-4"
+    },
+    {
+      "doi": "10.1038/s41467-026-80589-3",
+      "title": "Versatile mammalian genome editing with an engineered TnpB system for in vivo therapeutic rescue and multiplex gene-edited pigs",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80589-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-80578-6",
+      "title": "Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in Dendrobium plants",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80578-6"
+    },
+    {
+      "doi": "10.1038/s41467-026-80528-2",
+      "title": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80528-2"
+    },
+    {
+      "doi": "10.1038/s41467-026-80518-4",
+      "title": "Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80518-4"
+    },
+    {
+      "doi": "10.1038/s41467-026-80482-z",
+      "title": "Human adaptation to climate change drives increased pathogen spillover risk",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80482-z"
+    },
+    {
+      "doi": "10.1038/s41467-026-80479-8",
+      "title": "Structural basis of RNA polymerase III backtracking, intrinsic RNA cleavage and reactivation",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80479-8"
+    },
+    {
+      "doi": "10.1038/s41467-026-80458-z",
+      "title": "Super-lubrication suppresses interfacial friction-induced Piezo1-mediated cell apoptosis to promote cartilage repair",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80458-z"
+    },
+    {
+      "doi": "10.1038/s41467-026-80428-5",
+      "title": "Maternal MAPK/Erk signaling regulates embryonic dorsal organizer formation in zebrafish",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80428-5"
+    },
+    {
+      "doi": "10.1038/s41467-026-80420-z",
+      "title": "Climate and taxonomic drivers of global forest growth resilience synchrony",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80420-z"
+    },
+    {
+      "doi": "10.1038/s41467-026-80419-6",
+      "title": "Systemic cardiovascular risk links to white matter lesion topography and cognitive outcomes through arterial territory vulnerability",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80419-6"
+    },
+    {
+      "doi": "10.1038/s41467-026-80407-w",
+      "title": "PI(4,5)P2-dependence of GABAA receptor channel function revealed by optogenetic manipulation of a binding site",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80407-w"
+    },
+    {
+      "doi": "10.1038/s41467-026-80393-z",
+      "title": "Effective regulation of Ca2+-dependent resistance to Fusarium crown rot through lipid remodeling in wheat",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80393-z"
+    },
+    {
+      "doi": "10.1038/s41467-026-80381-3",
+      "title": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80381-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-80327-9",
+      "title": "Mechanical loading reveals a latent capacity for synovial joints",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80327-9"
+    },
+    {
+      "doi": "10.1038/s41467-026-80318-w",
+      "title": "Environmental bacteria link green schoolyards to better child well-being and fewer allergy symptoms",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80318-w"
+    },
+    {
+      "doi": "10.1038/s41467-026-80259-4",
+      "title": "Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80259-4"
+    },
+    {
+      "doi": "10.1038/s41467-026-80251-y",
+      "title": "WNT/β-catenin signalling is required for human epiblast morphogenesis and affects metabolic programmes during implantation",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80251-y"
+    },
+    {
+      "doi": "10.1038/s41467-026-80210-7",
+      "title": "Site-selective nanoparticle retrieval through laser-induced localized thermal expansion of elastomer stamps",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80210-7"
+    },
+    {
+      "doi": "10.1038/s41467-026-80195-3",
+      "title": "Heptad repeat refolding orchestrates stepwise S1 shedding during SARS-CoV-2 spike activation",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80195-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-80188-2",
+      "title": "Long-lived photonic quantum memory at a magic magnetic field",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80188-2"
+    },
+    {
+      "doi": "10.1038/s41467-026-80124-4",
+      "title": "Neuronal activation triggers rapid biphasic FMRP-mediated translational control coupling synaptic and nuclear responses",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80124-4"
+    },
+    {
+      "doi": "10.1038/s41467-026-80020-x",
+      "title": "Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-80020-x"
+    },
+    {
+      "doi": "10.1038/s41467-026-79975-8",
+      "title": "The REFLEX system enables in vivo identification of perivascular angiogenic monocytes/macrophages in the heart",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-79975-8"
+    },
+    {
+      "doi": "10.1038/s41467-026-79880-0",
+      "title": "Antigen-resolved remodeling of EBV-specific CD8⁺ T cell immunity in people with multiple sclerosis",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-79880-0"
+    },
+    {
+      "doi": "10.1038/s41467-026-79765-2",
+      "title": "Synchronization in coherently and dissipatively coupled spinor polariton time crystals",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-79765-2"
+    },
+    {
+      "doi": "10.1038/s41467-026-79764-3",
+      "title": "Mechanisms of resistance to an antibiotic targeting bacterial leucyl-tRNA synthetase",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-79764-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-79647-7",
+      "title": "A pesticide assessment-monitoring-feedback approach for safeguarding pollinators",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-79647-7"
+    },
+    {
+      "doi": "10.1038/s41467-026-79616-0",
+      "title": "Evolution of the Antarctic climate-atmospheric CO2 phasing over the past five glacial terminations",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-79616-0"
+    },
+    {
+      "doi": "10.1038/s41467-026-79436-2",
+      "title": "Developing a sensory representation of an artificial body part",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-79436-2"
+    },
+    {
+      "doi": "10.1038/s41467-026-79391-y",
+      "title": "Size and ligand–engineered synthesis unlocks bright infrared luminescence in Yb/Er co-doped perovskite nanocrystals",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-79391-y"
+    },
+    {
+      "doi": "10.1038/s41467-026-77003-3",
+      "title": "East Antarctic δ15N (N2) records temperature and snow accumulation changes across glacial-interglacial cycles",
+      "published_date": "2026-12-21",
+      "article_type": "Article",
+      "research_article": true,
+      "url": "https://doi.org/10.1038/s41467-026-77003-3"
+    },
     {
       "doi": "10.1038/s41467-026-81329-3",
       "title": "Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.",
@@ -107752,11 +108224,11 @@
     "non_article_candidates_held": 2,
     "full_audit_verified": false
   },
-  "official_total": 11973,
+  "official_total": 12032,
   "official_total_year": "2026",
   "collection_mode": "targeted-overlap-recovery",
   "stopped_on_known_doi": false,
-  "research_article_count": 11973,
+  "research_article_count": 12032,
   "official_article_type": "Article",
   "last_full_reconciliation_at": "2026-12-08T09:20:21.212186Z",
   "annual_reconciliation": {
