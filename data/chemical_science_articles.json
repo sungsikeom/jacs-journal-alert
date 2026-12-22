@@ -1,9 +1,99 @@
 {
   "source": "RSC Chemical Science latest articles and issue inventory",
-  "collected_at": "2026-12-20T20:12:04.578Z",
+  "collected_at": "2026-12-22T20:11:56.021Z",
   "scope_start": "2026-01-01",
-  "article_count": 2192,
+  "article_count": 2201,
   "articles": [
+    {
+      "doi": "10.1039/d6sc02509a",
+      "title": "Triphenoxazoles: UV excitable molecular fluorescent dyes with tuneable and large pseudo-Stokes shifts",
+      "published_date": "2026-12-22",
+      "online_published_date": "2026-12-22",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc02509a",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1039/d6sc07364f",
+      "title": "Probing the role of reagent vibrational-overtone excitation in the H + D2 → HD + D reaction",
+      "published_date": "2026-12-22",
+      "online_published_date": "2026-12-22",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07364f",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1039/d6sc07748j",
+      "title": "Boosting Chlorine Evolution Reaction over Reconstructed Conductive Cu-MOFs for Chloride-mediated Cascade 2-chloroethanol Production",
+      "published_date": "2026-12-22",
+      "online_published_date": "2026-12-22",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07748j",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1039/d6sc05715b",
+      "title": "Substrate-independent single-molecule nanopipette profiling of active acetylcholinesterase via an aptamer-constrained DNA tetrahedron",
+      "published_date": "2026-12-21",
+      "online_published_date": "2026-12-21",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc05715b",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1039/d6sc07342e",
+      "title": "State Localization and Selective Charge Filtering Near a Null Point",
+      "published_date": "2026-12-21",
+      "online_published_date": "2026-12-21",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07342e",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1039/d6sc07483a",
+      "title": "Closing the Loop in State-to-State Collision Kinetics",
+      "published_date": "2026-12-21",
+      "online_published_date": "2026-12-21",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07483a",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1039/d6sc07504e",
+      "title": "Deoxygenative Dialkylation of Vinylic Epoxides to Chiral Alkanes by Double SN2'",
+      "published_date": "2026-12-21",
+      "online_published_date": "2026-12-21",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07504e",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1039/d6sc07815j",
+      "title": "Rod-Shaped Au25 Nanoclusters Catalyze Red-Light-Driven [4+1] Annulation of Tertiary Amines with α-Diazo Sulfonium Salts",
+      "published_date": "2026-12-21",
+      "online_published_date": "2026-12-21",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07815j",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1039/d6sc08209b",
+      "title": "Sulfilimine benziodoxolones: stable electrophilic bifunctional reagents for nitrogen incorporation",
+      "published_date": "2026-12-21",
+      "online_published_date": "2026-12-21",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc08209b",
+      "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
     {
       "doi": "10.1039/d6sc06235k",
       "title": "Aluminium-mediated heterocoupling of isocyanide with diverse unsaturated substrates",
@@ -16855,21 +16945,21 @@
     }
   ],
   "last_issue_audit": {
-    "merged_at": "2026-12-20T20:12:04.578Z",
-    "report": "rsc-issue-audit-1797797476558.json",
-    "boundary": "2026-12-19",
+    "merged_at": "2026-12-22T20:11:56.021Z",
+    "report": "rsc-issue-audit-1797970271144.json",
+    "boundary": "2026-12-20",
     "online_date_coverage_certified": false,
     "full_year_coverage_certified": false,
     "before": 2192,
-    "candidates": 0,
+    "candidates": 9,
     "detail_exact": 0,
-    "new_online": 0,
+    "new_online": 9,
     "new_issue": 0,
     "updated_online": 0,
     "updated_issue": 0,
     "unchanged": 0,
     "outside_scope": 0,
     "undated": 0,
-    "after": 2192
+    "after": 2201
   }
 }

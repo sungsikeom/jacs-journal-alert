@@ -1,9 +1,21 @@
 {
   "source": "ACS JCTC Article search results",
-  "collected_at": "2026-12-21T20:07:14.884Z",
+  "collected_at": "2026-12-22T20:08:53.316Z",
   "scope_start": "2026-01-01",
-  "article_count": 1006,
+  "article_count": 1009,
   "articles": [
+    {
+      "doi": "10.1021/acs.jctc.6c01990",
+      "title": "Machine-Learned Interatomic Forces as Inference-Time Physical Guidance for All-Atom Diffusion Peptide Design",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01990"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01198",
+      "title": "High-Performance, High-Angular-Momentum K Engine on Graphics Processing Units",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01198"
+    },
     {
       "doi": "10.1021/acs.jctc.6c02174",
       "title": "Atomic Partition of Chemical Potential from Interacting Quantum Atoms",
@@ -15,6 +27,12 @@
       "title": "DEGAUSS in AMBER: GPU Molecular Dynamics and Alchemical Free-Energy Calculations",
       "published_date": "2026-12-21",
       "url": "https://doi.org/10.1021/acs.jctc.6c02085"
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01780",
+      "title": "CatWalk: Reaction Pathway Generation and Transition State Sampling via Score-Based Diffusion Models",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01780"
     },
     {
       "doi": "10.1021/acs.jctc.6c01718",
