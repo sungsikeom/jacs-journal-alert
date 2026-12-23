@@ -220,6 +220,7 @@ def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,
     comments_by_doi={}
     for c in all_comments:comments_by_doi.setdefault(key(c.get('doi')),[]).append(c)
     ordered=sorted(pending,key=lambda d:(not nature(articles.get(d,{})),pending[d].get('attempts',0),d));checked=0;attempted_failed=set()
+    model_errors=publish_errors=0
     for d in ordered:
         if d not in pending or d in attempted_failed:continue
         if only_doi and d!=key(only_doi):continue
@@ -275,9 +276,17 @@ def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,
                             rows.append({**other_ev,'force_review':always_review(other),'journal':other.get('journal',''),'journal_short':other.get('journal_short','')})
                         except Exception as e:
                             checked+=1;report['checked']+=1;count(articles[future].get('journal_short','unknown'),'checked');failure(future,e);attempted_failed.add(future)
-                results=generate(rows).get('items',[])
-                indexed={key(x.get('doi')):x for x in results if isinstance(x,dict)}
-                if len(results)!=len(rows) or set(indexed)!={x['doi'] for x in rows}:raise ValueError('model batch DOI mismatch')
+                # Repeated transport/schema failures usually indicate systemic
+                # model trouble. Source-specific failures never increment this
+                # counter, and unattempted DOIs are not discarded.
+                try:
+                    results=generate(rows).get('items',[])
+                    indexed={key(x.get('doi')):x for x in results if isinstance(x,dict)}
+                    if len(results)!=len(rows) or set(indexed)!={x['doi'] for x in rows}:raise ValueError('model batch DOI mismatch')
+                except Exception:
+                    model_errors+=1
+                    raise
+                else:model_errors=0
                 for batch_row in rows:
                     future=batch_row['doi']
                     try:items[future]=validate(batch_row,indexed[future]);pending[future]['stage']='generated';save()
@@ -289,10 +298,20 @@ def run(data,limit=0,generate=model,fetch=fetch_abstract,client=None,today=None,
             else:report['not_interesting']+=1;count(j,'not_interesting')
             if not entry.get('review'):finish(d,'classified_not_eligible',interesting=False);continue
             text=comment_text(entry);comment_id=str(uuid.uuid5(uuid.NAMESPACE_URL,'journal-pulse:ai-review:v2:'+client.profile+':'+d));entry.update(comment_id=comment_id,comment_sha256=hashlib.sha256(text.encode()).hexdigest(),publication_status='publishing');pending[d]['stage']='publishing';save()
-            saved,status=client.publish(d,text,comment_id)
+            try:saved,status=client.publish(d,text,comment_id)
+            except Exception:
+                publish_errors+=1
+                raise
+            else:publish_errors=0
             if status=='skipped_existing_comment':entry['publication_status']=status;report['skipped_comments']+=1;count(j,status);finish(d,status,comment_ids=[saved['id']]);continue
             entry.update(publication_status='verified_published',published_at=saved.get('createdAt'),verified_at=now());report[status]+=1;report['reviews']+=1;count(j,status);finish(d,'verified_published',comment_id=comment_id,comment_sha256=entry['comment_sha256']);print(json.dumps({'doi':d,'status':status,'journal':j}),flush=True)
-        except Exception as e:failure(d,e)
+        except Exception as e:
+            failure(d,e)
+            if model_errors>=3 or publish_errors>=3:
+                # Keep all other pending records and cached sources untouched.
+                report['paused_reason']='model_generation_failure' if model_errors>=3 else 'comment_publication_failure'
+                report['failed'].append({'doi':None,'reason':'Three consecutive service failures; circuit breaker paused the queue.'})
+                break
     save();return report
 
 if __name__=='__main__':
@@ -301,4 +320,4 @@ if __name__=='__main__':
     if args.plan:
         original=read(args.data/'review-state.json',{});articles,state=plan(read(args.data/'articles.json',{}),original,dt.datetime.now(SEOUL).date());state=original if args.retry_only else state;print(json.dumps({'baseline_known':len(state['known_dois']),'backlog':[{**articles.get(d,{'doi':d}),**v} for d,v in state['pending'].items()]},ensure_ascii=True));raise SystemExit(0)
     with exclusive_lock(args.data/'.review.lock'):report=run(args.data,args.limit,only_doi=args.doi,prepare_only=args.prepare_only,ignore_backoff=args.retry_now,retry_only=args.retry_only)
-    print(json.dumps(report,ensure_ascii=True));raise SystemExit(2 if any(x['doi'] is None for x in report['failed']) else 0)
+    print(json.dumps(report,ensure_ascii=True));raise SystemExit(3 if report.get('paused_reason')=='model_generation_failure' else (2 if any(x['doi'] is None for x in report['failed']) else 0))

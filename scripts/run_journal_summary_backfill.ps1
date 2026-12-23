@@ -12,6 +12,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path $PSScriptRoot -Parent
 Set-Location $repo
+. (Join-Path $PSScriptRoot 'review_runtime.ps1')
 $env:GIT_TERMINAL_PROMPT = '0'
 $env:PYTHONUTF8 = '1'
 $env:PYTHONUNBUFFERED = '1'
@@ -26,6 +27,7 @@ try {
     Start-Transcript -Path (Join-Path $logDir ('summary-backfill-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log'))
     $transcriptStarted = $true
     $pythonExe = (Get-Command python -CommandType Application -ErrorAction Stop | Select-Object -First 1).Source
+    Initialize-JournalPulseRuntime -RequireCodex -PythonExecutable $pythonExe
     $pythonArgs = @('scripts/journal_summary_backfill.py', '--journal', $Journal,
         '--batch-size', [string]$BatchSize, '--workers', [string]$Workers, '--max-waves', [string]$MaxWaves)
     if ($PrepareSources) { $pythonArgs += '--prepare-sources' }

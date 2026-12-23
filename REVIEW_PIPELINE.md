@@ -343,3 +343,44 @@ On Windows, `tests/python-resolution.test.ps1` exercises both runners' actual
 executable-resolution expressions against multiple Python candidates and a
 missing executable, then runs only the harmless selected `python --version`.
 It does not launch either runner, generate summaries or change scheduled tasks.
+
+## Runtime configuration and recovery
+
+The Windows collector, daily reviewer, and finite summary backfill use
+`scripts/review_runtime.ps1`. It validates the Journal Pulse HTTPS origin and
+main branch first, repairs only missing repository-local Git author settings
+using the existing review bot identity, preserves existing authors and global
+configuration, and checks required executables and GitHub CLI authentication.
+Review runners also test Codex login and the selected Python interpreter.
+A failed preflight stops before new paper processing; it does not reset data.
+Before long collection/review runs a non-mutating Git push dry run checks
+transport access.
+
+After saving a validated checkpoint, publication refreshes main and retries a
+normal push up to three times. Rebase conflicts stop without force-push or
+discarding local work. A collector interrupted after committing an inventory
+replays only commits verified to contain publisher inventory files. Unrelated
+changes are preserved for inspection. The source and DOI validation rules
+remain unchanged.
+
+Test without launching the collector, model, or a remote push:
+
+```powershell
+powershell -NoProfile -File tests/review-runtime.test.ps1
+powershell -NoProfile -File tests/python-resolution.test.ps1
+```
+
+The ordinary review queue now pauses after three consecutive generation or
+comment publication service failures. A model generation outage also skips the
+JCIM generation phase. Per-DOI source failures are still independent; they do
+not trip the service circuit breaker. Pending records and verified checkpoints
+remain available for a future retry.
+
+For a finite Nature Machine Intelligence / Nature Computational Science
+priority backfill, `scripts/run_priority_summary_backfill.ps1` uses the same
+shared review lock, validates the summary JSON before committing, restores
+unfinished waves from checkpoints, and retries publication without overwriting
+unrelated work. A recovery task can safely poll even while a previous worker
+runs: the lock prevents duplicate work. It disables itself on completion or
+after three consecutive recovery failures, leaving the log and private state
+for inspection. Deferred source gaps are not claimed as completed summaries.

@@ -3,6 +3,7 @@ $ErrorActionPreference = 'Stop'
 $repo = Split-Path $PSScriptRoot -Parent
 Set-Location $repo
 . (Join-Path $PSScriptRoot 'review_schedule_policy.ps1')
+. (Join-Path $PSScriptRoot 'review_runtime.ps1')
 $env:GIT_TERMINAL_PROMPT = '0'
 $env:PYTHONUTF8 = '1'
 $logDir = Join-Path $HOME 'journal-pulse-review-logs'
@@ -32,6 +33,7 @@ try {
     Start-Transcript -Path (Join-Path $logDir ('review-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log'))
     $transcriptStarted = $true
     $pythonExe = (Get-Command python -CommandType Application -ErrorAction Stop | Select-Object -First 1).Source
+    Initialize-JournalPulseRuntime -RequireCodex -PythonExecutable $pythonExe
     $markerPath = Join-Path $logDir 'collection-success.json'
     if (!(Test-Path -LiteralPath $markerPath)) { throw 'Successful collection/publication marker missing; waiting for the collector.' }
     $marker = Get-Content -LiteralPath $markerPath -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -48,6 +50,7 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Git fetch failed.' }
     git rebase origin/main
     if ($LASTEXITCODE -ne 0) { git rebase --abort; throw 'Concurrent update conflict; local checkpoint preserved.' }
+    if (!$VerifyOnly) { Assert-JournalPulsePushAccess }
     # Wait for the same official-inventory publication to finish before reviews.
     $deadline = (Get-Date).AddMinutes(20)
     do {
@@ -87,19 +90,19 @@ try {
     $summaryArgs = @('scripts/summarize_articles.py', '--journal', 'JCIM', '--all-existing',
         '--limit', '50', '--checkpoint-dir', 'diagnostics/jcim-summaries')
     if ($VerifyOnly) { $summaryArgs += '--plan' }
-    $previousErrorAction = $ErrorActionPreference
-    try {
-        $ErrorActionPreference = 'Continue'
-        & $pythonExe @summaryArgs 2>&1 | ForEach-Object { Write-Host $_.ToString() }
-        $summaryExit = $LASTEXITCODE
-    } finally { $ErrorActionPreference = $previousErrorAction }
+    $summaryExit = 0
+    if ($reviewExit -eq 3) {
+        Write-Warning 'Model generation circuit breaker open; skipping JCIM model calls until a later run.'
+    } else {
+        $previousErrorAction = $ErrorActionPreference
+        try {
+            $ErrorActionPreference = 'Continue'
+            & $pythonExe @summaryArgs 2>&1 | ForEach-Object { Write-Host $_.ToString() }
+            $summaryExit = $LASTEXITCODE
+        } finally { $ErrorActionPreference = $previousErrorAction }
+    }
     Save-ReviewCheckpoint
-    git fetch origin main
-    if ($LASTEXITCODE -ne 0) { throw 'Fetch before publish failed.' }
-    git rebase origin/main
-    if ($LASTEXITCODE -ne 0) { git rebase --abort; throw 'Publish conflict; checkpoint preserved for retry.' }
-    git -c credential.interactive=never push origin HEAD:main
-    if ($LASTEXITCODE -ne 0) { throw 'Review push failed; local commit retained.' }
+    Publish-JournalPulseCommit
     if ($reviewExit -ne 0) { throw "Review preflight failed (exit $reviewExit); see persistent queue and log." }
     if ($summaryExit -eq 2) { Write-Output 'Some JCIM summaries remain pending; successful summaries were checkpointed and published.' }
     elseif ($summaryExit -ne 0) { throw "JCIM summary processing failed (exit $summaryExit); checkpoint retained." }

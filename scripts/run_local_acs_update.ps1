@@ -17,6 +17,7 @@ $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $LogPath = Join-Path $RepoRoot "diagnostics\official-publisher-update.log"
 Set-Location $RepoRoot
 . (Join-Path $PSScriptRoot 'review_after_collection.ps1')
+. (Join-Path $PSScriptRoot 'review_runtime.ps1')
 foreach ($name in @("ACS_CHROME_PROFILE_DIR", "SCIENCE_CHROME_PROFILE_DIR", "PUBLISHER_CHROME_PROFILE_DIR")) {
     if (-not [Environment]::GetEnvironmentVariable($name)) { [Environment]::SetEnvironmentVariable($name, "Default") }
 }
@@ -96,11 +97,10 @@ try {
     $env:GIT_TERMINAL_PROMPT = "0"
     git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) { throw "Existing staged changes; refusing automatic commit." }
-    gh auth status
-    if ($LASTEXITCODE -ne 0) { throw "GitHub authentication required." }
-    git pull --ff-only
-    if ($LASTEXITCODE -ne 0) { throw "Git pull failed." }
-    $ahead = @(git rev-list '@{upstream}..HEAD')
+    Initialize-JournalPulseRuntime -RequireNode
+    git fetch origin main
+    if ($LASTEXITCODE -ne 0) { throw 'Cannot fetch the publication branch.' }
+    $ahead = @(git rev-list 'origin/main..HEAD')
     if ($LASTEXITCODE -ne 0) { throw 'Cannot check the publication branch.' }
     $publisherPaths = @(Get-JournalPulseSlotInventories -JournalSlot All)
     foreach ($sha in $ahead) {
@@ -110,6 +110,15 @@ try {
         }
     }
 
+    # Only commits whose paths were checked above may be replayed after a
+    # failed previous push. A conflict is preserved; never overwrite inventory.
+    if ($ahead.Count) {
+        Sync-JournalPulseMain
+    } else {
+        git merge --ff-only origin/main
+        if ($LASTEXITCODE -ne 0) { throw 'Collector fast-forward failed; local changes preserved.' }
+    }
+    Assert-JournalPulsePushAccess
     if ($JournalSlot -ne 'Evening') {
         Write-Host "[2/15] JACS"
         Invoke-Collector -Label "JACS" -Script "scripts/receive_acs_collection.mjs"
@@ -179,8 +188,7 @@ try {
     # A previous interrupted or failed push may have left an inventory commit ahead of main.
     # Confirm publication even on a no-change rerun before certifying this slot.
     if ($inventoryDiff -eq 1 -or $ahead.Count) {
-        git -c credential.interactive=never push
-        if ($LASTEXITCODE -ne 0) { throw "Git push failed; local commit retained." }
+        Publish-JournalPulseCommit
     }
     # Keep the slot's full-coverage status truthful, independently of review readiness.
     Set-JournalPulseSlotResult -State $state -JournalSlot $JournalSlot -Success ($Failures.Count -eq 0)

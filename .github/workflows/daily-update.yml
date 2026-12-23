@@ -73,6 +73,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_summarize_notices.py' -v
           python -m unittest discover -s tests -p 'test_abstract_sources.py' -v
           pwsh -NoProfile -File tests/review-schedule.test.ps1
+          pwsh -NoProfile -File tests/review-runtime.test.ps1
           node tests/ai-policy.test.cjs
           node --test tests/data-client.test.cjs
           node --test tests/summary-ui.test.cjs

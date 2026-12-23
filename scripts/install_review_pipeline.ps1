@@ -39,6 +39,9 @@ Set-ScheduledTask -TaskName $taskName -Action $action | Out-Null
 $settings = (Get-ScheduledTask -TaskName $taskName).Settings
 $settings.StartWhenAvailable = $true
 $settings.ExecutionTimeLimit = 'PT4H'
+# Bounded retry for configuration/transport outages, not overlapping work.
+$settings.RestartCount = 2
+$settings.RestartInterval = 'PT15M'
 Set-ScheduledTask -TaskName $taskName -Settings $settings | Out-Null
 $cache = Join-Path (Split-Path $PSScriptRoot -Parent) 'data\abstract_cache.json'
 $targetCache = Join-Path $ReviewRepo 'data\abstract_cache.json'

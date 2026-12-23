@@ -62,6 +62,28 @@ class Reviews(unittest.TestCase):
         report=r.run(self.p,generate=generate,fetch=blocked,client=self.server.client(),today=dt.date(2026,12,8))
         self.assertEqual(report['pending'],1);self.assertEqual(self.server.posts,0)
         self.assertEqual(self.run_pipeline()['verified_published'],1)
+    def test_repeated_model_failure_pauses_queue_preserving_pending(self):
+        self.inventory([article(f'10.1021/test{i}') for i in range(12)])
+        calls=[]
+        def unavailable(rows):
+            calls.append(len(rows));raise RuntimeError('model transport unavailable')
+        report=r.run(self.p,generate=unavailable,fetch=evidence,client=self.server.client(),today=dt.date(2026,12,8))
+        self.assertEqual(len(calls),3)
+        self.assertEqual(report['paused_reason'],'model_generation_failure')
+        self.assertEqual(report['pending'],12)
+        self.assertEqual(self.server.posts,0)
+        self.assertTrue(any(x['doi'] is None for x in report['failed']))
+    def test_repeated_publication_failure_pauses_queue_preserving_pending(self):
+        self.inventory([article(f'10.1021/test{i}') for i in range(12)])
+        client=self.server.client()
+        attempts=[]
+        def unavailable(*args):
+            attempts.append(1);raise RuntimeError('comment service unavailable')
+        client.publish=unavailable
+        report=r.run(self.p,generate=generate,fetch=evidence,client=client,today=dt.date(2026,12,8))
+        self.assertEqual(len(attempts),3)
+        self.assertEqual(report['paused_reason'],'comment_publication_failure')
+        self.assertEqual(report['pending'],12)
     def test_interrupted_generated_state_recovers(self):
         self.inventory([article()]);self.run_pipeline(prepare_only=True)
         state=r.read(self.p/'review-state.json',{});self.assertEqual(state['pending']['10.1021/example']['stage'],'abstract_verified')
