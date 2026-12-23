@@ -20914,9 +20914,484 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1038/s43588-026-01021-w": {
+      "title": "Cross-task, explainable and real-time decoding of human emotion states by integrating gray and white matter intracranial neural activity",
+      "review": {
+        "요약 및 설명": "뇌 안에서 기록한 전기 신호로 감정의 긍정·부정 정도인 정서가와 활성 정도인 각성을 추정했습니다. 회백질과 백질 신호를 통합한 개인별 딥러닝 모델을 개발했습니다.",
+        "문제, 그게 왜 문제인지": "기존 감정 해독은 상황이 바뀌어도 유지되는 성능, 신경학적 설명, 실시간 작동을 함께 확보하기 어려워 실제 활용에 한계가 있었습니다.",
+        "해결방안": "18명의 서로 다른 감정 유발 과제에서 두개강내 뇌전도와 자기평가 점수를 함께 수집했습니다. 개인별 모델로 연속적인 감정 상태를 추정하고 과제 간 일반화와 실시간 작동을 평가했습니다.",
+        "결과": "회백질·백질 통합으로 성능이 개선됐으며, 기존 뇌전도 기반 해독보다 우수하고 과제 간 일반화도 나타났습니다. 감정 부호화에 관여하는 중변연계·시상·피질 하위망을 확인했고, 새로운 참여자에서도 실시간 해독을 구현했습니다.",
+        "결과에 대한 해석": "감정에 반응하는 뇌·컴퓨터 인터페이스와 치료 시스템으로의 발전 가능성을 보여줍니다. 초록에는 구체적인 정확도나 치료 효과 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01021-w&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "8a791adf950947f998b9bcd42cfdfd79e1365fc395ab3ad28d2542fca463f325",
+      "verified_at": "2026-12-23T23:11:10.294325+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:11:59+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01025-6": {
+      "title": "Generative model for information metamaterial design",
+      "review": {
+        "요약 및 설명": "전자기파 제어와 정보 처리를 연결하는 디지털 구조인 정보 메타물질을 생성 모델로 설계했습니다. 다양한 전자기 기능에 공통으로 활용할 설계 지식을 학습했습니다.",
+        "문제, 그게 왜 문제인지": "기본 구조 단위인 메타원자와 배열의 조합이 방대하고, 기존 방법은 특정 과제나 비트 해상도에 맞춰져 다른 설계로 확장하기 어려웠습니다.",
+        "해결방안": "잡음 제거 과정을 학습하는 확산 모델에 기능별 경량 보정 모듈을 결합했습니다. 원하는 응답의 메타원자와 빔 조향·근거리 집속·홀로그래피용 비균일 배열을 생성했습니다.",
+        "결과": "수치 모사와 실험으로 메타원자 및 1-bit·3-bit 배열의 성능을 검증했습니다. 홀로그래피에서는 Gerchberg-Saxton 알고리즘 수준의 재현도를 유지하면서 실행 시간을 세 자릿수 규모 이상 줄였습니다.",
+        "결과에 대한 해석": "공통 모델을 여러 기능에 전이해 설계를 확장할 가능성을 보여줍니다. 초록에는 개별 성능 수치와 계산 환경이 없어 속도 향상의 적용 범위를 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01025-6&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "941c880a44f00846760c055836389f068be034f6ec01afe72a9897dd43ffc9c2",
+      "verified_at": "2026-12-23T23:11:12.407067+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:11:59+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01019-4": {
+      "title": "UniFFBench: evaluating universal machine learning force fields against experimental measurements",
+      "review": {
+        "요약 및 설명": "원자 사이의 힘과 에너지를 예측하는 범용 기계학습 힘장을 실험값과 비교하는 UniFFBench를 제안했습니다. 계산 벤치마크 성능이 실제 물질에서도 유지되는지 평가했습니다.",
+        "문제, 그게 왜 문제인지": "기존 평가는 계산 자료 중심이어서 실제 물질의 복잡성과 극한 조건에서 발생하는 오차를 충분히 드러내지 못할 수 있었습니다.",
+        "해결방안": "85개 원소에 걸친 1,500+ 광물계를 포함하는 MinX 자료와 실험 기준값을 사용했습니다. 원자 자리가 일부만 채워진 구조와 무질서 구조까지 포함해 최신 힘장 여섯 가지를 비교했습니다.",
+        "결과": "계산 벤치마크에서 우수한 모델도 실험적 복잡성에서는 실패했고, 최상위 모델의 밀도 오차도 실용 기준을 넘었습니다. 모사 안정성과 기계적 물성 정확도는 일치하지 않았으며, 오차는 모델링 방법보다 학습 자료의 구성과 연관됐습니다.",
+        "결과에 대한 해석": "안정적으로 계산된다는 사실만으로 물성 예측의 신뢰성을 보장하기 어렵습니다. 초록에는 구체적인 오차와 실용 기준값이 없어 실패 정도를 정량 비교할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01019-4&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "1f2b7922c1b490a1de67630a7d9194f9cfbcdb3324cff966ab00c8699795d438",
+      "verified_at": "2026-12-23T23:11:14.692256+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:11:59+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01010-z": {
+      "title": "Understanding language model scaling for protein fitness prediction",
+      "review": {
+        "요약 및 설명": "단백질 서열을 학습하는 언어 모델에서 규모 증가가 적합도 예측을 악화시키는 이유를 분석했습니다. 적합도는 변이가 단백질의 기능 등에 미치는 영향을 나타내며, 모델은 이를 서열의 그럴듯함인 서열 우도로 추정합니다.",
+        "문제, 그게 왜 문제인지": "모델이 클수록 좋다는 기대와 달리 일정 규모 이후 예측력이 떨어져, 변이 평가와 단백질 설계에서 모델 선택이 어려웠습니다.",
+        "해결방안": "모델 크기·학습 자료·확률적 요소가 서열 우도에 주는 편향과, 그 우도가 진화적으로 관련된 단백질의 패턴에 부합하는지를 분석했습니다.",
+        "결과": "대부분의 단백질에서는 중간 수준의 서열 우도에서 예측이 가장 좋았습니다. 원래 서열의 우도가 극단적이면 거의 모든 변이의 우도도 일률적으로 낮거나 높아졌고, 큰 모델은 우도를 높여 성능을 저하시킬 수 있었습니다.",
+        "결과에 대한 해석": "모델 규모보다 서열 우도와 진화 패턴의 정합성이 중요함을 시사합니다. 초록에는 구체적인 규모 경계나 성능 수치가 없어 보편적인 선택 기준을 정할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01010-z&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "02173be55d55b80edac6c403a8339ea7cafc5647cc5755d3cd1405549737e313",
+      "verified_at": "2026-12-23T23:11:17.008705+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:11:59+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01008-7": {
+      "title": "Empowering neural network-based quantum Monte Carlo with local pseudopotentials",
+      "review": {
+        "요약 및 설명": "신경망과 확률적 표본 추출로 다체 양자계를 계산하는 신경망 기반 양자 몬테카를로의 효율을 개선했습니다. 핵심 전자의 효과를 유효 퍼텐셜로 대신하는 국소 유사퍼텐셜을 도입했습니다.",
+        "문제, 그게 왜 문제인지": "기존 방법은 계산 부담이 커 주로 작은 계에 적용됐습니다. 널리 쓰이는 준국소 유사퍼텐셜도 비용이 큰 적분 항을 요구해 확장에 제약이 있었습니다.",
+        "해결방안": "국소 유사퍼텐셜로 신경망이 직접 다루는 전자 수를 줄이고, 준국소 방식의 고비용 적분 항을 피했습니다.",
+        "결과": "복잡한 계에서 모든 전자를 직접 다룬 계산보다 상대 에너지 정확도가 좋아졌고, 준국소 방식보다 효율적이었습니다. Fe4S4(SCH3)4 철·황 클러스터처럼 크고 까다로운 계도 신뢰성 있게 계산했습니다.",
+        "결과에 대한 해석": "기본 물리 법칙에서 출발하는 제일원리 계산의 적용 범위를 넓힌 결과입니다. 초록에는 속도 향상과 오차의 수치, 정확도 개선의 상세 원리가 제시되지 않아 그 범위를 정량 평가하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01008-7&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "51226a71278ef5931b88e8f7668119f2597dd30d41a5c88ebeda3015208af4f9",
+      "verified_at": "2026-12-23T23:11:19.441840+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:11:59+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01020-x": {
+      "title": "Integrating cytological images and spatial transcriptomics for cell segmentation with DISSECT",
+      "review": {
+        "요약 및 설명": "DISSECT는 세포 영상과 공간 전사체, 즉 위치별 유전자 발현 정보를 결합하여 개별 세포의 경계를 구분하는 모델입니다.",
+        "문제, 그게 왜 문제인지": "세포 형태와 조직 처리·염색법이 달라지면 기존 알고리즘의 정확도와 다른 표본에 대한 적용성이 낮아져 세포별 전사체 재구성이 어려워집니다.",
+        "해결방안": "사전학습된 생성 모델로 여러 크기의 영상 특징에서 잡음을 줄이고 개별 세포를 검출합니다. 영상과 전사체에서 얻은 변화 방향 정보를 이용해 세포 경계를 보정합니다.",
+        "결과": "여러 데이터셋에서 기존 도구들보다 평균 정밀도 지표가 높았습니다. 항 PD-1 치료 전후의 위선암 표본 세 쌍에도 적용했습니다.",
+        "결과에 대한 해석": "세포 경계 추정과 후속 공간 생물학 해석에 유용함을 보여줍니다. 초록에는 개선 폭이나 치료 반응에 관한 구체적 생물학적 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01020-x&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "7f9455645a219c3a61769597efb795002e20c7872e7cb2b4d28521e1f27678e6",
+      "verified_at": "2026-12-23T23:12:02.636159+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:12:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01015-8": {
+      "title": "Ultrafast and ultralarge distance-based phylogenetics using DIPPER",
+      "review": {
+        "요약 및 설명": "DIPPER는 서열 사이의 거리를 이용해 진화적 관계를 나타내는 계통수를 그래픽 처리 장치인 GPU에서 재구성하는 도구입니다.",
+        "문제, 그게 왜 문제인지": "기존 알고리즘은 자료가 늘면 실행 시간은 세제곱, 메모리는 제곱에 비례해 증가하므로 대규모 서열 분석에 부담이 큽니다.",
+        "해결방안": "문제를 나누어 푸는 분할 정복, 배치 전략, 필요할 때 거리를 계산하는 방식을 결합했습니다. 이를 통해 전체 시간·메모리 복잡도를 줄이고 GPU 메모리 사용량을 분류군 수와 무관하게 유지합니다.",
+        "결과": "모의·실제 자료에서 기존 방법보다 속도와 메모리 효율이 우수했습니다. 단일 NVIDIA RTX A6000 GPU에서 10 million개 서열을 7 h 미만에 재구성했습니다.",
+        "결과에 대한 해석": "대규모 계통수 재구성의 계산 부담을 줄인 결과입니다. 초록에는 정확도의 구체적 비교 수치가 없어 정확도 유지 수준은 정량적으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01015-8&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "27446bd2d53bb4cb7c313ca0936b60d8d5ad49d31069a806f3c2512916e259a9",
+      "verified_at": "2026-12-23T23:12:04.928038+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:12:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01009-6": {
+      "title": "NEP89: universal neuroevolution potential for inorganic and organic materials across 89 elements",
+      "review": {
+        "요약 및 설명": "NEP89는 원자 사이의 상호작용을 학습하는 범용 원자간 퍼텐셜 모델로, 무기·유기 물질의 89개 원소를 다룹니다.",
+        "문제, 그게 왜 문제인지": "기존 학습 모델은 특정 물질에 국한되거나 계산 비용이 커서 다양한 물질의 대규모 원자 시뮬레이션에 제약이 있었습니다.",
+        "해결방안": "원자 환경을 수치화한 특징 공간에서 자료를 선별하고 여러 데이터셋을 반복적으로 보완해 학습 자료를 구성했습니다. 사용자별 용도에 맞춘 추가 학습도 지원합니다.",
+        "결과": "대표 범용 모델들과 경쟁력 있는 정확도를 보이면서 계산 효율은 세∼네 자릿수 규모로 높았습니다. 복합 합금 압축, 이온 확산, 연소, 단백질·리간드 동역학 등에 적용했습니다.",
+        "결과에 대한 해석": "다양한 물질의 큰 규모 시뮬레이션을 수행할 가능성을 넓힙니다. 초록에는 물성별 오차나 적용 범위 밖에서의 신뢰도 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01009-6&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "4d22522e31fe08d03d38c0d45bb70b4022038b390bc6e5a43dd670b65ff1810d",
+      "verified_at": "2026-12-23T23:12:07.402456+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:12:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01012-x": {
+      "title": "Computing inspired by the brain: a journey from algorithms to organoids",
+      "review": {
+        "요약 및 설명": "뇌에서 영감을 받은 계산의 발전을 살펴보는 논의입니다. 오가노이드 지능은 실험실에서 배양한 뇌 세포 구조를 계산의 기반으로 사용하는 접근입니다.",
+        "문제, 그게 왜 문제인지": "전통적 컴퓨터는 뇌의 유연성, 병렬 처리, 에너지 효율을 재현하는 데 한계가 있어 새로운 계산 방식이 모색되고 있습니다.",
+        "해결방안": "기호 논리와 인공신경망에서 뇌 신호 전달을 모사하는 뉴로모픽 처리 장치, 살아 있는 신경 구조를 결합한 컴퓨터까지 발전 과정을 검토합니다.",
+        "결과": "오가노이드 지능의 잠재력과 기술적·생물학적·윤리적 과제를 논의합니다. 초록에는 새로운 실험이나 정량적 성능 비교가 제시되지 않았습니다.",
+        "결과에 대한 해석": "향후 연구 방향을 이해하는 데 의미가 있습니다. 초록만으로 오가노이드 기반 계산의 실용성이나 기존 컴퓨터 대비 우위를 입증했다고 볼 수는 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01012-x&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "87b4051ac4c1cae488309f6fb53523647bbd0dc05e0229b4133a2f263cda1843",
+      "verified_at": "2026-12-23T23:12:10.075945+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:12:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01006-9": {
+      "title": "Systematic bottom-up coarse-graining of hydrated excess proton transport across scales",
+      "review": {
+        "요약 및 설명": "HUMID는 물에 둘러싸인 양성자의 이동을 더 큰 시공간 규모에서 연구하는 조대화 모델로, 미시적 자유도를 줄여 구조와 운동을 표현합니다.",
+        "문제, 그게 왜 문제인지": "양성자가 물 분자 사이를 이동하는 그로트후스 과정에서는 결합이 재배열됩니다. 이 반응성을 반영하면서 양자 수준과 중간 규모의 운동을 연결하기가 어렵습니다.",
+        "해결방안": "미시적 정보에서 모델을 구성하고, 양자역학에서 도출한 내부 상태를 조대화 단위에 도입했습니다. 이를 통해 하이드로늄 양이온의 구조적 상관관계와 운동을 표현합니다.",
+        "결과": "확산과 하이드로늄의 시간 상관함수, 즉 시간에 따른 상태의 연관성을 정확히 재현하면서 계산 속도를 세 자릿수 규모로 높였습니다.",
+        "결과에 대한 해석": "양성자 이동이 지배하는 중간 규모 현상 연구와 반응성 조대화 모델 설계에 기여합니다. 초록에는 다른 반응계에 대한 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01006-9&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "ecab9ead6fae7d2bdbd2dc6ed71153b7bfda4e266425c6dd4cd5c4926aa1da77",
+      "verified_at": "2026-12-23T23:12:12.346333+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:12:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00999-7": {
+      "title": "Gaining biological insights through supervised data visualization",
+      "review": {
+        "요약 및 설명": "복잡한 생물학 데이터를 적은 좌표로 표현하는 차원 축소 시각화 방법인 RF-PHATE를 제안합니다. 전문가가 제공한 정답이나 주석을 학습에 활용해 분석 목적과 관련된 구조를 드러냅니다.",
+        "문제, 그게 왜 문제인지": "기존 비지도 시각화는 데이터에서 지배적인 구조를 보여주지만, 이것이 연구 목적이나 전문가 주석과 일치하지 않을 수 있습니다. 기존 지도학습 변형도 이러한 불일치를 부분적으로만 해결해 생물학적 해석을 어렵게 합니다.",
+        "해결방안": "여러 결정나무를 결합하는 랜덤 포리스트로 특징과 정답 사이의 관계를 학습하고, 이를 저차원 좌표로 변환합니다. 관련 없는 변동을 억제하며, 범주를 예측하는 분류와 연속값을 예측하는 회귀에 모두 적용합니다.",
+        "결과": "다발성경화증 종단 자료, 항산화 효과의 라만 분광 측정, COVID-19 환자 결과, 관측값 누락을 모사한 RNA 시퀀싱 자료에 적용했습니다. 초록은 해석 가능성 향상, 잡음 처리, 의미 있는 생물학적 구조의 확인을 보고하지만 정량적 비교값은 제시하지 않습니다.",
+        "결과에 대한 해석": "전문가 지식을 반영한 시각화가 분석 목적에 맞는 데이터 탐색을 도울 가능성을 보여줍니다. 다만 초록만으로는 기존 방법 대비 개선 폭이나 다른 자료에서의 일반화 성능을 평가할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00999-7&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "b8729e6dcce47594f3899338ba7c45e37c18a409ed152b9db943003db57054ec",
+      "verified_at": "2026-12-23T23:12:51.757349+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:13:57+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00991-1": {
+      "title": "The Quantum Optimization Benchmarking Library",
+      "review": {
+        "요약 및 설명": "양자 최적화 방법을 체계적이고 공정하게 비교하기 위한 벤치마크 라이브러리를 제시합니다. 벤치마크는 알고리즘 성능을 공통 문제와 기준으로 평가하는 체계이며, 여기서는 고전 계산보다 유리한 양자 우위의 진전을 추적하는 데 목적이 있습니다.",
+        "문제, 그게 왜 문제인지": "조합 최적화에서 양자 알고리즘의 진전을 확인하려면 서로 비교 가능한 실증 평가가 필요합니다. 문제와 보고 방식이 통일되지 않으면 성능 차이가 알고리즘 자체에서 비롯되는지 판단하기 어렵습니다.",
+        "해결방안": "고전적 방법으로 해결하기 어려운 열 가지 문제군을 특정 계산 모델에 종속되지 않게 구성했습니다. 개별 문제와 해의 기록을 공개 저장소에 제공하고, 최신 고전 솔버의 결과와 일부 문제에 대한 양자 솔버의 기준 결과를 함께 제시합니다.",
+        "결과": "문제군에 따라 어려워지는 규모는 결정변수 100개 미만부터 최대 100,000개 정도까지 다양합니다. 모든 문제군에 걸친 최신 솔버 결과를 참조하고, 선택한 문제에서 표준화된 양자 벤치마크 보고 사례를 보여줍니다.",
+        "결과에 대한 해석": "다양한 하드웨어의 고전·양자 알고리즘을 공통 문제로 비교할 기반을 제공합니다. 초록은 양자 우위 달성을 입증하는 구체적인 성능 비교 수치를 보고하지 않으므로, 평가 기반의 제공과 실제 우위 입증을 구분해야 합니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00991-1&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "92547551faee84286feafdb5e9ea3d7798416fc2cbc4ff5f523cd94ee4faab84",
+      "verified_at": "2026-12-23T23:12:54.384537+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:13:57+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01007-8": {
+      "title": "Evidence of scaling advantage on an NP-complete problem with enhanced quantum solvers",
+      "review": {
+        "요약 및 설명": "잡음이 있는 현재의 양자 장치에서, 문제 규모가 커질 때 필요한 자원이 고전적 방법보다 느리게 증가하는 ‘규모 확장 우위’를 조사합니다. 대상으로 삼은 문제는 각 조건의 세 불리언 변수 중 하나만 참이어야 하는 만족 가능성 문제입니다.",
+        "문제, 그게 왜 문제인지": "고전적으로 어려운 최적화 문제에 양자 알고리즘을 직접 적용해도 이러한 우위는 아직 입증되지 않았다고 초록은 설명합니다. 복잡도에 대한 증명이 없는 상황에서는 규모에 따른 자원 증가 양상이 양자 우위를 판단하는 주요 지표가 됩니다.",
+        "해결방안": "탐색 공간을 줄여 양자 정보 단위인 큐비트의 요구량과 시간 복잡도를 낮추는 전략을 사용했습니다. 이를 양자 근사 최적화 알고리즘과, 상태를 서서히 변화시키는 양자 단열 알고리즘 기반 솔버에 적용하고 수치 연구와 장치 실험으로 평가했습니다.",
+        "결과": "최대 70개 변수의 수치 연구에서 개선된 양자 솔버가 최신 고전 솔버보다 우수했다고 보고합니다. 양자 단열 알고리즘 기반 솔버는 하한 참조로 사용되면서 규모 확장 우위를 유지했으며, 13큐비트 초전도 프로세서 실험에서도 예측한 개선을 확인했습니다.",
+        "결과에 대한 해석": "저자들은 이를 해당 문제에서 양자 가속을 뒷받침하는 경험적 증거로 해석합니다. 다만 수치 연구와 제한된 장치 실험의 결과이며, 초록에는 일반적인 복잡도 증명이나 더 큰 규모에서의 검증 결과가 제시되지 않습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01007-8&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "2abc24245336291e16b574577e91d4631c626164a523820cf4aa1bafb4c9acc6",
+      "verified_at": "2026-12-23T23:12:56.587477+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:13:57+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01002-z": {
+      "title": "Leveraging longitudinal data to boost statistical power for gene–environment interaction analysis",
+      "review": {
+        "요약 및 설명": "유전적 효과가 환경에 따라 달라지는 유전자–환경 상호작용을 반복 측정 자료에서 분석하는 SAGELD를 제안합니다. 시간에 걸쳐 수집한 종단 자료를 활용해 실제 상호작용을 찾아내는 통계적 검정력을 높이는 것이 목적입니다.",
+        "문제, 그게 왜 문제인지": "기존 방법은 주로 한 시점의 단면 자료를 대상으로 설계되어 종단 자료를 충분히 활용하지 못합니다. 대규모 자료에서는 참여자 사이의 유전적 연관성도 고려해야 하므로 정확성과 계산 효율을 함께 확보해야 합니다.",
+        "해결방안": "행렬 투영으로 검정통계량을 구성하고, 표본 간 유전적 연관성을 효율적으로 보정하는 SPA GRM 체계를 사용합니다. 광범위한 모의실험과 UK Biobank 자료 분석으로 성능을 평가했습니다.",
+        "결과": "기존 방법 대비 10배에서 10,000배의 속도 향상과 단면 분석보다 높은 검정력을 보고합니다. 종단 일차의료 자료와 단면 평가 자료를 통합한 분석에서 유전적 요인과 연령의 상호작용 관련 유전체 위치 74개, 비만도와의 상호작용 관련 위치 5개를 확인했습니다.",
+        "결과에 대한 해석": "반복 측정을 활용하면서 유전적 연관성을 보정하면 대규모 상호작용 분석의 효율과 발견력을 높일 수 있음을 보여줍니다. 초록만으로는 발견된 연관성의 인과성이나 다른 집단에서의 재현성을 판단할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01002-z&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "0267f48209eefd50b87a29bc89013a80be38ecdf231199ea702d0da356342fc3",
+      "verified_at": "2026-12-23T23:12:59.105367+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:13:57+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01003-y": {
+      "title": "Transferable human mobility network reconstruction with neuroGravity",
+      "review": {
+        "요약 및 설명": "물리적 지식을 반영한 딥러닝 모델 neuroGravity로 지역 간 사람들의 이동량을 재구성합니다. 적은 관측 자료로 학습하고 관측하지 않은 도시에도 적용해 이동 자료 부족을 완화하는 것이 목적입니다.",
+        "문제, 그게 왜 문제인지": "자원이 부족한 지역에서는 포괄적인 통행 조사가 없어 도시계획과 공중보건에 필요한 이동망을 파악하기 어렵습니다. 다른 도시에서 학습한 모델이 얼마나 잘 적용되는지를 판단하는 것도 중요합니다.",
+        "해결방안": "도시 시설과 인구 분포를 활용해 이동량과 지역의 특징을 학습합니다. 소득 수준별 거주 공간이 분리되는 정도인 공간적 소득 분리를 지표로 만들고, 이를 다른 도시에 대한 모델 적용 성능을 예측하는 데 사용했습니다.",
+        "결과": "학습된 지역 표현은 사회경제적 상태 및 거주 적합성과 강한 상관관계를 보였습니다. 학습 도시와 대상 도시의 소득 분리 수준이 비슷할 때 이동망 재구성이 가장 신뢰할 만했으며, 전 세계 1,200개가 넘는 도시의 이동량 대리 자료를 생성했습니다.",
+        "결과에 대한 해석": "공개 자료로 조사 비용이 큰 지역 특성과 이동 흐름을 추정할 가능성을 보여줍니다. 생성된 값은 실제 관측을 대신하는 추정 자료이며, 초록에는 정량적 오차나 도시별 검증 결과가 없어 개별 지역의 정확성을 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01003-y&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "ff0cddacc5fca8beccc05d10f75509a0c5b91731295982796c9c06ac8e59b2bc",
+      "verified_at": "2026-12-23T23:13:01.709500+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:13:57+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00995-x": {
+      "title": "MetaSTAARlite: an all-in-one tool for biobank-scale whole-genome sequencing meta-analysis",
+      "review": {
+        "요약 및 설명": "MetaSTAARlite는 여러 바이오뱅크의 요약 통계로 드문 유전변이와 복합 형질의 연관성을 통합 분석하는 도구입니다.",
+        "문제, 그게 왜 문제인지": "개인별 자료를 모으는 통합 분석은 데이터 공유 제한 때문에 여러 바이오뱅크에 적용하기 어렵습니다.",
+        "해결방안": "유전자 기능 정보를 반영해 단백질 암호화 영역과 비암호화 영역을 분석하며, 개인별 자료 대신 요약 통계를 사용합니다.",
+        "결과": "UK Biobank와 All of Us 자료에서 계산 시간·메모리·저장 공간 요구량이 표본 수에 비례했고, 개인별 자료 통합 분석과 결과가 매우 잘 일치했습니다.",
+        "결과에 대한 해석": "자료 공유 제약 아래 대규모 협력 분석을 지원하는 결과입니다. 초록에는 구체적인 자원 사용량과 일치도 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00995-x&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "0196068d8dc6177ec8c66375850c19c8acaef3809917cf4b32c42d1af7adc215",
+      "verified_at": "2026-12-23T23:14:00.898059+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:14:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00996-w": {
+      "title": "The Open Materials 2024 (OMat24) inorganic materials dataset and models",
+      "review": {
+        "요약 및 설명": "OMat24는 무기재료의 성질 예측을 위한 공개 계산 데이터셋이며, 이를 학습한 원자 간 상호작용 예측 모델도 제시합니다.",
+        "문제, 그게 왜 문제인지": "공개·재현 가능한 데이터와 모델이 비공개 모델에 뒤처졌고, 다양성이 부족한 학습 자료는 에너지·힘 등을 과소평가하는 편향을 낳았습니다.",
+        "해결방안": "전자 밀도로 물질의 성질을 계산하는 밀도범함수이론 자료를 다양한 화학 조성·재료·배치에서 구축해 모델을 학습했습니다.",
+        "결과": "Matbench-Discovery에서 기존 모델을 앞서며 안정성 분류의 종합 지표인 F1 점수가 0.9를 넘고, 형성 에너지 정확도는 원자당 약 20 meV였습니다. 열전도도와 포논, 즉 결정의 집단 진동 예측도 정확했고 기존 과소평가 편향을 교정했습니다.",
+        "결과에 대한 해석": "자료의 다양성과 공개성이 재료 예측 개선에 기여함을 보여줍니다. 초록에는 개별 재료군의 오차나 실험 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00996-w&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "ff5f9e1dae3e8f1f7dbe4cdad76761c549887d6a56d21b3e609bb19f142e1694",
+      "verified_at": "2026-12-23T23:14:03.304322+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:14:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00998-8": {
+      "title": "FLOWR: flow matching for structure-aware de novo, interaction- and fragment-based ligand generation",
+      "review": {
+        "요약 및 설명": "FLOWR는 단백질 결합 부위에 맞는 리간드, 즉 결합 분자의 입체 구조를 생성·최적화하는 틀입니다.",
+        "문제, 그게 왜 문제인지": "기존 데이터의 품질 문제와 생성 구조의 타당성·배치·상호작용 재현은 구조 기반 약물 설계의 신뢰성에 영향을 줍니다.",
+        "해결방안": "분포 사이의 변환을 학습하는 흐름 정합과 회전 등에 일관되게 대응하는 최적 수송을 결합하고, 결합 부위 정보를 반영했습니다. 품질을 정리한 공동결정 구조 데이터셋 SPINDR도 제시했습니다.",
+        "결과": "기존 확산·흐름 기반 방법보다 구조 타당성 검사, 배치 정확도, 상호작용 복원이 우수했고 추론은 최대 70배 빨랐습니다. FLOWR.MULTI는 재학습이나 재표집 없이 지정한 상호작용과 부분 구조를 따르는 분자를 생성했습니다.",
+        "결과에 대한 해석": "계산상 분자 설계의 속도와 신뢰성 개선을 뒷받침합니다. 초록에는 실제 약물의 효력·효능이나 실험 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-00998-8",
+      "source_kind": "crossref",
+      "abstract_sha256": "1fc90297188b411fecbc91093c7f22b54adf43ef0cfe13129fc9a23be75e497f",
+      "verified_at": "2026-12-23T23:14:04.561139+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:14:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00985-z": {
+      "title": "AI and the democratization of knowledge work",
+      "review": {
+        "요약 및 설명": "텍스트 등 콘텐츠를 만드는 생성형 인공지능이 전문 지식을 활용하는 지식 노동의 기회를 얼마나 넓히는지 논의합니다.",
+        "문제, 그게 왜 문제인지": "기존 실증 연구는 업무용 사용이 복잡한 지식 과업에 집중됨을 보였지만, 누가 사용하고 혜택을 얻는지는 여전히 불명확합니다. 따라서 사용 확대만으로 기회의 평등을 판단하기 어렵습니다.",
+        "해결방안": "지식 노동의 기회 확대 정도를 검토하고 사회적·지역적 격차에 대응할 기술적·사회적 개입을 설명합니다.",
+        "결과": "초록에는 개입의 구체적 내용, 효과 크기 또는 격차 감소를 입증한 결과가 제시되지 않았습니다.",
+        "결과에 대한 해석": "사용자와 수혜자의 분포를 함께 살펴야 한다는 논점을 제공합니다. 초록만으로는 제안된 개입의 효과를 평가할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00985-z&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "bdd0d77b706e2bc88163156617ab4bba1f90ad4ed5b8a80655c3275a21ebe0a0",
+      "verified_at": "2026-12-23T23:14:06.967929+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:14:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00988-w": {
+      "title": "HELIX: a scalable model for predicting context-dependent regulation of RNA splicing and isoform usage",
+      "review": {
+        "요약 및 설명": "HELIX는 RNA에서 구간을 선택적으로 이어 붙이는 대체 스플라이싱과 그 결과 생기는 전사체 형태인 아이소폼의 사용량을 예측합니다.",
+        "문제, 그게 왜 문제인지": "스플라이싱은 조직과 조건에 따라 복잡하게 조절되어 예측이 어렵고, 질병 발생과 장기 발달을 이해하는 데 중요합니다.",
+        "해결방안": "전구 RNA 서열과 RNA 결합 단백질 발현을 계층적 딥러닝으로 통합하고, 짧은 읽기와 긴 읽기 RNA 시퀀싱 자료를 함께 학습합니다.",
+        "결과": "기존 모델과 통상적인 짧은 읽기 기반 방법보다 스플라이싱 차이·강도와 아이소폼 사용량 예측이 정확했습니다. 대장암 환자의 조절 이상을 예측하고 변이와 단백질 발현의 기여를 정량화했으며, 학습 지식을 옮기는 전이학습으로 단일세포 자료에도 적용했습니다.",
+        "결과에 대한 해석": "조직·환자·세포 유형별 RNA 조절 연구를 지원합니다. 초록에는 정확도의 수치나 임상적 유용성 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00988-w&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "d163262bf70fa029cec9c067a87763739e5dcced998cac7d747bdbad06a2b43b",
+      "verified_at": "2026-12-23T23:14:09.529023+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:14:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00992-0": {
+      "title": "HESpotEx: a dual-stream deep learning framework for spot-level gene expression prediction from histological images",
+      "review": {
+        "요약 및 설명": "HESpotEx는 조직 전체를 촬영한 병리 슬라이드 영상만으로 공간별 유전자 발현을 예측하는 딥러닝 모델입니다. 조직 내 위치별 유전자 활동을 측정하는 공간 전사체 분석의 정보를 영상으로 추정하는 것이 목표입니다.",
+        "문제, 그게 왜 문제인지": "공간 전사체 분석은 조직 형태 뒤에 있는 분자 정보를 보여주지만 병리 영상보다 비용이 훨씬 높습니다. 이러한 비용은 조직의 공간적 유전자 발현 정보를 확보하는 데 부담이 됩니다.",
+        "해결방안": "서로 다른 정보를 처리하는 이중 흐름 구조에 그래프 주의집중 오토인코더, 영상 인코더, 그래프 합성곱 디코더를 결합했습니다. 영상 특징과 지점 간 관계를 활용해 공간별 채취 지점의 유전자 발현을 예측합니다.",
+        "결과": "개별 지점에서 최대 5,457개 유전자의 발현을 예측했으며, 암·비암 공간 전사체 자료와 대규모 암 유전체 아틀라스 영상 자료에서 우수한 성능과 견고성을 보였습니다. 자체 자료에서는 진단 관련 영상 영역을 부각했고, 고해상도 자료에서는 절편 간 일관성도 더 높았습니다.",
+        "결과에 대한 해석": "병리 영상으로 조직의 공간적 분자 특성을 추정할 가능성을 뒷받침합니다. 다만 초록에는 비교 성능의 구체적인 수치나 임상 진단에서의 유용성을 검증한 결과가 제시되지 않아, 실제 적용 수준은 초록만으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00992-0&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "aa350be89bf143f5dfd5113c6ac9b3199aaa6630a7d1efbf2174aaea3af69a67",
+      "verified_at": "2026-12-23T23:14:53.561275+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:15:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00986-y": {
+      "title": "SmileyLlama: modifying large language models for directed chemical space exploration",
+      "review": {
+        "요약 및 설명": "SmileyLlama는 대규모 언어 모델을 조정해 사용자가 지정한 특성의 약물 유사 분자를 생성하도록 만든 모델입니다. 자연어 능력을 대부분 유지하면서 화학 구조를 직접 생성하는 것을 목표로 합니다.",
+        "문제, 그게 왜 문제인지": "화학 지식을 설명하는 챗봇 역할만으로는 원하는 특성을 갖는 분자를 직접 생성하는 요구를 충족하기 어렵습니다. 연구는 이러한 요구에 맞춰 언어 모델을 분자 생성 도구로 전환하는 문제를 다룹니다.",
+        "해결방안": "설계한 프롬프트와 정답 예시를 학습하는 지도 미세조정을 적용하고, 선호하는 출력을 직접 학습하는 직접 선호 최적화로 지시 준수를 개선했습니다. 이를 iMiner 강화학습 체계에도 활용해 최적화된 입체 구조와 높은 표적 결합 친화도를 갖는 분자를 예측하도록 했습니다.",
+        "결과": "사전학습 언어 모델 및 처음부터 학습한 화학 언어 모델과 유효하고 새로운 약물 유사 분자 생성 능력을 비교했습니다. SmileyLlama는 사용자가 지정한 특성의 분자를 안정적으로 생성했으며, 초록에는 비교 지표의 구체적인 수치가 없습니다.",
+        "결과에 대한 해석": "자연어 지시와 분자 생성을 연결하는 접근의 가능성을 보여줍니다. 높은 결합 친화도 예측이 실제 약효를 입증하는 것은 아니며, 초록에는 실험적 약효 검증이 보고되지 않았습니다. 다른 화학·생물·소재 분야로의 확장은 제안된 가능성입니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-00986-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "c746acee0c9bd0bbe06c52678c29a1d87fa9c55c55c9bee895b2f2ba0a1b07ea",
+      "verified_at": "2026-12-23T23:14:54.785544+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:15:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00983-1": {
+      "title": "DeepSeMS: revealing the hidden biosynthetic potential of the global ocean microbiome with a large language model",
+      "review": {
+        "요약 및 설명": "DeepSeMS는 물질 합성에 관여하는 유전자 묶음인 생합성 유전자 클러스터의 서열에서 이차 대사산물의 화학 구조를 예측하는 언어 모델입니다. 이차 대사산물은 미생물이 만드는 다양한 생리활성 물질로, 연구는 해양 미생물의 숨겨진 물질 다양성을 탐색합니다.",
+        "문제, 그게 왜 문제인지": "기존 발견은 주로 배양 가능한 미생물에 집중되어 미생물 다양성의 일부만 다뤘습니다. 기능이 충분히 밝혀지지 않은 유전자 클러스터의 복잡성과 합성 단위의 기질 수용성·교차 반응성 때문에 서열을 정확한 화학 구조로 연결하기 어렵습니다.",
+        "해결방안": "서열 요소 사이의 관계를 학습하는 트랜스포머 모델에 생합성 유전자를 기능 단위로 표현해 입력했습니다. 특징 정렬 기반 데이터 증강으로 학습 자료를 확장하고, 전 지구 해양 메타유전체, 즉 환경에서 함께 얻은 미생물 유전체 자료에 적용했습니다.",
+        "결과": "기존 방법보다 우수한 성능을 보였으며, 미해명 유전자 클러스터의 96.38%에서 화학적으로 유효한 구조 예측을 생성했습니다. 해양 자료에서는 60,000개가 넘는 이차 대사산물을 분석해 화학적 다양성, 생태적 특이성, 특히 항생제로서의 잠재력을 제시했습니다.",
+        "결과에 대한 해석": "배양에 의존한 탐색을 넘어 해양 유전체에서 후보 물질을 발굴할 가능성을 보여줍니다. 화학적으로 유효한 예측이 실제 생성 물질과의 일치나 항생 효과를 뜻하지는 않으며, 초록에는 해당 실험 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00983-1&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "0fe7424b490e7e0bd25b47679c29815a228acb3891ed2f4b48173d2ff79a1799",
+      "verified_at": "2026-12-23T23:14:57.145811+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:15:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00974-2": {
+      "title": "NOEM: efficient and scalable finite element method enabled by reusable neural operators",
+      "review": {
+        "요약 및 설명": "NOEM은 공간을 작은 요소로 나눠 미분방정식을 푸는 유한요소법과, 함수 사이의 대응을 학습하는 신경 연산자를 결합한 수치해석 방법입니다. 복잡한 문제의 계산 비용을 줄이면서 학습 모델을 재사용하는 것이 목표입니다.",
+        "문제, 그게 왜 문제인지": "유한요소법은 여러 공간 규모가 얽힌 문제에서 촘촘한 격자가 필요해 계산 비용이 커집니다. 기존 기계학습 접근도 높은 학습 비용과 낮은 모델 재사용성 때문에 효율적인 반복 적용에 한계가 있습니다.",
+        "해결방안": "미세 격자가 필요한 부분 영역을 신경 연산자로 모사하고, 각 영역을 하나의 신경 연산자 요소로 구성했습니다. 이를 표준 유한요소와 변분 틀, 즉 적분 형태로 해의 조건을 표현하는 체계에서 결합해 전체 해를 구합니다.",
+        "결과": "체계적인 이론 분석과 수치 실험으로 정확성, 효율성, 확장성을 입증했다고 보고했습니다. 비선형 방정식, 다중 규모 문제, 복잡한 형상, 계수가 불연속적으로 변하는 문제를 다뤘으며, 초록에는 오차나 속도 향상의 수치가 없습니다.",
+        "결과에 대한 해석": "세밀한 부분 영역을 학습된 요소로 대체해 조밀한 격자의 부담을 줄이는 접근을 뒷받침합니다. 다만 초록만으로는 모델을 재사용할 수 있는 조건이나 새로운 문제에서 필요한 추가 학습의 범위를 평가하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00974-2&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "9d06c0f2c828519d3f05d27ee813c043629a4548d8bc2830b41f50f91a304ee1",
+      "verified_at": "2026-12-23T23:14:59.533427+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:15:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00971-5": {
+      "title": "Sustainability as a challenge in complex systems dynamics",
+      "review": {
+        "요약 및 설명": "이 종설은 전력 공급과 지속가능한 이동 체계를 중심으로 기반시설의 집단 동역학 연구를 검토합니다. 집단 동역학은 서로 연결된 구성 요소의 상호작용에서 나타나는 전체 시스템의 변화를 뜻합니다.",
+        "문제, 그게 왜 문제인지": "환경·사회·경제적 과제가 얽힌 기반시설에서는 구성 요소의 상호작용으로 복잡한 변화가 발생합니다. 이를 이해하지 못하면 흐름의 중단이나 공급 변동을 예측하고 시스템 실패를 예방하기 어렵습니다.",
+        "해결방안": "자료 기반 방법, 계산 모델링, 개념적 이론 발전과 여러 분야의 지식을 통합하는 관점에서 최근 연구를 정리했습니다. 전력과 이동 체계에서 나타나는 현상을 함께 살펴 지속가능한 시스템 설계에 필요한 분석 도구를 논의합니다.",
+        "결과": "핵심 현상으로 흐름 중단, 공급 변동, 분산된 수요에서 발생하는 비평형 상태를 제시했습니다. 비평형 상태는 시스템이 균형에 머무르지 않고 변화하는 상태이며, 초록에는 개별 연구의 정량적 비교 결과가 없습니다.",
+        "결과에 대한 해석": "지속가능한 기반시설을 설계하려면 분야를 넘나드는 도구가 필요하다는 점을 강조합니다. 이는 종설이 제시하는 통합적 관점이며, 특정 설계나 정책의 효과를 얼마나 개선하는지는 초록만으로 평가할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00971-5&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "2e8e17e26315136972fe907a73f365af3eab564f7a450d74cb0ddc0b9e7d8772",
+      "verified_at": "2026-12-23T23:15:02.187932+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:15:49+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-24T08:11:03+09:00",
+  "updated_at": "2026-12-24T08:15:49+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",
