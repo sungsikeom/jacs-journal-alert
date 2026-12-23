@@ -120599,11 +120599,47 @@
       "abstract_sha256": "5d7982c6fa2c4731ebfd5346f5ec7b8da5d1699696b077827e70c4d62dd061d7",
       "reviewed_at": "2026-12-23T06:53:40+09:00",
       "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1039/d6sc04407g": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fd6sc04407g&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "962a33d3cb77e383ec6909485f520dfe1955eab4197a527ba4c41cba99490dcd",
+      "reviewed_at": "2026-12-24T06:45:42+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1039/d6sc07148a": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fd6sc07148a&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "a2c46f56903c1274bf28ea83e3e941e2f09fc4a36e9f6455e1f1e1f594e13a96",
+      "reviewed_at": "2026-12-24T06:53:23+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1039/d6sc07160k": {
+      "interesting": false,
+      "abstract_quality": "short_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1039/d6sc07160k",
+      "source_kind": "crossref",
+      "abstract_sha256": "4d35b72b4e53d2eede80f5d9cd687384d7db2918d6d4bfca00134eb687de793a",
+      "reviewed_at": "2026-12-24T06:53:31+09:00",
+      "generated_by": "journal-pulse-ai-v2"
     }
   },
   "last_run": {
-    "at": "2026-12-23T06:30:10+09:00",
-    "checked": 441,
+    "at": "2026-12-24T06:30:15+09:00",
+    "checked": 438,
     "abstract_successes": 3,
     "interesting": [],
     "not_interesting": 3,
@@ -120622,7 +120658,7 @@
       },
       {
         "doi": "10.1038/s44286-026-00480-2",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: HTTP 500; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s41929-026-01651-3",
@@ -120638,7 +120674,7 @@
       },
       {
         "doi": "10.1038/s41578-026-00983-7",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: HTTP 500; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s41928-026-01745-7",
@@ -121382,7 +121418,7 @@
       },
       {
         "doi": "10.1038/s44286-026-00485-x",
-        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 504"
+        "reason": "No verified complete abstract: publisher: publisher DOI/title mismatch or missing metadata; crossref: abstract missing, truncated or challenge content; publisher-resource: publisher DOI/title mismatch or missing metadata; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1038/s44286-026-00486-w",
@@ -121481,16 +121517,12 @@
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
-        "doi": "10.1039/d6sc04407g",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract below short-complete threshold; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
         "doi": "10.1039/d6sc06212a",
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1126/science.aeo7235",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: HTTP 429; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1126/science.aeo7900",
@@ -121554,7 +121586,7 @@
       },
       {
         "doi": "10.1016/j.joule.2026.102542",
-        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: <urlopen error _ssl.c:993: The handshake operation timed out>; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+        "reason": "No verified complete abstract: publisher: redirect outside scholarly source allowlist; crossref: abstract missing, truncated or challenge content; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
         "doi": "10.1016/j.joule.2026.102590",
@@ -122201,14 +122233,6 @@
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
       },
       {
-        "doi": "10.1039/d6sc07148a",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract below short-complete threshold; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
-        "doi": "10.1039/d6sc07160k",
-        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
-      },
-      {
         "doi": "10.1039/d6sc06912f",
         "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
       },
@@ -122423,8 +122447,8 @@
         "failed": 11
       },
       "Chem. Sci.": {
-        "checked": 94,
-        "failed": 91,
+        "checked": 91,
+        "failed": 88,
         "abstract_success": 3,
         "not_interesting": 3
       },
@@ -122485,7 +122509,7 @@
         "failed": 1
       }
     },
-    "pending": 438
+    "pending": 435
   },
   "legacy_comment_ids": [
     "0002647f-c2ab-58ea-9021-a90a42808a17",
