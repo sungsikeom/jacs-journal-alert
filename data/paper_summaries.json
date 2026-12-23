@@ -22643,9 +22643,332 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1038/s42256-026-01196-x": {
+      "title": "A universal spin–orbit-coupled Hamiltonian model for accelerated quantum material discovery",
+      "review": {
+        "요약 및 설명": "전자 스핀과 궤도 운동의 상호작용인 스핀–궤도 결합(SOC)을 예측하는 범용 그래프 신경망 Uni-HamGNN을 제안합니다. 물질의 에너지와 상호작용을 표현하는 해밀토니안을 학습해 양자 소재 탐색을 가속하는 연구입니다.",
+        "문제, 그게 왜 문제인지": "전자구조 계산법인 밀도범함수이론(DFT)은 계산 부담이 크고, 기존 기계학습 모델은 다른 물질계로의 적용이 제한적입니다. 이는 다양한 소재의 SOC 특성을 대규모로 탐색하기 어렵게 합니다.",
+        "해결방안": "해밀토니안을 스핀 비의존 항과 SOC 보정 항으로 분해해 스핀 회전과 관련된 SU(2) 대칭성을 보존하면서 필요한 매개변수를 줄였습니다. 두 항을 따로 학습하는 델타 학습으로 항 사이의 크기 차이에서 오는 학습 어려움을 완화했습니다.",
+        "결과": "SOC 관련 성분의 평균절대오차는 0.0025 meV였습니다. GNoME 데이터셋에서 위상 절연체를 선별하고, 전자의 밸리 자유도를 활용하는 소재와 전이금속 칼코겐화합물 이종구조의 예측에도 적용했습니다.",
+        "결과에 대한 해석": "초록은 물질계별 재학습과 고비용 SOC-DFT 계산의 필요성을 없애는 접근으로 제시합니다. 다만 초록만으로는 적용 범위의 경계나 실제 계산시간 절감 규모를 평가하기 어렵습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01196-x?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "5b6d42467652cfea604aa0613614b3b00b9ae086772ed170e4782bcc9dfe4368",
+      "verified_at": "2026-12-23T23:29:28.361228+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01198-9": {
+      "title": "Conditional diffusion with locality-aware modal alignment for generating diverse protein conformational ensembles",
+      "review": {
+        "요약 및 설명": "단백질이 취할 수 있는 여러 입체구조의 집합을 생성하는 Mac-Diff를 개발했습니다. 잡음을 단계적으로 제거해 구조를 만드는 조건부 확산 모델로, 학습에서 보지 못한 단백질의 구조적 유연성을 다룹니다.",
+        "문제, 그게 왜 문제인지": "아미노산 서열에서 안정 구조를 예측하는 기술은 발전했지만, 가능한 구조의 분포와 움직임을 포착하기는 어렵습니다. 안정 구조만으로는 단백질의 동적 특성과 구조 변이를 충분히 설명하기 어렵습니다.",
+        "해결방안": "서열 정보와 아미노산 잔기 쌍의 기하 정보를 국소적 관계에 맞춰 연결하는 주의집중 모듈을 사용했습니다. 단백질 언어모델의 서열 표현을 조건으로 활용해 구조 생성에 진화·구조·기능 정보를 반영했습니다.",
+        "결과": "빠르게 접히는 단백질의 구조 분포를 재현하고, 긴 분자동역학 시뮬레이션에서만 관찰됐던 여러 준안정 구조를 포착했습니다. 한 부위의 변화가 다른 부위에 영향을 주는 알로스테릭 단백질의 대안 구조도 효율적으로 예측했으며, 초록에는 정량 성능 수치가 없습니다.",
+        "결과에 대한 해석": "단백질의 다양한 구조 상태를 탐색하는 데 유용할 가능성을 보여줍니다. 구조 기반 신약 설계와 단백질 공학으로의 확장은 기대 효과이며, 초록만으로는 해당 응용의 실질적 성과를 확인할 수 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01198-9",
+      "source_kind": "openalex",
+      "abstract_sha256": "f4681edf6d3573f38f9d686e0c034951cfa2af174de8b6456e4407fecf60a36b",
+      "verified_at": "2026-12-23T23:38:01.969927+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01180-5": {
+      "title": "Cardiac health assessment across scenarios and devices using a multimodal foundation model pretrained on data from 1.7 million individuals",
+      "review": {
+        "요약 및 설명": "여러 심장 모니터링 과제에 공통으로 활용하는 사전학습 모델 CSFM을 제안합니다. 심장의 전기 신호인 심전도와 빛으로 혈액량 변화를 측정하는 광용적맥파를 텍스트 보고서와 함께 학습합니다.",
+        "문제, 그게 왜 문제인지": "기기와 측정 환경에 따라 신호 특성이 달라지지만, 기존 모델은 균질한 데이터와 특정 과제에 의존하는 경우가 많습니다. 따라서 병원과 가정 등 다양한 환경에서 성능을 유지하기 어렵습니다.",
+        "해결방안": "약 1.7백만 명의 심장 신호와 대응 보고서로 사전학습했습니다. 데이터 간 관계를 학습하는 트랜스포머와 가린 부분을 복원하는 생성형 학습을 활용해 여러 입력 구성에 전이할 수 있는 특징을 추출했습니다.",
+        "결과": "진단, 인구학적 특성 인식, 활력징후 측정, 임상 결과 예측과 심전도 질의응답에서 기존 단일 신호·단일 과제 접근보다 일관되게 우수했습니다. 12유도와 단일 유도 심전도, 심전도·광용적맥파의 단독 및 결합 입력에서 양호한 성능을 보였으나, 초록에는 개선 폭이 제시되지 않았습니다.",
+        "결과에 대한 해석": "다양한 센서와 과제를 포괄하는 심장 모니터링 기반 모델의 가능성을 뒷받침합니다. 초록만으로는 실제 임상 도입 효과나 환경별 성능 차이를 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01180-5",
+      "source_kind": "crossref",
+      "abstract_sha256": "831e4dbe10353bc094d994085f8107303cb280b1aed27c65b94bec3e141ea8e0",
+      "verified_at": "2026-12-23T23:38:03.124480+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01190-3": {
+      "title": "Synthetic X‑ray‑driven tracking and control of miniature medical devices",
+      "review": {
+        "요약 및 설명": "합성 X선 영상으로 소형 의료기기의 위치 추적과 로봇 원격조작을 학습하는 MicroSyn-X를 제안합니다. 복잡한 해부학적 환경에서 최소침습 시술용 기기를 실시간으로 유도하는 것이 목표입니다.",
+        "문제, 그게 왜 문제인지": "낮은 영상 품질과 공간 제어의 어려움 때문에 수동 식별·조작에는 노동과 오류 부담이 큽니다. 실제 X선 학습자료도 수집 비용, 주석 작업과 개인정보 제약으로 부족해 자동화를 제한합니다.",
+        "해결방안": "픽셀 단위로 정확한 자동 주석을 갖춘 고충실도 합성 영상을 만들었습니다. 영상 조건을 다양하게 바꾸는 도메인 무작위화로 학습자료를 구성하고, 학습한 컴퓨터 비전 모델을 원격조작 로봇에 통합했습니다.",
+        "결과": "생체 외 환경과 동적인 생체 내 환경에서 자성 연성 기기와 자성 액체 기기의 실시간 위치 추정·이동 유도를 구현했습니다. 낮은 대비, 높은 잡음과 가림 조건에서도 견고함을 보였고 비교 평가용 데이터셋을 공개했으며, 초록에는 정확도나 지연시간 수치가 없습니다.",
+        "결과에 대한 해석": "합성 데이터가 실제 환경의 기기 추적과 제어를 지원할 수 있음을 보여줍니다. 정밀 최소침습 시술로의 발전 가능성을 제시하지만, 초록만으로는 환자 대상 임상 효과나 안전성을 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01190-3",
+      "source_kind": "crossref",
+      "abstract_sha256": "887700ab915df01abe2c4dd5b68d94084ef87f80cd3f0f994753686620857578",
+      "verified_at": "2026-12-23T23:38:04.423797+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01182-3": {
+      "title": "Preconditioned inexact stochastic ADMM for deep models",
+      "review": {
+        "요약 및 설명": "딥러닝 학습을 위한 최적화 알고리즘 PISA를 제안합니다. 문제를 나눠 번갈아 풀고 제약을 조정하는 교대방향 승수법에 확률적 계산과 계산 조건을 개선하는 전처리를 결합합니다.",
+        "문제, 그게 왜 문제인지": "확률적 경사하강법 계열은 수렴이 느리거나 수렴 보장에 강한 가정이 필요합니다. 특히 분산 환경에서 데이터 특성이 서로 다르면 이론적 보장과 실제 학습 성능을 확보하기 어렵습니다.",
+        "해결방안": "유계 영역에서 기울기의 변화가 일정 비율로 제한되는 립시츠 연속성만을 가정해 수렴을 보장하도록 설계했습니다. 병렬 계산과 여러 전처리를 지원하며, 기울기의 이차 모멘트를 활용한 SISA와 Newton–Schulz 반복으로 직교화한 모멘텀을 활용한 NSISA를 구성했습니다.",
+        "결과": "비전 모델, 대규모 언어모델, 강화학습 모델, 생성적 적대 신경망과 순환 신경망의 학습 또는 미세조정에서 두 변형이 여러 최신 최적화 알고리즘보다 우수한 수치적 성능을 보였습니다. 초록에는 성능 차이나 계산 비용의 구체적 수치가 없습니다.",
+        "결과에 대한 해석": "완화된 수렴 조건과 다양한 모델에서의 실험은 폭넓은 최적화 도구로서의 가능성을 뒷받침합니다. 다만 이론적 보장은 명시된 가정 아래의 결과이며, 초록만으로는 개별 과제에서의 이득이나 전처리별 비용을 비교하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01182-3",
+      "source_kind": "crossref",
+      "abstract_sha256": "5fbb30b263071240e8e3009d5a5e4cddd65e240abb497a5e807ba19051bfe670",
+      "verified_at": "2026-12-23T23:38:09.910438+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:00+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-025-01153-0": {
+      "title": "Meta-designing quantum experiments with language models",
+      "review": {
+        "요약 및 설명": "개별 양자 실험을 넘어 실험군 전체를 만드는 설계 원리를 언어 모델로 찾는 연구입니다. 양자 상태는 양자계의 물리적 상태를 뜻하며, 모델은 이를 생성하는 실험들을 사람이 읽을 수 있는 코드로 표현합니다.",
+        "문제, 그게 왜 문제인지": "기존 컴퓨터 설계는 특정 양자 상태를 만드는 해법을 찾아도 일반적인 물리 원리를 드러내기 어려웠습니다. 따라서 설계를 이해하거나 더 큰 실험으로 확장하는 데 한계가 있었습니다.",
+        "해결방안": "데이터의 관계를 학습하는 트랜스포머 언어 모델에 수백만 건의 합성 양자 상태와 실험 설계도를 학습시켰습니다. 실험군을 생성하는 Python 코드를 출력하게 하는 ‘메타 설계’로 일반적인 구성 규칙을 추론하도록 했습니다.",
+        "결과": "알려진 설계 원리를 재발견하고 응집물질 물리학 관련 양자 상태 등의 새로운 일반화를 찾아냈습니다. 추가 최적화 없이 더 큰 실험으로 확장할 수 있음을 제시했습니다.",
+        "결과에 대한 해석": "실험 생성 규칙을 코드로 제공한다는 점에서 해석 가능하고 확장 가능한 과학적 발견을 뒷받침합니다. 재료과학과 공학으로의 적용은 전망이며, 초록에는 해당 분야의 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-025-01153-0",
+      "source_kind": "crossref",
+      "abstract_sha256": "9f81ecff545fdfa1668e6fe6dfd02431a59767583dd701cd3c245273ca4da468",
+      "verified_at": "2026-12-23T23:39:01.493165+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01185-0": {
+      "title": "Parallel hierarchical encoding of linguistic representations in the human auditory cortex and recurrent automatic speech recognition systems",
+      "review": {
+        "요약 및 설명": "사람의 청각 피질과 자동 음성 인식 모델이 소리를 의미로 바꾸는 방식을 비교했습니다. 두 체계의 처리 단계별 내부 정보가 유사하게 구성되는지 조사했습니다.",
+        "문제, 그게 왜 문제인지": "기존 연구는 미래 입력을 사용하는 비인과적 모델이나 뇌 활동 예측에 치우쳐 단계별 정보의 대응을 설명하기 어려웠습니다. 텍스트 모델만으로는 음향 처리 과정도 놓치게 됩니다.",
+        "해결방안": "뇌 안에서 직접 측정한 고해상도 신경 기록을 과거와 현재 입력으로 처리하는 인과적 순환 모델과 비교했습니다. 순환 모델은 이전 처리 정보를 이어받으며, 연구는 피질 영역과 모델 층의 대응 및 각 단계의 정보 내용을 분석했습니다.",
+        "결과": "서로 다른 피질 영역이 대응하는 모델 층과 공간적으로 연결되었습니다. 두 체계 모두 음향에서 말소리 단위, 어휘, 의미 정보로 이어지는 평행한 처리 진행을 보였습니다.",
+        "결과에 대한 해석": "결과는 뇌와 모델이 소리를 의미로 변환하는 유사한 계산 전략에 수렴한다는 근거입니다. 초록만으로는 대응 강도나 인과적 기전의 동일성까지 평가할 수 없습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01185-0?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "20b1d05965ac9c0456879c8117e3578e159e791559c20df1f52d309f3d966ffe",
+      "verified_at": "2026-12-23T23:39:04.942887+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-025-01176-7": {
+      "title": "A flaw in using pretrained protein language models in protein–protein interaction inference models",
+      "review": {
+        "요약 및 설명": "단백질 서열의 패턴을 미리 학습한 단백질 언어 모델이 단백질 간 상호작용 예측 평가에 미치는 영향을 조사했습니다. 평가 정보가 학습에 유입되는 데이터 누출과 새로운 과제로의 일반화가 핵심입니다.",
+        "문제, 그게 왜 문제인지": "사전학습 모델에서 비롯된 데이터 누출이 시험 점수를 부풀릴 수 있습니다. 이는 실제로 새로운 단백질 쌍을 예측하는 능력을 과대평가하게 만듭니다.",
+        "해결방안": "누출을 엄격히 통제한 데이터셋과 통제하지 않은 데이터셋으로 작고 효율적인 모델을 학습해 비교했습니다. 단백질 기능 표지 예측, 입력 문맥 길이, 바이러스와 사람 단백질의 상호작용 및 단일 잔기 변이의 영향도 조사했습니다.",
+        "결과": "누출은 상호작용 예측 점수를 높였지만 단백질 기능 표지 같은 비쌍형 과제에서도 같은 현상이 나타나는 것은 아니었습니다. 문맥 길이를 넘는 단백질에서 문맥 길이와 성능의 관련성은 없었고, 언어 모델 사용 여부와 관계없이 바이러스 상호작용과 변이의 결합 친화도 영향 예측에서 일반화에 실패했습니다.",
+        "결과에 대한 해석": "단백질 쌍을 다루는 평가에서는 사전학습 단계까지 누출 통제를 확대할 필요가 있습니다. 초록에는 점수 상승 폭이 없어 영향의 크기를 수치로 판단할 수 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-025-01176-7",
+      "source_kind": "openalex",
+      "abstract_sha256": "d42406891cca8f51f50bb19e7939f9bb35f39ed86451e5742bbbfb082dffd4ca",
+      "verified_at": "2026-12-23T23:39:08.254136+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01187-y": {
+      "title": "Reusability Report: Evaluating the performance of a meta-learning foundation model on predicting the antibacterial activity of natural products",
+      "review": {
+        "요약 및 설명": "생물학적 활성을 예측하는 기반 모델 ActFound를 천연물의 항균 활성 예측에 재사용해 평가했습니다. 기반 모델은 폭넓은 데이터로 학습한 뒤 개별 과제에 맞게 조정하는 모델입니다.",
+        "문제, 그게 왜 문제인지": "천연물은 정답이 표시된 대규모 데이터가 부족해 전통적인 심층학습 모델을 훈련하기 어렵습니다. 기존 과제에서의 성능이 천연물에도 이어지는지 확인해야 합니다.",
+        "해결방안": "대상 쌍의 관계를 배우는 쌍별 학습과 적은 데이터로 적응하는 법을 배우는 메타학습을 사용하는 ActFound를 미세조정했습니다. 소수 예시의 양을 달리하며 다른 최신 모델과 비교했습니다.",
+        "결과": "원래 논문에서 보고한 다른 영역 간 과제의 정확도에는 도달하지 못했습니다. 그러나 비교 모델들과 비슷하거나 더 나은 성능을 보였으며, 특히 학습 예시가 매우 적을 때 강점이 있었습니다.",
+        "결과에 대한 해석": "데이터가 부족한 활성 예측, 특히 유사한 화합물의 활성을 포함하는 데이터셋에서 활용 가능성을 뒷받침합니다. 초록에는 정확도 수치나 실험적 항균 검증 결과가 제시되지 않아 실제 성능 차이와 실험적 유용성은 평가하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01187-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "5b788a5adee5b9ccf8281f7023bbc16a49db2aebf896353aacd141df67f542c6",
+      "verified_at": "2026-12-23T23:39:09.431077+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-025-01169-6": {
+      "title": "When large language models are reliable for judging empathic communication",
+      "review": {
+        "요약 및 설명": "대규모 언어 모델이 공감적 의사소통을 얼마나 일관되게 평가하는지 전문가 및 일반 참여자와 비교했습니다. 평가자 간 신뢰도는 여러 평가자의 판단이 얼마나 일치하는지를 뜻합니다.",
+        "문제, 그게 왜 문제인지": "공감 표현을 잘 생성하는 능력이 공감의 미묘한 차이를 신뢰성 있게 판단하는 능력을 보장하지는 않습니다. 일반적인 분류 지표만으로는 주관적인 평가에서 모델 성능을 해석하기 어렵습니다.",
+        "해결방안": "개인적 문제와 지지 응답이 오가는 실제 대화 200건에 네 가지 평가 체계를 적용했습니다. 전문가 3,150건, 일반 참여자 2,844건, 언어 모델 3,150건의 주석을 바탕으로 집단 간 신뢰도를 비교했습니다.",
+        "결과": "전문가 간 일치는 높았지만 평가 요소의 명확성·복잡성·주관성에 따라 달랐습니다. 언어 모델은 모든 평가 체계에서 전문가 수준의 기준에 근접했고 일반 참여자보다 높은 신뢰도를 보였습니다.",
+        "결과에 대한 해석": "전문가 간 일치를 기준으로 삼으면 모델의 공감 평가 능력을 더 적절히 해석할 수 있습니다. 결과는 과제별 검증을 거친 모델의 감독 지원 가능성을 보여주지만, 초록만으로 대화 동반자 서비스의 전반적 안전성까지 확인할 수는 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-025-01169-6",
+      "source_kind": "crossref",
+      "abstract_sha256": "1f7374838e2c72fc2252a4df1d416f351a8a54d49c8e5e0b8143951033e8dd03",
+      "verified_at": "2026-12-23T23:39:10.876204+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:39:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-025-01168-7": {
+      "title": "What matters in building vision–language–action models for generalist robots",
+      "review": {
+        "요약 및 설명": "시각·언어 모델에 행동 예측을 결합한 시각·언어·행동 모델의 설계 요인을 분석하고 RoboVLMs를 제안한 연구입니다.",
+        "문제, 그게 왜 문제인지": "기존 모델은 기반 모델, 행동 예측 방식, 학습 데이터와 절차가 달라 어떤 설계가 성능을 좌우하는지 체계적으로 이해하기 어려웠습니다.",
+        "해결방안": "기반 모델 선택, 구조 설계, 서로 다른 로봇 형태의 데이터 추가 시점을 비교했습니다. 8개를 넘는 기반 모델과 4개 정책 구조를 포함해 600건 이상의 실험을 수행했습니다.",
+        "결과": "RoboVLMs는 수작업 설계를 적게 요구하면서 세 가지 시뮬레이션 과제와 실제 환경 실험에서 최고 성능을 달성했다고 보고합니다.",
+        "결과에 대한 해석": "실험 결과는 범용 로봇 모델의 설계 지침을 제공합니다. 초록에는 구체적인 성능 차이와 실제 환경의 평가 범위가 제시되지 않아 적용 범위를 상세히 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-025-01168-7",
+      "source_kind": "openalex",
+      "abstract_sha256": "ccfc4b79f708d3297e810a7b66aa28d3a05875d929803afd11f47532a69a68fb",
+      "verified_at": "2026-12-23T23:39:57.781670+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:40:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01184-1": {
+      "title": "A federated graph learning method to realize multi-party collaboration for molecular discovery",
+      "review": {
+        "요약 및 설명": "분자 데이터를 기관에 보관하면서 공동으로 모델을 학습하는 연합학습 방법 FedLG를 제안합니다. 분자를 원자와 결합의 관계망으로 다루는 그래프 학습을 활용합니다.",
+        "문제, 그게 왜 문제인지": "성공·실패 분자 정보는 기밀로 유지되고 기관별 데이터 분포도 달라, 정보를 보호하면서 공동 예측 모델을 만들기 어렵습니다.",
+        "해결방안": "행렬 계산에 쓰이는 란초스 알고리즘을 공동 학습에 활용했습니다. 유망한 설정을 탐색하는 베이지안 최적화도 결합해 성능 개선과 확장성을 평가했습니다.",
+        "결과": "모든 벤치마크 데이터에서 비교한 기존 연합학습 방법보다 우수한 성능을 보고했습니다. 모의 기관별 평가에서도 개별 기관 학습보다 우수했고, 여러 개인정보 보호 설정에서 잡음에 대한 강건성을 보였습니다.",
+        "결과에 대한 해석": "기밀 분자 데이터를 활용한 기관 간 협력 가능성을 뒷받침합니다. 초록에는 성능 차이의 수치나 정보 유출 보호의 구체적 보장 수준이 제시되지 않았습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01184-1",
+      "source_kind": "openalex",
+      "abstract_sha256": "68c31b958c94346bac10458a7676b0ed92efba0bfb56fcb02f5ceceed228fc7f",
+      "verified_at": "2026-12-23T23:40:01.602184+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:40:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01179-y": {
+      "title": "Visual language models show widespread visual deficits on neuropsychological tests",
+      "review": {
+        "요약 및 설명": "이미지와 언어를 함께 처리하는 시각·언어 모델의 시각 능력을 신경심리 검사, 즉 인지 기능을 평가하는 검사로 분석했습니다.",
+        "문제, 그게 왜 문제인지": "복잡한 시각 추론에서 좋은 성능을 보여도 방향·위치·연속성 같은 기초 개념에는 어려움이 보고됐습니다. 인간과 직접 비교할 평가가 적어 이러한 차이를 측정하기 어려웠습니다.",
+        "해결방안": "세 가지 최신 모델에 6개 임상·실험심리 검사 묶음에서 선정한 51개 검사를 적용하고, 건강한 성인의 기준 수행과 비교했습니다.",
+        "결과": "모델들은 단순한 물체 인식에는 뛰어났지만 낮은 수준과 중간 수준의 시각 능력에서 광범위한 결손을 보였습니다. 인간에게 나타났다면 임상적으로 유의미하다고 평가될 수준이었습니다.",
+        "결과에 대한 해석": "복잡한 물체 인식 능력이 인간과 같은 기초 시각 개념의 습득을 보장하지 않음을 시사합니다. 이 비교가 모델에 인간의 임상 진단을 적용한다는 뜻은 아닙니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01179-y?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "37daedd9fbb294dda2076bb0ef6da83fc94d60581812b64b3731c7f0eae3d584",
+      "verified_at": "2026-12-23T23:40:05.925079+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:40:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-025-01173-w": {
+      "title": "A unified predictive and generative solution for liquid electrolyte formulation",
+      "review": {
+        "요약 및 설명": "이온을 운반하는 액체 전해질의 조성에서 물성을 예측하고, 원하는 물성에서 조성을 생성하는 통합 체계를 제안합니다.",
+        "문제, 그게 왜 문제인지": "전해질 물성 측정과 조성 설계에는 실험·계산 비용이 많이 듭니다. 여러 성능 조건을 함께 만족해야 하므로 후보 탐색도 어렵습니다.",
+        "해결방안": "문헌의 계산·실험 데이터와 분자 시뮬레이션으로 예측 모델을 학습했습니다. 성분 나열 순서에 결과가 좌우되지 않도록 하고 온도·염 농도 의존성을 반영했으며, 여러 조건을 만족하는 조성을 생성했습니다.",
+        "결과": "높은 이온 전도도와 음이온이 풍부한 용매화 구조, 즉 이온 주변의 분자·이온 배치를 갖는 세 전해질을 실험으로 확인했습니다. 그중 하나는 유망한 충·방전 반복 안정성을 보였습니다.",
+        "결과에 대한 해석": "예측과 생성을 연결한 전해질 설계의 실험적 가능성을 보여줍니다. 초록에는 전도도나 반복 안정성의 수치가 없으며, 다른 화학계로의 확장은 제안된 가능성입니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-025-01173-w?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "3ac478ae93802ed992d28e0a2fafcda0080db1e0f8ea17893511e45daeeb9fe5",
+      "verified_at": "2026-12-23T23:40:09.534673+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:40:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-025-01165-w": {
+      "title": "Modelling drug-induced cellular perturbation responses with a biologically informed dual-branch transformer",
+      "review": {
+        "요약 및 설명": "약물 처리에 따른 유전자 발현 변화와 용량·시간별 반응을 예측하는 XPert를 제안합니다. 생물학 정보를 반영한 이중 분기 트랜스포머, 즉 두 경로로 정보를 처리하는 신경망입니다.",
+        "문제, 그게 왜 문제인지": "약물 반응을 체계적으로 측정하는 실험은 규모 확대에 한계가 있습니다. 기존 변이형 오토인코더 기반 접근은 잡음을 제거하면서 필요한 반응 정보까지 지우는 문제가 있습니다.",
+        "해결방안": "처리 전후 세포 상태를 별도로 부호화하고 유전자 관계망을 활용해 고유 발현 패턴과 약물 유도 변화를 구분했습니다. 전임상 데이터에서 학습한 지식도 임상 반응 예측에 이전했습니다.",
+        "결과": "단일 용량·단일 시점에서 학습에 없던 세포에 대한 예측은 피어슨 상관계수가 36.7% 높고 평균제곱오차가 78.2% 낮았습니다. 환자별 반응 예측은 최대 15.04% 개선됐으며, 임상적으로 검증된 내성 생체표지를 식별했습니다.",
+        "결과에 대한 해석": "여러 용량·시간의 반응 경로 예측과 내성 관련 해석을 지원합니다. 초록의 결과는 반응 예측 성능에 관한 것으로, 환자 치료 효과의 개선을 직접 입증하지는 않습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-025-01165-w",
+      "source_kind": "openalex",
+      "abstract_sha256": "2a2dd8333009186ddf9ffa09448f6125990af4e20538a0f68f7f259a5128a277",
+      "verified_at": "2026-12-23T23:40:13.000068+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:40:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-025-01164-x": {
+      "title": "Proposing and solving olympiad geometry with guided tree search",
+      "review": {
+        "요약 및 설명": "TongGeometry는 신경망의 학습 능력과 기호 기반 논리 추론을 결합한 신경기호 시스템으로, 올림피아드 수준의 기하 정리를 발견하고 증명합니다. 가능한 풀이 경로를 가지처럼 탐색하는 유도 트리 탐색으로 문제 제안과 해결을 함께 수행합니다.",
+        "문제, 그게 왜 문제인지": "기하는 수치적 정밀성과 공간적 직관을 함께 요구하므로 올림피아드 수준의 자동 추론이 어렵습니다. 어려운 문제를 푸는 능력뿐 아니라 새로운 정리를 발견하는 능력까지 갖추는 것이 기존 인공지능 연구의 과제로 제시됩니다.",
+        "해결방안": "미세 조정한 대규모 언어모델이 탐색 방향을 안내하도록 구성했습니다. 이를 통해 증명에 필요한 점이나 선을 추가하는 보조 작도가 포함된 정리를 발견하고, 올림피아드 기하 문제의 풀이도 탐색했습니다.",
+        "결과": "기존 최고 수준 시스템과 같은 계산 예산으로 더 큰 정리 저장소를 구축했으며, 발견한 정리 중 세 개가 실제 수학 경시대회에 채택됐습니다. IMO-AG-30의 국제수학올림피아드 기하 문제를 모두 풀어 해당 자료에서 상위권 인간 참가자의 평균 성과를 넘었고, 더 넓은 문제군에서도 기존 최고 성능을 앞섰으며 일반 소비자용 컴퓨팅 자원으로 실행됐습니다.",
+        "결과에 대한 해석": "정리 발견과 증명을 하나의 시스템에서 수행할 수 있음을 보여주며, 실제 대회 채택은 발견 결과의 활용 사례를 제공합니다. 인간과의 비교는 해당 평가 자료에 한정되며, 수학 연구와 교육 전반에 미칠 효과는 초록만으로는 판단할 수 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-025-01164-x",
+      "source_kind": "openalex",
+      "abstract_sha256": "206bc87d7a40b62a693b61db53c1df84b2a98a15ba4dac1e20838caffebb36dd",
+      "verified_at": "2026-12-23T23:40:55.363469+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:41:25+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-025-01152-1": {
+      "title": "Benchmarking large language models on safety risks in scientific laboratories",
+      "review": {
+        "요약 및 설명": "이 연구는 언어를 처리하는 대규모 언어모델과 이미지도 함께 처리하는 시각언어모델의 실험실 안전 판단 능력을 평가했습니다. 평가 도구인 LabSafety Bench로 위험요인 식별, 위험 평가, 결과 예측 능력을 점검했습니다.",
+        "문제, 그게 왜 문제인지": "모델이 실험 설계와 절차 안내에 활용되지만, 이해하는 듯한 출력 때문에 연구자가 안전하지 않은 답변을 과신할 수 있습니다. 따라서 실제 실험실에서 사용할 만큼 신뢰할 수 있는지 별도로 검증해야 합니다.",
+        "해결방안": "객관식 문항 765개와 현실적인 실험실 상황 404개를 포함하고, 서술형 과제 3,128개를 포괄하는 평가 체계를 구성했습니다. 첨단 모델 19개를 평가해 정답 선택 능력과 개방형 상황에서의 추론 능력을 비교했습니다.",
+        "결과": "위험요인 식별 평가에서 정확도 70%를 넘은 모델은 없었습니다. 비공개 모델은 구조화된 평가에서 좋은 성과를 보였지만, 서술형 추론에서는 뚜렷한 우위를 보이지 않았습니다.",
+        "결과에 대한 해석": "평가 결과는 현재 모델이 안전한 실험실 운영에 필요한 신뢰성에 아직 미치지 못하며, 배치 전에 전문적인 안전 평가가 필요함을 뒷받침합니다. 초록에는 실제 실험실 사고율이나 장기 운영 검증 결과가 제시되지 않아, 평가 성적을 실제 사고 위험의 크기로 해석할 수는 없습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-025-01152-1?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "c3b3db862a00e4d5c4544d866065a52d4b8e65886f53f70ba3b4d87abf0e31c1",
+      "verified_at": "2026-12-23T23:40:58.961129+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:41:25+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-24T08:29:14+09:00",
+  "updated_at": "2026-12-24T08:41:25+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",
