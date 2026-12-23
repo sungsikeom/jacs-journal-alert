@@ -19850,9 +19850,199 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1038/s43588-026-01086-7": {
+      "title": "Platform-specific count-matrix preprocessing workflows for spatial transcriptomics data analysis",
+      "review": {
+        "요약 및 설명": "조직 내 위치별 유전자 발현을 측정하는 공간 전사체의 전처리 방법을 비교했습니다. 11개 플랫폼의 45개 데이터에서 371개 작업 흐름을 평가했습니다.",
+        "문제, 그게 왜 문제인지": "기술적 변동을 제거하면서 생물학적 신호를 보존할 최적 방법이 불분명해, 전처리가 실제 공간 패턴을 가릴 수 있습니다.",
+        "해결방안": "상호 보완적 평가 지표로 발현량 행렬의 전처리를 비교하고, 영상의 세포 구획화와 후속 전사체 처리도 평가했습니다. 플랫폼과 데이터 구조에 따른 권고안을 만들었습니다.",
+        "결과": "모든 플랫폼에 공통인 최적 방법은 없었지만, 같은 플랫폼에서는 최적 작업 흐름이 일관됐습니다. 권고안은 다양한 후속 분석에서 검증됐고, 새 데이터에서 기존 전처리가 가렸던 공간 패턴을 드러냈습니다.",
+        "결과에 대한 해석": "플랫폼 특성에 맞춘 전처리의 중요성을 보여줍니다. 초록에는 개별 권고안이나 성능 개선 수치가 없어 구체적인 적용 조건은 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01086-7&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "6a239625e11628d69e126318a0eb31f168c567b73d0813e1f1dd9257beb3fe53",
+      "verified_at": "2026-12-23T22:59:55.537668+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:00:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01085-8": {
+      "title": "Artificial intelligence for peer review",
+      "review": {
+        "요약 및 설명": "동료 연구자가 논문을 평가하는 동료심사에서 인공지능을 책임 있게 사용하는 체계를 제안했습니다. 2023년부터 2026년까지의 출판사 정책, 이용자 설문, 실증 평가를 종합했습니다.",
+        "문제, 그게 왜 문제인지": "투고량과 심사 부담 증가로 인공지능 사용이 늘지만, 관리 원칙이 투명하지 않은 경우가 있어 검증과 책임의 경계가 필요합니다.",
+        "해결방안": "기준에 따라 평가 가능한 점검은 자동화하고, 분석 보조는 감독과 검증을 거치며, 평가적 판단은 사람이 주도하는 세 단계 체계를 제시했습니다.",
+        "결과": "모델 발전에 따라 바뀔 수 있는 능력의 경계와, 사람에게 남는 책임의 경계를 구분했습니다. 초록에는 이 체계의 효과를 검증한 수치가 없습니다.",
+        "결과에 대한 해석": "심사 업무별로 자동화와 인간 책임을 배분하는 지침입니다. 제안 체계가 실제 심사의 품질이나 부담을 얼마나 개선하는지는 초록만으로 판단할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01085-8&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "7e5dd0caab6b1a09e7fde764c65f211da3c68d140884b166f0984f16a98f1f47",
+      "verified_at": "2026-12-23T22:59:58.068179+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:00:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01072-z": {
+      "title": "Scalable low-energy molecular conformer generation with quantum mechanical accuracy",
+      "review": {
+        "요약 및 설명": "원자 배치가 다른 분자 형태인 배좌 중 저에너지 구조를 생성하는 LoQI를 개발했습니다. 잡음을 단계적으로 제거해 구조를 만드는 확산 모델을 활용했습니다.",
+        "문제, 그게 왜 문제인지": "가능한 배좌가 방대하고 입체화학이 복잡해, 생물학적 활성과 반응성 이해에 필요한 구조를 효율적으로 찾기 어렵습니다.",
+        "해결방안": "신경망 퍼텐셜로 최적화한 이억 팔천만 개 구조의 ChEMBL3D를 구축했습니다. 이를 학습하고 분자 그래프를 확장해 목표 입체화학을 반영했습니다.",
+        "결과": "기존 접근보다 에너지 정확도가 최대 열 배 향상됐고 최적 배좌를 효과적으로 복원했습니다. 거대고리, 유연한 분자, 결정 구조 평가에서 효율적인 저에너지 배좌 탐색을 확인했습니다.",
+        "결과에 대한 해석": "입체화학을 반영하는 구조 탐색의 가능성을 보여줍니다. 정확도는 양자역학 계산에 근접한 수준이며, 초록에는 비교별 오차나 계산시간이 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01072-z&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "9153849ffdcabed7d04598de8339eb5a9546746d07feb65ecb38394600dbee58",
+      "verified_at": "2026-12-23T23:00:00.675046+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:00:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01087-6": {
+      "title": "Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model",
+      "review": {
+        "요약 및 설명": "분자식과 여러 분광 자료에서 분자의 삼차원 구조를 직접 복원하는 SpecDiffMol을 제안했습니다. 분광법은 에너지 준위 전이를 통해 구조 정보를 얻는 방법입니다.",
+        "문제, 그게 왜 문제인지": "기존 데이터 기반 방법은 주로 기호 표현이나 원자 연결 관계를 예측해, 기능과 동역학을 좌우하는 전체 공간 구조 복원에 한계가 있었습니다.",
+        "해결방안": "원자 연결 추론 모듈과 회전·이동·반사에 일관되게 대응하는 조건부 확산 모델을 결합했습니다. 분광 정보로 얻은 연결 관계를 활용해 탐색 범위를 줄였습니다.",
+        "결과": "자동화된 실험 분광 측정으로 이성질화 과정과 구조 할당을 추적했습니다. 입체화학적으로 의미 있는 배좌 전이와 두 평면 사이 각도인 이면각의 변화를 포착했습니다.",
+        "결과에 대한 해석": "실시간 현장 분자 분석으로 확장할 가능성을 제시합니다. 초록에는 정확도나 처리속도 수치가 없어 실시간 적용 성능까지 확인하기는 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01087-6&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "05c2b88ed7302c1dbdf05f40e722519f4e129770bace37b0fa9ea022dbf7ec98",
+      "verified_at": "2026-12-23T23:00:03.107351+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:00:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01074-x": {
+      "title": "A linear-scaling charge-aware foundation potential for atomistic simulations",
+      "review": {
+        "요약 및 설명": "원자의 에너지와 힘을 예측하는 범용 기반 퍼텐셜에 전하를 반영한 QET를 개발했습니다. 계 크기에 비례해 계산량이 증가하도록 설계했습니다.",
+        "문제, 그게 왜 문제인지": "기존 기반 퍼텐셜은 정전기 상호작용을 명시적으로 무시하거나 계산비용이 커서, 전하 이동과 반응성이 중요한 대규모 계를 다루기 어렵습니다.",
+        "해결방안": "전하 분포를 결정하는 전하 평형 과정을 해석적으로 풀고, 공간 변환에 일관되게 대응하는 신경망 구조와 결합했습니다.",
+        "결과": "재료 물성 평가에서 최신 방법에 필적했고, 전하를 고려하지 않는 방법이 놓친 이온성 액체의 구조·밀도와 상변화 메모리 재료의 결정화를 재현했습니다. 추가 학습 후에는 고체 전해질 계면 반응과 전위가 가해진 조건의 모사를 지원했습니다.",
+        "결과에 대한 해석": "정전기가 중요한 대규모 원자 모사의 적용 범위를 넓힙니다. 에너지 저장·촉매 분야로의 확장은 가능성으로 제시됐으며, 초록에는 정량 오차나 속도 비교가 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01074-x&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "4e4b0de848ef8dace8185babcaa1eca4a560eea2dda5d99eef625d7551850a40",
+      "verified_at": "2026-12-23T23:00:05.357864+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:00:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01095-6": {
+      "title": "CVgen-multi: an adaptive multidimensional framework for exploring diverse biomolecular conformational transitions",
+      "review": {
+        "요약 및 설명": "생체분자의 기능을 좌우하는 구조 전환을 탐색하는 CVgen-multi를 제시합니다. 여러 분자 특성 지표의 가중치를 탐색 과정에 맞춰 조정하여 다양한 구조와 전환 경로를 찾는 방법입니다.",
+        "문제, 그게 왜 문제인지": "기존의 향상 샘플링 방법은 드문 구조 변화를 관찰하도록 돕지만, 계마다 별도의 반응좌표와 매개변수 조정이 필요한 경우가 많습니다. 반응좌표는 구조 변화의 진행을 나타내는 지표로, 이러한 의존성은 다른 분자계로 방법을 확장하기 어렵게 합니다.",
+        "해결방안": "여러 분자 지표를 적응적으로 재가중하는 전략을 단일 접힘 및 접힘 전환 단백질, DNA 이중가닥 형성, RNA 접힘에 적용했습니다. 비교 평가와 폭넓은 단백질 적용을 통해 탐색 성능과 범용성을 확인했습니다.",
+        "결과": "비교 평가에서 복잡한 구조 공간의 탐색과 연결된 전환 경로의 복원이 개선되었습니다. 단일 매개변수 설정으로 잔기 수가 15-82인 484개 단백질에서 견고하게 작동했으며, 스파이크 단백질의 753개 잔기 영역에서는 융합 중간체에서 융합 후 상태로 이어지는 개연성 있는 경로와 안정화 상호작용을 찾았습니다.",
+        "결과에 대한 해석": "다양한 생체분자의 전환 경로와 중간 상태를 발견하는 데 폭넓게 적용할 수 있음을 뒷받침합니다. 다만 스파이크 단백질 경로는 개연성 있는 계산 결과이며, 제안된 상호작용의 치료 표적 가능성이 실험으로 검증되었는지는 초록만으로 평가할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01095-6&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "c7bc14c0e70db8c8ca97d556a4f879f8842ba4b8ddac580760e07b5e9e05be9a",
+      "verified_at": "2026-12-23T23:00:50.993167+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:01:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01058-x": {
+      "title": "System of agentic AI for the discovery of metal–organic frameworks",
+      "review": {
+        "요약 및 설명": "금속과 유기 연결체가 이루는 다공성 결정인 금속–유기 골격체(MOF)를 설계하는 MOFGen을 소개합니다. 여러 인공지능 에이전트가 조성 제안부터 결정 구조 생성, 후보 선별과 합성 가능성 평가까지 연결해 수행합니다.",
+        "문제, 그게 왜 문제인지": "가능한 화학 조합이 방대하고, 계산으로 생성한 구조가 실제로 합성 가능한지 보장하기 어렵습니다. 기존 생성 모델은 수십 개 원자 규모에 제한되어 큰 MOF 구조를 정밀하게 설계하는 데도 한계가 있었습니다.",
+        "해결방안": "대규모 언어 모델이 조성을 제안하고, 잡음 제거 과정을 학습하는 확산 모델이 결정 구조를 생성하도록 구성했습니다. 양자역학 기반 에이전트는 후보를 최적화·선별하고, 전문가 규칙과 기계학습을 사용하는 에이전트는 합성 가능성을 평가했습니다.",
+        "결과": "실험 보고 자료와 계산 데이터베이스를 학습하여 수십만 개의 MOF 구조와 합성 가능한 유기 연결체를 생성했습니다. 원자 수준의 정밀도로 큰 구조를 생성했으며, 다수 후보를 병렬로 평가하는 고처리량 실험과 인공지능이 제안한 네 가지 MOF의 실제 합성으로 접근법을 검증했습니다.",
+        "결과에 대한 해석": "구조 생성과 합성 가능성 평가를 연결하는 방식이 실제 물질 발견으로 이어질 수 있음을 보여줍니다. 다만 초록에는 이산화탄소 포집이나 물 수확 성능의 수치 및 기존 물질과의 비교가 없어, 해당 용도의 성능 우위는 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01058-x",
+      "source_kind": "crossref",
+      "abstract_sha256": "29db23db4e31de6952026b6ec2afc319be668a06562159b9eeb4af01c77d63e6",
+      "verified_at": "2026-12-23T23:00:52.596823+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:01:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01041-6": {
+      "title": "Predicting degradation of polymeric materials in complex chemical environments via molecular modeling",
+      "review": {
+        "요약 및 설명": "고분자 열화, 즉 고분자가 분해되며 성질이 변하는 현상을 물리 모델로 이해하는 방향을 논의한 전망 논문입니다. 빅데이터와 인공지능이 복잡한 연성 재료의 열화 연구를 어떻게 발전시켜 왔고 앞으로 도울 수 있는지 다룹니다.",
+        "문제, 그게 왜 문제인지": "고분자 분해에는 매우 다양한 시간 및 길이 척도의 현상이 관여하여 포괄적인 이론을 세우기 어렵습니다. 이 때문에 화학적 상호작용이 사용 중과 사용 수명 이후의 재료 특성 변화로 어떻게 이어지는지 연결해 설명하는 데 어려움이 있습니다.",
+        "해결방안": "외부 자극에 대한 고분자의 반응을 물리적으로 모델링하고, 이를 빅데이터 및 인공지능으로 보완하는 연구 방향을 검토합니다. 물리 모델은 화학적 상호작용과 시간에 따른 물성 변화를 연결하는 역할로 제시됩니다.",
+        "결과": "초록은 물리 모델과 데이터 기반 방법의 결합이 복잡한 연성 재료의 열화 이해를 가속할 수 있다는 관점을 제시합니다. 초록에는 개별 모델의 예측 정확도, 실험 비교 또는 정량적 개선 결과가 제공되지 않습니다.",
+        "결과에 대한 해석": "이 논문의 기여는 특정 예측 기법의 성능 입증보다 열화 연구의 방향과 가능성을 정리하는 데 있습니다. 구체적인 방법별 적용 범위와 검증 수준은 제공된 초록만으로 평가할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01041-6&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "6ba7bce2eafcb89b30b90a193b4e9c7868758b669574d40cb67d7a1d4710edf1",
+      "verified_at": "2026-12-23T23:00:55.344676+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:01:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01076-9": {
+      "title": "Minimizing data requirements for chemical and material property prediction via cluster-based training set selection",
+      "review": {
+        "요약 및 설명": "화학·재료 물성 예측에서 적은 데이터로 좋은 학습 집합을 고르는 방법을 비교했습니다. 비슷한 후보를 묶어 대표 데이터를 선택하는 군집 기반 선택이, 정해진 후보 목록에서 데이터를 고를 때 효과적임을 보였습니다.",
+        "문제, 그게 왜 문제인지": "데이터가 부족하면 추가 측정이 필요하지만, 다양한 예측 과제에서 어떤 수집 전략이 가장 효율적인지와 그 이론적 이유가 불분명했습니다. 이는 제한된 측정 비용으로 예측 성능을 높이는 전략을 정하기 어렵게 합니다.",
+        "해결방안": "후보 공간을 고르게 포괄하는 공간 충전 방법과 모델이 유용한 데이터를 순차적으로 고르는 능동학습을 포함해 100개 알고리즘을 60개 물성 예측 과제에서 조사했습니다. 예측 불확실성을 나타내는 가우스 과정 분산에 기반한 이론으로 선택 전략의 성능을 설명했습니다.",
+        "결과": "미리 정해진 후보 목록에서는 군집 기반 선택이 능동학습보다 일관되게 우수했습니다. 이 결과는 재료 표현의 차원, 고정되거나 학습된 표현의 사용, 학습 집합 크기에 걸쳐 견고했으며, 이론은 데이터가 매우 적은 극한에서 군집 기반 선택의 최적성을 뒷받침했습니다.",
+        "결과에 대한 해석": "정해진 후보에서 학습 데이터를 고르는 재료 설계에서는 군집 기반 선택이 효과적이고 이론적 근거도 갖춘 전략임을 시사합니다. 다만 이론적 최적성은 저데이터 극한에 관한 것이며, 초록에는 성능 개선 폭이나 비용 절감액이 제시되지 않습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01076-9&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "4d49e597287f864330c4b91fbb66345e7302d5216bf25dcd23483983ccab5841",
+      "verified_at": "2026-12-23T23:00:57.544440+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:01:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01080-z": {
+      "title": "Cognitive grounding improves LLM simulation of collective human behavior",
+      "review": {
+        "요약 및 설명": "대규모 언어 모델이 사람들의 집단 행동을 더 잘 모사하도록, 인간 행동 모델의 의사결정 규칙을 정성적으로 제공하는 ‘인지적 근거 부여’를 평가했습니다. 주문이 수요 변동을 증폭시키는 공급망 실험인 맥주 유통 게임을 사용했습니다.",
+        "문제, 그게 왜 문제인지": "언어 모델의 답변이 그럴듯하다는 사실만으로 인간의 의사결정 과정을 재현한다고 볼 수는 없습니다. 에이전트들이 상호작용하면 개별 선택의 차이가 지연과 피드백을 통해 누적되어 집단 결과의 크기와 시점을 왜곡할 수 있습니다.",
+        "해결방안": "인간 데이터에 맞춘 행동 모델의 정성적 내용을 일곱 언어 모델에 제공하고, 231개 게임 세션에 걸쳐 인간 기준과의 일치도를 평가했습니다. 독립적인 실증 데이터와 다른 프롬프트·기억 설계에서도 효과가 유지되는지 확인했습니다.",
+        "결과": "근거를 제공하지 않은 모델도 게임의 불안정성은 재현했지만, 그 크기와 시점 및 전파 양상은 제대로 맞추지 못했습니다. 인지적 근거 부여는 모든 모델의 시간에 따른 행동 궤적 적합도를 높였고, 추정된 의사결정 매개변수도 대체로 인간 기준에 가까워졌으나 개선은 역할과 모델에 따라 달랐습니다.",
+        "결과에 대한 해석": "행동 규칙의 정성적 내용만으로도 언어 모델의 집단 행동 모사가 개선될 수 있음을 보여줍니다. 인간 행동을 대신하는 도구로 사용할 가능성은 있으나, 연구가 명시하듯 과제별 검증이 필요하며 초록에는 개선 폭의 수치가 제공되지 않습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01080-z&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "01a53d6301d1d1b8904499761ee590a1cadbd39a1e02f3bc95beade3d2a94331",
+      "verified_at": "2026-12-23T23:00:59.884972+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:01:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-24T07:57:41+09:00",
+  "updated_at": "2026-12-24T08:01:51+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",
