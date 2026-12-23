@@ -21389,9 +21389,408 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1038/s42256-026-01268-y": {
+      "title": "Capable language models can outgrow the benefits of collaboration",
+      "review": {
+        "요약 및 설명": "도구로 추론·계획·행동하는 언어모델 에이전트를 여럿 협력시킬 때 성능이 좋아지는 조건을 조사했습니다.",
+        "문제, 그게 왜 문제인지": "강력한 단일 에이전트보다 협력이 유리한 조건이 불분명하여, 추가 계산 비용이 성능 향상으로 이어질지 판단하기 어렵습니다.",
+        "해결방안": "과제 지시문·도구·계산 예산을 고정하고 협력 구조와 모델 역량을 바꾼 260개 구성을 비교해 예측 모델을 만들었습니다.",
+        "결과": "단일 에이전트 성능이 협력 효과의 가장 견고한 예측변수였습니다. 역량 포화 임계값은 검증 구성에서 협력 효과를 94% 정확도로 예측했고, 적합 모델은 별도 평가 구성의 87%에서 최적 구조를 선택했습니다.",
+        "결과에 대한 해석": "단일 에이전트가 충분히 유능하면 추가 에이전트의 이득이 줄어들 수 있습니다. 임계값은 검증된 영역에서 구조를 고르는 실용적 기준이며 보편적 법칙은 아닙니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01268-y",
+      "source_kind": "openalex",
+      "abstract_sha256": "0ee7be7d26ccd49f18bcc61f5293dfaab593a1a243422f63e9ad588f4e4f5556",
+      "verified_at": "2026-12-23T23:15:57.539606+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:03+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01254-4": {
+      "title": "Neural sampling from cognitive maps enables goal-directed imagination and planning",
+      "review": {
+        "요약 및 설명": "환경 관계의 내부 표현인 인지 지도를 활용해, 경험하지 못한 상태가 포함된 문제도 계획하고 해결하는 신경망을 제시했습니다.",
+        "문제, 그게 왜 문제인지": "인공지능은 학습과 에너지 비용이 커서, 환경 변화에 유연하게 대응하는 기능을 자원이 제한된 장치에 구현하기 어렵습니다.",
+        "해결방안": "인지 지도, 확률성을 이용하는 계산, 요소를 조합해 표현하는 부호화를 통합했습니다. 정답 표지 없이 주변 연결의 강도를 조절하는 국소 학습을 사용해 칩 내부 학습에 적합하도록 했습니다.",
+        "결과": "모델은 유연한 계획과 문제 해결을 보였습니다. 초록에는 성능 비교 수치나 하드웨어의 실측 전력은 제시되지 않았습니다.",
+        "결과에 대한 해석": "깊은 신경망이나 대규모 언어모델 없이도 새로운 문제의 해법을 생성할 수 있음을 보여줍니다. 저전력 하드웨어 구현에 적합하다는 주장과 실제 장치에서의 에너지 절감 검증은 구분해야 합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01254-4",
+      "source_kind": "crossref",
+      "abstract_sha256": "13f73ca42cd1f1cca53bb3282865ae64b22b26fa05d22735736ee0463fd5daca",
+      "verified_at": "2026-12-23T23:15:58.898946+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:03+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01274-0": {
+      "title": "A neural network model of free recall learns multiple memory strategies",
+      "review": {
+        "요약 및 설명": "순서 제약 없이 기억을 꺼내는 자유 회상을 학습한 신경망에서 서로 다른 기억 전략이 나타나는지 조사했습니다.",
+        "문제, 그게 왜 문제인지": "자극 이력을 누적하는 ‘시간적 맥락’ 모형은 최근 기억을 잘 떠올리는 경향을 설명하지만, 장소에 기억을 배치하는 기억의 궁전 같은 전문가 전략을 포괄하지 못합니다.",
+        "해결방안": "자유 회상에 최적화한 신경망의 인출 방식을 분석하고, 전체 항목 회상을 장려하거나 최근 항목에 의존하지 못하게 하는 조건을 살폈습니다.",
+        "결과": "가장 좋은 모델은 자극 내용과 무관하게 학습 위치를 나타내는 색인 부호를 형성했습니다. 이는 순방향 회상의 안정적 틀이 되었으며, 전체 항목 회상과 최근성 의존 제한 조건에서 더 잘 나타났습니다.",
+        "결과에 대한 해석": "비슷한 인간 회상 패턴도 서로 다른 계산 원리에서 생길 수 있습니다. 위치 색인이 전문가 회상을 설명할 가능성을 뒷받침하지만, 초록만으로 인간이 같은 부호를 쓰는지 확인할 수는 없습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01274-0?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "0393cf97290b5a831f1b6597611568e991beffa9373aa519da9b1980b645af00",
+      "verified_at": "2026-12-23T23:16:02.968367+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:03+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01265-1": {
+      "title": "Enabling local neural operators to perform equation-free system-level analysis",
+      "review": {
+        "요약 및 설명": "함수 사이의 대응을 학습하는 신경 연산자를 이용해, 데이터에서 동역학계의 안정성과 분기, 즉 거동이 질적으로 바뀌는 지점을 분석했습니다.",
+        "문제, 그게 왜 문제인지": "기존 신경 연산자는 주로 시간 전개 예측에 쓰여, 되돌리기 어려운 전이를 파악하는 계 전체 분석에 충분히 활용되지 못했습니다.",
+        "해결방안": "명시적 거시 방정식 없이 분석하는 방법에 국소 신경 연산자와 크릴로프 부분공간 기반 반복 계산을 결합했습니다. 시공간 일부의 계산을 활용하는 다중 규모 기법으로 비용을 줄였습니다.",
+        "결과": "Allen–Cahn, Liouville–Bratu–Gelfand, FitzHugh–Nagumo 방정식에서 여러 분기 유형을 분석했습니다. 계산 가속, 수치 풀이 조건 개선, 메모리 감소를 보고했으나 초록에는 개선 폭이 없습니다.",
+        "결과에 대한 해석": "학습 모델을 단순 예측에서 계 전체의 수치 분석으로 확장했습니다. 제시된 방정식 밖의 적용 범위와 정량적 이득은 초록만으로 평가하기 어렵습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01265-1?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "fc3eb7c3e2b5540b573189e52370a794056635b9380b84edf1d791f30802d8af",
+      "verified_at": "2026-12-23T23:16:08.468298+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:03+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01272-2": {
+      "title": "Towards shared embodied intelligence in humanoid robots through optimization, development and testing of the human-aware ergoCub robot",
+      "review": {
+        "요약 및 설명": "상대의 행동을 내부적으로 표현해 협력하는 공유 지능과 몸·환경에 맞춰 인지가 형성되는 체화 인지를 결합한 인간형 로봇 구조를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "사람과 안전하고 효과적으로 물리적 작업을 하려면, 로봇의 신체 설계와 제어가 사람의 신체 부담까지 함께 고려해야 합니다.",
+        "해결방안": "인간–로봇 상호작용을 하드웨어 구성의 함수로 모델링하고 인간 신체·동작 모델을 제어에 포함했습니다. 인간공학 지표를 기준으로 신체와 제어 매개변수를 최적화했습니다.",
+        "결과": "협업 과제에 맞춰 형태와 제어를 최적화한 ergoCub 로봇을 구현했습니다. 초록에는 부담 감소나 안전성의 정량 비교 결과가 제시되지 않았습니다.",
+        "결과에 대한 해석": "사람의 신체적 조건을 하드웨어와 제어 양쪽에 반영하는 설계 틀입니다. 산업·보조 로봇 응용을 제안하지만, 실제 현장의 효과와 일반화 범위는 초록만으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01272-2",
+      "source_kind": "openalex",
+      "abstract_sha256": "ef2bdb56984fc2424db90ef1bc07b3e98dbe7877146324f3d3529ad469c95340",
+      "verified_at": "2026-12-23T23:16:12.076915+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:03+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01262-4": {
+      "title": "Guiding generative models to uncover diverse and novel crystals via reinforcement learning",
+      "review": {
+        "요약 및 설명": "보상으로 생성 방향을 학습하는 강화학습을 이용해, 다양하고 새로운 열역학적 안정성을 갖춘 결정 후보를 탐색했습니다.",
+        "문제, 그게 왜 문제인지": "기존 생성 모델의 확률 기반 표본 추출은 새로운 화합물이 있는 미탐색 영역을 겨냥하는 목표와 어긋나, 화학적으로 그럴듯한 구조 생성만으로는 신규성 확보가 어렵습니다.",
+        "해결방안": "압축된 표현에서 잡음을 제거하며 구조를 만드는 잠재 확산 모델에 집단 내 상대 평가 기반 정책 최적화를 적용하고, 검증 가능한 다목적 보상으로 신규성·안정성·다양성을 조율했습니다.",
+        "결과": "새로운 결정 생성뿐 아니라 화학적 타당성을 유지하면서 원하는 기능적 물성을 겨냥하는 설계 개선을 제시했으며, 초록에는 정량 비교가 없습니다.",
+        "결과에 대한 해석": "신규성과 타당성 사이의 상충을 조절하는 역설계, 즉 목표 특성에서 후보 구조를 찾는 접근의 기반을 제시하지만, 초록만으로는 실험적 합성 가능성을 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01262-4",
+      "source_kind": "crossref",
+      "abstract_sha256": "0c193610ec4ef48b2d7b528cba68129b124aa821bd2b661aa9953f0c9759074e",
+      "verified_at": "2026-12-23T23:17:04.678626+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:52+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01267-z": {
+      "title": "Principled approaches for extending neural architectures to function spaces for operator learning",
+      "review": {
+        "요약 및 설명": "함수를 다른 함수로 변환하는 신경 연산자를 구성하는 원칙을 정리해, 기존 신경망 설계를 과학 문제에 확장하는 관점을 제시했습니다.",
+        "문제, 그게 왜 문제인지": "기존 신경망은 유한한 수의 값 사이의 관계를 다루지만, 편미분방정식 등은 무한차원 함수 공간에서 정의되므로 이러한 표현의 불일치가 과학 응용을 제한합니다.",
+        "해결방안": "널리 쓰이는 신경망 구조를 최소한으로 수정해 신경 연산자로 바꾸는 절차와, 실제로 효과적인 모델을 만드는 실용적 단계를 논의했습니다.",
+        "결과": "유한차원 신경망 설계와 함수 공간 학습을 연결하는 체계적 원칙을 제시했으며, 초록에는 개별 구조의 성능 수치나 비교 실험이 없습니다.",
+        "결과에 대한 해석": "축적된 신경망 구조 개선을 과학 계산에 활용할 방향을 제공하지만, 초록만으로는 특정 문제에서의 정확도나 계산 효율 개선을 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01267-z",
+      "source_kind": "crossref",
+      "abstract_sha256": "86d639b56f7502a45c6d201dee01fb409e3df50a20d5a087079555fc3b2bb0c3",
+      "verified_at": "2026-12-23T23:17:07.249911+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:52+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01266-0": {
+      "title": "Empowering biomedical evidence exploration and synthesis with deep knowledge graph research",
+      "review": {
+        "요약 및 설명": "여러 생의학 지식원에서 근거를 탐색하고 종합하는 심층 연구 에이전트 DeepEvidence를 제시했습니다.",
+        "문제, 그게 왜 문제인지": "복잡한 생의학 질문에는 장기적 추론과 깊은 문헌 탐색이 필요하므로, 일반 인공지능 에이전트의 탐색·종합 역량을 확장하는 것이 과제입니다.",
+        "해결방안": "여러 에이전트가 넓게 찾는 탐색과 깊이 파고드는 탐색을 협력 수행하고, 주요 개체와 관찰의 관계를 담는 근거 그래프를 점진적으로 구축해 출처 추적과 검증을 지원했습니다.",
+        "결과": "공개 벤치마크 네 개에서 일반 에이전트를 크게 앞섰으며, 생의학 발견의 주요 단계를 포괄하는 일곱 평가 과제를 추가로 마련했습니다.",
+        "결과에 대한 해석": "체계적 근거 탐색·종합의 개선은 보고되었지만, 실제 연구나 임상 성과의 향상은 가능성으로 제시되며 초록에는 개선 폭의 수치가 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-026-01266-0&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "27a466685590551cb079c040e7fdf93badad3961119fa2f48d595d77c7347133",
+      "verified_at": "2026-12-23T23:17:09.516861+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:52+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01264-2": {
+      "title": "Reshaping biomolecular structure prediction through strategic conformational exploration with HelixFold-S1",
+      "review": {
+        "요약 및 설명": "생체분자가 취할 수 있는 입체 배치인 형태를 전략적으로 탐색하는 HelixFold-S1으로 구조 예측의 정확도와 효율을 높였습니다.",
+        "문제, 그게 왜 문제인지": "무작위적인 대량 탐색은 서로 비슷한 후보를 반복 생성하므로, 계산량을 늘려도 구조 다양성과 예측 성능이 충분히 개선되지 않습니다.",
+        "해결방안": "분자 사슬 사이의 예측 접촉 확률을 탐색 지도로 사용해, 가능성이 높고 중복이 적은 접촉에 계산을 집중하고 구조 생성을 제약했습니다.",
+        "결과": "다양한 생체분자 벤치마크에서 기존 비유도 방식보다 구조 정확도가 크게 높았고, 필요한 샘플링 규모는 한 차수 줄었습니다.",
+        "결과에 대한 해석": "접촉 확률은 예측 난도와 추가 탐색의 유용성을 가늠하는 대략적 지표도 제공했지만, 초록에는 개별 평가의 정확도 수치나 적용 한계가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01264-2",
+      "source_kind": "openalex",
+      "abstract_sha256": "41a79a54cf8cb7a5905f47dfa617d0f59054403336cd7ab709f4ba2bf4bec0a3",
+      "verified_at": "2026-12-23T23:17:12.880144+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:52+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01261-5": {
+      "title": "An agentic artificially intelligent X-ray scientist",
+      "review": {
+        "요약 및 설명": "강한 엑스선을 제공하는 방사광 시설에서, 대규모 언어 모델 기반 에이전트가 시료 정렬을 자율적으로 수행하도록 구현했습니다.",
+        "문제, 그게 왜 문제인지": "실험 수행에는 여전히 많은 사람의 감독이 필요해, 실험실과 대형 연구시설의 자율 운영을 제한합니다.",
+        "해결방안": "모델과 도구를 연결하는 모델 컨텍스트 프로토콜로 장비 명령을 실행하고 관찰을 해석하게 했으며, 육축 회절계를 모사한 가상 환경에서 준비한 작업 흐름을 실제 빔라인에 적용했습니다.",
+        "결과": "실제 장비에서 기준 회절 반사를 올바르게 식별하고 결정의 공간적 방향을 나타내는 방위 행렬을 구했으며, 예상치 못한 실험 조건에도 대응했습니다.",
+        "결과에 대한 해석": "가상 환경에서 개발한 흐름을 실제 단결정 산란 실험의 초기 단계로 이전할 수 있음을 보였지만, 초록에는 성공률이나 다양한 시설에서의 검증 결과가 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01261-5",
+      "source_kind": "openalex",
+      "abstract_sha256": "3c0e1bba5076cd5c72f512d2e2976cdd2395d01115e11bcba76e56d8cd7d7b13",
+      "verified_at": "2026-12-23T23:17:16.239268+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:17:52+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01263-3": {
+      "title": "A dexterous soft hand exoskeleton restores intentional grasping in individuals with severe hand impairment",
+      "review": {
+        "요약 및 설명": "손의 움직임을 돕는 부드러운 외골격 장갑을 개발해 중증 손 기능 장애 환자의 의도적인 물체 잡기를 지원했습니다.",
+        "문제, 그게 왜 문제인지": "기존 장치는 손가락 움직임의 자유도가 낮고 중등도 장애에 집중해, 심한 마비 환자가 다양한 물체를 안정적으로 잡기 어려웠습니다.",
+        "해결방안": "환자와 공동 설계해 손목과 엄지 움직임을 늘렸습니다. 피부에서 근육 신호를 읽는 표면 근전도에 동작 정보와 기계학습 오류 보정을 결합했습니다.",
+        "결과": "잡기 예측 민감도는 97%였으며, 근위축성 측삭경화증 환자는 블록 옮기기 검사에서 5점을 얻고 스스로 식사했습니다. 뇌졸중 환자 6명에서는 팔 기능 검사 점수가 보조 시 중등도 장애군에서 평균 9점 낮아지고 중증군에서는 17점 높아졌습니다.",
+        "결과에 대한 해석": "중증 마비에서 유용성을 보였지만 잔존 기능이 있는 환자의 이점은 과제에 따라 달랐습니다. 초록의 소규모 환자 결과만으로 광범위한 적용 효과를 확정하기는 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01263-3",
+      "source_kind": "crossref",
+      "abstract_sha256": "7044844d670f7a7bef758a6cb8a2fc10ca5926f57f4b03590fb8f05a73ebedec",
+      "verified_at": "2026-12-23T23:17:53.562208+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:18:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01255-3": {
+      "title": "Algorithm–hardware co-design of neuromorphic networks with dual memory pathways",
+      "review": {
+        "요약 및 설명": "신호 발생 시 계산하는 스파이킹 신경망에 느린 기억 경로를 더하고, 이에 맞는 하드웨어를 함께 설계했습니다.",
+        "문제, 그게 왜 문제인지": "에너지와 메모리가 제한된 환경에서는 긴 시간 동안 과제에 필요한 맥락을 유지하기 어려워 장기 입력 처리가 제약됩니다.",
+        "해결방안": "각 층의 최근 활동을 작은 상태로 요약해 빠른 신호 활동을 조절했습니다. 메모리 가까이에서 계산하는 구조로 서로 다른 경로의 데이터 흐름도 최적화했습니다.",
+        "결과": "긴 시퀀스 평가에서 비교 신경망보다 매개변수를 40–60% 줄이면서 경쟁력 있는 정확도를 보였습니다. 기존 구현 대비 처리량은 네 배 초과, 에너지 효율은 다섯 배 초과로 향상됐습니다.",
+        "결과에 대한 해석": "기억 구조와 하드웨어를 함께 설계하는 접근의 이점을 보여줍니다. 초록에는 개별 평가 과제의 정확도나 하드웨어 조건이 제시되지 않아 적용 범위를 세밀하게 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01255-3",
+      "source_kind": "crossref",
+      "abstract_sha256": "c0b04ac6f3d7cc18add5d0077b26f5ad0947599abaaa4ae689f77f5390bc565b",
+      "verified_at": "2026-12-23T23:17:58.555141+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:18:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01250-8": {
+      "title": "Bridging three-dimensional molecular structures and artificial intelligence with a conformation description language",
+      "review": {
+        "요약 및 설명": "ConfSeq는 분자의 입체 배치를 이산 기호인 토큰의 나열로 바꿔 언어모델이 다루도록 하는 표현 언어입니다.",
+        "문제, 그게 왜 문제인지": "입체 분자 구조를 효과적으로 나타내는 토큰 표현이 부족해, 순차 데이터 학습에 강한 언어모델의 활용이 제한됐습니다.",
+        "해결방안": "분자 연결을 표기하는 SMILES에 결합각·이면각과 입체성 정보를 결합했습니다. 위치 이동과 회전에 영향을 받지 않는 표현으로 구조 예측·생성·표현 학습을 수행했습니다.",
+        "결과": "여러 평가에서 최고 수준의 성능을 보였고, STING과 ALDH1B1 억제제 발굴에 활용됐습니다. 억제를 절반 달성하는 농도인 반수 최대 억제농도는 0.338–3.51 μM로 보고됐습니다.",
+        "결과에 대한 해석": "입체 분자 모델링과 억제제 발굴에 활용 가능성을 보여줍니다. 해당 농도는 억제 효력의 지표이며, 초록만으로 치료 효능이나 안전성을 판단할 수 없습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01250-8?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "baab7f060872b2bf7d38a0e2e9935e954421f9e16c1889db767c2ab49d63323b",
+      "verified_at": "2026-12-23T23:18:02.583572+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:18:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01257-1": {
+      "title": "Reusability report: Assessment of reproducibility and applicability to external datasets for RXNGraphormer",
+      "review": {
+        "요약 및 설명": "화학 반응 예측 모델 RXNGraphormer의 공개 구현을 독립적으로 재현하고 외부 데이터에서 재사용성을 평가했습니다.",
+        "문제, 그게 왜 문제인지": "반응 수율 예측과 합성 계획 사이에서 모델을 공통으로 활용하기 어렵고, 외부 데이터에서도 성능이 유지되는지 확인이 필요합니다.",
+        "해결방안": "분자 그래프의 관계를 학습하는 사전학습 인코더와 반응 전후 변화를 나타내는 표현을 사용하는 모델을 공개 자료로 검증했습니다. 표준화된 실험 데이터와 문헌 데이터로 전이 성능도 비교했습니다.",
+        "결과": "원 연구의 주요 수치 예측·시퀀스 생성 결과를 재현했습니다. 표준화된 데이터에서는 적은 추가 학습으로 좋은 성능을 냈지만, 이질적인 문헌 데이터에서는 성능이 낮아졌으며 초록에는 구체적 수치가 없습니다.",
+        "결과에 대한 해석": "재현성과 재사용성을 뒷받침하지만 데이터의 일관성과 정제 수준에 따라 성능이 달라집니다. 더 복잡한 반응으로의 확장은 향후 과제로 제시됐습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01257-1",
+      "source_kind": "openalex",
+      "abstract_sha256": "0cf9c76d5cb0413584b991d9df23164971846c06342d72caa43ba3aff8aa5463",
+      "verified_at": "2026-12-23T23:18:06.221729+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:18:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01249-1": {
+      "title": "Explicit dynamic cross-strand interactions for DNA sequence language modelling",
+      "review": {
+        "요약 및 설명": "CrossDNA는 DNA 양쪽 가닥의 정보 교환을 명시적이고 동적으로 처리하는 언어모델입니다.",
+        "문제, 그게 왜 문제인지": "기존 모델은 가닥 간 상호작용을 주로 암묵적·정적으로 근사해, 문맥에 따른 정보 교환을 표현하기 어려웠습니다.",
+        "해결방안": "두 분기와 TokenBridge라는 정보 연결 모듈로 가닥 간 소통을 구현했습니다. 이동 창 주의집중으로 먼 구간의 관계를 포착하고, 교사 분기의 학습 신호로 표현의 일관성을 유지했습니다.",
+        "결과": "분류·수치 예측·표현 과제와 서열 방향에 대한 안정성이 개선됐습니다. 수백만 규모 매개변수로 수억 규모 모델과 대등하거나 우수한 성능을 냈지만 초록에는 개별 점수가 없습니다.",
+        "결과에 대한 해석": "평가한 과제에서 매개변수 효율성과 방향 변화에 대한 강점을 보여줍니다. 모델의 정보 교환 구조가 실제 DNA의 물리적 작용을 검증했다는 뜻은 아닙니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01249-1",
+      "source_kind": "openalex",
+      "abstract_sha256": "11293407fcb6e441a7fab89a2088e577a0464fa0c945ca1065466683d28fc3d9",
+      "verified_at": "2026-12-23T23:18:10.170547+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:18:48+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01242-8": {
+      "title": "Conditional Monge Gap enables generalizable single-cell perturbation modelling",
+      "review": {
+        "요약 및 설명": "단일 세포의 약물 반응을 예측하는 Conditional Monge Gap(CMonge)을 제안했습니다. 신경망 기반 최적수송, 즉 세포 집단의 분포 사이를 연결하는 변환을 학습하는 방법에 치료 조건을 반영했습니다.",
+        "문제, 그게 왜 문제인지": "세포 측정 과정에서 세포가 파괴되어 치료 전후의 동일 세포를 짝지어 관찰하기 어렵습니다. 기존 최적수송 방법은 약물·용량·세포 유형 등의 조건을 유연하게 반영하지 못하고, 학습하지 않은 치료에 대한 일반화도 충분히 입증되지 않았습니다.",
+        "해결방안": "CMonge는 약물과 용량 등의 조건에 따라 최적수송 변환을 학습합니다. 여러 조건과 과제의 정보를 함께 학습하고, 단일 세포 유전자 발현 및 다중 단백질 영상 데이터에서 예측 성능을 평가했습니다.",
+        "결과": "조건별 최신 방법과 비슷하거나 일부에서는 더 좋은 결과를 보였으며, 다른 조건부 모델보다 세포 집단의 이질성을 잘 포착했습니다. 학습하지 않은 약물도 화합물 구조만으로 반응을 예측했고, 단일 세포 기반 대규모 범용 모델보다 매개변수 사용이 효율적이었습니다.",
+        "결과에 대한 해석": "다양한 치료 조건을 함께 학습하는 방식이 새로운 약물의 세포 반응 예측에 유용함을 보여줍니다. 신약 개발과 약물 재창출에 활용될 가능성이 있지만, 초록에는 구체적인 오차 수치나 임상적 유용성 검증은 제시되지 않았습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01242-8",
+      "source_kind": "openalex",
+      "abstract_sha256": "d6e298cab0a7d88d91e0eacac8b42fe6251956882ab85d223555bce9b7deaa5b",
+      "verified_at": "2026-12-23T23:18:55.758287+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:20:06+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01234-8": {
+      "title": "A large-scale unified deep learning model for peptide mass spectrum interpretation trained on multimodal data",
+      "review": {
+        "요약 및 설명": "pUniFind는 질량분석 스펙트럼과 펩타이드 정보를 함께 학습하는 단백질체 분석 모델입니다. 스펙트럼과 후보 서열의 일치도 평가와, 데이터베이스의 서열에 의존하지 않고 서열을 추정하는 신규 서열 분석을 통합했습니다.",
+        "문제, 그게 왜 문제인지": "기존 딥러닝 모델은 주로 특징 추출에 머물러 통합적인 점수 평가 체계로 활용하기 어려웠습니다. 변형이 많은 펩타이드와 참조 단백질 목록에 없는 서열까지 탐색하려면 더 넓은 후보 공간을 다뤄야 합니다.",
+        "해결방안": "대규모 스펙트럼으로 사전학습하면서 스펙트럼과 펩타이드 사이의 상호 예측을 수행했습니다. 변형이 많은 경우와 일반적인 경우를 위한 별도 서열 분석 절차를 제안하고, 학습된 특징을 활용하는 품질 관리 모듈을 적용했습니다.",
+        "결과": "면역계에 제시되는 펩타이드 분석에서 동정된 펩타이드가 42.6% 증가했습니다. 변형 중심 분석에서는 300배 큰 탐색 공간에서도 기존 방법보다 펩타이드–스펙트럼 일치가 60% 많았고, 일반 분석에서는 38.5%의 펩타이드를 추가로 회수했으며 RNA-Seq, 즉 RNA 서열 분석 근거와의 일치도는 65.4%에서 85.0%로 높아졌습니다.",
+        "결과에 대한 해석": "통합 학습이 펩타이드 검출과 변형 탐색을 개선하면서 다른 분석 근거와의 일관성을 유지할 수 있음을 보여줍니다. 다만 초록만으로는 데이터셋별 성능 차이나 잘못된 동정의 세부 통제 조건을 평가하기 어렵습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01234-8?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "e5fc063401dcfe2d9b1ca0fa2fb144128752fdcbfd2f8d9295c4a1080b991137",
+      "verified_at": "2026-12-23T23:19:03.687994+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:20:06+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01233-9": {
+      "title": "Deep neural operator for free boundary problems",
+      "review": {
+        "요약 및 설명": "경계와 계산 영역이 미리 정해지지 않은 자유경계 문제를 푸는 신경 연산자를 제안했습니다. 신경 연산자는 함수와 함수 사이의 대응을 학습하며, 이 연구는 이를 변화하는 영역으로 확장했습니다.",
+        "문제, 그게 왜 문제인지": "기존 신경 연산자는 사전에 정해진 영역에 제한되어 자유경계 문제에 적용하기 어려웠습니다. 상전이나 여러 물리 현상이 결합된 계처럼 경계가 변하는 문제에서는 이러한 제약이 시뮬레이션 활용을 가로막습니다.",
+        "해결방안": "서로 다른 동역학계의 변화를 연속적인 대응으로 연결하는 위상적 켤레 관계를 활용했습니다. 연결된 계의 시간에 따른 변화와 원래 문제로 이어지는 가역적 연속 변환을 함께 근사하고, 방법의 이론적 가능성을 뒷받침하는 근사 정리를 제시했습니다.",
+        "결과": "사전 기하 정보 없이 변화하는 영역에서 예측하도록 구성했습니다. 상전이, 비볼록 형상, 여러 물리 현상이 결합된 계의 수치 실험에서 성능을 보였으며, 초록에는 속도와 정확도의 구체적인 비교 수치가 제시되지 않았습니다.",
+        "결과에 대한 해석": "고정된 계산 영역이라는 기존 제약을 넘어 자유경계 시뮬레이션에 신경 연산자를 적용할 기반을 제공합니다. 근사 정리와 수치 실험은 가능성을 뒷받침하지만, 초록만으로는 문제별 오차나 계산 비용, 적용 범위의 한계를 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01233-9",
+      "source_kind": "crossref",
+      "abstract_sha256": "35e3f5a8e81b74d5fd754e019a9fc160488e8cd2d049cf9b4feb2e4d7aeacbc4",
+      "verified_at": "2026-12-23T23:19:04.851483+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:20:07+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01201-3": {
+      "title": "Immunotherapy drug target identification using machine learning and patient-derived tumour explant validation",
+      "review": {
+        "요약 및 설명": "암 면역치료의 새로운 약물 표적을 찾는 MIDAS를 제안했습니다. MIDAS는 유전자 등의 관계를 학습하는 그래프 신경망에 다양한 생물학적·환자 데이터를 통합하며, 환자 유래 종양 조직을 체외에서 유지한 시료로 후보 표적을 검증했습니다.",
+        "문제, 그게 왜 문제인지": "면역치료에 임상적으로 반응하는 환자가 소수여서 기존 치료의 내성을 우회할 표적이 필요합니다. 표적 발굴에는 유전자 관계와 환자 특성, 면역세포 기능 등 여러 층위의 정보를 함께 고려해야 합니다.",
+        "해결방안": "유전자 상호작용, 여러 분자 수준의 환자 정보, 면역생물학 및 유전자 교란 결과를 통합했습니다. 시점별로 나눈 데이터와 새로운 환자에서 예측을 평가하고, 제안된 온코스타틴 M과 그 수용체의 신호를 환자 유래 흑색종 조직에서 기능적으로 교란했습니다.",
+        "결과": "OpenTargets를 포함한 비교 방법을 능가했고, 승인된 표적을 임상 개발 중인 표적보다 높게 평가했습니다. 조직 실험에서는 기능장애 상태의 CD8 + T 세포, 즉 면역세포의 한 유형과 CCL4 수치가 감소했으며, 환자 발현 데이터에서는 해당 신호 관련 유전자 발현과 T 세포·대식세포 구성 변화의 연관성이 관찰됐습니다.",
+        "결과에 대한 해석": "계산 예측과 조직 실험은 해당 신호가 면역억제적 종양 환경에 관여할 가능성을 뒷받침합니다. 다만 연관성과 체외 조직의 변화가 환자의 치료 반응 개선을 입증하지는 않으며, 초록에는 임상적 치료 효과 검증이 보고되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01201-3",
+      "source_kind": "crossref",
+      "abstract_sha256": "ec4a3ef723def70ca2ce986a8c9ecd41cc53e689aaff1eb0691d11ef532c9182",
+      "verified_at": "2026-12-23T23:19:09.641654+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:20:07+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01237-5": {
+      "title": "A generative artificial intelligence approach for peptide antibiotic optimization",
+      "review": {
+        "요약 및 설명": "기존 펩타이드 항생제의 서열을 수정해 항균 효력을 높이는 생성형 인공지능 ApexGO를 제안했습니다. 새로운 후보를 폭넓게 생성하는 데서 나아가, 출발 펩타이드를 개선하는 최적화에 초점을 맞췄습니다.",
+        "문제, 그게 왜 문제인지": "항생제 내성이 증가하면서 항균 후보를 빠르고 신뢰성 있게 설계할 필요가 커졌습니다. 기존 인공지능 방법은 고정된 후보 목록을 선별하거나 폭넓게 생성하는 경우가 많아, 실제 설계 제약 아래 기존 펩타이드를 개선하는 데 한계가 있었습니다.",
+        "해결방안": "서열을 연속적인 수치 표현으로 바꾸는 트랜스포머 변분 오토인코더와, 유망한 수정안을 효율적으로 선택하는 베이지안 최적화를 결합했습니다. 생성한 화합물 중 100개를 합성해 시험관 내 항균 활성, 작용기전, 구조와 세포독성을 평가하고 마우스 감염 모델에서도 시험했습니다.",
+        "결과": "실험으로 확인한 적중률은 85%, 그람음성 병원체에 대한 항균 활성 개선 성공률은 72%였으며, 기존 보고 방법보다 우수했습니다. 아시네토박터 바우마니 감염 마우스 모델에서는 출발 펩타이드보다 우수하고 최후 수단 항생제와 비슷하거나 더 나은 항감염 효과를 보였습니다.",
+        "결과에 대한 해석": "출발 서열을 수정하는 전략이 실험으로 확인되는 항균 효력 개선과 전임상 항감염 효과로 이어질 수 있음을 보여줍니다. 다만 초록에는 세포독성의 구체적 결과나 사람에서의 안전성·치료 효능 검증이 제시되지 않아 임상적 유용성은 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01237-5",
+      "source_kind": "crossref",
+      "abstract_sha256": "af0cbe69a056f6d865b7fc1f22ced584475e635a23a69e2a89cc410ccc0daf63",
+      "verified_at": "2026-12-23T23:19:10.999675+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:20:07+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01230-y": {
+      "title": "Peripheral control enabled by distributed sensing in an octopus-inspired soft robotic arm for autonomous underwater grasping",
+      "review": {
+        "요약 및 설명": "문어 팔의 분산 감각과 제어를 모방해 수중에서 자율적으로 물체를 잡는 연성 로봇 팔을 제시합니다. 힘줄처럼 당기는 구동 구조에 광전자 기계감각 센서, 즉 빛의 변화를 통해 접촉력을 감지하는 센서를 결합하고, 흡착컵의 국소 반응과 팔 전체의 움직임을 연결했습니다.",
+        "문제, 그게 왜 문제인지": "연구가 다루는 과제는 유연한 팔에서 접촉 위치의 힘과 방향을 감지하고 이를 전체 파지 동작으로 연결하는 것입니다. 주변 조건이 일정하지 않은 환경에서 물체와 목적에 맞게 상호작용하려면 이러한 정보가 필요하지만, 초록에는 기존 시스템의 구체적인 한계나 비교 성능은 제시되지 않습니다.",
+        "해결방안": "각 인공 흡착컵에 발광다이오드와 광트랜지스터를 넣어 반사광으로 접촉력과 방향을 측정했습니다. 계층적 행동 기반 제어는 흡착컵 수준의 국소 반사와 전체 조정을 연결하며, 접촉 정보로 팔에 대한 물체의 상대 위치를 추론하도록 했습니다.",
+        "결과": "센서는 0–2-N 범위에서 ~400 mV N −1의 감도와 <18°의 방향 오차를 보였습니다. 건조 및 습윤 환경에서 드리프트와 이력현상, 즉 시간이나 이전 자극에 따른 측정값 변화가 작았으며, 시스템은 접촉 감지와 힘·방향 추정, 물체의 상대 위치 추론을 수행했습니다.",
+        "결과에 대한 해석": "결과는 흡착컵에 통합된 감각과 계층적 제어를 결합해 자율 파지를 구현할 수 있음을 뒷받침합니다. 비정형 환경에서 적응적으로 물체를 잡는 데 활용할 가능성을 보여주지만, 초록에는 파지 성공률이나 기존 로봇과의 정량 비교가 없어 적용 범위와 상대적 우수성은 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01230-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "a1e02b6959169f14b16fd586ca8f609b48c4eb6077c7a4190093613553f26454",
+      "verified_at": "2026-12-23T23:20:08.278999+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:20:27+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-24T08:15:49+09:00",
+  "updated_at": "2026-12-24T08:20:27+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",
