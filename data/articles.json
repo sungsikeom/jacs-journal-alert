@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-24T07:41:26+09:00",
-  "journal_count": 38,
+  "checked_at": "2026-12-24T07:48:04+09:00",
+  "journal_count": 39,
   "new_count": 86,
-  "total_count": 45418,
+  "total_count": 45514,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -107,6 +107,10 @@
     "Nature Chemical Engineering": {
       "publisher": "Springer Nature",
       "category": "Chemistry"
+    },
+    "Nature Computational Science": {
+      "publisher": "Springer Nature",
+      "category": "Computational science"
     },
     "Nature Electronics": {
       "publisher": "Springer Nature",
@@ -2400,6 +2404,18 @@
       "online_published_date": "2026-12-21",
       "issue_date": null,
       "first_collected_at": "2026-12-22T20:11:56.021Z"
+    },
+    {
+      "doi": "10.1038/s43588-026-01102-w",
+      "title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1038/s43588-026-01102-w",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42256-026-01361-2",
@@ -5652,6 +5668,54 @@
       "first_collected_at": "2026-12-18T21:20:06.222Z"
     },
     {
+      "doi": "10.1038/s43588-026-01111-9",
+      "title": "Belief over reward in human and AI competition",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s43588-026-01111-9",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01107-5",
+      "title": "Interference-resilient and generalizable fluorescence microscopy signal detection without interference modeling using DEPAF",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s43588-026-01107-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01098-3",
+      "title": "Welcome to the machine, a new era in enhanced sampling of rare events",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s43588-026-01098-3",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
+    },
+    {
+      "doi": "10.1038/s43588-026-01077-8",
+      "title": "Building trustworthy AI for materials discovery from autonomous laboratories to Z-scores",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-18",
+      "url": "https://doi.org/10.1038/s43588-026-01077-8",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
+    },
+    {
       "doi": "10.1038/s41929-026-01650-4",
       "title": "Enabling high-yield electrosynthesis of formaldehyde through competitive absorption of high-pressure carbon monoxide",
       "journal": "Nature Catalysis",
@@ -7676,6 +7740,30 @@
       "first_collected_at": "2026-12-18T21:20:06.222Z"
     },
     {
+      "doi": "10.1038/s43588-026-01106-6",
+      "title": "Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-17",
+      "url": "https://doi.org/10.1038/s43588-026-01106-6",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01093-8",
+      "title": "Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-17",
+      "url": "https://doi.org/10.1038/s43588-026-01093-8",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
+    },
+    {
       "doi": "10.1038/s42254-026-01014-8",
       "title": "Magnetism and superconductivity in 3D nanostructures grown by focused electron and ion beams",
       "journal": "Nature Reviews Physics",
@@ -9402,6 +9490,30 @@
       "journal_short": "Nature Chemical Engineering",
       "published_date": "2026-12-16",
       "url": "https://doi.org/10.1038/s44286-026-00468-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01101-x",
+      "title": "Unlocking battery futures with chemistry-aware foundation models",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-16",
+      "url": "https://doi.org/10.1038/s43588-026-01101-x",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
+    },
+    {
+      "doi": "10.1038/s43588-026-01089-4",
+      "title": "Scalable MatMul-free language modeling on neuromorphic hardware",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-16",
+      "url": "https://doi.org/10.1038/s43588-026-01089-4",
       "sources": [
         "publisher-expansion"
       ],
@@ -11543,6 +11655,54 @@
       "journal_short": "Nature Chemical Engineering",
       "published_date": "2026-12-15",
       "url": "https://doi.org/10.1038/s44286-026-00480-2",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01100-y",
+      "title": "Scalable phylogeny-guided alignment, genotyping and placement on pangenomes with Panmap",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-15",
+      "url": "https://doi.org/10.1038/s43588-026-01100-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01086-7",
+      "title": "Platform-specific count-matrix preprocessing workflows for spatial transcriptomics data analysis",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-15",
+      "url": "https://doi.org/10.1038/s43588-026-01086-7",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Analysis"
+    },
+    {
+      "doi": "10.1038/s43588-026-01085-8",
+      "title": "Artificial intelligence for peer review",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-15",
+      "url": "https://doi.org/10.1038/s43588-026-01085-8",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
+    },
+    {
+      "doi": "10.1038/s43588-026-01072-z",
+      "title": "Scalable low-energy molecular conformer generation with quantum mechanical accuracy",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-15",
+      "url": "https://doi.org/10.1038/s43588-026-01072-z",
       "sources": [
         "publisher-expansion"
       ],
@@ -16779,6 +16939,30 @@
         "publisher-expansion"
       ],
       "article_type": "Perspective"
+    },
+    {
+      "doi": "10.1038/s43588-026-01087-6",
+      "title": "Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-11",
+      "url": "https://doi.org/10.1038/s43588-026-01087-6",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01074-x",
+      "title": "A linear-scaling charge-aware foundation potential for atomistic simulations",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-11",
+      "url": "https://doi.org/10.1038/s43588-026-01074-x",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41928-026-01745-7",
@@ -24657,6 +24841,18 @@
       "journal_short": "Nature Chemical Engineering",
       "published_date": "2026-12-07",
       "url": "https://doi.org/10.1038/s44286-026-00473-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01095-6",
+      "title": "CVgen-multi: an adaptive multidimensional framework for exploring diverse biomolecular conformational transitions",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-12-07",
+      "url": "https://doi.org/10.1038/s43588-026-01095-6",
       "sources": [
         "publisher-expansion"
       ],
@@ -44709,6 +44905,30 @@
       "first_collected_at": "2026-12-08T04:27:29.700Z"
     },
     {
+      "doi": "10.1038/s43588-026-01058-x",
+      "title": "System of agentic AI for the discovery of metal–organic frameworks",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1038/s43588-026-01058-x",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01041-6",
+      "title": "Predicting degradation of polymeric materials in complex chemical environments via molecular modeling",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-11-20",
+      "url": "https://doi.org/10.1038/s43588-026-01041-6",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
+    },
+    {
       "doi": "10.1038/s41566-026-02050-7",
       "title": "Quantum analogue-to-digital converter for phase estimation",
       "journal": "Nature Photonics",
@@ -47807,6 +48027,18 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s43588-026-01076-9",
+      "title": "Minimizing data requirements for chemical and material property prediction via cluster-based training set selection",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-11-18",
+      "url": "https://doi.org/10.1038/s43588-026-01076-9",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Analysis"
+    },
+    {
       "doi": "10.1038/s41929-026-01636-2",
       "title": "Visualizing surface restructuring and chemical state transitions in Co(OH)2 electrocatalysts during the oxygen evolution reaction",
       "journal": "Nature Catalysis",
@@ -50410,6 +50642,18 @@
       "online_published_date": "2026-11-16",
       "issue_date": null,
       "first_collected_at": "2026-12-08T04:27:29.700Z"
+    },
+    {
+      "doi": "10.1038/s43588-026-01080-z",
+      "title": "Cognitive grounding improves LLM simulation of collective human behavior",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-11-16",
+      "url": "https://doi.org/10.1038/s43588-026-01080-z",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Analysis"
     },
     {
       "doi": "10.1038/s42256-026-01327-4",
@@ -58827,6 +59071,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-01065-y",
+      "title": "Ab initio simulation of excited-state potential energy surfaces with transferable deep quantum Monte Carlo",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-11-06",
+      "url": "https://doi.org/10.1038/s43588-026-01065-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
       "doi": "10.1038/s41586-026-11233-9",
       "title": "In vivo CRISPR base editing of ANGPTL3 for durable lipid lowering",
       "journal": "Nature",
@@ -60247,6 +60503,18 @@
       "sources": [
         "science"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-01075-w",
+      "title": "Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-11-05",
+      "url": "https://doi.org/10.1038/s43588-026-01075-w",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42256-026-01336-3",
@@ -73626,6 +73894,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-01073-y",
+      "title": "Machine learning dataset and benchmark for accurate T cell receptor–pHLA binding prediction",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-26",
+      "url": "https://doi.org/10.1038/s43588-026-01073-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Resource"
+    },
+    {
       "doi": "10.1038/s41578-026-00974-8",
       "title": "Programmable mRNA vaccine materials for temporal control of antitumour immunity",
       "journal": "Nature Reviews Materials",
@@ -77013,6 +77293,18 @@
       "sources": [
         "science"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-01068-9",
+      "title": "Structure-coefficient theorem for evolutionary games on dynamic networks",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-22",
+      "url": "https://doi.org/10.1038/s43588-026-01068-9",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41929-026-01619-3",
@@ -87545,6 +87837,18 @@
       "date_note": "Issue 발행일 (온라인 발행일 미확인)"
     },
     {
+      "doi": "10.1038/s43588-026-01062-1",
+      "title": "HDOCK-Multimer: improved structure prediction of large protein complexes by integrating docking and combinatorial assembly",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-14",
+      "url": "https://doi.org/10.1038/s43588-026-01062-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41586-026-11242-8",
       "title": "Catalytic transfer of carbon atoms enables spirofusion of C–C σ-bonds",
       "journal": "Nature",
@@ -89709,6 +90013,18 @@
       "first_collected_at": "2026-12-08T04:27:29.700Z"
     },
     {
+      "doi": "10.1038/s43588-026-01066-x",
+      "title": "HIP: Hessian Interatomic Potentials without derivatives",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-13",
+      "url": "https://doi.org/10.1038/s43588-026-01066-x",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s42256-026-01310-z",
       "title": "An all-in-one foundation model for multimodal medical image restoration and enhancement",
       "journal": "Nature Machine Intelligence",
@@ -90768,6 +91084,18 @@
         "publisher-expansion"
       ],
       "article_type": "Review Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01045-2",
+      "title": "Less can be more for predicting properties with large language models",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-12",
+      "url": "https://doi.org/10.1038/s43588-026-01045-2",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41586-026-11250-8",
@@ -93146,6 +93474,18 @@
       "online_published_date": "2026-10-09",
       "issue_date": "2026-11-25",
       "first_collected_at": "2026-12-08T04:27:29.700Z"
+    },
+    {
+      "doi": "10.1038/s43588-026-01063-0",
+      "title": "Advancing chemical reaction prediction in data-scarce drug discovery with active and geometric deep learning",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-09",
+      "url": "https://doi.org/10.1038/s43588-026-01063-0",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41929-026-01618-4",
@@ -99086,6 +99426,30 @@
       "first_collected_at": "2026-12-08T04:27:29.700Z"
     },
     {
+      "doi": "10.1038/s43588-026-01057-y",
+      "title": "Photonic neuromorphic learning via generalized in situ physical gradient descent",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-05",
+      "url": "https://doi.org/10.1038/s43588-026-01057-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01054-1",
+      "title": "CellART: a unified framework for extracting single-cell information from high-resolution spatial transcriptomics",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-05",
+      "url": "https://doi.org/10.1038/s43588-026-01054-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
       "doi": "10.1038/s41578-026-00951-1",
       "title": "Metasurfaces for the nanoscale engineering of light–matter coupling",
       "journal": "Nature Reviews Materials",
@@ -102896,6 +103260,18 @@
       "online_published_date": "2026-10-01",
       "issue_date": "2026-11-25",
       "first_collected_at": "2026-12-08T04:27:29.700Z"
+    },
+    {
+      "doi": "10.1038/s43588-026-01050-5",
+      "title": "Modulatability of complex oscillators",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-10-01",
+      "url": "https://doi.org/10.1038/s43588-026-01050-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42256-026-01307-8",
@@ -117617,6 +117993,18 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s43588-026-01038-1",
+      "title": "Algorithmic systems, human agency and the future of platform research",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-09-21",
+      "url": "https://doi.org/10.1038/s43588-026-01038-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Review Article"
+    },
+    {
       "doi": "10.1038/s41929-026-01612-w",
       "title": "Operando single-atom tracking in individual Pt nanoparticles detects the coexistence of Langmuir and Taylor active sites",
       "journal": "Nature Catalysis",
@@ -119746,6 +120134,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-01060-3",
+      "title": "Large language models as human proxies",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-09-18",
+      "url": "https://doi.org/10.1038/s43588-026-01060-3",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Review Article"
+    },
+    {
       "doi": "10.1038/s42254-026-00978-x",
       "title": "Self-organizing memristive networks as physical learning systems",
       "journal": "Nature Reviews Physics",
@@ -121097,6 +121497,18 @@
       "sources": [
         "publisher"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-01036-3",
+      "title": "Revisiting molecular descriptors with TDiMS for interpretable intramolecular interactions based on substructure pairs",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-09-17",
+      "url": "https://doi.org/10.1038/s43588-026-01036-3",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
     },
     {
       "doi": "10.1038/s41578-026-00957-9",
@@ -130657,6 +131069,30 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-01049-y",
+      "title": "MutexaGPT: an intuition-to-design translator for physics-based enzyme engineering",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-09-10",
+      "url": "https://doi.org/10.1038/s43588-026-01049-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Resource"
+    },
+    {
+      "doi": "10.1038/s43588-026-01042-5",
+      "title": "Segment anything in pathology images with natural language",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-09-10",
+      "url": "https://doi.org/10.1038/s43588-026-01042-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Resource"
+    },
+    {
       "doi": "10.1038/s42256-026-01298-6",
       "title": "A collaborative agent with two lightweight synergistic models for autonomous crystal materials research",
       "journal": "Nature Machine Intelligence",
@@ -131930,6 +132366,18 @@
       "sources": [
         "publisher"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-01040-7",
+      "title": "Predicting brain morphogenesis via physics-transfer learning",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-09-09",
+      "url": "https://doi.org/10.1038/s43588-026-01040-7",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41586-026-11118-x",
@@ -151202,6 +151650,30 @@
       "date_note": "Issue 발행일 (온라인 발행일 미확인)"
     },
     {
+      "doi": "10.1038/s43588-026-01037-2",
+      "title": "Enhancing materials discovery with valence-constrained design in generative modeling",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-08-26",
+      "url": "https://doi.org/10.1038/s43588-026-01037-2",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01026-5",
+      "title": "Longitudinal alignments and syntheses of multimodal clinical data for personalized medicine with the PULSE framework",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-08-26",
+      "url": "https://doi.org/10.1038/s43588-026-01026-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s42256-026-01286-w",
       "title": "A knowledge-driven framework for predicting single-cell responses for unprofiled drugs",
       "journal": "Nature Machine Intelligence",
@@ -154724,6 +155196,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-01039-0",
+      "title": "Self-rankings as a predictor of scientific impact beyond peer review",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-08-24",
+      "url": "https://doi.org/10.1038/s43588-026-01039-0",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
     },
     {
       "doi": "10.1038/s42256-026-01287-9",
@@ -170942,6 +171426,18 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s43588-026-01034-5",
+      "title": "Robust generative transition-state models for unseen chemistry",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-08-12",
+      "url": "https://doi.org/10.1038/s43588-026-01034-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Resource"
+    },
+    {
       "doi": "10.1038/s42256-026-01292-y",
       "title": "Learning contact representations in real-world clutter for universal robotic grasping",
       "journal": "Nature Machine Intelligence",
@@ -174594,6 +175090,18 @@
       "sources": [
         "publisher"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-01017-6",
+      "title": "Robust out-of-distribution prediction of Buchwald–Hartwig reactions",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-08-10",
+      "url": "https://doi.org/10.1038/s43588-026-01017-6",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42256-026-01280-2",
@@ -187524,6 +188032,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-01030-9",
+      "title": "Continual integration of single-cell multimodal data with MIRACLE",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-31",
+      "url": "https://doi.org/10.1038/s43588-026-01030-9",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41929-026-01587-8",
       "title": "Protein-confined imidazolium intermediates enable diverse biocatalytic C–C and C–N bond formations",
       "journal": "Nature Catalysis",
@@ -189173,6 +189693,30 @@
       "sources": [
         "publisher"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-01029-2",
+      "title": "Structure-alignment-driven cross-graph modeling for functional RNA design",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-30",
+      "url": "https://doi.org/10.1038/s43588-026-01029-2",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01016-7",
+      "title": "SpatialFormer: universal spatial representation learning from subcellular molecular to multicellular landscapes",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-30",
+      "url": "https://doi.org/10.1038/s43588-026-01016-7",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42256-026-01284-y",
@@ -203066,6 +203610,18 @@
       "date_note": "Issue 발행일 (온라인 발행일 미확인)"
     },
     {
+      "doi": "10.1038/s43588-026-01021-w",
+      "title": "Cross-task, explainable and real-time decoding of human emotion states by integrating gray and white matter intracranial neural activity",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-22",
+      "url": "https://doi.org/10.1038/s43588-026-01021-w",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41586-026-10919-4",
       "title": "Electronic-resonance enhanced molecule for perovskite solar cells",
       "journal": "Nature",
@@ -215391,6 +215947,30 @@
       "article_type": "Perspective"
     },
     {
+      "doi": "10.1038/s43588-026-01025-6",
+      "title": "Generative model for information metamaterial design",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-14",
+      "url": "https://doi.org/10.1038/s43588-026-01025-6",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01019-4",
+      "title": "UniFFBench: evaluating universal machine learning force fields against experimental measurements",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-14",
+      "url": "https://doi.org/10.1038/s43588-026-01019-4",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Resource"
+    },
+    {
       "doi": "10.1038/s41563-026-02677-5",
       "title": "Topological piezoelectricity in bulk ferroelectrics",
       "journal": "Nature Materials",
@@ -216592,6 +217172,18 @@
         "publisher-expansion"
       ],
       "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01010-z",
+      "title": "Understanding language model scaling for protein fitness prediction",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-13",
+      "url": "https://doi.org/10.1038/s43588-026-01010-z",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Analysis"
     },
     {
       "doi": "10.1038/s42256-026-01272-2",
@@ -219896,6 +220488,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-01008-7",
+      "title": "Empowering neural network-based quantum Monte Carlo with local pseudopotentials",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-10",
+      "url": "https://doi.org/10.1038/s43588-026-01008-7",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41929-026-01578-9",
       "title": "Direct copper-catalysed deaminative cyanation of aliphatic primary amines",
       "journal": "Nature Catalysis",
@@ -221823,6 +222427,18 @@
       "journal_short": "Nature Chemical Engineering",
       "published_date": "2026-07-09",
       "url": "https://doi.org/10.1038/s44286-026-00416-w",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01020-x",
+      "title": "Integrating cytological images and spatial transcriptomics for cell segmentation with DISSECT",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-09",
+      "url": "https://doi.org/10.1038/s43588-026-01020-x",
       "sources": [
         "publisher-expansion"
       ],
@@ -223940,6 +224556,30 @@
       "online_published_date": null,
       "issue_date": "2026-07-08",
       "date_note": "Issue 발행일 (온라인 발행일 미확인)"
+    },
+    {
+      "doi": "10.1038/s43588-026-01015-8",
+      "title": "Ultrafast and ultralarge distance-based phylogenetics using DIPPER",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-08",
+      "url": "https://doi.org/10.1038/s43588-026-01015-8",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
+      "doi": "10.1038/s43588-026-01009-6",
+      "title": "NEP89: universal neuroevolution potential for inorganic and organic materials across 89 elements",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-08",
+      "url": "https://doi.org/10.1038/s43588-026-01009-6",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Resource"
     },
     {
       "doi": "10.1038/s41929-026-01574-z",
@@ -229872,6 +230512,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-01012-x",
+      "title": "Computing inspired by the brain: a journey from algorithms to organoids",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-03",
+      "url": "https://doi.org/10.1038/s43588-026-01012-x",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Review Article"
+    },
+    {
       "doi": "10.1038/s42256-026-01267-z",
       "title": "Principled approaches for extending neural architectures to function spaces for operator learning",
       "journal": "Nature Machine Intelligence",
@@ -234398,6 +235050,18 @@
       "date_note": "Issue 발행일 (온라인 발행일 미확인)"
     },
     {
+      "doi": "10.1038/s43588-026-01006-9",
+      "title": "Systematic bottom-up coarse-graining of hydrated excess proton transport across scales",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-07-01",
+      "url": "https://doi.org/10.1038/s43588-026-01006-9",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s42256-026-01261-5",
       "title": "An agentic artificially intelligent X-ray scientist",
       "journal": "Nature Machine Intelligence",
@@ -236183,6 +236847,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00999-7",
+      "title": "Gaining biological insights through supervised data visualization",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-06-30",
+      "url": "https://doi.org/10.1038/s43588-026-00999-7",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41929-026-01563-2",
@@ -246494,6 +247170,18 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
+      "doi": "10.1038/s43588-026-00991-1",
+      "title": "The Quantum Optimization Benchmarking Library",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-06-23",
+      "url": "https://doi.org/10.1038/s43588-026-00991-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Resource"
+    },
+    {
       "doi": "10.1038/s42256-026-01263-3",
       "title": "A dexterous soft hand exoskeleton restores intentional grasping in individuals with severe hand impairment",
       "journal": "Nature Machine Intelligence",
@@ -250890,6 +251578,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-01007-8",
+      "title": "Evidence of scaling advantage on an NP-complete problem with enhanced quantum solvers",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-06-19",
+      "url": "https://doi.org/10.1038/s43588-026-01007-8",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41570-026-00838-3",
@@ -255711,6 +256411,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-01002-z",
+      "title": "Leveraging longitudinal data to boost statistical power for gene–environment interaction analysis",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-06-16",
+      "url": "https://doi.org/10.1038/s43588-026-01002-z",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s42256-026-01255-3",
       "title": "Algorithm–hardware co-design of neuromorphic networks with dual memory pathways",
       "journal": "Nature Machine Intelligence",
@@ -260051,6 +260763,18 @@
       "journal_short": "Nature Chemical Engineering",
       "published_date": "2026-06-12",
       "url": "https://doi.org/10.1038/s44286-026-00402-2",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-01003-y",
+      "title": "Transferable human mobility network reconstruction with neuroGravity",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-06-12",
+      "url": "https://doi.org/10.1038/s43588-026-01003-y",
       "sources": [
         "publisher-expansion"
       ],
@@ -273501,6 +274225,18 @@
       "date_note": "Issue 발행일 (온라인 발행일 미확인)"
     },
     {
+      "doi": "10.1038/s43588-026-00995-x",
+      "title": "MetaSTAARlite: an all-in-one tool for biobank-scale whole-genome sequencing meta-analysis",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-06-03",
+      "url": "https://doi.org/10.1038/s43588-026-00995-x",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
       "doi": "10.1038/s41929-026-01552-5",
       "title": "Selective C–C bond cleavage-enabled annulation between β-lactams and π-systems via Ni–Al bimetallic catalysis",
       "journal": "Nature Catalysis",
@@ -275441,6 +276177,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00996-w",
+      "title": "The Open Materials 2024 (OMat24) inorganic materials dataset and models",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-06-02",
+      "url": "https://doi.org/10.1038/s43588-026-00996-w",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Resource"
     },
     {
       "doi": "10.1038/s41929-026-01548-1",
@@ -281591,6 +282339,18 @@
       "article_type": "Article"
     },
     {
+      "doi": "10.1038/s43588-026-00998-8",
+      "title": "FLOWR: flow matching for structure-aware de novo, interaction- and fragment-based ligand generation",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-05-28",
+      "url": "https://doi.org/10.1038/s43588-026-00998-8",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
       "doi": "10.1038/s41928-026-01642-z",
       "title": "Direct visualization of environment-stimulated electrical signals in plants using low-drift dry electrodes",
       "journal": "Nature Electronics",
@@ -283777,6 +284537,18 @@
       "online_published_date": null,
       "issue_date": "2026-05-27",
       "date_note": "Issue 발행일 (온라인 발행일 미확인)"
+    },
+    {
+      "doi": "10.1038/s43588-026-00985-z",
+      "title": "AI and the democratization of knowledge work",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-05-27",
+      "url": "https://doi.org/10.1038/s43588-026-00985-z",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
     },
     {
       "doi": "10.1038/s42256-026-01243-7",
@@ -294815,6 +295587,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-00988-w",
+      "title": "HELIX: a scalable model for predicting context-dependent regulation of RNA splicing and isoform usage",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-05-19",
+      "url": "https://doi.org/10.1038/s43588-026-00988-w",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41928-026-01634-z",
       "title": "Non-volatile memories based on patterned metal–semiconductor heterostructures of niobium disulfide and molybdenum disulfide",
       "journal": "Nature Electronics",
@@ -299582,6 +300366,18 @@
         "publisher-expansion"
       ],
       "article_type": "Analysis"
+    },
+    {
+      "doi": "10.1038/s43588-026-00992-0",
+      "title": "HESpotEx: a dual-stream deep learning framework for spot-level gene expression prediction from histological images",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-05-15",
+      "url": "https://doi.org/10.1038/s43588-026-00992-0",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42254-026-00944-7",
@@ -306446,6 +307242,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00986-y",
+      "title": "SmileyLlama: modifying large language models for directed chemical space exploration",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-05-11",
+      "url": "https://doi.org/10.1038/s43588-026-00986-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42254-026-00942-9",
@@ -319561,6 +320369,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-00983-1",
+      "title": "DeepSeMS: revealing the hidden biosynthetic potential of the global ocean microbiome with a large language model",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-04-30",
+      "url": "https://doi.org/10.1038/s43588-026-00983-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41928-026-01617-0",
       "title": "A symmetry-reconfigurable photodiode for sensing and computing",
       "journal": "Nature Electronics",
@@ -322415,6 +323235,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00974-2",
+      "title": "NOEM: efficient and scalable finite element method enabled by reusable neural operators",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-04-28",
+      "url": "https://doi.org/10.1038/s43588-026-00974-2",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42256-026-01225-9",
@@ -327932,6 +328764,18 @@
       "sources": [
         "science"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00971-5",
+      "title": "Sustainability as a challenge in complex systems dynamics",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-04-23",
+      "url": "https://doi.org/10.1038/s43588-026-00971-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Review Article"
     },
     {
       "doi": "10.1038/s42256-026-01218-8",
@@ -335565,6 +336409,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-00970-6",
+      "title": "Feature-preserving manifold approximation and projection to analyze single-cell data",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-04-17",
+      "url": "https://doi.org/10.1038/s43588-026-00970-6",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s42254-026-00931-y",
       "title": "Material insights on electronic transport of charge and heat from first principles",
       "journal": "Nature Reviews Physics",
@@ -338793,6 +339649,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00976-0",
+      "title": "DualGPT-AB: a dual-stage generative optimization framework for therapeutic antibody design",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-04-15",
+      "url": "https://doi.org/10.1038/s43588-026-00976-0",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41929-026-01525-8",
@@ -352261,6 +353129,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-00977-z",
+      "title": "Benchmarking alignment methods for spatial transcriptomics data",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-04-03",
+      "url": "https://doi.org/10.1038/s43588-026-00977-z",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Analysis"
+    },
+    {
       "doi": "10.1038/s41929-026-01524-9",
       "title": "A high-flux membrane electrode assembly for CO2 electroreduction to 4.5 M formate with over 8,000 h stability",
       "journal": "Nature Catalysis",
@@ -361559,6 +362439,30 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00973-3",
+      "title": "HorusEye: a self-supervised foundation model for generalizable X-ray tomography restoration",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-03-27",
+      "url": "https://doi.org/10.1038/s43588-026-00973-3",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-00972-4",
+      "title": "Scaling and quantization of large-scale foundation model enables resource-efficient predictions in network biology",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-03-27",
+      "url": "https://doi.org/10.1038/s43588-026-00972-4",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41929-026-01512-z",
@@ -381318,6 +382222,30 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-00965-3",
+      "title": "De novo design of functional nucleic acids of aptamers",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-03-11",
+      "url": "https://doi.org/10.1038/s43588-026-00965-3",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
+      "doi": "10.1038/s43588-026-00963-5",
+      "title": "BrainParc: unified lifespan brain parcellation from structural magnetic resonance images",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-03-11",
+      "url": "https://doi.org/10.1038/s43588-026-00963-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41586-026-10256-6",
       "title": "A mechanism to initiate emergency type 2 myelopoiesis",
       "journal": "Nature",
@@ -383931,6 +384859,18 @@
         "publisher-expansion"
       ],
       "article_type": "Review"
+    },
+    {
+      "doi": "10.1038/s43588-026-00964-4",
+      "title": "High-throughput transition-state searches in zeolite nanopores",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-03-09",
+      "url": "https://doi.org/10.1038/s43588-026-00964-4",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42256-026-01189-w",
@@ -389791,6 +390731,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00959-1",
+      "title": "TANGO: direct optimization of constrained synthesizability for generative molecular design",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-03-03",
+      "url": "https://doi.org/10.1038/s43588-026-00959-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41929-026-01489-9",
@@ -396644,6 +397596,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-025-00948-w",
+      "title": "Partially shared multi-modal embedding learns holistic representation of cell state",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-02-25",
+      "url": "https://doi.org/10.1038/s43588-025-00948-w",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s42256-026-01198-9",
       "title": "Conditional diffusion with locality-aware modal alignment for generating diverse protein conformational ensembles",
       "journal": "Nature Machine Intelligence",
@@ -399339,6 +400303,30 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00960-8",
+      "title": "Mapping the potential and limitations of using generative AI technologies to address socio-economic challenges in LMICs",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-02-23",
+      "url": "https://doi.org/10.1038/s43588-026-00960-8",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
+    },
+    {
+      "doi": "10.1038/s43588-026-00957-3",
+      "title": "Self-optimized spectral distance for low-light high-throughput Raman hyperspectral imaging",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-02-23",
+      "url": "https://doi.org/10.1038/s43588-026-00957-3",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s42256-026-01190-3",
@@ -403208,6 +404196,30 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-00956-4",
+      "title": "A neural network for modeling human concept formation, understanding and communication",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-02-19",
+      "url": "https://doi.org/10.1038/s43588-026-00956-4",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-026-00955-5",
+      "title": "A dynamic routing-guided interpretable framework for salt–solvent chemistry",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-02-19",
+      "url": "https://doi.org/10.1038/s43588-026-00955-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s42256-025-01153-0",
       "title": "Meta-designing quantum experiments with language models",
       "journal": "Nature Machine Intelligence",
@@ -405769,6 +406781,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-026-00958-2",
+      "title": "Learning the committor without collective variables",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-02-17",
+      "url": "https://doi.org/10.1038/s43588-026-00958-2",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
       "doi": "10.1038/s42256-026-01185-0",
       "title": "Parallel hierarchical encoding of linguistic representations in the human auditory cortex and recurrent automatic speech recognition systems",
       "journal": "Nature Machine Intelligence",
@@ -406846,6 +407870,18 @@
         "publisher-expansion"
       ],
       "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-025-00943-1",
+      "title": "Toward informed batch correction for single-cell transcriptome integration",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-02-16",
+      "url": "https://doi.org/10.1038/s43588-025-00943-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Perspective"
     },
     {
       "doi": "10.1038/s42254-025-00916-3",
@@ -423131,6 +424167,18 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-025-00949-9",
+      "title": "DiffSyn: a generative diffusion approach to materials synthesis planning",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-02-02",
+      "url": "https://doi.org/10.1038/s43588-025-00949-9",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41928-025-01562-4",
       "title": "Fully autonomous tuning of a spin qubit",
       "journal": "Nature Electronics",
@@ -425731,6 +426779,30 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-026-00953-7",
+      "title": "deepmriprep: voxel-based morphometry preprocessing via deep neural networks",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-30",
+      "url": "https://doi.org/10.1038/s43588-026-00953-7",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
+      "doi": "10.1038/s43588-025-00945-z",
+      "title": "Improving atlas-scale single-cell annotation models with hierarchical cross-entropy loss",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-30",
+      "url": "https://doi.org/10.1038/s43588-025-00945-z",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
     },
     {
       "doi": "10.1038/s41929-026-01480-4",
@@ -436437,6 +437509,18 @@
       "article_type": "Review"
     },
     {
+      "doi": "10.1038/s43588-025-00946-y",
+      "title": "PropMolFlow: property-guided molecule generation with geometry-complete flow matching",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-21",
+      "url": "https://doi.org/10.1038/s43588-025-00946-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Brief Communication"
+    },
+    {
       "doi": "10.1038/s41928-025-01461-8",
       "title": "Interferroic magnetoelectric coupling at CuCrP2S6/Fe3GeTe2 van der Waals heterojunctions",
       "journal": "Nature Electronics",
@@ -444978,6 +446062,30 @@
       ]
     },
     {
+      "doi": "10.1038/s43588-025-00941-3",
+      "title": "Denoising spatial epigenomic data via deep matrix factorization",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-13",
+      "url": "https://doi.org/10.1038/s43588-025-00941-3",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-025-00939-x",
+      "title": "A robust computational framework for methylation age and disease-risk prediction based on pairwise learning",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-13",
+      "url": "https://doi.org/10.1038/s43588-025-00939-x",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41928-025-01548-2",
       "title": "Approaching optimal microwave–acoustic transduction on lithium niobate using superconducting quantum interference device arrays",
       "journal": "Nature Electronics",
@@ -453409,6 +454517,18 @@
       "article_type": "Research Article"
     },
     {
+      "doi": "10.1038/s43588-025-00938-y",
+      "title": "Unlocking single-cell level and continuous whole-slide insights in spatial transcriptomics with PanoSpace",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-06",
+      "url": "https://doi.org/10.1038/s43588-025-00938-y",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
       "doi": "10.1038/s41929-025-01463-x",
       "title": "Stable acidic oxygen-evolving catalyst discovery through mixed accelerations",
       "journal": "Nature Catalysis",
@@ -454597,6 +455717,18 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-025-00934-2",
+      "title": "Decoding cell state transitions driven by dynamic cell–cell communication in spatial transcriptomics",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-05",
+      "url": "https://doi.org/10.1038/s43588-025-00934-2",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41928-025-01516-w",
@@ -456770,6 +457902,30 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1038/s43588-025-00919-1",
+      "title": "Riemannian denoising model for molecular structure optimization with chemical accuracy",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-02",
+      "url": "https://doi.org/10.1038/s43588-025-00919-1",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s43588-025-00915-5",
+      "title": "A generative spike prediction model using behavioral reinforcement for re-establishing neural functional connectivity",
+      "journal": "Nature Computational Science",
+      "journal_short": "Nature Computational Science",
+      "published_date": "2026-01-02",
+      "url": "https://doi.org/10.1038/s43588-025-00915-5",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1038/s41928-025-01505-z",
