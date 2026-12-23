@@ -18,9 +18,8 @@ $env:PYTHONUTF8 = '1'
 $env:PYTHONUNBUFFERED = '1'
 $logDir = Join-Path $HOME 'journal-pulse-review-logs'
 New-Item -ItemType Directory -Force $logDir | Out-Null
-$lock = $null
-try { $lock = [IO.File]::Open((Join-Path $logDir 'runner.lock'), 'OpenOrCreate', 'ReadWrite', 'None') }
-catch { Write-Output 'Another review runner is active; backfill retained for retry.'; exit 75 }
+$lock = Open-JournalPulseRunnerLock -Path (Join-Path $logDir 'runner.lock')
+if (!$lock) { Write-Output 'Another review runner is active; backfill retained for retry.'; exit 75 }
 $exitCode = 1
 $transcriptStarted = $false
 try {

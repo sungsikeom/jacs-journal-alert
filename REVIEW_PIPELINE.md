@@ -384,3 +384,7 @@ unrelated work. A recovery task can safely poll even while a previous worker
 runs: the lock prevents duplicate work. It disables itself on completion or
 after three consecutive recovery failures, leaving the log and private state
 for inspection. Deferred source gaps are not claimed as completed summaries.
+
+A shared lock permits only actual Windows sharing violations to count as an
+already-running worker; access-denied or missing-directory errors now fail
+explicitly instead of appearing as a successful duplicate-execution skip.

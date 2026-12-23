@@ -13,10 +13,8 @@ if ($ScheduledTaskName -and $ScheduledTaskName -ne 'Journal Pulse Priority Summa
 }
 $dir=Join-Path $HOME 'journal-pulse-review-logs'
 New-Item -ItemType Directory -Force $dir | Out-Null
-$lock=$null
-try {
-    $lock=[IO.File]::Open((Join-Path $dir 'runner.lock'),'OpenOrCreate','ReadWrite','None')
-} catch {
+$lock=Open-JournalPulseRunnerLock -Path (Join-Path $dir 'runner.lock')
+if(!$lock) {
     Write-Output 'A review/summary runner already holds the shared lock; no duplicate work started.'
     exit 0
 }

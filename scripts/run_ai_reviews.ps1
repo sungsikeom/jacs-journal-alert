@@ -8,9 +8,8 @@ $env:GIT_TERMINAL_PROMPT = '0'
 $env:PYTHONUTF8 = '1'
 $logDir = Join-Path $HOME 'journal-pulse-review-logs'
 New-Item -ItemType Directory -Force $logDir | Out-Null
-$lock = $null
-try { $lock = [IO.File]::Open((Join-Path $logDir 'runner.lock'), 'OpenOrCreate', 'ReadWrite', 'None') }
-catch { Write-Output 'Another review runner is active; duplicate execution skipped.'; exit 0 }
+$lock = Open-JournalPulseRunnerLock -Path (Join-Path $logDir 'runner.lock')
+if (!$lock) { Write-Output 'Another review runner is active; duplicate execution skipped.'; exit 0 }
 $exitCode = 0
 $transcriptStarted = $false
 function Save-ReviewCheckpoint {

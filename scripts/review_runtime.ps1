@@ -115,3 +115,16 @@ function Assert-JournalPulsePushAccess {
     }
     throw 'Git push preflight failed after a refresh; no model/collection work started. Check Git credentials or branch permission.'
 }
+
+function Open-JournalPulseRunnerLock {
+    param([Parameter(Mandatory=$true)][string]$Path)
+    try { return [IO.File]::Open($Path,'OpenOrCreate','ReadWrite','None') }
+    catch {
+        $cause=$_.Exception
+        while($cause.InnerException){$cause=$cause.InnerException}
+        # Windows sharing/lock violations alone mean another worker owns it.
+        # Access denied, missing directories, disk errors etc. must fail loudly.
+        if($cause -is [IO.IOException] -and (($cause.HResult -band 65535) -in @(32,33))) { return $null }
+        throw "Cannot open the Journal Pulse runner lock: $($cause.GetType().Name): $($cause.Message)"
+    }
+}
