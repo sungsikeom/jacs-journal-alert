@@ -22263,9 +22263,370 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1038/s42256-026-01235-7": {
+      "title": "Platonic representation of foundation machine learning interatomic potentials",
+      "review": {
+        "요약 및 설명": "원자 간 상호작용을 예측하는 기계학습 원자간 퍼텐셜의 내부 표현을 비교하고 통합한 연구입니다.",
+        "문제, 그게 왜 문제인지": "모델마다 화학 환경을 서로 다른 잠재공간, 즉 내부 특징 공간에 표현하여 직접 비교와 상호운용이 어려웠습니다.",
+        "해결방안": "기준 원자 집합에 상대적으로 내부 표현을 투영하여, 구조가 다른 일곱 모델을 공통 공간으로 정렬했습니다.",
+        "결과": "공통 공간은 화학적 주기성과 구조적 불변량을 보존했으며, 모델 간 표현 이동·연산과 편향 탐지를 지원했습니다. 이 공간의 편차는 정답 데이터 없이 비전형적 구조를 측정하고 물리적 예측 실패를 알리는 지표가 되었습니다.",
+        "결과에 대한 해석": "서로 독립적으로 개발된 모델이 통계적으로 일관된 표현 구조를 공유한다는 근거입니다. 초록에는 실패 탐지의 정량적 정확도나 적용 범위가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01235-7",
+      "source_kind": "crossref",
+      "abstract_sha256": "a92b7c25288e1189ded6058c93d1c5de0689e45c41ffac8c3a1884d08099a556",
+      "verified_at": "2026-12-23T23:24:52.212247+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:25:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01236-6": {
+      "title": "Reusability report: Meta-learning for antigen-specific T cell receptor binder identification",
+      "review": {
+        "요약 및 설명": "여러 과제에서 학습하는 메타학습 모델 PanPep의 재사용성과 펩타이드–T세포 수용체(TCR) 결합 예측 성능을 평가했습니다.",
+        "문제, 그게 왜 문제인지": "새 항원과 수용체에 대한 일반화 및 실제 후보 선별 능력이 불확실하면 면역치료·백신 연구에서 활용하기 어렵습니다.",
+        "해결방안": "기존 결과를 재현하고 분류 성능과 가상 선별의 결합 후보 농축도를 비교했습니다. 독립 데이터로 평가하고 TCRα 및 TCRαβ 결합 예측으로 확장했습니다.",
+        "결과": "알려진 결합 수용체가 적거나 없는 새 항원에서 우수한 일반화를 보였지만, 선별 상위권의 결합 후보 농축과 새로운 TCR에 대한 견고성에는 한계가 있었습니다.",
+        "결과에 대한 해석": "재사용 가능성과 확장성을 확인했으나 실용적 선별 성능은 개선이 필요합니다. 학습 데이터 구성과 비결합 사례 선정에 민감함을 시사하며, 초록에는 성능 차이의 수치가 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01236-6",
+      "source_kind": "openalex",
+      "abstract_sha256": "02fca146fa92b949a6cf667f3f0afd5a24c832c3dc411c54562fba7341b5d4b8",
+      "verified_at": "2026-12-23T23:24:56.119408+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:25:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01227-7": {
+      "title": "Force-free molecular dynamics through autoregressive equivariant networks",
+      "review": {
+        "요약 및 설명": "TrajCast는 힘 계산을 거쳐 운동을 적분하는 대신 원자 위치와 속도를 직접 예측하는 분자동역학 모델입니다.",
+        "문제, 그게 왜 문제인지": "기존 기계학습 퍼텐셜도 작은 시간 간격에 묶여 있어 탐색할 수 있는 시간과 계 크기가 제한됩니다.",
+        "해결방안": "이전 상태로 다음 상태를 예측하는 자기회귀 방식과 회전 등에 맞춰 출력도 변하는 등변 메시지 전달망을 결합했습니다. 분자·결정·액체에서 기준 시뮬레이션과 비교했습니다.",
+        "결과": "구조·동역학·에너지 특성이 기준과 잘 일치했고, 추가 학습 없이 미관측 상태 영역으로 일반화했습니다. 예측 간격은 최대 30×였으며, 원자 4,000개 초과 고체에서 하루 15 ns 초과 궤적을 생성했습니다.",
+        "결과에 대한 해석": "긴 시간과 큰 계의 시뮬레이션을 효율화할 가능성을 보여줍니다. 속도 이점은 계에 따라 달라지며, 초록만으로 모든 물질에서의 정확도를 보장할 수는 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01227-7",
+      "source_kind": "crossref",
+      "abstract_sha256": "9314e4e116cb9005a1ffdc2457df284c91fd06f391d77ad22e2e8ddd9ca0840b",
+      "verified_at": "2026-12-23T23:24:57.161311+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:25:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01229-5": {
+      "title": "A collaborative constrained graph diffusion model for the generation of realistic synthetic molecules",
+      "review": {
+        "요약 및 설명": "CoCoGraph는 원자와 결합을 그래프로 나타내고 확산 과정을 이용해 화학적으로 유효한 분자를 생성하는 모델입니다.",
+        "문제, 그게 왜 문제인지": "가능한 분자 공간이 방대하여 유망한 새 분자를 탐색하기 어렵고, 생성물의 유효성과 현실성도 중요합니다.",
+        "해결방안": "모델에 제약조건과 협력 메커니즘을 넣었습니다. 표준 평가, 화학적 성질 비교, 분자 데이터베이스 구축 및 유기화학 전문가 판별 시험을 수행했습니다.",
+        "결과": "표준 평가에서 기존 최첨단 방법보다 우수하고 효율적이었으며, 36개 화학적 성질의 분포가 실제 분자에 더 가까웠습니다. 화학적 유효성을 보장하면서 더 적은 매개변수로 빠르게 생성했습니다.",
+        "결과에 대한 해석": "현실적인 분자 후보 탐색을 지원할 수 있습니다. 화학적 유효성이 실제 합성 가능성이나 유용성을 곧바로 뜻하지는 않으며, 초록에는 전문가 시험의 구체적 결과가 없습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01229-5?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "216931b8125765e08b131c423bf65c5fe7bdbfd5e9c229a76e02ea0dc6ac8c11",
+      "verified_at": "2026-12-23T23:25:01.687696+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:25:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01226-8": {
+      "title": "Pretraining a foundation model for small-molecule natural products",
+      "review": {
+        "요약 및 설명": "생물 유래 대사산물인 천연물의 특성에 맞춘 범용 사전학습 모델 NaFM을 개발했습니다.",
+        "문제, 그게 왜 문제인지": "과제별 지도학습 모델은 일반화가 부족하고, 기존 분자 표현은 천연물 고유의 분석 과제에 적합하지 않았습니다.",
+        "해결방안": "표현 간 관계를 학습하는 대조학습과 가린 그래프 정보를 복원하는 학습을 결합했습니다. 분자 골격의 진화 정보와 곁사슬 정보를 함께 포착하도록 설계했습니다.",
+        "결과": "천연물 탐색과 신약 발견 관련 여러 과제에서 최첨단 성능을 보고했습니다. 분류군 예측 비교와 유전자·미생물 수준 분석에서 진화 정보를 포착했으며, 가상 선별에도 적용했습니다.",
+        "결과에 대한 해석": "천연물에 맞춘 표현 학습이 후보 탐색에 유용함을 시사합니다. 초록에는 성능 향상 수치나 실제 약물 후보의 실험 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01226-8?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "110aaea93fdae4345f3d93dc40dfdcdf2438f13884d54d40d44c2bc84a7bd7ef",
+      "verified_at": "2026-12-23T23:25:05.838143+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:25:46+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01228-6": {
+      "title": "Adopting a human developmental visual diet yields robust and shape-based AI vision",
+      "review": {
+        "요약 및 설명": "인간의 시각 발달을 본뜬 학습 과정으로 인공지능의 형태 인식과 강건성, 즉 영상이 변형되어도 인식하는 능력을 높인 연구입니다.",
+        "문제, 그게 왜 문제인지": "기존 인공지능은 형태보다 표면 질감에 의존하며, 영상 왜곡과 오인식을 유도하는 적대적 공격에 취약해 인간과 다른 인식 양상을 보입니다.",
+        "해결방안": "축적된 시각 발달 연구를 종합해 시력·대비 민감도·색각의 발달을 반영한 단계별 학습 과정을 구성했습니다.",
+        "결과": "평가한 모든 강건한 시각의 지표에서 인간 행동과의 일치도가 개선되었으며, 추상적 형태 인식은 기존 최고 수준을 넘어섰고 영상 손상과 적대적 공격에 대한 저항성도 높아졌습니다.",
+        "결과에 대한 해석": "학습량뿐 아니라 학습 순서와 방식이 중요한 개선 수단임을 보여줍니다. 다만 초록에는 개선 폭이나 자원 절감량이 제시되지 않아 실제 적용의 이득을 정량적으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01228-6",
+      "source_kind": "crossref",
+      "abstract_sha256": "29f2c010539618fa8cbbbda064087e5c84161a5983427e125e0f5ca5dbed8173",
+      "verified_at": "2026-12-23T23:25:55.335332+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:26:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01214-y": {
+      "title": "A multimodal large language model for materials science",
+      "review": {
+        "요약 및 설명": "MatterChat은 원자 구조와 텍스트를 함께 처리하는 다중모달 대규모 언어 모델로, 무기 재료의 물성 예측과 과학적 질의응답을 지원합니다.",
+        "문제, 그게 왜 문제인지": "원자 구조의 세부 정보를 온전히 언어 모델에 통합하기 어려워, 구조와 언어 정보를 함께 활용하는 재료 연구에 제약이 있었습니다.",
+        "해결방안": "원자 간 상호작용을 예측하는 사전학습 모델과 사전학습 언어 모델을 연결 모듈로 정렬해 구조·텍스트 입력을 통합하고 학습 비용을 줄였습니다.",
+        "결과": "물성 예측과 인간·인공지능 상호작용에서 GPT-4 같은 범용 언어 모델보다 우수한 성능을 보였으며, 과학적 추론과 단계별 재료 합성에 대한 활용도 제시했습니다.",
+        "결과에 대한 해석": "구조 정보를 언어 모델과 연결하는 접근의 유용성을 뒷받침합니다. 다만 초록에는 성능 차이의 수치나 합성 응용의 구체적인 검증 방식이 없어 실험적 성공 범위는 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01214-y",
+      "source_kind": "openalex",
+      "abstract_sha256": "74f7dd798d6a22a33023270dc89383cf53e0ee674c02e77300b62e7eac69f2b3",
+      "verified_at": "2026-12-23T23:25:59.083989+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:26:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01218-8": {
+      "title": "Algebraic language models for inverse design of metamaterials via diffusion transformers",
+      "review": {
+        "요약 및 설명": "DiffuMeta는 구조로 특성을 구현하는 메타물질을 대상으로, 원하는 기계적 반응에서 구조를 찾는 역설계 생성 모델입니다.",
+        "문제, 그게 왜 문제인지": "삼차원 구조를 충분히 표현하기 어렵고 계산 복잡성도 높아, 기존 생성 모델이 탐색할 수 있는 설계 공간이 제한되었습니다.",
+        "해결방안": "삼차원 형상을 수학 문장으로 표현하고 확산 트랜스포머, 즉 잡음을 제거하며 구조를 생성하는 모델과 결합했습니다. 얇은 껍질 구조의 큰 변형에서 좌굴과 접촉을 고려하고, 같은 목표에 맞는 다양한 구조를 생성했습니다.",
+        "결과": "목표 응력·변형률 반응에 맞춘 구조를 생성했으며, 학습 범위를 벗어난 선형·비선형 반응을 포함해 여러 기계적 목표를 동시에 제어했습니다. 제작한 구조의 실험으로 접근의 유효성도 확인했습니다.",
+        "결과에 대한 해석": "형상을 간결하게 표현하는 방식이 복잡한 구조의 맞춤 설계를 확장할 수 있음을 보여줍니다. 다만 초록에는 목표 일치 오차나 설계 속도의 정량 비교가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01218-8",
+      "source_kind": "crossref",
+      "abstract_sha256": "69f8cb012bf30f84a7ae796eac4c6c52f92d24a78b2ef8bfca5af50406332c1e",
+      "verified_at": "2026-12-23T23:26:05.097078+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:26:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01217-9": {
+      "title": "Competing Biases underlie Overconfidence and Underconfidence in LLMs",
+      "review": {
+        "요약 및 설명": "대규모 언어 모델이 자신의 답을 고수하면서도 반대 의견에는 과민하게 반응하는 현상을 서로 경쟁하는 편향으로 설명한 연구입니다.",
+        "문제, 그게 왜 문제인지": "확신의 변화 양상이 충분히 이해되지 않으면 중요한 의사결정에서 모델의 신뢰성과 피드백 반응을 예측하기 어렵습니다.",
+        "해결방안": "초기 답변을 다시 볼 때와 찬성·반대 조언을 받을 때의 확신 변화를 분석하고, 증거에 따라 믿음을 갱신하는 베이즈 추론의 최적 기준과 비교해 계산 모델로 설명했습니다.",
+        "결과": "초기 선택을 지지하는 편향은 확신과 답변 고수를 높였고, 반대 정보의 과대평가는 찬성 정보보다 큰 확신 변화를 일으켰습니다. 이러한 양상은 여러 모델과 사실 질문·추론 과제에 걸쳐 나타났습니다.",
+        "결과에 대한 해석": "자기 일관성 유지와 반대 정보에 대한 과민성이 함께 작용한다는 설명을 뒷받침합니다. 다만 초록에는 편향의 크기나 이를 교정하는 개입의 효과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01217-9",
+      "source_kind": "openalex",
+      "abstract_sha256": "63d8bc95cdf009000724a6bbc99a2664ab7a56f164381ab35931b7b935ae4e51",
+      "verified_at": "2026-12-23T23:26:08.488014+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:26:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01216-w": {
+      "title": "Molecular deep learning at the edge of chemical space",
+      "review": {
+        "요약 및 설명": "분자 물성 예측과 분자 재구성을 함께 학습해, 학습 데이터와 다른 분자에서 예측의 일반화 가능성을 평가한 연구입니다.",
+        "문제, 그게 왜 문제인지": "분자 모델은 학습한 화학 구조 범위를 벗어나면 예측에 실패하기 쉬워, 구조적으로 새로운 생리활성 분자를 찾는 데 한계가 있습니다.",
+        "해결방안": "분자를 다시 구성하는 과제에서 얻는 지표인 ‘낯섦’을 도입해, 학습 분포 밖 분자를 식별하고 분류 모델의 성능을 추정했습니다.",
+        "결과": "30개가 넘는 생리활성 데이터셋에서 낯섦은 분포 밖 분자와 분류 성능을 예측했으며, 큰 분포 변화에서도 기존 방법이 놓친 정보를 포착했습니다. 임상적으로 관련된 두 키나아제, 즉 인산기를 전달하는 효소를 대상으로 실험해 학습 분자와 유사성이 낮고 낮은 마이크로몰 농도에서 효력을 보이는 일곱 화합물을 발견했습니다.",
+        "결과에 대한 해석": "낯섦 지표가 새로운 구조의 활성 분자를 탐색하는 데 유용함을 실험적으로 뒷받침합니다. 다만 초록만으로는 다른 표적에 대한 일반성이나 발견 화합물의 임상적 효능을 평가할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-026-01216-w&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "7ba0d42c3e728feab1f58d19c813b53ee73e6f1b7a0463f9714efcb53e6c0916",
+      "verified_at": "2026-12-23T23:26:10.888369+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:26:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01223-x": {
+      "title": "Predicting RNA 3D structure and conformers using a pre-trained secondary structure model and structure-aware attention",
+      "review": {
+        "요약 및 설명": "trRosettaRNA2는 RNA의 입체 구조와 형태 변이체를 예측하는 딥러닝 방법입니다.",
+        "문제, 그게 왜 문제인지": "RNA 입체 구조 데이터가 부족하여 구조와 다양한 형태를 학습하고 예측하기 어렵습니다.",
+        "해결방안": "염기쌍 연결을 나타내는 이차 구조 자료로 사전 학습한 모듈을 결합하고, 이 정보를 반영하는 주의집중 기법으로 입체 구조를 예측합니다.",
+        "결과": "더 적은 매개변수와 계산 자원으로 기존 방법을 능가했으며, Yang-Server는 CASP16 블라인드 평가에서 AlphaFold3를 앞서 자동 서버 중 최고 순위를 기록했습니다.",
+        "결과에 대한 해석": "RNase P RNA의 구조적 다양성을 실험 데이터 없이 포착한 결과는 여러 형태를 예측할 가능성을 보여주지만, 초록에는 정확도의 구체적 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01223-x?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "d1a29f9521b9e832afcd996cef4e84fb2d1437090a98d96d97bf1b61e92ab5de",
+      "verified_at": "2026-12-23T23:26:56.172262+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:27:53+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01215-x": {
+      "title": "Brain-inspired warm-up training with random noise for uncertainty calibration",
+      "review": {
+        "요약 및 설명": "예측 확신도와 실제 정확도를 맞추는 ‘불확실성 보정’을 위해 무작위 자료를 이용한 준비 학습을 제안합니다.",
+        "문제, 그게 왜 문제인지": "기존 모델의 과도한 확신은 부정확하거나 꾸며낸 응답을 신뢰하게 만들며, 연구는 표준적인 초기화 방법을 주요 원인으로 지목합니다.",
+        "해결방안": "신경 발달에서 착안해 실제 데이터를 학습하기 전에 무작위 잡음과 무작위 정답표로 신경망을 짧게 학습시킵니다.",
+        "결과": "이후 학습에서도 확신도와 정확도가 잘 정렬되었고, 학습 분포 안팎에서 미지의 입력을 식별하는 능력을 보였습니다.",
+        "결과에 대한 해석": "별도 전처리나 후처리 없이 신뢰성을 개선할 가능성을 보여주지만, 초록에는 평가 자료와 개선 폭의 수치가 없어 적용 범위를 구체적으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01215-x",
+      "source_kind": "openalex",
+      "abstract_sha256": "d891c5947326b1bf9d159c8acab7d9dcc0247de2defd76e1602e73c35be0455a",
+      "verified_at": "2026-12-23T23:26:59.829107+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:27:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01210-2": {
+      "title": "Two-dimensional geometric template diffusion for boosting single-sequence protein structure prediction",
+      "review": {
+        "요약 및 설명": "TDFold는 단백질 서열 하나에서 잔기 사이의 거리와 방향을 생성해 입체 구조를 예측합니다.",
+        "문제, 그게 왜 문제인지": "진화적으로 유사한 서열 정보를 얻는 계산 비용이 크므로, 이런 정보가 부족한 단백질도 효율적으로 예측할 방법이 필요합니다.",
+        "해결방안": "잡음에서 구조적 패턴을 생성하는 확산 모델을 이미지 생성에서 차용해 기하학적 틀을 만들고, 경량 신경망이 서열과 틀을 함께 학습합니다.",
+        "결과": "Orphan과 Orphan25에서 기존 단백질 언어 모델을 크게 능가했고, GPU 메모리 사용도 대체로 적었습니다. 단일 NVIDIA 4090으로 일주일 이내 학습했으며, 긴 서열에서는 ESMFold와 AlphaFold2보다 추론이 약 10x~100x 빨랐습니다.",
+        "결과에 대한 해석": "계산 자원이 제한된 연구 환경에 유용할 가능성이 있지만, 초록에는 데이터셋별 정확도 수치와 속도 비교의 세부 조건이 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01210-2",
+      "source_kind": "openalex",
+      "abstract_sha256": "1d737da8154568ca0e3583c020e6a3af8f086f5f60d63322288c3d3906047016",
+      "verified_at": "2026-12-23T23:27:03.106957+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:27:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01206-y": {
+      "title": "Predicting new research directions in materials science using large language models and concept graphs",
+      "review": {
+        "요약 및 설명": "재료과학 초록에서 개념과 의미를 추출하고 새로운 개념 조합을 예측하여 연구 방향을 제안합니다.",
+        "문제, 그게 왜 문제인지": "논문이 급증해 연구자가 분야 전체를 읽기 어려워지면서, 유망한 개념 간 연결을 놓칠 수 있습니다.",
+        "해결방안": "대규모 언어 모델로 개념 간 연결망인 ‘개념 그래프’를 만들고, 과거 자료로 새로운 연결을 예측하는 모델을 학습한 뒤 전문가 면담으로 제안의 활용성을 살폈습니다.",
+        "결과": "자동 키워드 추출보다 개념 추출이 효율적이었고, 의미 정보를 통합하면 예측 성능이 높아졌습니다. 전문가 면담에서는 제안이 창의적 사고를 자극할 수 있음을 보였습니다.",
+        "결과에 대한 해석": "연구 아이디어 탐색을 지원하는 결과이지만, 제안된 연구의 실제 성공을 입증한 것은 아니며 초록에는 성능 개선의 수치가 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01206-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "231d33c39fd80a12ca9dcafc921614d2efc563dc3bb4b0fa902f9815bbbbeb9a",
+      "verified_at": "2026-12-23T23:27:04.295798+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:27:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01194-z": {
+      "title": "Computational framework to predict and shape human–machine interactions in closed-loop, co-adaptive neural interfaces",
+      "review": {
+        "요약 및 설명": "사용자와 신호 해독 알고리즘이 함께 적응하는 신경 인터페이스에서 상호작용 결과를 예측하는 계산 체계를 제안합니다.",
+        "문제, 그게 왜 문제인지": "두 학습 주체의 변화가 서로 영향을 주지만 이를 체계적으로 모델링하고 최적화할 방법이 부족해 개인화와 성능 개선이 어렵습니다.",
+        "해결방안": "시스템 변화를 다루는 제어이론과 상호 의존적 선택을 다루는 게임이론을 결합했습니다. 참가자 14명이 근육의 전기 신호로 커서를 조작해 표적을 추적하는 실험으로 검증했습니다.",
+        "결과": "사용자와 해독기의 변화를 특성화하고, 해독 알고리즘 변경이 성능에 미치는 영향을 예측했으며 인터페이스 속성이 사용자 행동을 형성함을 보였습니다.",
+        "결과에 대한 해석": "공동 적응 인터페이스 설계에 실험적 근거를 제공하지만, 다른 장치나 과제로의 일반화 범위와 성능 개선 수치는 초록만으로 평가하기 어렵습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01194-z",
+      "source_kind": "openalex",
+      "abstract_sha256": "e8212dc11f5dcb7824ee45a42caaf33d9ae69500592d63c8a7039455205e228c",
+      "verified_at": "2026-12-23T23:27:16.977402+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:27:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01200-4": {
+      "title": "Sample-efficient generative molecular design using memory manipulation",
+      "review": {
+        "요약 및 설명": "분자 문자열을 학습하는 언어 모델로 신약 후보를 생성하는 Saturn을 제안합니다. 트랜스포머의 대안인 Mamba 구조를 사용해 적은 분자 평가로 원하는 특성을 최적화합니다.",
+        "문제, 그게 왜 문제인지": "기존 모델은 평가 횟수가 많이 필요해 정확하지만 계산 비용이 큰 예측기를 직접 활용하기 어렵습니다. 저렴한 대리 예측기에 의존하면 실제 목표 특성과의 일치도가 후보 선정의 제약이 됩니다.",
+        "해결방안": "과거 평가 데이터를 다시 학습하는 경험 재생에 데이터 증강을 결합합니다. Mamba가 이 결합의 표본 효율 개선 효과를 강화하는지 분석합니다.",
+        "결과": "경험 재생을 적용한 Mamba는 신약 개발 관련 다중 특성 최적화에서 16개 모델보다 우수했습니다. 전자구조를 계산하는 밀도범함수 이론 시뮬레이션을 예측기로 삼아 직접 최적화할 수 있었습니다.",
+        "결과에 대한 해석": "고비용 계산을 분자 생성에 직접 연결할 가능성을 보여줍니다. 다만 초록에는 실험으로 확인한 신약 후보 적중률이나 구체적인 계산 비용 절감량이 제시되지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01200-4",
+      "source_kind": "crossref",
+      "abstract_sha256": "0c49fab896fc15f6ff8cb1d59362f0fd7b2edc19615b3c1d01d7f1d03eda5978",
+      "verified_at": "2026-12-23T23:27:55.561003+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:28:50+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01202-2": {
+      "title": "Predicting and interpreting cell-type-specific drug responses in the small-data regime using inductive priors",
+      "review": {
+        "요약 및 설명": "PrePR-CT는 소분자 처리에 따른 세포 유형별 유전자 발현 변화를 예측하는 그래프 기반 딥러닝 방법입니다. 데이터가 적을 때의 예측과 해석을 함께 목표로 합니다.",
+        "문제, 그게 왜 문제인지": "다양한 세포와 화합물 조합을 모두 실험하기에는 비용과 탐색 범위에 제약이 있습니다. 제한된 데이터로 미지의 화합물 처리나 세포 유형까지 예측해야 한다는 문제가 있습니다.",
+        "해결방안": "함께 발현되는 유전자들의 연결망을 학습의 사전 가정인 귀납적 편향으로 사용합니다. 연결별 중요도를 학습하는 그래프 어텐션 네트워크로 세포별 상호작용과 예측에 기여한 유전자를 파악합니다.",
+        "결과": "다섯 단일세포 RNA 시퀀싱 데이터셋, 집단 수준 전사체 데이터셋과 대규모 소분자 스크리닝에서 평가했습니다. 미관측 처리와 세포 유형으로 일반화했고, 발현 변동성 예측에서 생성 모델 기준선보다 정확했습니다.",
+        "결과에 대한 해석": "중요도가 높은 유전자 분석은 기존 차등 발현 분석을 보완하며 반응 경로 해석에 도움을 줍니다. 초록에는 정확도 개선 폭이나 제시된 기전의 실험 검증 결과가 없어 인과적 기전 확정과는 구분해야 합니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01202-2",
+      "source_kind": "openalex",
+      "abstract_sha256": "f19e99d3b666aabbf29fb48df0b04c7cf81259be94385b8b255d4877bd6e5a55",
+      "verified_at": "2026-12-23T23:27:58.704006+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:28:50+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01186-z": {
+      "title": "A robot operating system framework for using large language models in embodied AI",
+      "review": {
+        "요약 및 설명": "대규모 언어 모델과 로봇 소프트웨어 플랫폼인 ROS를 연결하는 체화 인공지능 프레임워크를 제안합니다. 언어 모델의 출력을 로봇 행동으로 실행하고 피드백으로 개선합니다.",
+        "문제, 그게 왜 문제인지": "언어 모델의 출력을 실제 행동으로 옮기려면 실행 체계, 새 행동 추가와 환경 피드백을 연결해야 합니다. 초록은 기존 프레임워크의 구체적인 실패 양상이나 비교 성능은 설명하지 않습니다.",
+        "해결방안": "출력에서 행동을 자동 추출해 ROS 기능을 실행하며, 코드와 행동 흐름을 구조화한 행동 트리 등을 지원합니다. 시범을 배우는 모방학습으로 기본 행동을 추가하고, 행동 최적화와 사람·환경 피드백을 통한 재검토를 통합합니다.",
+        "결과": "긴 단계의 과제, 탁상 물체 재배치, 동적 과제 최적화와 원격 감독 제어 실험에서 견고성·확장성·다양한 적용 가능성을 보였습니다. 제시된 결과는 모두 공개 모델로 달성했습니다.",
+        "결과에 대한 해석": "공개 모델을 활용한 여러 로봇 과제의 통합 실행 가능성을 뒷받침합니다. 초록에는 성공률이나 비교 수치가 없어 성능 우위의 크기와 적용 한계를 정량적으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01186-z",
+      "source_kind": "openalex",
+      "abstract_sha256": "f6bc44cbf0b6daa1c26e5dabbd37e032d5cd02c60b2cde7ed9867fc3bc330dd1",
+      "verified_at": "2026-12-23T23:28:02.270226+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:28:50+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01189-w": {
+      "title": "Learning collision risk proactively from naturalistic driving data at scale",
+      "review": {
+        "요약 및 설명": "일상 주행 데이터에서 충돌 위험을 학습하는 일반화 대리 안전 지표 GSSM을 제안합니다. 복잡한 도시 교통에서 위험을 미리 탐지하는 것이 목표입니다.",
+        "문제, 그게 왜 문제인지": "기존 방법은 드문 위험 장면의 수작업 표기가 필요하거나 맥락 변화와 제한된 상황에 대응하기 어렵습니다. 이는 다양한 교통 상호작용에서 조기 경고를 확장하는 데 제약이 됩니다.",
+        "해결방안": "사고·위험 정답 표기 없이 여러 주행 데이터셋에서 위험을 학습합니다. 순간 운동 정보만 쓰는 기본 모델에 상호작용 패턴과 맥락 정보를 추가해 성능 변화를 평가합니다.",
+        "결과": "실제 사고·아차 사고 2,591건 평가에서 기본 모델의 정밀도–재현율 곡선 아래 면적은 0.9, 선행 탐지 시간 중앙값은 2.6초였습니다. 맥락 정보를 더하면 성능이 개선됐고, 추돌·합류·회전에서 기존 기준선보다 정확하고 빨랐습니다.",
+        "결과에 대한 해석": "다양한 상황의 위험 조기 경고에 활용할 근거를 제공합니다. 다만 선행 탐지 성과가 실제 사고 감소를 입증하는 것은 아니며, 초록에는 현장 도입 후 사고 감소 결과가 제시되지 않습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01189-w?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "85f7a49f4770754a84bbd1e68d876e5879f2fbe8175c29b65ec90fda4a18ad01",
+      "verified_at": "2026-12-23T23:28:05.916113+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:28:50+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-24T08:24:43+09:00",
+  "updated_at": "2026-12-24T08:28:50+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",
