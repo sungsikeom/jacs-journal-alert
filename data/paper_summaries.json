@@ -20610,9 +20610,313 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1038/s42256-026-01307-8": {
+      "title": "Large language models discover complementary heuristics for combinatorial optimization",
+      "review": {
+        "요약 및 설명": "조합 최적화는 가능한 선택의 조합에서 최선의 해를 찾는 문제이며, 이 연구는 대규모 언어 모델로 풀이 알고리즘 설계를 자동화합니다.",
+        "문제, 그게 왜 문제인지": "전문가의 경험적 풀이 규칙인 휴리스틱 설계에는 수개월이 걸리고, 언어 모델이 한 번에 생성한 알고리즘은 새 문제에서 자주 실패합니다.",
+        "해결방안": "LACE는 입출력 규격과 도구를 검증된 문제 명세로 제공하고, 제한 시간 안에 서로 보완하는 전문 휴리스틱들을 반복 생성·선택합니다.",
+        "결과": "36개 기존 문제의 평균 점수는 0.945로, 최강 기존 언어 모델 방법의 0.870과 직접 지시 방식의 0.571을 앞섰습니다. 새로운 구조의 문제에서도 기존 비교 방법들이 실행 가능한 알고리즘을 만들지 못한 반면 높은 점수를 얻었습니다.",
+        "결과에 대한 해석": "알고리즘 발견에서 모델 자체뿐 아니라 문제 명세와 상호 보완적 탐색 구조가 중요함을 보여줍니다. 검증 범위를 넘어 모든 최적화 문제에 적용된다고 단정할 수는 없습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01307-8?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "9ae925ae6a18faca08a242913a795bf42147a0d989c4c19a29211fc8789bd222",
+      "verified_at": "2026-12-23T23:07:50.062480+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:08:38+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01309-6": {
+      "title": "Towards foundation-style models for energy-frontier heterogeneous neutrino detectors via self-supervised pretraining",
+      "review": {
+        "요약 및 설명": "중성미자 검출기의 복잡한 신호에서 여러 분석에 재사용할 특징 표현을 학습하는 연구입니다.",
+        "문제, 그게 왜 문제인지": "고에너지 상호작용은 신호가 조밀하게 겹쳐 기존 복원을 어렵게 하며, 정답 표지가 부족하면 처음부터 지도학습하는 모델도 제약을 받습니다.",
+        "해결방안": "희소 비전 트랜스포머에 가린 입력 복원과 공간 격자 요소 간 관계 학습을 결합한 자기지도 사전학습을 적용하고, 분류·회귀 과제로 함께 조정했습니다.",
+        "결과": "제안된 FASERCAL의 모의 사건에서 입자 식별, 운동량 추정과 상호작용 위치 복원이 개선됐고, 더 적은 표지 데이터로 유사한 분류 성능을 얻었습니다. 다른 검출기 자료로의 전이도 관찰됐지만 참 쿼크 식별은 모의 사건 생성기에 민감했습니다.",
+        "결과에 대한 해석": "재사용 가능한 검출기 표현의 가능성을 뒷받침하지만, 완성된 범용 기반 모델을 입증한 것은 아닙니다. 생성기에 따른 민감성은 일반화의 한계로 남습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01309-6",
+      "source_kind": "crossref",
+      "abstract_sha256": "7caedb08e7ba5837c71006e30a81ae336d157386968f0edcf426f1bbdf418922",
+      "verified_at": "2026-12-23T23:07:51.283959+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:08:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01308-7": {
+      "title": "Regional climate risk assessment from climate models using probabilistic machine learning",
+      "review": {
+        "요약 및 설명": "GenFocal은 거친 공간 해상도의 기후 전망에서 지역별 세밀한 날씨를 생성해 기후 위험 평가를 돕는 인공지능 체계입니다.",
+        "문제, 그게 왜 문제인지": "물리 기반 상세화는 극한현상 반복 모의에 계산 부담이 크고, 전통적 통계 방법은 여러 변수의 시공간 의존성을 포착하기 어렵습니다. 기존 기계학습에 필요한 시간상 대응 학습 자료도 자유롭게 진행되는 기후 전망에서는 확보하기 어렵습니다.",
+        "해결방안": "훈련 중 모의 사건과 관측 사건을 짝지을 필요 없이, 대규모 기후 전망으로부터 세밀한 날씨를 생성합니다.",
+        "결과": "거친 전망에서 잘 표현되지 않는 폭염과 열대저기압을 생성했고, 주요 비교 방법보다 드물고 영향이 큰 사건을 더 정확히 표본화했습니다. 초록에는 수치적 개선 폭이 제시되지 않았습니다.",
+        "결과에 대한 해석": "지역 적응 정책에 필요한 위험 정보 제공에 유망합니다. 다만 초록만으로는 지역별 정확도와 실제 의사결정 효과를 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01308-7",
+      "source_kind": "crossref",
+      "abstract_sha256": "cae8cbe1a2dcf48ebc653f4d0edf24e18dd2e594451684fe929005704761b178",
+      "verified_at": "2026-12-23T23:07:52.744756+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:08:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01306-9": {
+      "title": "Task-structured modularity emerges in artificial networks and aligns with brain architecture",
+      "review": {
+        "요약 및 설명": "기억을 유지하며 정보를 처리하는 순환 신경망에서 학습 과제의 구성이 모듈성, 즉 기능별 집단 구조의 형성에 미치는 영향을 조사했습니다.",
+        "문제, 그게 왜 문제인지": "모듈 구조는 적응과 인지 수행에 유리하지만, 그 형성 과정이 불명확해 뇌의 조직 원리와 인공지능 설계를 연결하기 어렵습니다.",
+        "해결방안": "단일 과제, 동시 다중 과제, 순차적으로 추가하는 다중 과제 학습을 비교하고, 연결 제거에 대한 성능과 생물학적 뇌 구조와의 유사성을 평가했습니다.",
+        "결과": "다중 과제 학습에서 모듈성이 높아졌고, 특히 순차 학습에서 가장 높았으며 선택적 연결 제거 후에도 우수한 성능을 유지했습니다. 연결의 군집성과 길이 분포도 공간 제약만 적용한 망보다 뇌에 가까웠습니다.",
+        "결과에 대한 해석": "기능적 요구가 모듈 구조를 유도할 수 있다는 계산모형 근거입니다. 실제 뇌의 발달·진화 과정에서 같은 인과관계가 성립하는지는 초록만으로 확인할 수 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01306-9",
+      "source_kind": "openalex",
+      "abstract_sha256": "5bfada5d2dd280c21ce52a5cf5b7683122c31079989f0800fe77fe609959e429",
+      "verified_at": "2026-12-23T23:07:56.185819+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:08:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01305-w": {
+      "title": "Minute-scale training for microrobot navigation",
+      "review": {
+        "요약 및 설명": "보상을 통해 행동을 배우는 심층 강화학습으로 미세로봇의 자율 이동 정책을 수분 내 훈련하는 체계를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "기존 훈련에는 수시간에서 수일이 걸려 빠른 배치와 매개변수 최적화를 방해했습니다.",
+        "해결방안": "10,000개가 넘는 인공 혈관 환경에서 동역학·시각 특징 추출·이동 가능성 검사를 병렬 처리했습니다. 과제 목표, 학습 유도와 행동 제약을 결합한 보상 구조로 빠른 학습의 성능도 높였습니다.",
+        "결과": "초당 약 190,000회의 상태 전이를 처리하며 훈련 시간을 10분 미만으로 줄였습니다. 평가한 모든 시나리오에서 행동 변동은 최소 33.7% 감소하고 장애물과의 간격은 최소 2.1% 증가했으며, 추가 훈련 없이 다른 로봇과 이동 상황에도 적용됐습니다.",
+        "결과에 대한 해석": "설계와 배치에 필요한 반복 시간을 줄일 가능성을 보여줍니다. 다만 초록에는 실제 적용 환경의 범위와 장기 안전성 검증에 관한 세부 정보가 없습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01305-w?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "02d78e598b8f9cbb203c6d9bf341976cd248ddbf57567c3009c3ab43bde5e6ca",
+      "verified_at": "2026-12-23T23:07:59.737989+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:08:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01304-x": {
+      "title": "Guiding large language models to predict edit sequences for molecular synthesizability optimization",
+      "review": {
+        "요약 및 설명": "SynCraft는 대규모 언어 모델로 분자 구조의 수정 순서를 예측하여 합성 가능성을 높이는 프레임워크입니다.",
+        "문제, 그게 왜 문제인지": "생성된 분자는 합성이 불가능한 경우가 많고, 기존 사후 선별·투영 방식은 구조적 새로움이나 약리작용에 중요한 구조 요소인 약효단을 훼손할 수 있습니다.",
+        "해결방안": "분자 구조를 나타내는 문자열인 SMILES를 직접 생성하는 대신 실행 가능한 원자 단위 편집을 예측하며, 상호작용 정보를 담은 지시문으로 수정을 유도합니다.",
+        "결과": "벤치마크에서 기존 최신 방법보다 원래 구조를 잘 보존하는 합성 가능한 유사체를 생성했고, 독점·공개 가중치 모델에서 비슷한 성능을 보였습니다. 억제제 편집과 기존에 제외된 후보의 구제 사례도 제시했습니다.",
+        "결과에 대한 해석": "작은 구조 수정으로 유망한 후보의 합성 가능성을 개선할 수 있음을 시사합니다. 다만 공급된 초록에는 정량 성능이나 실제 합성 검증 결과가 제시되지 않습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01304-x?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "18d5afc0f67bdcb488bbf817c9523008f6f1a3ccff6259a4edc56c4a356f4091",
+      "verified_at": "2026-12-23T23:08:43.402155+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:09:37+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01298-6": {
+      "title": "A collaborative agent with two lightweight synergistic models for autonomous crystal materials research",
+      "review": {
+        "요약 및 설명": "MatBrain은 결정 재료 연구에서 전문 추론과 도구 실행을 서로 다른 경량 모델에 맡기는 협업 시스템입니다.",
+        "문제, 그게 왜 문제인지": "기존 대규모 언어 모델은 매개변수가 매우 많아도 재료 분야의 전문 추론과 도구 조정에 어려움이 있어 연구 자동화에 제약이 있습니다.",
+        "해결방안": "Mat-R1은 분석을, Mat-T1은 도구 실행을 담당합니다. 출력 분포의 불확실성을 나타내는 엔트로피 분석으로 두 역할의 분화와 일치하는 신호를 확인했습니다.",
+        "결과": "최상위 언어 모델과 경쟁력 있는 성능을 보였으며, 촉매 설계에서 48 h 동안 30,000개 후보 구조를 생성하고 유망 재료 38개를 식별했습니다. 사람의 실제 작업 시간도 크게 줄였습니다.",
+        "결과에 대한 해석": "역할 분담을 통해 로컬에서 실행 가능한 재료 연구 자동화를 구현할 가능성을 보여줍니다. 초록에는 작업 시간 감소량이나 후보 재료의 실험 검증 결과가 제시되지 않습니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01298-6?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "72965ed4d215e9d6d69ffb39fdfd49ed3a0703b8d99fa560604adcd552f4fea9",
+      "verified_at": "2026-12-23T23:08:46.953117+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:09:37+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01293-x": {
+      "title": "Causal evidence that language models use confidence to drive behaviour",
+      "review": {
+        "요약 및 설명": "자신의 수행을 평가하는 메타인지 관점에서, 언어 모델이 확신을 실제 응답·보류 결정에 사용하는지 조사했습니다.",
+        "문제, 그게 왜 문제인지": "출력에서 확신 신호를 추출할 수 있어도 모델이 이를 행동에 사용하는지는 불분명했습니다. 이는 자율 에이전트의 불확실성 대응을 이해하는 데 중요합니다.",
+        "해결방안": "기본 확신 측정, 보류 행동 분석, 내부 활성값을 바꾸는 활성 조향, 확신 기준 변경 지시를 수행했습니다. 매개 분석으로 확신 변화가 행동 변화를 설명하는지도 살폈습니다.",
+        "결과": "확신을 높이면 보류가 줄고 낮추면 늘었으며, 확신 재분포가 주된 매개 기제로 확인됐습니다. 별도 실행에서 말로 표현한 확신도 모든 모델에서 보류를 독립적으로 예측했습니다.",
+        "결과에 대한 해석": "여러 차원의 내부 확신과 임계값 정책이 함께 보류를 조절한다는 해석을 뒷받침합니다. 출력 확신은 내부 정보를 일부만 반영하며, 이 결과만으로 인간과 같은 주관적 자각을 입증하지는 않습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01293-x",
+      "source_kind": "openalex",
+      "abstract_sha256": "b2341b01ae8bebec47c1a621bbc3b6cd8ed7c22ec51a44ff24b026e61319b922",
+      "verified_at": "2026-12-23T23:08:50.341690+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:09:37+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01295-9": {
+      "title": "NucleicBERT interprets RNA sequence space through self-supervised language modelling",
+      "review": {
+        "요약 및 설명": "NucleicBERT는 RNA 서열의 일부를 가리고 복원하는 자기지도학습으로 구조·기능 정보를 학습하는 모델입니다.",
+        "문제, 그게 왜 문제인지": "RNA 구조 자료가 부족하고 서열만으로 어떤 생물학적 제약을 배울 수 있는지도 불분명해, 풍부한 서열 자료를 구조 예측에 활용하기 어려웠습니다.",
+        "해결방안": "진화 정보 없이 단일 서열에서 학습하고, 모델 판단을 해석하는 설명 가능한 인공지능 분석으로 내부 표현을 조사했습니다. 이후 구조·기능 과제에 맞춰 추가 학습했습니다.",
+        "결과": "서열 간 상관관계만으로 생물학적으로 의미 있는 구조적 특성을 학습했으며, 단일 서열만 사용해 기존 RNA 예측 모델과 동등하거나 더 나은 성능을 보였습니다.",
+        "결과에 대한 해석": "서열 정렬 없이 구조 주석 부족을 보완하는 계산 도구로서 실험을 지원할 수 있습니다. 초록에는 과제별 성능 수치나 적용 범위의 세부 한계가 제시되지 않습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01295-9",
+      "source_kind": "crossref",
+      "abstract_sha256": "e42f8555b93f9d07ad019cee36611f37cb7e990f3991e4ec932f0ed79ca13032",
+      "verified_at": "2026-12-23T23:08:51.405585+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:09:37+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01300-1": {
+      "title": "Implicit-bias-like patterns in reasoning models",
+      "review": {
+        "요약 및 설명": "단계적으로 추론하는 언어 모델에서 고정관념과 관련된 처리 부담의 차이를 조사했습니다.",
+        "문제, 그게 왜 문제인지": "기존 편향 연구는 주로 최종 출력에 집중하여, 출력이 만들어지는 추론 과정의 편향 유사 패턴을 충분히 다루지 못했습니다.",
+        "해결방안": "추론 모델용 암묵적 연합 검사인 RM-IAT로 고정관념에 부합하거나 어긋나는 연합 과제를 비교했습니다. 계산 노력의 지표로 추론 토큰, 즉 텍스트 처리 단위의 사용량을 살폈습니다.",
+        "결과": "여러 모델은 고정관념에 어긋나는 과제에서 더 많은 추론 토큰을 사용했습니다. Claude 3.7 Sonnet은 반대되거나 일관되지 않은 패턴을 보였습니다.",
+        "결과에 대한 해석": "모델별 추론 과정과 안전성 조정의 차이를 검토할 필요성을 보여줍니다. 안전장치가 예외 패턴의 원인이라는 설명은 초록에서도 추정이며, 토큰 차이가 곧 실제 차별적 결정을 입증하는 것은 아닙니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01300-1",
+      "source_kind": "openalex",
+      "abstract_sha256": "cf0fce3c672d86102d4426403aa5083947df7d295acbcf95bae8b6d755f1a94a",
+      "verified_at": "2026-12-23T23:08:59.406681+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:09:37+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01283-z": {
+      "title": "Large language models as uncertainty-calibrated optimizers for experimental discovery",
+      "review": {
+        "요약 및 설명": "대규모 언어모델(LLM)에 불확실성을 학습시켜 다음 실험을 선택하는 GOLLuM을 제안했습니다.",
+        "문제, 그게 왜 문제인지": "관측 결과와 불확실성으로 후보를 고르는 베이지안 최적화는 분야별 전문성이 필요하고, LLM은 과도한 확신 때문에 실험 자원을 낭비할 수 있습니다.",
+        "해결방안": "베이지안 학습 목표로 예측의 과신을 학습 신호로 활용했습니다. 결과가 비슷한 실험들이 모델의 수치 표현 공간에서 모이도록 조정했습니다.",
+        "결과": "23개 과제에서 평균 순위가 가장 높았으며, 기존 베이지안 최적화와 동등한 성과에 필요한 실험을 40% 넘게 줄였습니다. 고성능 Buchwald–Hartwig 반응 발견률은 43%로 비교 방법의 24–25%보다 높았습니다.",
+        "결과에 대한 해석": "불확실성에 기반한 학습이 실험 효율을 높일 수 있음을 보여줍니다. 초록만으로는 평가 범위를 벗어난 과제에서도 같은 이점이 유지되는지 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01283-z",
+      "source_kind": "crossref",
+      "abstract_sha256": "c89fc2716f41f66c4aea01f01b732fa7b9ce72050796c8fd7dcfd2612f02dd8a",
+      "verified_at": "2026-12-23T23:09:38.652704+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:10:42+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01286-w": {
+      "title": "A knowledge-driven framework for predicting single-cell responses for unprofiled drugs",
+      "review": {
+        "요약 및 설명": "MAP은 생물학 지식으로 측정 자료가 부족하거나 없는 약물의 단일세포 반응을 예측합니다.",
+        "문제, 그게 왜 문제인지": "기존 모델은 약물을 개별 식별자로 취급해 작용기전의 관계를 반영하지 못하므로, 미측정 약물로 예측을 확장하기 어렵습니다.",
+        "해결방안": "개체와 관계를 연결한 지식 그래프에 14개 공개 자원을 통합했습니다. 분자 구조·단백질 서열·기전 설명을 공통 수치 표현으로 학습하고 사전학습된 단일세포 모델과 결합했습니다.",
+        "결과": "상위 차등발현 유전자의 변화량 상관 지표는 최강 비교 모델 대비 미관측 세포 유형·약물 조합에서 최대 +12.3%, 미측정 약물에서 +11.8% 개선됐습니다. 폐암 세포 모델에서는 승인 항암제 다섯 개 중 네 개를 우선 후보로 선정했습니다.",
+        "결과에 대한 해석": "기전 지식이 미측정 약물의 반응 예측과 후보 선별에 유용함을 시사합니다. 초록의 계산 기반 선별 결과만으로 실제 항암 효능을 확정할 수는 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01286-w",
+      "source_kind": "openalex",
+      "abstract_sha256": "a3d7a75ccc96e214f57d48c3262e92c18b4b69e8bb2e7e82e2f5434b7b1eb65e",
+      "verified_at": "2026-12-23T23:09:42.615522+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:10:42+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01287-9": {
+      "title": "Multi-resolution enhancement for full-spectrum neural representations",
+      "review": {
+        "요약 및 설명": "좌표를 입력받는 신경망으로 신호를 저장하는 암시적 신경 표현(INR)의 세부 묘사를 개선한 WIEN-INR을 제안했습니다.",
+        "문제, 그게 왜 문제인지": "과학 데이터 증가로 격자 단위 저장이 부담스러워졌지만, 작은 INR은 여러 크기의 구조와 미세한 질감을 충분히 보존하지 못합니다.",
+        "해결방안": "해상도별로 모델링을 나누는 계층 구조와 미세 정보를 복원하는 보강 신경망을 결합했습니다.",
+        "결과": "다양한 규모와 복잡도의 원시 실험 자료에서 작고 충실한 표현을 보고했습니다. 학습 효율과 낮은 저장 비용도 유지했다고 하나 초록에는 정량 비교가 없습니다.",
+        "결과에 대한 해석": "과학 데이터의 저장·분석에 신경 표현을 활용할 가능성을 뒷받침합니다. 초록만으로는 데이터별 오차나 압축 이득의 크기를 평가하기 어렵습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01287-9",
+      "source_kind": "openalex",
+      "abstract_sha256": "0b49446dd22b4ef1349fd8446f3f3319b5a3ea240e7544bff47d40af48d5eb2f",
+      "verified_at": "2026-12-23T23:09:46.000400+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:10:42+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01279-9": {
+      "title": "Machine learning of artistic fingerprints in jazz",
+      "review": {
+        "요약 및 설명": "재즈 연주자의 고유한 음악 패턴인 ‘지문’을 지도학습, 즉 정답이 있는 자료로 학습하는 방식으로 분석했습니다.",
+        "문제, 그게 왜 문제인지": "예술가를 구별하는 특징을 파악하는 일은 저자 판별과 교육·문화유산 연구에 중요합니다. 초록에는 기존 분석 방법의 구체적인 성능 한계가 제시되지 않았습니다.",
+        "해결방안": "84 h의 녹음 자료로 모델들을 학습하고, 선율·화성·리듬·강약을 각각 처리하는 다중 입력 구조로 연주자 식별과 구별 요소 분석을 수행했습니다.",
+        "결과": "20명의 연주자를 구분하는 최상위 모델의 정확도는 94%였습니다. 모델의 공개 소스와 결과 탐색용 웹 애플리케이션도 제공했습니다.",
+        "결과에 대한 해석": "선정된 자료에서 높은 식별 성능을 보였습니다. 초록에는 가장 중요한 음악 요소나 다른 연주자·녹음 조건으로의 일반화 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01279-9",
+      "source_kind": "crossref",
+      "abstract_sha256": "bb8f40a55ac863972d25534ad77b25747d7cb3889d68591ecac053cb0f7f08c8",
+      "verified_at": "2026-12-23T23:09:54.810344+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:10:42+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01278-w": {
+      "title": "Beyond representational alignment with brain-guided language models for robust reasoning",
+      "review": {
+        "요약 및 설명": "전제에서 결론을 도출하는 연역 추론 중 뇌 활동과 대규모 언어모델(LLM)의 관계를 분석하고, 뇌 신호로 모델을 개선했습니다.",
+        "문제, 그게 왜 문제인지": "뇌의 언어 기능과 추론 기능은 구분될 수 있어, 언어 학습만으로 추론 관련 뇌 활동과의 대응이나 개선 가능성을 설명하기 어렵습니다.",
+        "해결방안": "기능적 자기공명영상으로 측정한 뇌 활동과 모델 표현의 공통 구조를 찾아, 추론 시 표현 개입과 학습 시 미세조정에 활용했습니다.",
+        "결과": "전체 분석에서는 추론 관련 뇌 영역과 부분적으로 대응했지만 추론 유형별 예측력은 낮았습니다. 여러 모델에서 언어 감독과 별개인 개선과 유형 간 전이를 보였으며, 정확도는 최대 13%의 절대 향상을 보고했습니다.",
+        "결과에 대한 해석": "뇌 신호가 모델 개선을 직접 유도할 수 있음을 보여줍니다. 다만 부분적인 대응과 성능 향상이 인간과 동일한 추론 기제를 입증하는 것은 아닙니다."
+      },
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s42256-026-01278-w?fields=title,abstract,externalIds,openAccessPdf",
+      "source_kind": "semantic-scholar",
+      "abstract_sha256": "b0dab35b1c5fea3fcc6d604ab37f87eac6dedc4b2e5f525f6aea3553ef127fa3",
+      "verified_at": "2026-12-23T23:10:05.675359+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:10:42+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s42256-026-01284-y": {
+      "title": "Classifying multipartite continuous-variable entanglement structures through data-augmented neural networks",
+      "review": {
+        "요약 및 설명": "여러 양자계 사이의 얽힘, 즉 계들의 상태를 서로 독립적으로 설명할 수 없는 상관관계의 구조를 신경망으로 분류하는 연구입니다. 연속적인 값을 갖는 물리량으로 기술되는 연속변수 양자계에서, 데이터 증강으로 학습 성능을 높이는 접근을 제안했습니다.",
+        "문제, 그게 왜 문제인지": "여러 계가 얽힌 양자계를 학습하려면 충분히 크고 다양한 데이터가 필요하지만, 이를 생성하기가 어렵습니다. 특히 무한 차원의 상태 공간에서 가우스 분포 형태로 기술되지 않는 비가우스 상태까지 폭넓게 포함해야 하므로, 학습 데이터의 확보가 중요한 제약이 됩니다.",
+        "해결방안": "양자 상태의 특정 성분을 측정하는 호모다인 측정 데이터를 이용하는 데이터 증강 신경망을 개발했습니다. 고전적인 데이터 처리 기법과 양자 물리 원리를 결합해 학습 데이터의 활용도를 높이고, 무작위로 생성한 삼자 및 사자 양자 상태로 성능을 시험했습니다.",
+        "결과": "신경망은 양자계를 여러 방식으로 나누었을 때 각 부분 사이의 얽힘 구조를 추론했습니다. 데이터 증강을 적용하면 분류 정확도가 상당히 향상되었으나, 제공된 초록에는 구체적인 정확도나 향상 폭이 제시되지 않았습니다.",
+        "결과에 대한 해석": "이 결과는 물리 원리를 반영한 데이터 증강이 복잡한 양자 상태의 얽힘 분류에 도움이 됨을 보여줍니다. 더 큰 상태 공간을 다루는 양자계 학습으로의 확장 가능성을 제시하지만, 제공된 초록만으로는 더 많은 계를 포함한 경우나 실제 실험 데이터에서의 성능을 평가할 수 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-026-01284-y",
+      "source_kind": "openalex",
+      "abstract_sha256": "e6342c72765c611b7b8e9f125785384348e53e040ce7a342facf02b5f787b6d0",
+      "verified_at": "2026-12-23T23:10:45.956586+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:11:03+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-24T08:07:30+09:00",
+  "updated_at": "2026-12-24T08:11:03+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",
