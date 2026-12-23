@@ -21788,9 +21788,484 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1038/s43588-026-00970-6": {
+      "title": "Feature-preserving manifold approximation and projection to analyze single-cell data",
+      "review": {
+        "요약 및 설명": "FeatureMAP은 단일세포 자료의 복잡한 구조를 저차원으로 표현하면서 유전자별 정보도 보존하는 방법입니다.",
+        "문제, 그게 왜 문제인지": "기존 시각화 방법인 UMAP과 t-SNE는 세포 군집을 드러내지만 유전자 수준 정보를 놓치기 쉬워, 세포 상태 변화의 해석을 제한합니다.",
+        "해결방안": "UMAP에 주요 변동 축을 찾는 주성분분석과 국소 구조의 방향을 반영하는 접공간 임베딩을 결합했습니다. 유전자 기여도와 변동 경로를 추정하고, 밀도·곡률·연결 중심성으로 핵심 상태와 전이 상태를 정의했습니다.",
+        "결과": "합성 자료와 췌장 발달·T세포 탈진의 단일세포 RNA 시퀀싱 자료에서 변화 경로와 주요 조절 유전자 분석을 개선했습니다.",
+        "결과에 대한 해석": "세포 상태 변화와 유전자 변동을 함께 해석하는 데 유용함을 보여줍니다. 초록에는 개선 폭의 수치나 확인된 유전자의 인과적 역할에 대한 검증은 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00970-6&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "f7b3b990d27af7a0064925fc133bf01364044e65da90f1f93e90d877f1f10953",
+      "verified_at": "2026-12-23T23:20:37.509179+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:21:26+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00976-0": {
+      "title": "DualGPT-AB: a dual-stage generative optimization framework for therapeutic antibody design",
+      "review": {
+        "요약 및 설명": "DualGPT-AB는 여러 요구 특성을 동시에 반영해 치료용 항체 서열을 설계하는 이단계 생성 모델입니다.",
+        "문제, 그게 왜 문제인지": "항체는 표적 결합 선택성·점도·체내 제거·면역반응 유발 가능성을 함께 조절해야 하지만, 기존 방법은 자원 소모가 크고 특성 간 균형을 맞추기 어렵습니다.",
+        "해결방안": "조건부 GPT가 목표 특성과 서열의 관계를 학습하고, 보상에 따라 탐색을 조정하는 강화학습으로 후보 탐색과 최적화를 개선했습니다. 설계 대상은 항체 중쇄에서 표적 인식에 관여하는 CDRH3 영역입니다.",
+        "결과": "무작위 선정 항체 100개 중 8개가 HER2에 우수한 결합 친화도를 보였습니다. 실험실 검증에서는 허셉틴보다 종양세포 사멸 활성이 높은 항체를 확인했습니다.",
+        "결과에 대한 해석": "복수 특성을 고려한 설계가 실험적 활성 개선으로 이어질 가능성을 뒷받침합니다. 초록에는 활성 차이의 크기나 임상 효능·안전성 검증은 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00976-0&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "ca7c3e583e40a1ead5984559f339419e1daaf988902b63830ed8c59f57b1ef8f",
+      "verified_at": "2026-12-23T23:20:40.109634+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:21:26+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00977-z": {
+      "title": "Benchmarking alignment methods for spatial transcriptomics data",
+      "review": {
+        "요약 및 설명": "조직 내 유전자 발현 위치를 측정하는 공간 전사체 자료의 정렬 방법들을 비교한 연구입니다.",
+        "문제, 그게 왜 문제인지": "조직 절편을 맞추는 정렬은 입체 분자 구조 복원의 기반이지만, 방법 선택을 안내할 포괄적 비교 평가가 부족했습니다.",
+        "해결방안": "다양한 자료와 기술에 걸친 295개 정렬 과제로 정확도·효율·사용성·견고성과 후속 분석 영향을 평가하고, 현실적인 난조건에서 한계와 완화 전략을 검증했습니다.",
+        "결과": "현재 도구들의 상당한 한계를 확인하고, 이를 줄이는 전략과 방법 선택·분석 절차 개선 지침을 제시했습니다.",
+        "결과에 대한 해석": "자료 조건에 맞는 정렬 방법을 고르는 근거를 제공합니다. 초록에는 개별 방법의 순위, 성능 수치, 완화 전략의 구체적 내용이 없어 직접적인 도구 추천은 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00977-z&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "0ef33682a5ea5fd3f95d417e26cf1aa42d7864bb8b814aaedd546821fe911958",
+      "verified_at": "2026-12-23T23:20:42.547179+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:21:26+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00973-3": {
+      "title": "HorusEye: a self-supervised foundation model for generalizable X-ray tomography restoration",
+      "review": {
+        "요약 및 설명": "HorusEye는 여러 X선 단층영상 복원에 적용하도록 학습한 자기지도 기반 모델로, 자료 자체에서 학습 신호를 얻습니다.",
+        "문제, 그게 왜 문제인지": "저선량·자료 부족 상황의 영상 열화는 신뢰할 만한 분석을 방해하며, 기존 복원법은 특정 촬영 방식과 미리 정한 열화 조건에 치우쳐 일반화가 제한됩니다.",
+        "해결방안": "절편 사이의 관계를 비교하는 대조 사전학습으로 구조적 규칙과 영상 열화를 함께 학습했습니다. 정답 영상과의 짝이나 사전 열화 가정 없이 100 million개가 넘는 영상으로 훈련했습니다.",
+        "결과": "미학습 촬영 방식을 포함한 다양한 조건에서 과제별 전용 방법보다 우수했고, 광자 효율과 미세 구조 정보 복원이 개선됐습니다. 임상 연구에서도 저대조도 해부 구조·병변 탐지와 후속 과제 성능이 향상됐습니다.",
+        "결과에 대한 해석": "범용 영상 후처리 도구로서의 활용을 뒷받침합니다. 초록에는 개선 폭이나 임상 연구 규모가 제시되지 않아 적용 범위의 구체적 판단은 제한됩니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00973-3&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "da87ef65ab162527c7a9eb8eaed2301ca53c20278ac783d7f49f1f85bfed7572",
+      "verified_at": "2026-12-23T23:20:44.948589+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:21:26+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00972-4": {
+      "title": "Scaling and quantization of large-scale foundation model enables resource-efficient predictions in network biology",
+      "review": {
+        "요약 및 설명": "대규모 생물학 기반 모델의 확장 특성과, 수치 표현 정밀도를 낮추는 양자화가 성능·자원 사용에 미치는 영향을 연구했습니다.",
+        "문제, 그게 왜 문제인지": "사전학습 자료와 모델이 커지면 후속 과제에 맞추는 미세조정과 예측에도 더 많은 계산 자원이 필요해 활용 부담이 커집니다.",
+        "해결방안": "다양한 조직·질환의 인간 단일세포 전사체 ~104 million개로 점차 큰 모델을 학습해 규모와 학습 성능의 관계를 규명하고, 양자화 모델과 원래 정밀도 모델을 비교했습니다.",
+        "결과": "양자화는 유전자·세포의 맥락을 담는 벡터 표현을 보존하며, 추가 학습 없는 적용과 미세조정에서 성능을 유지했습니다. 같은 배치 크기의 미세조정에서 원래 모델 대비 시간은 15%, 메모리는 34%만 필요했습니다.",
+        "결과에 대한 해석": "생물학적 정보를 유지하면서 모델 활용 비용을 줄일 수 있음을 보여줍니다. 해당 자원 수치는 미세조정 조건의 결과이며, 초록에는 추론 자원 절감의 구체적 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-00972-4",
+      "source_kind": "crossref",
+      "abstract_sha256": "e97e4fc1e071e498e03251b67dfc67f5d4462bd06133d8ce063e5322554c6e74",
+      "verified_at": "2026-12-23T23:20:46.120946+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:21:26+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00965-3": {
+      "title": "De novo design of functional nucleic acids of aptamers",
+      "review": {
+        "요약 및 설명": "표적에 결합하는 핵산인 압타머 등 기능성 핵산을 구조 정보 없이 새로 설계하는 InstructNA를 제안합니다.",
+        "문제, 그게 왜 문제인지": "가능한 핵산 서열이 방대하고 실험 선별이 비효율적이어서 설계가 어렵고, 핵산 언어모델의 생성 능력도 충분히 탐구되지 않았습니다.",
+        "해결방안": "핵산 서열을 학습한 언어모델과 결합 서열을 반복적으로 선별·증폭하는 고처리량 실험법인 HT-SELEX를 결합하여, 기능 정보를 표현하고 새로운 서열로 변환합니다.",
+        "결과": "기존 HT-SELEX보다 단백질 표적별 강한 결합 압타머를 각각 100%, 200% 더 생성했으며, 기존 압타머와의 서열 유사도는 최저 38%였습니다.",
+        "결과에 대한 해석": "결합 성능과 서열 다양성을 함께 확보할 가능성을 뒷받침합니다. 초록만으로는 다른 표적에 대한 일반화 범위를 평가하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00965-3&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "4b32d52cc700a9995d85bb0989a7eb8ea382c0775526fceca592ad394e0274e8",
+      "verified_at": "2026-12-23T23:21:29.461797+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:22:17+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00963-5": {
+      "title": "BrainParc: unified lifespan brain parcellation from structural magnetic resonance images",
+      "review": {
+        "요약 및 설명": "구조적 자기공명영상인 MRI에서 뇌를 해부학적 영역으로 나누는 BrainParc를 제안하며, 생애 전반에 걸친 적용을 목표로 합니다.",
+        "문제, 그게 왜 문제인지": "성숙·노화와 촬영 방식에 따른 영상 밝기·대비 변화 때문에 기존 방법의 일반화가 어려워 연구와 임상 활용이 제한됩니다.",
+        "해결방안": "밝기와 대비에 영향을 받지 않는 해부학적 정보를 활용하여, 추가 미세조정 없이 다양한 영상과 시점에서 일관된 영역 구분을 수행합니다.",
+        "결과": "내부·외부 데이터에서 106개 뇌 영역 구분이 최신 방법보다 우수했으며, 뇌 발달 추적과 신경질환 조기 진단 지원도 보고했습니다.",
+        "결과에 대한 해석": "다양한 촬영 조건에서 활용할 가능성을 보여줍니다. 다만 초록에는 성능 향상 폭이나 진단 검증의 구체적 수치가 제시되지 않아 임상적 효과를 정량적으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00963-5&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "66b00ed70894fd86e6f70780373b86ef8728ac579fd7d13a7e450ec22bf0e841",
+      "verified_at": "2026-12-23T23:21:31.998775+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:22:18+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00964-4": {
+      "title": "High-throughput transition-state searches in zeolite nanopores",
+      "review": {
+        "요약 및 설명": "나노 기공을 지닌 촉매인 제올라이트 안에서 반응의 에너지 장벽에 해당하는 전이상태를 자동 탐색하는 PoTS를 제안합니다.",
+        "문제, 그게 왜 문제인지": "반응 메커니즘 실험은 비용이 높고 기존 모사는 수동 구조 조작에 의존하므로 많은 반응으로 확장하기 어렵습니다.",
+        "해결방안": "전자 밀도로 에너지를 계산하는 밀도범함수 이론으로 기체상 전이상태를 찾고 기공의 활성점 근처에 배치합니다. 반응 움직임을 초기 정보로 삼아, 에너지 지형의 안장점을 찾는 다이머 방법으로 기공 내 전이상태를 탐색합니다.",
+        "결과": "사용자 개입과 긴 경로 추적 계산의 필요성을 줄이고 탐색 성공률을 높였으며, 적용 사례에서 실험과 잘 일치했다고 보고합니다.",
+        "결과에 대한 해석": "촉매 반응 탐색의 자동화 가능성을 보여줍니다. 다만 탐색 실패와 알켄 분해 같은 반응에서 이론의 불충분성이 남았으며, 초록에는 개선 폭의 수치가 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00964-4&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "be63b2d25abe3915d2590ca90e5ccb3299cf7aaa2c2ce7ddd2ad330afc4243ec",
+      "verified_at": "2026-12-23T23:21:34.426987+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:22:18+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00959-1": {
+      "title": "TANGO: direct optimization of constrained synthesizability for generative molecular design",
+      "review": {
+        "요약 및 설명": "생성형 분자 설계에서 목표 특성과 합성 가능성, 지정된 합성 재료 사용 조건을 함께 최적화하는 TANGO를 제안합니다.",
+        "문제, 그게 왜 문제인지": "여러 성능 목표를 충족하면서 특정 재료를 사용하는 합성 경로까지 확보하는 문제는 미해결 과제로, 분자 재활용과 자원 효율에 중요합니다.",
+        "해결방안": "화학 원리를 이용해 충족 여부만 구분하는 보상을 연속적인 보상으로 바꿉니다. 보상에 따라 모델을 개선하는 강화학습으로 출발물질·중간체·분기 합성의 제약을 직접 최적화합니다.",
+        "결과": "범용 생성 모델에 강화학습 보상을 부여하는 접근이 까다로운 합성 가능성 최적화에 유용하다고 보고합니다. 초록에는 정량 성능이나 비교 수치가 없습니다.",
+        "결과에 대한 해석": "다양한 합성 제약을 생성 과정에 반영할 가능성을 보여줍니다. 초록만으로는 실제 합성 성공 여부나 기존 방법 대비 개선 정도를 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-00959-1",
+      "source_kind": "crossref",
+      "abstract_sha256": "149cf8f09ed8d357fa1f2626da2d1b8683d2cbb189c02259eec106faf59fa740",
+      "verified_at": "2026-12-23T23:21:35.507693+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:22:18+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00948-w": {
+      "title": "Partially shared multi-modal embedding learns holistic representation of cell state",
+      "review": {
+        "요약 및 설명": "단일세포의 여러 측정 유형을 통합하면서 공통 정보와 유형별 정보를 구분하는 APOLLO를 제안합니다.",
+        "문제, 그게 왜 문제인지": "데이터를 따로 처리하면 통합적인 세포 상태를 파악하기 어렵고, 기존 통합 표현은 각 측정 유형의 기여를 가릴 수 있습니다.",
+        "해결방안": "입력을 압축·복원하는 오토인코더에 부분적으로 겹치는 잠재공간, 즉 압축된 정보 표현 공간을 학습시킵니다. 모의 데이터와 유전자 발현·염색질 접근성·단백질량·다중 영상 데이터를 이용해 평가했습니다.",
+        "결과": "측정하지 않은 단백질 염색 등의 누락 정보를 예측하고, 단백질 위치 변동 같은 관찰 특성과 연결되는 측정 유형이나 세포 구획을 구분했습니다.",
+        "결과에 대한 해석": "정보의 출처를 보존하는 통합으로 세포 상태의 해석 가능성을 높입니다. 다만 이러한 연결은 인과관계를 뜻하지 않으며, 초록에는 예측 정확도의 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00948-w&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "8041272ccb2350d07f6581d387ef0f8ee2bb6ed36dc6eb5069525a4712832505",
+      "verified_at": "2026-12-23T23:21:38.435617+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:22:18+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00960-8": {
+      "title": "Mapping the potential and limitations of using generative AI technologies to address socio-economic challenges in LMICs",
+      "review": {
+        "요약 및 설명": "중저소득국 연구자들의 경험을 바탕으로 생성형 인공지능, 즉 새로운 콘텐츠를 만드는 AI의 사회경제적 활용 가능성과 장애물을 살펴봅니다.",
+        "문제, 그게 왜 문제인지": "지역 여건에 맞는 AI 도구를 공정하게 개발하기에는 상당한 장애물이 있습니다. 자원이 부족한 환경의 근거가 부족하면 정책적으로 기회와 위험을 판단하기 어렵습니다.",
+        "해결방안": "현지 연구자들의 프로젝트 경험과 교훈을 모아 활용 가능성과 한계를 제시합니다.",
+        "결과": "일부 지속가능발전목표의 진전을 촉진할 잠재력과 현지화의 어려움을 함께 제시합니다. 초록에는 정량적 효과 비교가 없습니다.",
+        "결과에 대한 해석": "현지 경험은 AI 피해에 대한 권리 기반 보호장치를 강화하는 데 도움이 될 수 있습니다. 이는 가능성과 정책적 시사점이며, 초록만으로 개별 도구의 효과를 평가할 수는 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00960-8&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "5619c74e968441ec31807701da3651a34523f65eb6296cba8a650f374cb4b4f8",
+      "verified_at": "2026-12-23T23:22:21.171412+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:08+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00957-3": {
+      "title": "Self-optimized spectral distance for low-light high-throughput Raman hyperspectral imaging",
+      "review": {
+        "요약 및 설명": "분자 진동 정보를 공간 영상과 결합하는 라만 초분광 영상의 촬영 부담을 줄이는 계산법 SSD를 제안합니다.",
+        "문제, 그게 왜 문제인지": "라만 산란 신호가 약해 긴 측정 시간이나 고출력 레이저가 필요하며, 이는 효율과 활용 범위를 제한합니다.",
+        "해결방안": "정답 표지 없이 학습하는 비지도학습으로 잡음이 많은 측정값에서 영상을 직접 재구성합니다. 대규모 훈련 자료에 대한 의존도 없앱니다.",
+        "결과": "세포 구조 분석, 미세입자 검출, 의약품 성분 식별에서 높은 영상 품질을 달성했습니다. 측정 시간과 여기 광출력을 최소 한 차수만큼 줄였다고 보고합니다.",
+        "결과에 대한 해석": "약한 신호에서도 유용한 정보를 추출해 빠른 라만 영상화를 지원합니다. 초록에는 영상 품질의 구체적 지표나 적용 한계가 제시되지 않습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00957-3&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "097fa8efa1a39e1b6c8fb26e6f4e197c8ee94ae1f1ec7f0c7167844eee815a8b",
+      "verified_at": "2026-12-23T23:22:23.380917+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:08+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00956-4": {
+      "title": "A neural network for modeling human concept formation, understanding and communication",
+      "review": {
+        "요약 및 설명": "감각·운동 경험에서 추상적 개념을 형성하고 활용하는 과정을 설명하기 위해 신경망 CATS Net을 제안합니다.",
+        "문제, 그게 왜 문제인지": "사람이 직접적인 감각 입력 없이도 개념을 유연하게 적용하는 계산 원리는 충분히 이해되지 않았습니다. 이는 인간 개념 인지를 설명하는 데 남은 과제입니다.",
+        "해결방안": "정보를 적은 차원으로 압축하는 개념 추상화 모듈과 시각 판단 모듈을 결합합니다. 개념이 정보 흐름을 조절하도록 하고 모델과 뇌 반응의 대응을 분석합니다.",
+        "결과": "개념을 통한 신경망 간 지식 전달이 나타났습니다. 형성된 개념 공간은 의미 모델 및 인간 배쪽 후두측두피질의 반응 구조와 부합했고, 조절 방식은 의미 통제 뇌 네트워크와 유사했습니다.",
+        "결과에 대한 해석": "개념 형성과 활용을 통합적으로 설명할 틀을 제공합니다. 이러한 대응이 인간 뇌와 동일한 기제를 입증하는 것은 아니며, 초록에는 정량적 적합도 수치가 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-00956-4",
+      "source_kind": "crossref",
+      "abstract_sha256": "e68d855c3c8863f2b71cc3914374bb382a3cd6890aab4280deedcaa0e450e8be",
+      "verified_at": "2026-12-23T23:22:24.551431+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:08+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00955-5": {
+      "title": "A dynamic routing-guided interpretable framework for salt–solvent chemistry",
+      "review": {
+        "요약 및 설명": "염과 용매 조합의 특성을 예측하고 해석하는 SCAN을 개발해 비수계 전해질에 적용합니다. 전해질은 이온을 통해 전류를 운반하는 물질입니다.",
+        "문제, 그게 왜 문제인지": "조합이 방대하고 구조와 물성의 관계가 비선형적입니다. 실험 자료도 적고 불균형해 새로운 조합에 대한 예측이 어렵습니다.",
+        "해결방안": "정보 처리 경로를 동적으로 조정해 드문 조합까지 학습합니다. 기울기 분리, 수식 관계를 찾는 기호 회귀, 양자화학 계산을 결합해 예측의 화학적 의미를 해석합니다.",
+        "결과": "전도도 예측 오차는 0.372 mS cm -1로 기준 모델보다 65.3% 감소했습니다. 11,515,140개 시스템의 전도도 지도를 만들었으며, 상위 예측 후보의 검증 성공률은 81.08%였습니다.",
+        "결과에 대한 해석": "전해질 후보 탐색과 분자 유연성·이온–용매 상호작용의 영향 해석을 지원합니다. 초록에는 성공 판정 기준이나 모든 조합의 실험 검증 여부가 제시되지 않습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00955-5&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "4dd98a57b52dcccbc9cf314c410b64e5aadbd4af30ac25b9523e126323509796",
+      "verified_at": "2026-12-23T23:22:27.249893+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:08+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00958-2": {
+      "title": "Learning the committor without collective variables",
+      "review": {
+        "요약 및 설명": "현재 상태에서 특정 최종 상태에 먼저 도달할 확률인 커미터 함수를 원자 좌표로 직접 예측합니다.",
+        "문제, 그게 왜 문제인지": "기존 접근은 여러 원자의 움직임을 요약하는 집단변수를 사람이 설계해야 합니다. 이러한 사전 선택에 의존하면 복잡한 전이를 파악하는 데 제약이 생깁니다.",
+        "해결방안": "기하학적 벡터 정보를 처리하는 그래프 신경망을 사용합니다. 원자별 중요도를 제공해 전이에 관여하는 핵심 원자를 찾습니다.",
+        "결과": "여러 분자계에서 커미터 함수를 정확히 추론하고, 수소를 제외한 원자들의 전이 기여도를 제시했습니다. 과정의 속도를 나타내는 속도상수도 정밀하게 추정했다고 보고합니다.",
+        "결과에 대한 해석": "집단변수를 미리 정하지 않고 물리적으로 의미 있는 반응 진행 좌표를 찾는 데 도움이 됩니다. 초록에는 오차 수치와 분자계별 비교가 없어 정확도의 범위를 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-00958-2&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "2acfeaa6aa5cea3eefeac737c8c484d00aaee447dc0eafabdc81421b20a10a64",
+      "verified_at": "2026-12-23T23:22:29.723091+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:08+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00943-1": {
+      "title": "Toward informed batch correction for single-cell transcriptome integration",
+      "review": {
+        "요약 및 설명": "단일세포 전사체는 개별 세포의 유전자 발현 자료이며, 이 리뷰는 자료 정제와 통합 방법을 검토합니다.",
+        "문제, 그게 왜 문제인지": "자료 생성 과정의 기술적 차이인 배치 효과는 비교를 방해하며, 과도하거나 불충분한 보정은 생물학적 차이를 적절히 파악하기 어렵게 합니다.",
+        "해결방안": "기존 방법을 검토하고, 유전자와 세포의 특징을 해석 가능한 형태로 학습하여 기술적 변이와 생물학적 변이를 모델링하는 방향을 제안합니다.",
+        "결과": "초록은 기존 보정 알고리즘의 한계를 정리하지만, 방법별 정량 비교나 새로운 알고리즘의 검증 결과는 제시하지 않습니다.",
+        "결과에 대한 해석": "해석 가능한 표현 학습은 향후 연구 방향이며, 그 효과가 이 초록에서 실증된 것은 아닙니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00943-1&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "f289bc0e8c16236db2139214d0165554a5af5cde344e1ac4b4cd363e00765dbc",
+      "verified_at": "2026-12-23T23:23:10.815964+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:53+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00949-9": {
+      "title": "DiffSyn: a generative diffusion approach to materials synthesis planning",
+      "review": {
+        "요약 및 설명": "DiffSyn은 잡음에서 표본을 생성하도록 학습하는 확산 모델로, 다공성 결정 물질인 제올라이트의 합성 경로를 제안합니다.",
+        "문제, 그게 왜 문제인지": "합성 조건이 복잡하고 같은 구조에도 여러 합성 경로가 가능하며, 실험에 시간이 오래 걸려 경로 탐색이 어렵습니다.",
+        "해결방안": "50년 문헌의 23,000건이 넘는 합성법으로 학습하고, 목표 구조와 유기 주형을 조건으로 경로를 생성하며 경쟁 결정상을 구분하는 데 적용했습니다.",
+        "결과": "최고 수준의 예측 성능을 보고했으며, 생성 경로로 UFI 물질을 합성하여 ICP 원소분석에 따른 규소·알루미늄 비 19.0을 얻었습니다.",
+        "결과에 대한 해석": "전자구조를 계산하는 밀도범함수이론의 결합 에너지가 경로의 타당성을 뒷받침했지만, 열안정성 향상은 기대 효과이며 초록에는 직접 검증이 제시되지 않습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00949-9&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "64d955c2e7784b57c572217bc554437c27d7f1668c7475dd863302a68343edaa",
+      "verified_at": "2026-12-23T23:23:13.185212+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:53+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-00953-7": {
+      "title": "deepmriprep: voxel-based morphometry preprocessing via deep neural networks",
+      "review": {
+        "요약 및 설명": "deepmriprep은 자기공명영상에서 국소 뇌 조직 밀도를 비교하는 복셀 기반 형태계측을 위한 신경망 전처리 도구입니다.",
+        "문제, 그게 왜 문제인지": "대규모 자료의 전처리 속도는 신속한 분석에 중요하며, 속도를 높이면서 조직 구분과 영상 정렬의 정확도를 유지해야 합니다.",
+        "해결방안": "필요한 전처리 단계를 신경망으로 수행하고 그래픽 처리 장치로 가속하여 기존 도구 CAT12와 비교했습니다.",
+        "결과": "CAT12보다 37배 빠르고, 100개가 넘는 데이터셋에서 조직 구분과 영상 정렬 정확도가 대등했으며, 조직 구분 지도는 정답과 95% 넘게 일치했습니다.",
+        "결과에 대한 해석": "형태계측 결과의 높은 상관성과 비교 가능한 매끄러운 변형장도 보고되어 대규모 분석 활용을 뒷받침하지만, 실시간 응용은 초록에서 가능성으로 제시됩니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-00953-7",
+      "source_kind": "crossref",
+      "abstract_sha256": "460b2daf969126e7886f662e5bafac3f9a5d8feed622c90128a975e30b37cc85",
+      "verified_at": "2026-12-23T23:23:14.620003+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:53+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00945-z": {
+      "title": "Improving atlas-scale single-cell annotation models with hierarchical cross-entropy loss",
+      "review": {
+        "요약 및 설명": "단일세포 유전자 발현 자료의 세포 유형 분류에, 유형 간 상하위 관계를 반영하는 계층적 교차엔트로피 손실을 도입합니다.",
+        "문제, 그게 왜 문제인지": "기존 모델 대부분은 학습 목표에 세포 유형의 계층 구조를 명시적으로 반영하지 않아 생물학적 관계를 학습에 충분히 활용하지 못합니다.",
+        "해결방안": "예측 오류를 평가하는 손실함수를 계층 구조에 맞추고, 선형 모델부터 트랜스포머까지 여러 모델에 적용했습니다.",
+        "결과": "추가 계산 비용 없이 학습 자료와 다른 분포의 자료에 대한 성능이 12−15% 개선되었다고 보고합니다.",
+        "결과에 대한 해석": "주석된 세포 유형 사이의 연결성을 높이는 새 자료가 일반화에 중요하다고 제안하지만, 모델 복잡도 증가보다 유리하다는 전망의 구체적 비교 수치는 초록에 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-025-00945-z",
+      "source_kind": "crossref",
+      "abstract_sha256": "e1266535ee0644493bd7ae0d05b25ea2f4f969eeeb98b1e206dbd53b504c856c",
+      "verified_at": "2026-12-23T23:23:15.875686+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00946-y": {
+      "title": "PropMolFlow: property-guided molecule generation with geometry-complete flow matching",
+      "review": {
+        "요약 및 설명": "PropMolFlow는 목표 물성에 맞는 분자를 생성하며, 잡음을 분자 구조로 바꾸는 흐름을 학습하는 흐름 정합 방법입니다.",
+        "문제, 그게 왜 문제인지": "흐름 정합은 조건 없는 생성에서는 앞서지만 물성 유도 생성에서는 확산 모델이 우세해, 목표 물성과 구조적 타당성을 함께 확보할 필요가 있습니다.",
+        "해결방안": "회전·이동에 일관되게 대응하는 기하학적 모델에 다섯 물성 임베딩 방식과 가우스 확장을 결합하여 물성값을 학습 가능한 표현으로 전달합니다.",
+        "결과": "기존 최고 수준의 확산 모델과 경쟁력 있는 조건부 생성 성능, 높은 구조 안정성과 유효성, 기준 모델보다 적은 단계와 빠른 표본 생성을 보고합니다.",
+        "결과에 대한 해석": "밀도범함수이론에 의한 물성 검증의 중요성과 드문 물성값 생성 평가 과제를 제시하지만, 초록에는 구체적 성능 수치나 해당 과제의 결과가 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00946-y&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "fc483be1e4fd83865d68e6518b3b1c3661587cecbdbb5b0e0ae62e69734e769c",
+      "verified_at": "2026-12-23T23:23:18.566764+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:23:54+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00941-3": {
+      "title": "Denoising spatial epigenomic data via deep matrix factorization",
+      "review": {
+        "요약 및 설명": "조직 내 위치를 보존하며 유전자 조절 상태를 측정하는 공간 후성유전체 데이터의 품질을 개선하는 SPEED를 제안합니다.",
+        "문제, 그게 왜 문제인지": "기존 데이터는 신호가 약하고 잡음과 결측이 많아 유전자 조절 특성의 후속 분석이 어렵습니다.",
+        "해결방안": "행렬을 여러 층의 잠재 표현으로 분해하는 심층 행렬 분해에 대규모 단일세포 후성유전체 참조 자료와 공간 정보를 결합해 결측을 추정하고 잡음을 줄입니다.",
+        "결과": "모의 데이터와 실제 조직 데이터에서 최신 비교 방법 다섯 가지보다 우수했습니다. 유전자 조절 부위의 접근성 차이 분석, 공간 영역 식별 및 유전자 활성 추정도 지원했습니다.",
+        "결과에 대한 해석": "여러 조직과 기술에서 활용 가능성을 보였지만, 초록에는 개선 폭이나 추정값의 오류에 관한 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00941-3&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "486ff0f3d7630f57a59e09bbde74f45e57f68fadc7a2001e2c7726fde2cf98b7",
+      "verified_at": "2026-12-23T23:23:57.154312+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:24:43+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00939-x": {
+      "title": "A robust computational framework for methylation age and disease-risk prediction based on pairwise learning",
+      "review": {
+        "요약 및 설명": "DNA의 화학적 표지인 메틸화로 나이와 질병 위험을 예측하는 MAPLE을 제안합니다.",
+        "문제, 그게 왜 문제인지": "기존 후성유전 시계는 측정 집단 간 기술적 차이인 배치 효과가 크면 일반화가 어려워 임상 활용이 제한됩니다.",
+        "해결방안": "메틸화 자료를 쌍으로 비교하는 학습으로 나이나 질병 위험의 상대적 관계를 파악해 생물학적 신호를 찾고 기술적 편향을 줄입니다.",
+        "결과": "31개 평가에서 경쟁 방법 다섯 가지를 앞섰고 절대오차 중앙값은 1.6년이었습니다. 분류 구별력을 나타내는 곡선 아래 면적의 평균은 질병 식별에서 0.97, 질병 전 상태 탐지에서 0.85였습니다.",
+        "결과에 대한 해석": "다양한 연구·플랫폼·조직에서 예측 성능을 보였습니다. 임상 활용은 가능성으로 제시되며, 초록만으로는 실제 진료에서의 유용성을 확정할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00939-x&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "05a34138c320d5030e8ec3780754b51a5966158e1cd9a41bee5723792fd8c225",
+      "verified_at": "2026-12-23T23:23:59.684080+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:24:43+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00938-y": {
+      "title": "Unlocking single-cell level and continuous whole-slide insights in spatial transcriptomics with PanoSpace",
+      "review": {
+        "요약 및 설명": "조직 내 유전자 발현 위치를 측정하는 공간 전사체 자료로부터 조직 절편 전체의 연속적인 단일세포 지도를 재구성하는 PanoSpace를 제안합니다.",
+        "문제, 그게 왜 문제인지": "기존 플랫폼은 측정 지점의 해상도가 낮고 지점 사이가 측정되지 않아 세포별 공간 특성을 파악하기 어렵습니다.",
+        "해결방안": "저해상도 공간 전사체에 고해상도 조직 영상과 대응하는 단일세포 RNA 염기서열 자료를 통합해 세포 위치·유형·발현을 추정합니다.",
+        "결과": "유방암과 전립선암에서 복잡한 세포 배치와 암 연관 섬유아세포가 매개하는 종양 주변 환경의 역동성을 드러냈습니다. 생쥐 뇌에서도 정밀한 공간 재구성을 보였습니다.",
+        "결과에 대한 해석": "암 이외 조직으로 확장할 가능성을 뒷받침합니다. 다만 재구성은 계산적 추정이며, 초록에는 정확도의 정량 수치가 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00938-y&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "e201b4312a38ad446067741b120724b9aa656ae63dcace4428b00b0339c072e9",
+      "verified_at": "2026-12-23T23:24:02.111518+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:24:43+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00934-2": {
+      "title": "Decoding cell state transitions driven by dynamic cell–cell communication in spatial transcriptomics",
+      "review": {
+        "요약 및 설명": "세포 간 신호 교환에 따른 세포 상태 변화의 시공간적 진행을 공간 전사체 자료에서 재구성하는 CCCvelo를 제안합니다.",
+        "문제, 그게 왜 문제인지": "세포 운명은 내부 신호와 이웃 세포의 소통에 함께 좌우되지만, 이들이 상태 변화를 이끄는 동역학을 추론하기 어렵습니다.",
+        "해결방안": "세포 사이 리간드·수용체 신호와 세포 내부 전사인자 활성화를 비선형 동역학 모델로 연결합니다. 물리 법칙을 학습에 반영하는 신경망 알고리즘 PINN-CELL로 모델 계수와 상태 진행의 추정 순서를 함께 최적화합니다.",
+        "결과": "생쥐 피질, 배아 몸통 발달 및 인간 전립선암 자료에서 알려진 형태 형성 경로를 복원하고 세포 상태 진행에 수반되는 신호 연결의 재편을 포착했습니다.",
+        "결과에 대한 해석": "세포 소통과 상태 변화를 통합적으로 해석할 기반을 제공합니다. 초록만으로는 추론된 관계의 실험적 인과 검증 여부를 평가할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00934-2&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "c663824b674c892b26a3887d64d09918142286f9bba26765818d7ab34ec630cb",
+      "verified_at": "2026-12-23T23:24:04.510984+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:24:43+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-025-00919-1": {
+      "title": "Riemannian denoising model for molecular structure optimization with chemical accuracy",
+      "review": {
+        "요약 및 설명": "분자 구조를 최적화하기 위해 물리 정보를 반영한 곡면 공간인 리만 다양체에서 잡음 제거 모델 R-DM을 사용합니다.",
+        "문제, 그게 왜 문제인지": "기존 유클리드 공간의 기하학은 분자 에너지 변화와 충분히 정렬되지 않아 구조에 따른 에너지 지형을 견고하게 모델링하는 데 한계가 있습니다.",
+        "해결방안": "에너지 특성을 반영하는 내부 좌표와 거리 척도를 도입해 분자 구조의 변화와 에너지 변화가 더 잘 대응하도록 합니다.",
+        "결과": "에너지 오차가 1 kcal mol -1 미만으로 화학적 정확도에 도달했습니다. QM9, QM7-X, GEOM 평가에서 기존 유클리드 기반 잡음 제거 모델보다 구조와 에너지 정확도가 개선됐습니다.",
+        "결과에 대한 해석": "물리 정보를 반영한 좌표가 분자 최적화에 유용함을 보여줍니다. 계산화학과 재료과학으로의 확장은 가능성으로 제시되며, 초록에는 계산 비용이나 적용 범위의 구체적 한계가 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-025-00919-1&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "2cfec06499ead0b34fa76a30a1c3ea55c0c64dce4797e2e428f72795fb888288",
+      "verified_at": "2026-12-23T23:24:07.099191+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:24:43+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-24T08:20:27+09:00",
+  "updated_at": "2026-12-24T08:24:43+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",
