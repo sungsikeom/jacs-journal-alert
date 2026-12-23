@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   issues: write
   pages: write
   id-token: write
@@ -71,6 +72,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_journal_summary_backfill.py' -v
           python -m unittest discover -s tests -p 'test_summarize_notices.py' -v
           python -m unittest discover -s tests -p 'test_abstract_sources.py' -v
+          pwsh -NoProfile -File tests/review-schedule.test.ps1
           node tests/ai-policy.test.cjs
           node --test tests/data-client.test.cjs
           node --test tests/summary-ui.test.cjs
@@ -121,6 +123,26 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+      - name: Wait for Pages artifact registration
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 18); do
+            count=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" \
+              --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length' 2>/dev/null || true)
+            if [[ "$count" == "1" ]]; then
+              echo "Pages artifact is registered (attempt $attempt)."
+              exit 0
+            fi
+            echo "Waiting for Pages artifact registration ($attempt/18)."
+            sleep 5
+          done
+          echo "::error::Pages artifact uploaded but not registered after 90 seconds."
+          exit 1
 
       - name: Deploy site
         id: deployment

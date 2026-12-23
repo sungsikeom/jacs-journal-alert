@@ -36,7 +36,11 @@ try {
     if (!(Test-Path -LiteralPath $markerPath)) { throw 'Successful collection/publication marker missing; waiting for the collector.' }
     $marker = Get-Content -LiteralPath $markerPath -Raw -Encoding UTF8 | ConvertFrom-Json
     if ($marker.at -isnot [string] -or $marker.commit -isnot [string]) { throw 'Invalid collection marker schema; rebuild it with the installer.' }
-    if (!$marker.success) { throw 'Successful collection/publication marker required.' }
+    if (!$marker.success) { throw 'Reviewable collection/publication marker required.' }
+    if ($marker.mode -eq 'partial-official-collection') {
+        if (!@($marker.successful_collectors).Count -or !@($marker.failed_collectors).Count) { throw 'Invalid partial collection marker.' }
+        Write-Warning ("Partial collection; reviewing verified published inventory. Failed collectors: " + (@($marker.failed_collectors) -join '; '))
+    }
     $retryOnly = ([DateTimeOffset]::Now - [DateTimeOffset]::Parse($marker.at)).TotalHours -gt 48
     if ($retryOnly) { Write-Host 'Collection marker is older than 48 hours; retrying previously admitted DOIs without admitting new papers.' }
     Save-ReviewCheckpoint
@@ -49,7 +53,11 @@ try {
     do {
         $runs = gh run list --repo sungsikeom/jacs-journal-alert --workflow daily-update.yml --branch main --limit 10 --json headSha,status,conclusion,createdAt
         if ($LASTEXITCODE -ne 0) { throw 'Cannot verify GitHub Pages publication.' }
-        $published = @(Get-VerifiedJournalPublications -Json ($runs -join "`n") -Commit $marker.commit -NotBefore $marker.at)
+        $published = @(Get-VerifiedJournalPublications -Json ($runs -join "`n") -Commit $marker.commit -NotBefore $marker.at -IsDescendant {
+            param($ancestor,$candidate)
+            git merge-base --is-ancestor $ancestor $candidate 2>$null
+            return ($LASTEXITCODE -eq 0)
+        })
         if ($published.Count) {
             & $pythonExe scripts/publication_gate.py
             if ($LASTEXITCODE -eq 0) { break }

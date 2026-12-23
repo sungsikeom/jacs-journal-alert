@@ -21,6 +21,7 @@ foreach ($name in @("ACS_CHROME_PROFILE_DIR", "SCIENCE_CHROME_PROFILE_DIR", "PUB
     if (-not [Environment]::GetEnvironmentVariable($name)) { [Environment]::SetEnvironmentVariable($name, "Default") }
 }
 $Failures = [System.Collections.Generic.List[string]]::new()
+$Successes = [System.Collections.Generic.List[string]]::new()
 
 # Weekdays use the four-clean-page overlap scan. Saturday is the weekly
 # full audit; Sunday retries only journals without a successful weekend audit.
@@ -67,6 +68,7 @@ function Invoke-Collector {
         if ($collectorExit -ne 0) {
             throw "$Label collector failed with exit code $collectorExit."
         }
+        $Successes.Add($Label)
     }
     catch {
         $Failures.Add("$Label : $($_.Exception.Message)")
@@ -146,7 +148,15 @@ try {
     }
     if ($JournalSlot -ne 'Evening') {
         Write-Host "[13/15] Chemical Science"
+        $beforeRsc = $Failures.Count
         Invoke-Collector -Label "Chemical Science" -Script "scripts/audit_rsc_issues.mjs" -CollectorArgs @("--merge")
+        # Retry only the failed RSC collector once; successful scans are retained.
+        if ($Failures.Count -gt $beforeRsc) {
+            Write-Warning 'Retrying Chemical Science only after a brief cooldown.'
+            $Failures.RemoveAt($beforeRsc)
+            Start-Sleep -Seconds 15
+            Invoke-Collector -Label "Chemical Science" -Script "scripts/audit_rsc_issues.mjs" -CollectorArgs @("--merge")
+        }
 
         $expansionArgs = @("--merge")
         if ($scheduleDay.DayOfWeek -eq "Saturday") { $expansionArgs += "--full" }
@@ -172,20 +182,22 @@ try {
         git -c credential.interactive=never push
         if ($LASTEXITCODE -ne 0) { throw "Git push failed; local commit retained." }
     }
-    if ($Failures.Count) { throw ("Collectors failed: " + ($Failures -join "; ")) }
-    Set-JournalPulseSlotResult -State $state -JournalSlot $JournalSlot -Success $true
+    # Keep the slot's full-coverage status truthful, independently of review readiness.
+    Set-JournalPulseSlotResult -State $state -JournalSlot $JournalSlot -Success ($Failures.Count -eq 0)
     Save-JournalPulseSlotState -State $state -Path $statePath
-    if ($state.Morning -and $state.Evening) {
-        $commit = git rev-parse HEAD
-        if ($LASTEXITCODE -ne 0) { throw 'Cannot identify published inventory commit.' }
-        if ($state.notifiedCommit -ne $commit) {
-            Invoke-JournalPulseReviewAfterCollection -RepoRoot $RepoRoot
-            $state.notifiedCommit = [string]$commit
-            Save-JournalPulseSlotState -State $state -Path $statePath
+    $disposition = Get-JournalPulseReviewDisposition -SuccessfulCollectors @($Successes.ToArray()) -FailedCollectors @($Failures.ToArray())
+    if ($disposition.reviewable) {
+        # A no-change scan still needs a publication run for its current commit;
+        # otherwise the review gate can wait forever for a nonexistent push event.
+        if ($inventoryDiff -eq 0 -and $ahead.Count -eq 0) {
+            gh workflow run daily-update.yml --repo sungsikeom/jacs-journal-alert --ref main
+            if ($LASTEXITCODE -ne 0) { throw 'Cannot request verification publication for unchanged inventories.' }
         }
-    } else {
-        Write-Host "Waiting for the other collection slot for $collectionDate (KST)."
+        Invoke-JournalPulseReviewAfterCollection -RepoRoot $RepoRoot -JournalSlot $JournalSlot -CollectionDate $collectionDate -SuccessfulCollectors @($Successes.ToArray()) -FailedCollectors @($Failures.ToArray())
+        $state.notifiedCommit = [string](git rev-parse HEAD)
+        Save-JournalPulseSlotState -State $state -Path $statePath
     }
+    if ($Failures.Count) { throw ("Collectors failed (verified successful inventories remain eligible for review): " + ($Failures -join "; ")) }
 }
 finally {
     Stop-Transcript
