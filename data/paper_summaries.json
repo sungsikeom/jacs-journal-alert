@@ -20135,9 +20135,484 @@
       "generated_by": "journal-pulse-summary-v1",
       "status": "source_verified",
       "basis": "abstract"
+    },
+    "10.1038/s43588-026-01065-y": {
+      "title": "Ab initio simulation of excited-state potential energy surfaces with transferable deep quantum Monte Carlo",
+      "review": {
+        "요약 및 설명": "분자 구조에 따른 전자 에너지인 퍼텐셜 에너지 표면을 바닥상태와 들뜬상태에서 효율적으로 계산하는 방법입니다.",
+        "문제, 그게 왜 문제인지": "기존 고정밀 계산은 비용이 커 전체 표면을 구하기 어렵고, 저비용 방법은 정확도를 희생하여 빛에 따른 구조 변화 예측에 제약이 있습니다.",
+        "해결방안": "신경망 파동함수의 가중치를 여러 구조에서 공유하고 전자 상태의 순서를 동적으로 조정했습니다. 이를 확률적 양자 계산법인 양자 몬테카를로에 적용했습니다.",
+        "결과": "개별 구조를 따로 계산할 때보다 비용을 최대 두 차수 줄였습니다. 에틸렌 등 네 사례에서 검증했으며, 96개 전자를 포함하는 루브레독신 활성 부위 모델도 다뤘습니다.",
+        "결과에 대한 해석": "높은 정확도로 에너지 표면과 교차점을 구할 가능성을 보여줍니다. 다만 초록에는 구체적인 오차 수치와 검증 사례 밖의 성능이 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01065-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "3fa7fc0d157793293744e7272bc58329e44f06eb4e9d1ec51fd6611ab7edd52d",
+      "verified_at": "2026-12-23T23:03:22.237210+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:04:12+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01075-w": {
+      "title": "Scalable physical deep learning using optical dynamics with state-skipping training and single-map architecture",
+      "review": {
+        "요약 및 설명": "빛과 전자를 이용하는 광전자 플랫폼에서 물리계의 동역학으로 학습 계산을 수행하는 확장 가능한 틀을 검증했습니다.",
+        "문제, 그게 왜 문제인지": "고성능 머신러닝의 에너지 수요가 커지고 있습니다. 물리 기반 계산도 중간 상태 접근과 복잡한 내부 연결 때문에 학습과 구현이 어렵습니다.",
+        "해결방안": "중간 상태를 읽지 않고 오차를 전달하는 상태 건너뛰기 직접 피드백 정렬과, 단순한 일차원 동역학을 쓰는 단일 맵 구조를 결합했습니다.",
+        "결과": "기존 심층 신경망과 비슷한 성능에서 계산 비용과 학습 매개변수를 줄였습니다. 현대적 구조에 통합하면 계산 자원을 약 40% 줄이면서 성능도 개선했습니다.",
+        "결과에 대한 해석": "학습 효율과 구현 가능성을 함께 높일 수 있음을 보여줍니다. 다만 초록에는 과제별 성능 수치나 실제 에너지 소비 측정값이 없어 절감 효과의 범위를 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01075-w&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "855e4ad71e50e855e5a019158d1a09213d986d0b9581c5addd50f2e670eb6c03",
+      "verified_at": "2026-12-23T23:03:24.378886+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:04:12+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01073-y": {
+      "title": "Machine learning dataset and benchmark for accurate T cell receptor–pHLA binding prediction",
+      "review": {
+        "요약 및 설명": "T 세포 수용체와 펩타이드·인간 백혈구 항원 복합체인 pHLA의 결합을 예측하는 데이터셋과 모델을 개발했습니다.",
+        "문제, 그게 왜 문제인지": "기존 도구는 불완전한 서열과 편향된 비결합 사례 때문에 예측이 제한됩니다. 이는 면역 상호작용 분석과 치료 설계의 신뢰성에 영향을 줍니다.",
+        "해결방안": "비결합 데이터를 필요할 때 선택하는 계층적 데이터셋 Hi-TPH를 구축했습니다. 단백질 서열의 패턴을 학습하는 단백질 언어 모델들을 이 데이터로 미세조정했습니다.",
+        "결과": "외부 실험 검증 세트에서 기존 최고 수준 도구보다 성능이 19.2% 개선됐습니다. HLA의 예측 기여는 완전한 T 세포 수용체 사슬의 존재에 의존했습니다.",
+        "결과에 대한 해석": "분자 구성요소를 함께 고려할 필요성을 뒷받침하며 데이터와 모델도 공개했습니다. 다만 초록에는 개선에 사용한 평가 지표나 임상 효과 검증이 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01073-y&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "23658a94fce5c196cf89a4a5cbee0f68e55966b4ddf2b897cb06b35b8b17ea5c",
+      "verified_at": "2026-12-23T23:03:26.665505+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:04:12+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01068-9": {
+      "title": "Structure-coefficient theorem for evolutionary games on dynamic networks",
+      "review": {
+        "요약 및 설명": "개체 간 연결이 시간에 따라 바뀌는 집단에서 어떤 전략이 진화하는지 설명하는 구조계수 정리를 제시했습니다.",
+        "문제, 그게 왜 문제인지": "고정된 연결 구조에는 엄밀한 결과가 있지만 동적 구조의 일반 이론은 부족하여, 구조와 번식 규칙 등이 진화에 미치는 영향을 통합해 예측하기 어렵습니다.",
+        "해결방안": "전략적 상호작용과 독립적으로 변하며 현재 상태에 따라 전이하는 마르코프 네트워크를 다뤘습니다. 다양한 갱신 규칙·돌연변이율·전략·보상을 허용하는 수학적 틀을 구성했습니다.",
+        "결과": "구조·갱신 규칙·돌연변이의 결합 효과를 세 보편적 구조계수로 표현했습니다. 표본 대부분은 친사회성을 촉진하지 않았지만, 특정 동적 핵심부–주변부 구조는 협력·이타성·공정성·신뢰를 일관되게 촉진했습니다.",
+        "결과에 대한 해석": "연결 변화의 방식이 친사회적 진화에 중요함을 보여줍니다. 적용 범위는 전략과 독립적인 네트워크 변화이며, 전략에 따라 연결이 달라지는 경우까지 일반화할 수는 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01068-9&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "558fe348827bb4549ff6717ef05741936320d04d63d1288f5e2fdc889a2aca84",
+      "verified_at": "2026-12-23T23:03:28.776765+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:04:12+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01062-1": {
+      "title": "HDOCK-Multimer: improved structure prediction of large protein complexes by integrating docking and combinatorial assembly",
+      "review": {
+        "요약 및 설명": "여러 단백질 사슬로 이루어진 대형 복합체의 구조를 예측하는 HDOCK-Multimer를 개발했습니다.",
+        "문제, 그게 왜 문제인지": "통합 예측법은 크기와 복잡한 사슬 상호작용에 제약을 받습니다. 결합 배치를 찾는 도킹은 조합이 너무 많고, 부분 구조를 조립하는 방법은 부분 구조의 품질에 민감합니다.",
+        "해결방안": "도킹으로 부분 구조 품질에 대한 의존도를 줄이고, 조합적 조립으로 부분 구조 사이의 쌍별 상호작용을 활용했습니다.",
+        "결과": "35개 대형 이종 복합체, 172개 대형 복합체, 7개 CASP15 표적으로 구성된 3개 벤치마크에서 CombFold·MoLPC·AlphaFold-Multimer·AlphaFold3보다 우수했습니다. 구성 성분의 수와 비율인 화학양론 입력 없이도 이를 예측하고 구조를 모델링했습니다.",
+        "결과에 대한 해석": "도킹과 조립의 결합이 대형 복합체 예측의 제약을 완화함을 보여줍니다. 다만 초록에는 성능 차이의 수치나 화학양론 예측 정확도가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01062-1&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "1e6800733fe183befc11b01c74ffd24f3d8c470d79f3dd4273384f78dbf68779",
+      "verified_at": "2026-12-23T23:03:31.180823+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:04:12+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01066-x": {
+      "title": "HIP: Hessian Interatomic Potentials without derivatives",
+      "review": {
+        "요약 및 설명": "분자 헤시안은 위치에 따른 퍼텐셜 에너지의 이차 미분으로, 분자의 진동과 구조 분석에 쓰입니다. 이를 미분 계산 없이 직접 예측하는 딥러닝 모델 HIP를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "기존 양자화학 및 머신러닝 기반 헤시안 계산은 비용이 높고 분자계가 커질수록 부담이 증가해 후속 분석을 제약합니다.",
+        "해결방안": "원자 관계를 처리하는 그래프 신경망의 특징으로 대칭 헤시안을 구성했습니다. 회전과 이동에 맞춰 출력이 변하도록 설계해 자동 미분과 유한차분을 대신했습니다.",
+        "결과": "계산 속도·정확도·메모리 효율·훈련 용이성이 개선되고 계 크기에 따른 확장성도 유리했습니다. 전이상태 탐색, 구조 최적화, 영점 에너지 보정, 진동 분석에서 일관된 성능 우위를 보였습니다.",
+        "결과에 대한 해석": "헤시안 직접 예측이 다양한 분자 계산을 효율화할 수 있음을 보여줍니다. 다만 초록에는 개별 비교 대상과 작업별 오차 수치가 없어 개선 폭을 세부적으로 평가하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01066-x&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "76efeb9636e199bebd721903e737991ebd98022f2b8c36b6f000d31e8e0a61d3",
+      "verified_at": "2026-12-23T23:04:15.607274+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:05+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01045-2": {
+      "title": "Less can be more for predicting properties with large language models",
+      "review": {
+        "요약 및 설명": "대규모 언어 모델이 좌표와 범주 정보가 결합된 자료에서 물성을 예측할 때 무엇을 학습하는지 조사했습니다. 범주 패턴과 달리 좌표 정보를 포착하는 데 지속적인 한계가 나타났습니다.",
+        "문제, 그게 왜 문제인지": "결정 구조처럼 공간 배치가 중요한 자료에 언어 모델이 활용되지만, 신뢰할 만한 예측을 위한 전략은 불명확했습니다. 좌표를 학습하지 못하면 구조에 좌우되는 물성 예측이 제한됩니다.",
+        "해결방안": "좌표와 범주의 기여를 조절한 합성 자료와 MatText 평가 체계로 모델을 비교했습니다. 모델 크기, 자료 규모, 텍스트 표현 방식을 바꿔 한계의 지속 여부를 점검했습니다.",
+        "결과": "조건을 바꿔도 좌표 정보 학습의 한계가 유지됐습니다. 구조 효과가 지배적인 물성에서는 기하 정보를 처리하도록 특화된 모델이 언어 모델보다 일관되게 우수했습니다.",
+        "결과에 대한 해석": "과학 예측에서는 모델 규모뿐 아니라 공간 구조를 처리하는 설계가 중요함을 뒷받침합니다. 결과의 적용 범위는 초록에 제시된 자료와 평가 조건을 기준으로 해석해야 합니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01045-2",
+      "source_kind": "crossref",
+      "abstract_sha256": "bbcb1dd02eb01ecd5480133dac01a1ca578cb4fce70efa5222e48e0d59404736",
+      "verified_at": "2026-12-23T23:04:16.753097+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:05+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01063-0": {
+      "title": "Advancing chemical reaction prediction in data-scarce drug discovery with active and geometric deep learning",
+      "review": {
+        "요약 및 설명": "자료가 부족한 신약 탐색에서 반응 결과와 위치선택성, 즉 분자의 어느 위치에서 반응하는지를 예측하는 통합 절차를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "참조 반응 자료 부족과 위치선택성 예측의 어려움은 생성한 분자를 실제로 합성할 수 있는지 판단하는 데 장애가 됩니다.",
+        "해결방안": "정보 가치가 높은 실험을 고르는 능동학습에 여러 의사결정나무를 결합한 모델을 사용했습니다. 확보한 탄소–수소 결합의 붕소화 자료로 기하 그래프 신경망을 훈련하고, 자료 자체에서 학습 신호를 만드는 자기지도 보조 과제를 추가했습니다.",
+        "결과": "보조 과제가 반응 결과와 위치선택성 예측을 일관되게 개선했습니다. 까다로운 질소 함유 방향족 구조를 가진 미지 기질의 전향적 시험에서 모든 사례의 붕소화 위치를 맞혔습니다.",
+        "결과에 대한 해석": "실험 선택과 구조 학습을 결합한 약물 최적화의 실용성을 보여줍니다. 다만 초록에는 시험 기질 수와 정량 오차가 없어 일반화 범위를 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01063-0",
+      "source_kind": "crossref",
+      "abstract_sha256": "0fdce2c2c6f421fca1ef75c57e923318a088befb17023ea7da8cf9d839542b0a",
+      "verified_at": "2026-12-23T23:04:18.169873+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:05+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01057-y": {
+      "title": "Photonic neuromorphic learning via generalized in situ physical gradient descent",
+      "review": {
+        "요약 및 설명": "빛으로 신경망 연산을 수행하는 광자 집적회로를 실제 장치에서 직접 훈련하는 INSPIRE를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "기존 훈련은 주로 컴퓨터 시뮬레이션에 의존해 물리 모델링 비용이 크고 제작 오차의 영향을 받습니다.",
+        "해결방안": "칩 내부의 합성 시간역전 홀로그래피로 양방향 광학 모드의 진폭과 위상을 측정했습니다. 이를 통해 손실 변화 방향인 기울기를 계산하고 장치의 매개변수를 직접 갱신했습니다.",
+        "결과": "학습한 행렬의 상대 오차는 0.26%였으며, 산란 매질에서도 조절 가능한 소자 수보다 큰 행렬을 훈련했습니다. 학습 방법을 학습하는 메타학습을 통해 단일 시도 광학 학습, 251배 모델 압축, 136배 과제별 훈련 가속을 구현했습니다.",
+        "결과에 대한 해석": "직접 측정에 기반한 훈련이 적응형 광학 연산의 실용성을 높일 가능성을 보여줍니다. 초록에는 압축·가속의 비교 기준과 에너지 소비 수치가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01057-y&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "3bc42e41c67fbac461d4ba7fe221e4f8ac30770700bd3dafccd94eb8d08f8bff",
+      "verified_at": "2026-12-23T23:04:20.439333+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:05+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01054-1": {
+      "title": "CellART: a unified framework for extracting single-cell information from high-resolution spatial transcriptomics",
+      "review": {
+        "요약 및 설명": "조직 내 유전자 발현 위치를 측정하는 공간 전사체 자료에서 단일세포 정보를 추출하는 CellART를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "고해상도 플랫폼도 측정 지점당 전사체 검출량이 적거나 측정 유전자 종류가 제한됩니다. 이 때문에 세포별 정보를 포괄적으로 복원하기 어렵습니다.",
+        "해결방안": "염색 영상, 공간 전사체 자료, 단일세포 RNA 시퀀싱 참조 자료를 통합했습니다. 딥러닝과 확률 모델링으로 세포 경계를 구분하는 분할과 세포 유형 판정을 동시에 수행했습니다.",
+        "결과": "효율성·일반화 성능·강건성을 갖추고, 출력이 널리 쓰이는 분석 도구와 호환된다고 보고했습니다. 초록에는 정량 성능과 플랫폼별 비교 수치가 제시되지 않았습니다.",
+        "결과에 대한 해석": "서로 다른 플랫폼의 세포 정보 추출과 후속 분석을 연결하는 통합 도구로 활용될 수 있습니다. 다만 초록만으로는 개별 자료 조건에서의 정확도와 실패 양상을 평가하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01054-1&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "87c6c126ae2ac1d9c3473a51b436a2340751c897bdb0c06c0c7afa87edfead9d",
+      "verified_at": "2026-12-23T23:04:23.009721+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:05+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01050-5": {
+      "title": "Modulatability of complex oscillators",
+      "review": {
+        "요약 및 설명": "복합 진동계는 여러 요소가 얽혀 주기적으로 변하는 시스템입니다. 이 연구는 원하는 시공간적 특성을 동시에 구현하는 조절 매개변수의 존재와 유일성을 분석했습니다.",
+        "문제, 그게 왜 문제인지": "기존 접근에서는 원하는 특성을 만드는 매개변수가 존재하고 유일한지에 대한 이해와, 여러 특성을 함께 다루는 효율적인 방법이 부족했습니다.",
+        "해결방안": "엄밀한 수학적 분석을 바탕으로, 원하는 특성에서 매개변수를 거꾸로 찾는 ‘역문제’ 방식의 틀을 개발했습니다.",
+        "결과": "국소적 유일성의 조건은 일반적으로 매개변수와 목표 특성의 차원이 같은 것으로 제시됐습니다. 유전자 회로의 전자적 모사체 등을 통해 검증했으며, 데이터 기반 시연에서는 비교 방법보다 실행 시간이 짧고 정확도가 높았습니다.",
+        "결과에 대한 해석": "시간에 따른 궤적 대신 목표 특성으로 조절 문제를 다루는 관점을 제공합니다. 초록에는 성능 차이의 수치와 개별 시스템별 적용 조건이 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01050-5&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "bf434d0712eefdd8d1bb0659cb6b8819d4e5c3d9d25c0c3e0713ee94b116505a",
+      "verified_at": "2026-12-23T23:05:08.058159+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01038-1": {
+      "title": "Algorithmic systems, human agency and the future of platform research",
+      "review": {
+        "요약 및 설명": "추천·순위 알고리즘과 사용자의 자율적 선택이 온라인 콘텐츠 소비에 미치는 역할을 함께 검토한 문헌 논의입니다.",
+        "문제, 그게 왜 문제인지": "알고리즘이 문제성 콘텐츠나 기존 신념을 강화한다는 우려에 관심이 집중되면서, 같은 결과에 기여하는 사용자 선호가 상대적으로 간과됐습니다.",
+        "해결방안": "알고리즘 추천과 사용자의 자기선택, 즉 선호에 따라 콘텐츠를 고르는 행동에 관한 기존 연구를 함께 검토했습니다.",
+        "결과": "알고리즘의 콘텐츠 선별과 문제성 결과를 연결하는 근거는 확정적이지 않다고 평가했습니다. 문헌의 공백을 지적하고 대규모 데이터 기반 실증 연구와 실험을 제안했습니다.",
+        "결과에 대한 해석": "알고리즘과 사용자 선택을 함께 고려해야 한다는 주장입니다. 근거가 확정적이지 않다는 평가는 알고리즘의 부정적 영향이 없음을 입증한 것은 아닙니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01038-1&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "0f77393e16e37b33fc430a08ce3e0de88cca9c9bbf88e2a130d87c76012499dd",
+      "verified_at": "2026-12-23T23:05:10.585200+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01060-3": {
+      "title": "Large language models as human proxies",
+      "review": {
+        "요약 및 설명": "대규모 언어모델은 대량의 언어 데이터로 학습한 모델입니다. 이 연구는 이를 사람의 대리자로 사용하는 여러 분야의 연구를 분석했습니다.",
+        "문제, 그게 왜 문제인지": "사람과 비슷하다는 평가만으로 서로 다른 대리 용도를 판단하기 어렵습니다. 모델이 인간 행동을 흉내 내더라도 그 행동의 기제를 설명하는 것은 아니기 때문입니다.",
+        "해결방안": "용도를 그럴듯한 행동을 하는 에이전트, 과업 수행 에이전트, 실험 참여자, 인공 표본 집단으로 나누고 역할 간 차이를 비교했습니다.",
+        "결과": "각 역할은 서로 다른 과학적 주장을 뒷받침하며, 그 주장에 맞는 별도의 타당성 기준이 필요하다고 제시했습니다.",
+        "결과에 대한 해석": "사람과의 유사성은 용도에 따라 검증해야 한다는 관점을 제공합니다. 초록에는 구체적인 검증 지표나 정량 비교가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01060-3&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "8fad1ea2aa3c3c27c96c1e7a97f99d1f86ac0de509618da6ba283e9f90fb19da",
+      "verified_at": "2026-12-23T23:05:13.001473+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01036-3": {
+      "title": "Revisiting molecular descriptors with TDiMS for interpretable intramolecular interactions based on substructure pairs",
+      "review": {
+        "요약 및 설명": "분자 기술자는 분자 구조를 기계학습에 사용할 특징으로 표현한 것입니다. 연구진은 멀리 떨어진 분자 내부 구조의 관계를 담는 TDiMS를 제안했습니다.",
+        "문제, 그게 왜 문제인지": "기존 기술자는 국소 구조에 치우치거나 장거리 분자 내부 상호작용과 관련된 특징을 효과적으로 학습하지 못해 물성 예측에 한계가 있었습니다.",
+        "해결방안": "부분구조 쌍 사이의 위상적 거리, 즉 결합 연결망에서의 거리를 열거하고 요약해 비국소적 상호작용을 포착했습니다.",
+        "결과": "큰 구조의 핵심 특징을 식별했고, 부분구조 사이 거리가 주요 요인인 물성 예측에서 대표적인 다른 기술자보다 우수했습니다. 식별한 특징은 재료 탐색 전문가가 해석하기 쉬웠습니다.",
+        "결과에 대한 해석": "거리 관계가 중요한 물성에서 예측과 해석을 함께 지원할 가능성을 보여줍니다. 초록에는 성능 향상 수치가 없어 모든 물성으로 우수성을 일반화하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01036-3",
+      "source_kind": "crossref",
+      "abstract_sha256": "5a40d53685e1cbc1cb8a7883bd673167fca798367e0cfb12309928dad9183415",
+      "verified_at": "2026-12-23T23:05:14.236597+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01049-y": {
+      "title": "MutexaGPT: an intuition-to-design translator for physics-based enzyme engineering",
+      "review": {
+        "요약 및 설명": "MutexaGPT는 효소에 관한 정성적 직관을 물리 기반 모사와 변이체 설계로 연결하는 공개 접근 플랫폼입니다. 여러 언어모델 에이전트가 작업을 분담합니다.",
+        "문제, 그게 왜 문제인지": "효소 구조와 움직임에 관한 직관을 정량적이고 실행 가능한 설계 원칙으로 바꾸는 체계적인 접근이 부족했습니다.",
+        "해결방안": "영어 요청에서 빠진 정보를 확인하고 물리 모델을 구성한 뒤, 다수의 분자 모델링 작업을 설정·실행합니다. 결과는 시험할 변이 후보 집합 등의 설계안으로 전환합니다.",
+        "결과": "더 부피가 큰 기질을 목표로 한 할라이드 메틸전이효소 설계와, 낮은 온도에서의 활성 향상을 목표로 한 이중 도메인 아밀레이스 설계에서 활용성을 시연했습니다.",
+        "결과에 대한 해석": "직관을 계산 가능한 설계 절차로 연결하는 도구로서 의미가 있습니다. 초록에는 활성 개선량이나 실험 검증의 세부 결과가 없어 실제 성능 향상 정도는 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01049-y",
+      "source_kind": "crossref",
+      "abstract_sha256": "241f1e1eb35cd485729ff518b08004d6571fe66d0cea5def5b7a3f1935de945f",
+      "verified_at": "2026-12-23T23:05:15.670611+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:05:51+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01042-5": {
+      "title": "Segment anything in pathology images with natural language",
+      "review": {
+        "요약 및 설명": "PathSegmentor는 자연어 설명으로 병리 영상의 조직·세포 영역을 구분하는 분할 모델입니다.",
+        "문제, 그게 왜 문제인지": "기존 방식은 작업별 모델이나 반복적인 위치 지정이 필요해 다양한 구조의 정량 분석에 부담이 됩니다.",
+        "해결방안": "21개 공개 데이터셋의 275,200개 영상·마스크·라벨 묶음을 해부학적 영역·조직 구조·객체 유형의 계층으로 구성해 학습했습니다. 예측한 구조를 바꾸거나 모델 반응을 시각화하여 유방암 분류의 근거도 분석했습니다.",
+        "결과": "16개 내부 데이터셋 전반에서 종합 성능이 가장 높았고 외부 공개·임상 집단에도 일반화되었습니다. 문구 변화에 견고했으며 객체마다 점이나 상자를 지정할 필요를 줄였습니다.",
+        "결과에 대한 해석": "유연한 분할과 분류 근거 설명을 지원하지만, 초록에는 성능 차이의 수치나 임상적 유용성 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01042-5&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "42ddb948d1bc30b3d46150e93bc78d4fb0c0d5d4ea0dcff3ae7f3e26225ee645",
+      "verified_at": "2026-12-23T23:05:53.838697+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:06:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01040-7": {
+      "title": "Predicting brain morphogenesis via physics-transfer learning",
+      "review": {
+        "요약 및 설명": "물리 법칙에서 배운 지식을 다른 대상에 옮기는 물리 전이학습으로 뇌 형태 형성을 예측했습니다.",
+        "문제, 그게 왜 문제인지": "뇌의 복잡한 주름과 부족한 정답 표지 데이터 때문에 형태의 정량 분석과 예측이 어렵습니다.",
+        "해결방안": "단순한 형상의 비선형 탄성, 즉 변형과 힘이 비례하지 않는 성질을 신경망에 반영하고 물리적으로 연결된 영역들을 거쳐 뇌 모델로 전이했습니다. 새로운 대상에서의 예측 오차를 제한하는 일반화 경계도 도출했습니다.",
+        "결과": "뇌 특징 분석과 형태 형성 예측에서 좋은 성능을 보고했으며, 핵심 물리를 압축한 저차원 변화 표현을 얻었습니다. 의료 영상 데이터로 검증했습니다.",
+        "결과에 대한 해석": "물리 기반 디지털 트윈, 즉 실제 뇌를 모사하는 가상 모델의 가능성을 보여줍니다. 초록에는 정확도 수치나 진단·개입 효과의 검증 결과가 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01040-7&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "c2fa9d910ba9d1308fd7403f0fa94607eeda1a19df4deb172a43e6a86bd79779",
+      "verified_at": "2026-12-23T23:05:56.352046+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:06:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01037-2": {
+      "title": "Enhancing materials discovery with valence-constrained design in generative modeling",
+      "review": {
+        "요약 및 설명": "CrysVCD는 원소의 산화 상태가 균형을 이루도록 화학 규칙을 반영하는 결정 생성 체계입니다.",
+        "문제, 그게 왜 문제인지": "기존 생성 모델은 산화 상태 균형을 무시해 화학적으로 타당하지 않은 구조를 만들 수 있습니다.",
+        "해결방안": "원소 언어 모델로 균형 잡힌 조성을 만든 뒤, 잡음을 단계적으로 제거하는 확산 모델로 결정 구조를 생성했습니다. 안정성 지표에 맞춘 추가 학습과 원하는 특성을 조건으로 한 생성도 수행했습니다.",
+        "결과": "생성 후 선별하는 방식보다 화학 원자가 검사 효율이 자릿수 규모로 향상되었습니다. 준안정성 비율은 85%(E hull < 0.1 eV per atom), 격자 진동에 대한 안정성은 68%였으며 열전도성이 높은 반도체와 유전율이 높은 재료 후보를 제시했습니다.",
+        "결과에 대한 해석": "화학적 타당성을 생성 단계에서 확보하는 접근입니다. 초록에는 후보의 합성이나 실험적 물성 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01037-2&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "4a6e73d5438278f417230a3acbcda5fed4cb4a47491ed77645a8c1dd27dc4c8f",
+      "verified_at": "2026-12-23T23:05:58.703415+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:06:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01026-5": {
+      "title": "Longitudinal alignments and syntheses of multimodal clinical data for personalized medicine with the PULSE framework",
+      "review": {
+        "요약 및 설명": "PULSE는 시간에 따른 환자 기록으로 서로 다른 검사 유형을 연결하고 누락된 검사 정보를 생성하는 모델입니다.",
+        "문제, 그게 왜 문제인지": "환자 검사는 시점마다 일부만 측정되고 함께 변화하므로, 이러한 시간 관계를 반영해야 생리 상태를 재구성할 수 있습니다.",
+        "해결방안": "데이터 자체를 학습 신호로 쓰는 자기지도학습으로 과거에 함께 측정된 검사들을 인코딩하고 이후의 불완전한 측정에서 전체 프로필을 복원했습니다.",
+        "결과": "UK Biobank에서 일반 혈액검사로 대사체·단백질 프로필을 생성했습니다. 251개 대사체 지표의 실측값과 비교해 모든 비교 방법을 앞섰고, 생성 단백질 기반 질병 예측의 곡선 아래 면적은 0.72-0.83으로 실측 단백질 기반 결과와 비슷했습니다.",
+        "결과에 대한 해석": "검사 간 연결이 질병 생리의 연속적 차이를 포착할 가능성을 보여줍니다. 초록만으로는 다른 환자 집단에서의 성능이나 임상적 이득을 판단할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01026-5&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "cc7053d6f92e04b26816fc79fc6be3a9ec47c134228bc80375e176280732cea9",
+      "verified_at": "2026-12-23T23:06:00.909515+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:06:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01039-0": {
+      "title": "Self-rankings as a predictor of scientific impact beyond peer review",
+      "review": {
+        "요약 및 설명": "같은 인공지능 학회에 제출한 논문들을 저자가 직접 순위 매기는 방식이 향후 인용을 예측하는지 조사했습니다.",
+        "문제, 그게 왜 문제인지": "투고 증가로 동료심사만으로 정확성과 잠재적 영향력이 높은 연구를 가려내기 어려워졌습니다.",
+        "해결방안": "저자가 연구의 개념적 깊이와 장기적 가능성을 안다는 가설을 게임이론에 근거해 세우고, 주요 인공지능 학회의 대규모 실험에서 검증했습니다.",
+        "결과": "일 년이 넘는 관찰에서 저자 최상위 논문은 최하위 논문보다 인용이 두 배 많았습니다. 자기 순위는 고인용 논문 식별에 특히 유용했고 향후 인용 예측에서 동료심사 점수보다 나았습니다.",
+        "결과에 대한 해석": "자기 순위가 동료심사를 보완할 수 있음을 시사합니다. 확인된 결과는 인용 예측이며, 초록에는 다른 분야로의 일반화나 연구의 정확성 평가 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01039-0",
+      "source_kind": "crossref",
+      "abstract_sha256": "6dbed6fbcb6cd6b6b9bc7bde6666a75e4e7caf2bfc6779a22ad9a8436cb27628",
+      "verified_at": "2026-12-23T23:06:01.908507+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:06:39+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01034-5": {
+      "title": "Robust generative transition-state models for unseen chemistry",
+      "review": {
+        "요약 및 설명": "반응 속도와 결과를 좌우하는 전이상태 구조를 학습 범위 밖의 화학계에서도 예측하는 연구입니다.",
+        "문제, 그게 왜 문제인지": "기존 모델은 작은 유기반응에서는 정확하지만, 새로운 원소와 구조에 대한 일반화가 충분히 검증되지 않아 적용 범위를 판단하기 어렵습니다.",
+        "해결방안": "Transition1x에 원소 치환과 전이금속 착물 사례를 추가해 평가했습니다. 안정한 분자 배치인 평형 배좌로 자기지도 사전학습을 수행해 새로운 화학 환경을 익힌 뒤 미세조정했습니다.",
+        "결과": "사전학습은 새로운 계의 예측을 개선하고, 전이금속 착물 반응에서 구조 오차 지표인 평균제곱근편차의 중앙값과 미세조정에 필요한 데이터량을 줄였습니다.",
+        "결과에 대한 해석": "사전학습이 데이터가 적은 환경에서도 일반화를 돕는다는 결과입니다. 초록에는 개선 폭의 수치가 없어 효과 크기를 정량적으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01034-5&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "b29dc1cfc1562033c3bbb039af88f19485e98cf211deb2786e4fee8e5438bffc",
+      "verified_at": "2026-12-23T23:06:42.065315+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:07:29+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01017-6": {
+      "title": "Robust out-of-distribution prediction of Buchwald–Hartwig reactions",
+      "review": {
+        "요약 및 설명": "의약품 합성에 중요한 Buchwald–Hartwig 교차결합 반응의 결과를 새로운 반응물과 조건에서도 예측하는 체계를 제시합니다.",
+        "문제, 그게 왜 문제인지": "실험노트의 잡음과 불균일한 기록, 공개 데이터의 좁은 범위 때문에 기존 모델은 학습에서 보지 못한 조건에 취약했습니다.",
+        "해결방안": "다수 반응을 병렬로 시험하는 고처리량 실험 데이터를 표준화하고, 각 화학 개체를 고유 구조로 정리해 통합했습니다. 모델이 유용한 추가 실험을 고르는 능동학습으로 화학적 범위를 넓혔습니다.",
+        "결과": "공개 데이터와 새 실험을 결합한 모델은 기존 접근보다 새로운 반응물과 조건에서 예측력이 개선됐으며, 추천 시약의 유용성도 실험으로 확인됐습니다.",
+        "결과에 대한 해석": "계산을 통한 시약 사전 선별을 뒷받침합니다. 초록에는 예측 개선 폭이나 실험 성공률이 제시되지 않아 성능의 규모는 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01017-6",
+      "source_kind": "crossref",
+      "abstract_sha256": "913cc25f43d531ac852fb04c0e919c33e30b7ebce3478c97825ad788dc32406a",
+      "verified_at": "2026-12-23T23:06:43.395865+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:07:29+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01030-9": {
+      "title": "Continual integration of single-cell multimodal data with MIRACLE",
+      "review": {
+        "요약 및 설명": "MIRACLE은 개별 세포의 여러 종류 분자 측정값을 통합한 지도에 새 데이터를 지속적으로 추가하는 학습 체계입니다.",
+        "문제, 그게 왜 문제인지": "기존 지도는 갱신할 때 전체 데이터를 다시 통합해야 하므로, 규모가 커질수록 신속한 업데이트가 어려웠습니다.",
+        "해결방안": "모델 구조를 동적으로 조정하고 이전 데이터를 다시 학습에 사용하는 재학습 방식으로, 기존 생물학적 정보를 보존하면서 새 데이터를 통합했습니다.",
+        "결과": "평가에서 정확한 순차 통합과 크게 개선된 효율을 보였으며, 측정 유형·조직·질병을 확장했습니다. 호흡기 감염 분석에서는 코로나바이러스 감염증, 인플루엔자 A와 결핵의 공통 및 병원체별 면역 기전을 드러냈습니다.",
+        "결과에 대한 해석": "생물학적 지도를 지속적으로 확장할 가능성을 보여줍니다. 초록에는 효율 개선의 수치나 개별 면역 기전의 세부 내용이 제공되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s43588-026-01030-9",
+      "source_kind": "crossref",
+      "abstract_sha256": "15fa590fa3281c19f81d2e1622fb06de91d5feb3581f70996d3bac8f415ba4b3",
+      "verified_at": "2026-12-23T23:06:44.738693+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:07:29+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01029-2": {
+      "title": "Structure-alignment-driven cross-graph modeling for functional RNA design",
+      "review": {
+        "요약 및 설명": "AlignIF는 목표 입체구조로 접히는 RNA 서열을 설계하며, 실제 기능을 가진 RNA 제작을 평가한 방법입니다.",
+        "문제, 그게 왜 문제인지": "RNA 구조는 역동적이고 불안정해 목표 구조와 기능을 구현하기 어렵고, 기존 서열을 재현하는 수준을 넘어설 필요가 있습니다.",
+        "해결방안": "여러 구조를 정렬하고 구조 그래프 사이의 관계와 수작업 특징을 활용해 진화적으로 보존된 구조 패턴을 학습했습니다.",
+        "결과": "기존 최고 수준 방법보다 우수했으며, 설계 후 여과 없이 기능성 RNA를 만들었습니다. Mango-I 설계 열 개 중 두 개는 형광이, 다른 두 개는 결합 친화도가 야생형보다 개선됐습니다. iMango-III 설계는 모두 형광을 보였고, 야생형과 서열 동일성이 ~30%인 사례도 포함됐습니다.",
+        "결과에 대한 해석": "표적에 결합하는 앱타머와 스스로 절단하는 효소성 RNA인 리보자임의 설계 가능성을 뒷받침합니다. 다만 초록만으로는 다른 RNA 계열에서의 성공률까지 판단할 수 없습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01029-2&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "325bab41d05a2d80b9c4dfe6beaacf53743d2e56d3c552cf020059b7b4240afc",
+      "verified_at": "2026-12-23T23:06:47.296953+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:07:30+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
+    },
+    "10.1038/s43588-026-01016-7": {
+      "title": "SpatialFormer: universal spatial representation learning from subcellular molecular to multicellular landscapes",
+      "review": {
+        "요약 및 설명": "SpatialFormer는 유전자 발현량, 세포 내부의 유전자 공간 분포와 주변 세포 환경을 함께 학습하는 모델입니다.",
+        "문제, 그게 왜 문제인지": "기존 모델은 발현 정보와 공간 정보를 효과적으로 통합하기 어려워 세포의 배치와 상호관계를 이해하는 데 한계가 있었습니다.",
+        "해결방안": "국소 패턴을 추출하는 합성곱 신경망과 정보 사이 관계를 학습하는 트랜스포머를 결합했습니다. 71개 Xenium 슬라이드에서 얻은 세포쌍으로 사전학습해 발현과 주변 환경을 연결했습니다.",
+        "결과": "실험 집단 간 차이 보정, 세포 유형 부여와 공간적 공존 탐지에서 생물학적 신호를 포착했습니다. 교란 분석은 폐섬유증의 면역세포 소통과 유방암의 세포 공존·종양 전이 신호에 관련된 유전자쌍을 식별했습니다.",
+        "결과에 대한 해석": "분자부터 다세포 수준까지 공간 정보를 연결하는 활용 가능성을 보여줍니다. 초록에는 과제별 성능 수치나 유전자쌍의 별도 실험 검증 여부가 명시되지 않아 인과적 역할까지 확정하기 어렵습니다."
+      },
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-026-01016-7&format=json&resultType=core",
+      "source_kind": "europe-pmc",
+      "abstract_sha256": "e3d97cb12b8cfe53f654bca6371755b7e553c6fb5889b9040648ef06d9058b00",
+      "verified_at": "2026-12-23T23:06:49.593500+00:00",
+      "abstract_quality": "standard_complete",
+      "reviewed_at": "2026-12-24T08:07:30+09:00",
+      "generated_by": "journal-pulse-summary-v1",
+      "status": "source_verified",
+      "basis": "abstract"
     }
   },
-  "updated_at": "2026-12-24T08:03:00+09:00",
+  "updated_at": "2026-12-24T08:07:30+09:00",
   "notice_last_run": {
     "at": "2026-12-14T02:55:59+09:00",
     "basis": "notice_full_text",
