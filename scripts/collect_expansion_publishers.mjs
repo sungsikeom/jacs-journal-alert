@@ -12,7 +12,8 @@ const nature = {
   "nature-reviews-chemistry":["natrevchem","s41570"], "nature-catalysis":["natcatal","s41929"],
   "nature-reviews-physics":["natrevphys","s42254"], "nature-electronics":["natelectron","s41928"],
   "nature-photonics":["nphoton","s41566"], "nature-materials":["nmat","s41563"],
-  "nature-nanotechnology":["nnano","s41565"], "nature-chemical-engineering":["natchemeng","s44286"]
+  "nature-nanotechnology":["nnano","s41565"], "nature-chemical-engineering":["natchemeng","s44286"],
+  "nature-computational-science":["natcomputsci","s43588"]
 };
 const springer = {
   "nano-micro-letters":["40820","s40820"], "electrochemical-energy-reviews":["41918","s41918"], "elight":["43593","s43593"]

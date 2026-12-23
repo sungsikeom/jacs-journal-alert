@@ -37,6 +37,7 @@ const journalSelectionCount = journalFilters.querySelector('.journal-selection-c
 const journalCategoryLabels = {
   Chemistry: '화학',
   'Computational chemistry': '계산화학',
+  'Computational science': '계산과학',
   Energy: '에너지',
   Materials: '재료과학',
   Physics: '물리',
@@ -97,7 +98,7 @@ const connectionMessage = document.querySelector('#connection-message');
 const retryConnection = document.querySelector('#retry-connection');
 
 const escapeHtml = value => String(value ?? '').replace(/[&<>'"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char]));
-const journalDisplayName = value => ({ 'Nat Commun': 'Nat Commun', 'J. Comput. Chem.': 'JCC', 'Angew. Chem. Int. Ed.': 'Angew.' }[value] || value);
+const journalDisplayName = value => ({ 'Nat Commun': 'Nat Commun', 'Nat Mach Intell': 'Nature Machine Intelligence', 'J. Comput. Chem.': 'JCC', 'Angew. Chem. Int. Ed.': 'Angew.' }[value] || value);
 const articleDateLabel = article => {
   const date = article?.published_date || 'Publication date pending';
   return article?.date_note ? `${article.date_source === 'rsc-issue' ? date : String(date).slice(0, 4)} · ${article.date_note}` : date;
