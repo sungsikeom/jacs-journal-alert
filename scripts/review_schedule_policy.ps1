@@ -5,6 +5,10 @@ function Get-VerifiedJournalPublications {
     $rows = ConvertFrom-Json -InputObject $Json
     foreach ($row in $rows) {
         if ($row.status -ne 'completed' -or $row.conclusion -ne 'success') { continue }
+        # PowerShell 7 may deserialize ISO timestamps as DateTime, unlike 5.1.
+        # Normalize the field for consistent marker and policy behavior.
+        if ($row.createdAt -is [datetime]) { $row.createdAt = $row.createdAt.ToUniversalTime().ToString('o') }
+        elseif ($row.createdAt -is [datetimeoffset]) { $row.createdAt = $row.createdAt.ToString('o') }
         $accepted = (!$Commit -and !$NotBefore) -or ($Commit -and $row.headSha -eq $Commit)
         if (!$accepted -and $Commit -and $IsDescendant) {
             # The build may be from a newer commit, but must include the collector commit.
