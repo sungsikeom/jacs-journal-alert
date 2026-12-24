@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-24T11:04:53+09:00",
+  "checked_at": "2026-12-25T05:12:15+09:00",
   "journal_count": 39,
-  "new_count": 86,
-  "total_count": 45455,
+  "new_count": 44,
+  "total_count": 45576,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-24",
+  "scope_end": "2026-12-25",
   "source_mode": "publisher-with-expansion",
   "journal_groups": {
     "ACM Computing Surveys": {
@@ -170,6 +170,567 @@
     }
   },
   "articles": [
+    {
+      "doi": "10.1364/aop.583552",
+      "title": "Midinfrared semiconductor photonics: roadmap",
+      "journal": "Advances in Optics and Photonics",
+      "journal_short": "Advances in Optics and Photonics",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1364/aop.583552",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aep1974",
+      "title": "In Other Journals",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aep1974",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aep1973",
+      "title": "In Science Journals",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aep1973",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aep0985",
+      "title": "Erratum for the Research Article “Homing pigeon navigation relies on superparamagnetic macrophages under overcast conditions”",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aep0985",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aeo9981",
+      "title": "Erratum for the Research Article “Device-independent quantum key distribution over 100 km with single atoms”",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aeo9981",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aeo5076",
+      "title": "Erratum for the Research Article “Ultrathin polymer membranes with locked intrinsic microporosity for hydrocarbon fractionation”",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aeo5076",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.ael6556",
+      "title": "Abandonment of safe medical advice by large language models under patient resistance",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.ael6556",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aej9605",
+      "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aej9605",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aej3009",
+      "title": "Zero-shot de novo design of a metalloenzyme",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aej3009",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aei7982",
+      "title": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aei7982",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aeh5191",
+      "title": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aeh5191",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aeh3926",
+      "title": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aeh3926",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aeg3532",
+      "title": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aeg3532",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aef4193",
+      "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aef4193",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aef2946",
+      "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aef2946",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aee0655",
+      "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aee0655",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1039/d6sc06689e",
+      "title": "Red-Light Photocatalytic Labeling for Spatiotemporal Interactome Mapping in Living Systems",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc06689e",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-24",
+      "issue_date": null,
+      "first_collected_at": "2026-12-24T20:11:44.610Z"
+    },
+    {
+      "doi": "10.1021/jacs.6c23892",
+      "title": "Crystal-Field-Dependent Magnetocaloric Effects in Triangular-Lattice Rare-Earth Borates: Insights into Sub-Kelvin Adiabatic Demagnetization Refrigeration",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c23892",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c23013",
+      "title": "Kinetics-Matched Direct Aldehyde-Amine Coupling and Dynamic H-Bond Networks Induced by Lindqvist-Type {Nb6} Polyoxometalate Enable Efficient Electrochemical N-Formylation of Dimethylamine",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c23013",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c22147",
+      "title": "Divergent Total Synthesis of 19 Multiply Acylated Dihydro-β-agarofurans Enabled by Zone-Selective Functionalization",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c22147",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20822",
+      "title": "Substituent Effects on the Photochemistry of Aqueous Phenolate-Based Anions Revealed by Extreme Ultraviolet Time-Resolved Photoelectron Spectroscopy",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20822",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c19967",
+      "title": "Active Site Mobility Enables Chemoselectivity at Liquid Metal Interfaces",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c19967",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c19489",
+      "title": "Promoted C–N Coupling on Pulse-Stabilized Single-Atom Ge-Decorated CuO for Efficient Urea Electrosynthesis beyond 5000 h",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c19489",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c16845",
+      "title": "Thermally Gated Photoinduced Electron Trapping and CO2 Activation on TiO2",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c16845",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c14063",
+      "title": "Emergent pH-Dependent Proton-Coupled Electron Transfer in Imine-Linked Covalent Organic Framework",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c14063",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c13022",
+      "title": "An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c13022",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03867",
+      "title": "H2O2 Pretreatment of HI Modulates PbO2-to-PbI2 Conversion for Efficient Electrodeposited Perovskite Solar Cells",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03867",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03865",
+      "title": "Magnetoluminescence of Excitons and Trions in Single CsPbBr3 Nanocrystals",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03865",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03746",
+      "title": "Galvani Potential Difference and Ion Pairing Boost the Voltage of a Proof-of-Concept Microemulsion-Based Flow Battery",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03746",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02112",
+      "title": "Eigenstate-Free Spectral Preprocessing for Dense Vibrational Spectra",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c02112",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c04415",
+      "title": "Benchmarking Antibody-Agnostic Conformational B-Cell Epitope Prediction Methods",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c04415",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c04098",
+      "title": "Can AI Help Chemists Solve NMR?",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c04098",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03121",
+      "title": "Toward Controllable Catalyst Inverse Design via Large-Scale Autoregressive Pretraining",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c03121",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70603",
+      "title": "Predicting Isomer and Spin-State Properties of Four-Coordinate Transition Metal Complexes With Crystal Field Features",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/jcc.70603",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76250",
+      "title": "Halogen‐Functionalized COF‐Based Gel Polymer Electrolytes for Quasi‐Solid‐State Lithium Metal Batteries",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76250",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76239",
+      "title": "Quantitative Cryogenic Orbitrap Secondary Ion Mass Spectrometry for Structural Characterization of Lipid Nanoparticles",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76239",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76210",
+      "title": "Spatially Controlled PEG Microgel Functionalization via Post‐Synthetic Acylation",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76210",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76198",
+      "title": "In Situ Growth of Mesoporous Transition Metal Dichalcogenides on Multidimensional Functional Layer: Wavelength‐Selective Response Enables Multilevel Key Wrap",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76198",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.202521337",
+      "title": "Ultrasound‐Active Piezoelectric Porous Microcarriers as Injectable Production Microworkshops of Neurons for Enhancing Spinal Cord Injury Repair",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.202521337",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1039/d6sc08440k",
+      "title": "Analyte-Side Molecular Transduction for Improved Analytical Performance in Biological Nanopore Sensing",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-23",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc08440k",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-23",
+      "issue_date": null,
+      "first_collected_at": "2026-12-24T20:11:44.610Z"
+    },
+    {
+      "doi": "10.1039/d6sc07988a",
+      "title": "From event counts to reliable quantification: Metrological challenges in nanopore sensing",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-23",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc07988a",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-23",
+      "issue_date": null,
+      "first_collected_at": "2026-12-24T20:11:44.610Z"
+    },
+    {
+      "doi": "10.1039/d6sc07612b",
+      "title": "Intrinsically fluorescent amphiphiles reveal metastable intermediates in supramolecular aggregation pathways",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-23",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc07612b",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-23",
+      "issue_date": null,
+      "first_collected_at": "2026-12-24T20:11:44.610Z"
+    },
+    {
+      "doi": "10.1039/d6sc06777h",
+      "title": "Enantioconvergent Pd-Catalyzed C(sp 2 )-P Coupling：A Modular Strategy for the Assembly of Axially Chiral StackPhos Ligands",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-23",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc06777h",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-23",
+      "issue_date": null,
+      "first_collected_at": "2026-12-24T20:11:44.610Z"
+    },
+    {
+      "doi": "10.1039/d6sc05892b",
+      "title": "Oxidative interception of proton-triggered (poly)enyne cyclizations via α-carbonyl carbocations",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-23",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc05892b",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-23",
+      "issue_date": null,
+      "first_collected_at": "2026-12-24T20:11:44.610Z"
+    },
     {
       "doi": "10.1038/s44286-026-00470-4",
       "title": "Interpretable patterning rules by integrating mechanistic modeling and deep learning",
@@ -387,6 +948,18 @@
       ]
     },
     {
+      "doi": "10.1021/jacs.6c23582",
+      "title": "Rich Charge Density Wave Landscape in Kagome Metals ANb6X6",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-23",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c23582",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
       "doi": "10.1021/jacs.6c23183",
       "title": "InP Quantum Dots: From Atomistic Reconstruction to Optoelectronic Properties",
       "journal": "Journal of the American Chemical Society",
@@ -435,6 +1008,18 @@
       ]
     },
     {
+      "doi": "10.1021/jacs.6c22746",
+      "title": "Chemoselective Bioconjugation Reveals Norepinephrinylation (NEylation) as a Widespread Post-Translational Modification in Cells",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-23",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c22746",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
       "doi": "10.1021/jacs.6c22461",
       "title": "Enantioselective Synthesis of N-Allenamides via Pd/TY-Phos-Catalyzed Asymmetric Hydroamination of 1,3-Enyn-2-amides",
       "journal": "Journal of the American Chemical Society",
@@ -466,6 +1051,18 @@
       "published_date": "2026-12-23",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/jacs.6c21293",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20970",
+      "title": "Activatable Proximity Labeling Fluorescence Probe Enables Long-Term Monitoring of Neutrophils in Acute Pneumonia",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-23",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20970",
       "sources": [
         "acs"
       ]
@@ -855,6 +1452,17 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76248",
+      "title": "Nanorod‐Textured COF Membranes via Confined Nucleation and Diffusion for Precise Molecular Sieving",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76248",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/adma.76245",
       "title": "Correction to “Giant Nonequilibrium Valley Control via Spin‐Selective Hot‐Carrier Transfer in an Antiferromagnetic van der Waals Stack”",
       "journal": "Advanced Materials",
@@ -872,6 +1480,17 @@
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-23",
       "url": "https://doi.org/10.1002/adma.76235",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76232",
+      "title": "Spatially Decoupled Anion−Cation Synergy for Self‐Assembled Monolayer and Perovskite Crystallization in High‐Performance Inverted Perovskite Solar Cells",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76232",
       "sources": [
         "publisher-expansion"
       ]
@@ -910,6 +1529,17 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76219",
+      "title": "Adsorption Catalysis Synergy Triggered by Cation‐Vacancy for Robust Four‐Electron Zn‐I2 Batteries",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76219",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/adma.76217",
       "title": "Correction to “Synergistic Control of Radiative Decay and Exciton Splitting Dynamics for Efficient Organic Solar Cells Processed by Non‐Halogenated Solvent”",
       "journal": "Advanced Materials",
@@ -927,6 +1557,17 @@
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-23",
       "url": "https://doi.org/10.1002/adma.76216",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76212",
+      "title": "Sensitization Strategy for Visible‐Light‐Excited Organic Room‐Temperature Phosphorescence",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76212",
       "sources": [
         "publisher-expansion"
       ]
@@ -971,6 +1612,17 @@
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-23",
       "url": "https://doi.org/10.1002/adma.76196",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76194",
+      "title": "A Pathology‐Adaptive, Periosteum‐Mimicking Hydrogel With Reactive‐Oxygen‐Species‐Driven Pore Remodeling Enables Immuno‐Angiogenic Reprogramming for Diabetic Bone Regeneration",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76194",
       "sources": [
         "publisher-expansion"
       ]
@@ -1064,12 +1716,397 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76068",
+      "title": "Charge‐Trapping Bi‐Modal Heterogeneous Triboelectric Films for Cardiovascular Implants in Liquid Environments (Adv. Mater. 72/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76068",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76067",
+      "title": "Transforming Pathological H2S Into a Photodynamic Amplifier: In Vivo Formation of Bi2O2CO3@Bi2S3 Heterojunction for Microenvironment‐Adaptive Periodontitis Treatment (Adv. Mater. 72/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76067",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76066",
+      "title": "Turning Nd‐Fe‐B Swarf Into High‐Value Bulk Feedstocks via Sustainable Hydrogen Plasma: From Rare‐Earth Oxides to Metals and Hydrides (Adv. Mater. 72/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76066",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76065",
+      "title": "Wafer‐Scale Multidimensional‐Topology COFs for Highly Reliable Neuromorphic Electronics (Adv. Mater. 72/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76065",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76064",
+      "title": "Healable Thermoset Elastomeric Materials for Passive Radiative Cooling (Adv. Mater. 72/2026)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.76064",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75969",
+      "title": "Correction to “Biomimetic Dendrimer–Peptide Conjugates for Early Multi‐Target Therapy of Alzheimer's Disease by Inflammatory Microenvironment Modulation”",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75969",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75913",
+      "title": "Hierarchical Chiral Spindle Microbeads for Full‐Color Circularly Polarized Luminescence",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75913",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75888",
+      "title": "Dual Charge Extraction Pathways at Perovskite/Organic Hetero‐Contacts for Optoelectronics",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75888",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75884",
+      "title": "Covalent–Ionic Bonding Regulation Enables Chemo‐Mechanical Stabilization of High‐Voltage O3‐Type Sodium Layered Oxide Cathodes",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75884",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75877",
+      "title": "Charge‐Trapping Bi‐Modal Heterogeneous Triboelectric Films for Cardiovascular Implants in Liquid Environments",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75877",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75872",
+      "title": "Synergistic Water‐Deficient Inner Helmholtz Plane and Asymmetric Dual‐Site Nonmetal Catalysts Enable Stable Ah‐Level Aqueous Zn–I2 Batteries at Elevated Temperatures",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75872",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75869",
+      "title": "Spatially Synchronized Ion‐Electron Transport Enables Millimeter‐Thick Cathodes for Ah‐Level Aqueous Cu‐S Batteries",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75869",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75866",
+      "title": "Site‐Centered Ionomer Integration Enables Ultralow‐Ir‐Loading PEM Water Electrolysis",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75866",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75860",
+      "title": "Novel Fluorinated Amino‐Ester Electrolyte With Host–Guest Solvation Enables High‐Voltage and Thermally Safe Lithium–Metal Batteries",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75860",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75857",
+      "title": "Data‐Driven Conformational Mismatch Design Enables Extreme‐Temperature Energy Storage in Copolyimides",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75857",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75848",
+      "title": "Hole Mobility Synchronizes Carbon Oxidation and Nitrate Reduction to Switch Photocatalytic Selectivity between Ammonia and Urea",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75848",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75832",
+      "title": "Halide‐Based Mixed Ionic‐Electronic Conductors Deliver High‐Rate and Long‐Life All‐Solid‐State Lithium Batteries",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75832",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75831",
+      "title": "A Mesohydrous Metallic Gel for Imperceptible Electrophysiology",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75831",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75830",
+      "title": "Pulse‐Programmable Electrostatic Memory Using Ultrathin Hexagonal Boron Nitride",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75830",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75827",
+      "title": "Interface Engineering to Unlock Multi‐Electron Sn+/S2− Redox Reaction and High Lithium Anode Utilization",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75827",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75792",
+      "title": "Viral Risk as a Core Design Consideration in Next‐Generation Biomaterials",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75792",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75782",
+      "title": "Synergistic Integration of Materials and Design Strategies for Next‐Generation Stretchable Displays",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75782",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75780",
+      "title": "Micro 3D Printing of Silica Aerogels via Bath‐Mediated In Situ Sol–Gel Reaction",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75780",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75768",
+      "title": "Electronic Spin States in Oxygen Reduction: From Identification Divergence to Mechanism Clarification",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75768",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75764",
+      "title": "Microstructure Engineering of Organic Mixed Ionic‐Electronic Conductors, an Emerging Toolbox for Performance Enhancement and New Applications",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75764",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/adma.75733",
       "title": "Transport Architectures in Covalent Organic Framework Membranes: Beyond Pore Design Toward Network‐Level Optimization",
       "journal": "Advanced Materials",
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-23",
       "url": "https://doi.org/10.1002/adma.75733",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75727",
+      "title": "Alloy Engineering of Chiral‐Anomaly Transport Signatures into a Group‐IV Semiconductor",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75727",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75723",
+      "title": "Highly Adaptable Electrochemical Lithium Extraction From Brine via Heterojunction Engineering",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75723",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75715",
+      "title": "Magnetic Switching of Exciton Lifetime in CrSBr",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75715",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75603",
+      "title": "Anodic Selective Etching: A Mechanism‐Centric Perspective for Electrochemical Subtractive Manufacturing",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75603",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75577",
+      "title": "Transforming Pathological H2S Into a Photodynamic Amplifier: In Vivo Formation of Bi2O2CO3@Bi2S3 Heterojunction for Microenvironment‐Adaptive Periodontitis Treatment",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75577",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75448",
+      "title": "Tackling Lithium Transport Barriers for High‐Performance All‐Solid‐State Li2S Batteries With a Dual‐Functional Cathode Additive",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75448",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75417",
+      "title": "Healable Thermoset Elastomeric Materials for Passive Radiative Cooling",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75417",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75385",
+      "title": "Turning Nd‐Fe‐B Swarf Into High‐Value Bulk Feedstocks via Sustainable Hydrogen Plasma: From Rare‐Earth Oxides to Metals and Hydrides",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75385",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75305",
+      "title": "Artificial Photoreforming Technology for Plastic Waste Valorization",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75305",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75275",
+      "title": "Wafer‐Scale Multidimensional‐Topology COFs for Highly Reliable Neuromorphic Electronics",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1002/adma.75275",
       "sources": [
         "publisher-expansion"
       ]
@@ -8945,6 +9982,45 @@
       "sources": [
         "publisher-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90241c",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-16T10:09:48Z",
+      "url": "https://doi.org/10.1039/d6sc90241c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90242a",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-16T10:09:41Z",
+      "url": "https://doi.org/10.1039/d6sc90242a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90240e",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-16T10:09:32Z",
+      "url": "https://doi.org/10.1039/d6sc90240e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1039/d6sc07884b",
@@ -20052,6 +21128,45 @@
       ]
     },
     {
+      "doi": "10.1039/d6sc90239a",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-09T16:13:07Z",
+      "url": "https://doi.org/10.1039/d6sc90239a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90238c",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-09T16:12:21Z",
+      "url": "https://doi.org/10.1039/d6sc90238c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90237e",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-09T16:06:34Z",
+      "url": "https://doi.org/10.1039/d6sc90237e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
       "doi": "10.1039/d5sc09264g",
       "title": "Ligand assisted Co( ii ) catalyzed direct C–H alkylation of aryl ketones with diverse alkyl halides",
       "journal": "Chemical Science",
@@ -29653,18 +30768,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75792",
-      "title": "Viral Risk as a Core Design Consideration in Next‐Generation Biomaterials",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-12-03",
-      "indexed_at": "2026-12-04T07:11:27Z",
-      "url": "https://doi.org/10.1002/adma.75792",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75931",
       "title": "Collective Hot Spots in Plasmonic Nanoparticle Assemblies: Design Principles, Applications, and Inverse Design",
       "journal": "Advanced Materials",
@@ -31295,18 +32398,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75969",
-      "title": "Correction to “Biomimetic Dendrimer–Peptide Conjugates for Early Multi‐Target Therapy of Alzheimer's Disease by Inflammatory Microenvironment Modulation”",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-12-02",
-      "indexed_at": "2026-12-03T08:09:00Z",
-      "url": "https://doi.org/10.1002/adma.75969",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1145/3872747",
       "title": "Open-World 6-DoF Robotic Grasping: From Stability to Utility-Centric Manipulation",
       "journal": "ACM Computing Surveys",
@@ -31341,6 +32432,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90236g",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:42Z",
+      "url": "https://doi.org/10.1039/d6sc90236g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90234k",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:12:24Z",
+      "url": "https://doi.org/10.1039/d6sc90234k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90235a",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-02T15:11:10Z",
+      "url": "https://doi.org/10.1039/d6sc90235a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1002/adma.75907",
@@ -36467,18 +37597,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75877",
-      "title": "Charge‐Trapping Bi‐Modal Heterogeneous Triboelectric Films for Cardiovascular Implants in Liquid Environments",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-29",
-      "indexed_at": "2026-11-30T08:06:37Z",
-      "url": "https://doi.org/10.1002/adma.75877",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75924",
       "title": "Noise‐Selective Photodetectors for Secure Biosensing and Hardware Entropy",
       "journal": "Advanced Materials",
@@ -37536,30 +38654,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75448",
-      "title": "Tackling Lithium Transport Barriers for High‐Performance All‐Solid‐State Li 2 S Batteries With a Dual‐Functional Cathode Additive",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-27",
-      "indexed_at": "2026-11-27T09:16:15Z",
-      "url": "https://doi.org/10.1002/adma.75448",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75866",
-      "title": "Site‐Centered Ionomer Integration Enables Ultralow‐Ir‐Loading PEM Water Electrolysis",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-27",
-      "indexed_at": "2026-11-27T09:15:49Z",
-      "url": "https://doi.org/10.1002/adma.75866",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75858",
       "title": "One‐Dimensional Phase Patterning on Atomic‐Layer Semiconductors via Carbon Nanotube Joule Heating",
       "journal": "Advanced Materials",
@@ -37567,18 +38661,6 @@
       "published_date": "2026-11-27",
       "indexed_at": "2026-11-27T09:15:16Z",
       "url": "https://doi.org/10.1002/adma.75858",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75913",
-      "title": "Hierarchical Chiral Spindle Microbeads for Full‐Color Circularly Polarized Luminescence",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-27",
-      "indexed_at": "2026-11-27T09:14:44Z",
-      "url": "https://doi.org/10.1002/adma.75913",
       "sources": [
         "crossref-expansion"
       ]
@@ -38192,30 +39274,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75832",
-      "title": "Halide‐Based Mixed Ionic‐Electronic Conductors Deliver High‐Rate and Long‐Life All‐Solid‐State Lithium Batteries",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-26",
-      "indexed_at": "2026-11-27T08:12:23Z",
-      "url": "https://doi.org/10.1002/adma.75832",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75780",
-      "title": "Micro 3D Printing of Silica Aerogels via Bath‐Mediated In Situ Sol–Gel Reaction",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-26",
-      "indexed_at": "2026-11-27T08:12:06Z",
-      "url": "https://doi.org/10.1002/adma.75780",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75867",
       "title": "Chloride‐Induced Microstructure–Covalency Coupling Enables Ultrafine Nanoparticle Exsolution for High‐Performance CO 2 Electrolysis",
       "journal": "Advanced Materials",
@@ -38228,42 +39286,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75727",
-      "title": "Alloy Engineering of Chiral‐Anomaly Transport Signatures into a Group‐IV Semiconductor",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-26",
-      "indexed_at": "2026-11-27T07:18:31Z",
-      "url": "https://doi.org/10.1002/adma.75727",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75869",
-      "title": "Spatially Synchronized Ion‐Electron Transport Enables Millimeter‐Thick Cathodes for Ah‐Level Aqueous Cu‐S Batteries",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-26",
-      "indexed_at": "2026-11-27T07:18:20Z",
-      "url": "https://doi.org/10.1002/adma.75869",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75888",
-      "title": "Dual Charge Extraction Pathways at Perovskite/Organic Hetero‐Contacts for Optoelectronics",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-26",
-      "indexed_at": "2026-11-27T07:17:05Z",
-      "url": "https://doi.org/10.1002/adma.75888",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75808",
       "title": "Antigen‐Presenting Microrobots Program CAR‐T Cell Function",
       "journal": "Advanced Materials",
@@ -38271,42 +39293,6 @@
       "published_date": "2026-11-26",
       "indexed_at": "2026-11-26T09:13:18Z",
       "url": "https://doi.org/10.1002/adma.75808",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75827",
-      "title": "Interface Engineering to Unlock Multi‐Electron S n+ /S 2− Redox Reaction and High Lithium Anode Utilization",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-26",
-      "indexed_at": "2026-11-26T09:11:16Z",
-      "url": "https://doi.org/10.1002/adma.75827",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75872",
-      "title": "Synergistic Water‐Deficient Inner Helmholtz Plane and Asymmetric Dual‐Site Nonmetal Catalysts Enable Stable Ah‐Level Aqueous Zn–I 2 Batteries at Elevated Temperatures",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-26",
-      "indexed_at": "2026-11-26T09:10:40Z",
-      "url": "https://doi.org/10.1002/adma.75872",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75884",
-      "title": "Covalent–Ionic Bonding Regulation Enables Chemo‐Mechanical Stabilization of High‐Voltage O3‐Type Sodium Layered Oxide Cathodes",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-26",
-      "indexed_at": "2026-11-26T09:10:35Z",
-      "url": "https://doi.org/10.1002/adma.75884",
       "sources": [
         "crossref-expansion"
       ]
@@ -39306,42 +40292,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75830",
-      "title": "Pulse‐Programmable Electrostatic Memory Using Ultrathin Hexagonal Boron Nitride",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-25",
-      "indexed_at": "2026-11-26T07:10:09Z",
-      "url": "https://doi.org/10.1002/adma.75830",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75860",
-      "title": "Novel Fluorinated Amino‐Ester Electrolyte With Host–Guest Solvation Enables High‐Voltage and Thermally Safe Lithium–Metal Batteries",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-25",
-      "indexed_at": "2026-11-26T07:10:03Z",
-      "url": "https://doi.org/10.1002/adma.75860",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75848",
-      "title": "Hole Mobility Synchronizes Carbon Oxidation and Nitrate Reduction to Switch Photocatalytic Selectivity between Ammonia and Urea",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-25",
-      "indexed_at": "2026-11-26T07:10:03Z",
-      "url": "https://doi.org/10.1002/adma.75848",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1021/acs.chemrev.5c00633",
       "title": "Single-Molecule DNA Sequencing with Nanopores",
       "journal": "Chemical Reviews",
@@ -39400,6 +40350,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90232d",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-25T15:12:14Z",
+      "url": "https://doi.org/10.1039/d6sc90232d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90233b",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-25T15:10:22Z",
+      "url": "https://doi.org/10.1039/d6sc90233b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90230h",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-25T14:15:05Z",
+      "url": "https://doi.org/10.1039/d6sc90230h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1021/crv126i022_2160873",
@@ -40893,18 +41882,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75715",
-      "title": "Magnetic Switching of Exciton Lifetime in CrSBr",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-29T14:18:40Z",
-      "url": "https://doi.org/10.1002/adma.75715",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75838",
       "title": "An Electrically Gated Solid‐State Thermal Transistor for Energy‐Efficient Thermal Management",
       "journal": "Advanced Materials",
@@ -40912,30 +41889,6 @@
       "published_date": "2026-11-24",
       "indexed_at": "2026-11-25T08:11:31Z",
       "url": "https://doi.org/10.1002/adma.75838",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75857",
-      "title": "Data‐Driven Conformational Mismatch Design Enables Extreme‐Temperature Energy Storage in Copolyimides",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-25T08:10:42Z",
-      "url": "https://doi.org/10.1002/adma.75857",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75723",
-      "title": "Highly Adaptable Electrochemical Lithium Extraction From Brine via Heterojunction Engineering",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-25T08:10:21Z",
-      "url": "https://doi.org/10.1002/adma.75723",
       "sources": [
         "crossref-expansion"
       ]
@@ -40987,6 +41940,19 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90222g",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-24T15:10:39Z",
+      "url": "https://doi.org/10.1039/d6sc90222g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1002/adma.75812",
@@ -41092,18 +42058,6 @@
       "published_date": "2026-11-24",
       "indexed_at": "2026-11-24T09:11:08Z",
       "url": "https://doi.org/10.1002/adma.75837",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75831",
-      "title": "A Mesohydrous Metallic Gel for Imperceptible Electrophysiology",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-24",
-      "indexed_at": "2026-11-24T09:11:04Z",
-      "url": "https://doi.org/10.1002/adma.75831",
       "sources": [
         "crossref-expansion"
       ]
@@ -46244,30 +47198,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75768",
-      "title": "Electronic Spin States in Oxygen Reduction: From Identification Divergence to Mechanism Clarification",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-19",
-      "indexed_at": "2026-11-20T07:17:40Z",
-      "url": "https://doi.org/10.1002/adma.75768",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75782",
-      "title": "Synergistic Integration of Materials and Design Strategies for Next‐Generation Stretchable Displays",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-19",
-      "indexed_at": "2026-11-20T07:17:28Z",
-      "url": "https://doi.org/10.1002/adma.75782",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1021/acs.chemrev.6c00727",
       "title": "Asymmetric Amyloid Cross-Seeding Beyond “Like-Seeds-Like”",
       "journal": "Chemical Reviews",
@@ -47620,18 +48550,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75603",
-      "title": "Anodic Selective Etching: A Mechanism‐Centric Perspective for Electrochemical Subtractive Manufacturing",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-18",
-      "indexed_at": "2026-11-19T05:18:04Z",
-      "url": "https://doi.org/10.1002/adma.75603",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1146/annurev-conmatphys-062226-113723",
       "title": "Crystalline Topological Invariants in Quantum Many-Body Systems",
       "journal": "Annual Review of Condensed Matter Physics",
@@ -47692,16 +48610,43 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75764",
-      "title": "Microstructure Engineering of Organic Mixed Ionic‐Electronic Conductors, an Emerging Toolbox for Performance Enhancement and New Applications",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-18",
-      "indexed_at": "2026-11-18T09:18:29Z",
-      "url": "https://doi.org/10.1002/adma.75764",
+      "doi": "10.1039/d6sc90229d",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-18T10:22:40Z",
+      "url": "https://doi.org/10.1039/d6sc90229d",
       "sources": [
-        "crossref-expansion"
-      ]
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90226j",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-18T10:21:45Z",
+      "url": "https://doi.org/10.1039/d6sc90226j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90228f",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-18T10:21:35Z",
+      "url": "https://doi.org/10.1039/d6sc90228f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1186/s43593-026-00146-9",
@@ -53936,6 +54881,45 @@
       ]
     },
     {
+      "doi": "10.1126/science.aej4586",
+      "title": "Early epidemiological and spatial assessment of the Bundibugyo virus outbreak 2026",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-11-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aej4586",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aej1679",
+      "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-11-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aej1679",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aej1376",
+      "title": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-11-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aej1376",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
       "doi": "10.1126/science.aeh5525",
       "title": "Geodetic observations in West Antarctica reveal geodynamically consistent 3D mantle viscosity",
       "journal": "Science",
@@ -54021,6 +55005,19 @@
       "published_date": "2026-11-12",
       "indexed_at": null,
       "url": "https://doi.org/10.1126/science.aef6714",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aef5636",
+      "title": "The cryosphere beyond a planetary safe operating space",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-11-12",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.aef5636",
       "article_type": "Research Article",
       "sources": [
         "science"
@@ -55231,6 +56228,32 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90220k",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-11T10:27:29Z",
+      "url": "https://doi.org/10.1039/d6sc90220k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90223e",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-11T10:25:59Z",
+      "url": "https://doi.org/10.1039/d6sc90223e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1038/s41563-026-02802-4",
@@ -61429,6 +62452,45 @@
       ]
     },
     {
+      "doi": "10.1039/d6sc90219g",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-04T13:24:49Z",
+      "url": "https://doi.org/10.1039/d6sc90219g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90218a",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-04T12:31:08Z",
+      "url": "https://doi.org/10.1039/d6sc90218a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90216b",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-04T12:31:05Z",
+      "url": "https://doi.org/10.1039/d6sc90216b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
       "doi": "10.1145/3861038",
       "title": "Blockchain-Based Ecosystems for Digital Art: A Survey of NFT Technologies, Adoption Barriers, and Implementation Challenges",
       "journal": "ACM Computing Surveys",
@@ -62939,18 +64001,6 @@
       "published_date": "2026-11-03",
       "indexed_at": "2026-11-09T05:21:55Z",
       "url": "https://doi.org/10.1002/adma.75618",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75577",
-      "title": "Transforming Pathological H 2 S Into a Photodynamic Amplifier: In Vivo Formation of Bi 2 O 2 CO 3 @Bi 2 S 3 Heterojunction for Microenvironment‐Adaptive Periodontitis Treatment",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-11-03",
-      "indexed_at": "2026-11-04T07:29:21Z",
-      "url": "https://doi.org/10.1002/adma.75577",
       "sources": [
         "crossref-expansion"
       ]
@@ -69215,6 +70265,19 @@
       ]
     },
     {
+      "doi": "10.1126/science.adv9181",
+      "title": "Emergence of Chern metal in a moiré Kondo lattice",
+      "journal": "Science",
+      "journal_short": "Science",
+      "published_date": "2026-10-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1126/science.adv9181",
+      "article_type": "Research Article",
+      "sources": [
+        "science"
+      ]
+    },
+    {
       "doi": "10.1126/science.adv3196",
       "title": "Chiral altermagnon in MnTe",
       "journal": "Science",
@@ -70478,6 +71541,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90213h",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-28T13:39:24Z",
+      "url": "https://doi.org/10.1039/d6sc90213h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90212j",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-28T13:39:04Z",
+      "url": "https://doi.org/10.1039/d6sc90212j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90210c",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-28T13:38:31Z",
+      "url": "https://doi.org/10.1039/d6sc90210c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1021/acs.chemrev.6c00929",
@@ -78245,6 +79347,45 @@
       ]
     },
     {
+      "doi": "10.1039/d6sc90204a",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-21T14:39:35Z",
+      "url": "https://doi.org/10.1039/d6sc90204a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90206e",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-21T13:39:04Z",
+      "url": "https://doi.org/10.1039/d6sc90206e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90207c",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-21T12:49:08Z",
+      "url": "https://doi.org/10.1039/d6sc90207c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
       "doi": "10.1002/adma.75449",
       "title": "Mechanoactive Biomaterials for Cell–Matrix Mechanotransduction",
       "journal": "Advanced Materials",
@@ -82493,18 +83634,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75417",
-      "title": "Healable Thermoset Elastomeric Materials for Passive Radiative Cooling",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-10-18",
-      "indexed_at": "2026-11-21T07:15:36Z",
-      "url": "https://doi.org/10.1002/adma.75417",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75436",
       "title": "Dual Single Atoms Boosting Photocatalytic Upcycling of Raw Polyvinylidene Fluoride Plastic",
       "journal": "Advanced Materials",
@@ -84719,6 +85848,45 @@
       ]
     },
     {
+      "doi": "10.1039/d6sc90200f",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-15T14:47:05Z",
+      "url": "https://doi.org/10.1039/d6sc90200f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90199a",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-15T14:46:51Z",
+      "url": "https://doi.org/10.1039/d6sc90199a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90201d",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-15T14:46:49Z",
+      "url": "https://doi.org/10.1039/d6sc90201d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
       "doi": "10.1126/science.aen1237",
       "title": "In Other Journals",
       "journal": "Science",
@@ -86666,18 +87834,6 @@
       "published_date": "2026-10-14",
       "indexed_at": "2026-11-17T05:02:22Z",
       "url": "https://doi.org/10.1103/jt5n-1x37",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75385",
-      "title": "Turning Nd‐Fe‐B Swarf Into High‐Value Bulk Feedstocks via Sustainable Hydrogen Plasma: From Rare‐Earth Oxides to Metals and Hydrides",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-10-14",
-      "indexed_at": "2026-11-14T14:56:00Z",
-      "url": "https://doi.org/10.1002/adma.75385",
       "sources": [
         "crossref-expansion"
       ]
@@ -95903,18 +97059,6 @@
       ]
     },
     {
-      "doi": "10.1002/adma.75305",
-      "title": "Artificial Photoreforming Technology for Plastic Waste Valorization",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-10-07",
-      "indexed_at": "2026-10-08T06:53:13Z",
-      "url": "https://doi.org/10.1002/adma.75305",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1002/adma.75310",
       "title": "Aluminum Fuel Cells: Tackling Challenges and Unlocking Commercial Potentials",
       "journal": "Advanced Materials",
@@ -95925,6 +97069,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90194h",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-07T13:00:10Z",
+      "url": "https://doi.org/10.1039/d6sc90194h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90196d",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-07T12:58:25Z",
+      "url": "https://doi.org/10.1039/d6sc90196d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90195f",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-10-07T12:53:34Z",
+      "url": "https://doi.org/10.1039/d6sc90195f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1002/adma.75272",
@@ -98920,18 +100103,6 @@
       "published_date": "2026-10-05",
       "indexed_at": "2026-10-05T20:53:25Z",
       "url": "https://doi.org/10.1038/s41570-026-00884-x",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1002/adma.75275",
-      "title": "Wafer‐Scale Multidimensional‐Topology COFs for Highly Reliable Neuromorphic Electronics",
-      "journal": "Advanced Materials",
-      "journal_short": "Advanced Materials",
-      "published_date": "2026-10-05",
-      "indexed_at": "2026-10-05T07:54:00Z",
-      "url": "https://doi.org/10.1002/adma.75275",
       "sources": [
         "crossref-expansion"
       ]
@@ -103871,6 +105042,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90191c",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-30T18:58:44Z",
+      "url": "https://doi.org/10.1039/d6sc90191c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90192a",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-30T18:57:17Z",
+      "url": "https://doi.org/10.1039/d6sc90192a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90193j",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-30T18:57:09Z",
+      "url": "https://doi.org/10.1039/d6sc90193j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1038/s41566-026-02006-x",
@@ -113691,6 +114901,45 @@
       ]
     },
     {
+      "doi": "10.1039/d6sc90188c",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-23T10:07:43Z",
+      "url": "https://doi.org/10.1039/d6sc90188c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90187e",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-23T10:07:02Z",
+      "url": "https://doi.org/10.1039/d6sc90187e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90185a",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-23T10:05:39Z",
+      "url": "https://doi.org/10.1039/d6sc90185a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
       "doi": "10.1039/d6sc06403e",
       "title": "Mn vacancies in Mn3O4 : Steering lithiation kinetics during solidstate synthesis toward ultrastable spinel cathode materials Open Access",
       "journal": "Chemical Science",
@@ -120682,6 +121931,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90184k",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-17T15:08:25Z",
+      "url": "https://doi.org/10.1039/d6sc90184k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90182d",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-17T15:03:53Z",
+      "url": "https://doi.org/10.1039/d6sc90182d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90180h",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-17T15:03:39Z",
+      "url": "https://doi.org/10.1039/d6sc90180h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1126/science.aem4011",
@@ -139942,6 +141230,45 @@
       ]
     },
     {
+      "doi": "10.1039/d6sc90179d",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-02T18:15:16Z",
+      "url": "https://doi.org/10.1039/d6sc90179d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90176j",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-02T18:14:42Z",
+      "url": "https://doi.org/10.1039/d6sc90176j",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90178f",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-09-02T18:14:35Z",
+      "url": "https://doi.org/10.1039/d6sc90178f",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
       "doi": "10.1038/s42254-026-00983-0",
       "title": "Science is a process not a product",
       "journal": "Nature Reviews Physics",
@@ -150415,6 +151742,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90175a",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-26T12:23:31Z",
+      "url": "https://doi.org/10.1039/d6sc90175a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90174c",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-26T12:23:15Z",
+      "url": "https://doi.org/10.1039/d6sc90174c",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90172g",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-26T12:23:13Z",
+      "url": "https://doi.org/10.1039/d6sc90172g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1039/d6sc05125a",
@@ -161755,6 +163121,45 @@
       ]
     },
     {
+      "doi": "10.1039/d6sc90171a",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-19T10:24:30Z",
+      "url": "https://doi.org/10.1039/d6sc90171a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90168a",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-19T10:24:02Z",
+      "url": "https://doi.org/10.1039/d6sc90168a",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90170k",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-19T10:24:01Z",
+      "url": "https://doi.org/10.1039/d6sc90170k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
       "doi": "10.1103/r55l-f93m",
       "title": "Colloquium: Strongly dipolar molecular Bose-Einstein condensates: From few- to many-body physics",
       "journal": "Reviews of Modern Physics",
@@ -170128,6 +171533,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90165d",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-12T20:30:08Z",
+      "url": "https://doi.org/10.1039/d6sc90165d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90163h",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-12T20:29:48Z",
+      "url": "https://doi.org/10.1039/d6sc90163h",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90166b",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-08-12T20:29:43Z",
+      "url": "https://doi.org/10.1039/d6sc90166b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1038/s41565-026-02259-1",
@@ -202269,6 +203713,32 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90152b",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-07-22T12:02:37Z",
+      "url": "https://doi.org/10.1039/d6sc90152b",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90151d",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-07-22T12:02:30Z",
+      "url": "https://doi.org/10.1039/d6sc90151d",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1186/s43593-026-00139-8",
@@ -246401,6 +247871,45 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90139e",
+      "title": "Back cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-06-23T08:48:49Z",
+      "url": "https://doi.org/10.1039/d6sc90139e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90136k",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-06-23T08:48:49Z",
+      "url": "https://doi.org/10.1039/d6sc90136k",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
+      "doi": "10.1039/d6sc90138g",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-06-23T08:48:46Z",
+      "url": "https://doi.org/10.1039/d6sc90138g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1038/s43588-026-00991-1",
@@ -563489,91 +564998,49 @@
     }
   ],
   "new_dois": [
-    "10.1038/s44286-026-00470-4",
-    "10.1038/s42256-026-01346-1",
-    "10.1038/s41586-026-11569-2",
-    "10.1038/s41586-026-11564-7",
-    "10.1038/s41586-026-11487-3",
-    "10.1038/s41586-026-11481-9",
-    "10.1038/s41586-026-11469-5",
-    "10.1038/s41586-026-11460-0",
-    "10.1038/s41586-026-11457-9",
-    "10.1038/s41586-026-11456-w",
-    "10.1038/s41586-026-11451-1",
-    "10.1038/s41586-026-11442-2",
-    "10.1038/s41586-026-11435-1",
-    "10.1038/s41586-026-11429-z",
-    "10.1038/s41586-026-11420-8",
-    "10.1038/s41586-026-11327-4",
-    "10.1021/jacs.6c24513",
-    "10.1021/jacs.6c23706",
-    "10.1021/jacs.6c23183",
-    "10.1021/jacs.6c23064",
-    "10.1021/jacs.6c23030",
-    "10.1021/jacs.6c22946",
-    "10.1021/jacs.6c22461",
-    "10.1021/jacs.6c22375",
-    "10.1021/jacs.6c21293",
-    "10.1021/jacs.6c20779",
-    "10.1021/jacs.6c20131",
-    "10.1021/jacs.6c20008",
-    "10.1021/jacs.6c19729",
-    "10.1021/jacs.6c18800",
-    "10.1021/jacs.6c18670",
-    "10.1021/jacs.6c17574",
-    "10.1021/jacs.6c17472",
-    "10.1021/jacs.6c16246",
-    "10.1021/jacs.6c15814",
-    "10.1021/jacs.6c15774",
-    "10.1021/acs.jpclett.6c03854",
-    "10.1021/acs.jpclett.6c03787",
-    "10.1021/acs.jpclett.6c03757",
-    "10.1021/acs.jpclett.6c03543",
-    "10.1021/acs.jpclett.6c03492",
-    "10.1021/acs.jpclett.6c03412",
-    "10.1021/acs.jpclett.6c03157",
-    "10.1021/acs.jctc.6c02546",
-    "10.1021/acs.jctc.6c02480",
-    "10.1021/acs.jctc.6c02337",
-    "10.1021/acs.jctc.6c02113",
-    "10.1021/acs.jctc.6c02036",
-    "10.1021/acs.jctc.6c01810",
-    "10.1021/acs.jctc.6c01682",
-    "10.1021/acs.jctc.6c01450",
-    "10.1021/acs.jcim.6c04293",
-    "10.1021/acs.jcim.6c03695",
-    "10.1021/acs.jcim.6c03124",
-    "10.1021/acs.jcim.6c02675",
-    "10.1002/jcc.70607",
-    "10.1002/jcc.70604",
-    "10.1002/adma.76245",
-    "10.1002/adma.76235",
-    "10.1002/adma.76231",
-    "10.1002/adma.76228",
-    "10.1002/adma.76225",
-    "10.1002/adma.76217",
-    "10.1002/adma.76216",
-    "10.1002/adma.76209",
-    "10.1002/adma.76201",
-    "10.1002/adma.76199",
-    "10.1002/adma.76196",
-    "10.1002/adma.76191",
-    "10.1002/adma.76188",
-    "10.1002/adma.76184",
-    "10.1002/adma.76178",
-    "10.1002/adma.76176",
-    "10.1002/adma.76174",
-    "10.1002/adma.76159",
-    "10.1002/adma.76133",
-    "10.1002/adma.75733",
-    "10.1039/d6sc07748j",
-    "10.1039/d6sc07364f",
-    "10.1039/d6sc02509a",
-    "10.1039/d6sc08209b",
-    "10.1039/d6sc07815j",
-    "10.1039/d6sc07504e",
-    "10.1039/d6sc07483a",
-    "10.1039/d6sc07342e",
-    "10.1039/d6sc05715b"
+    "10.1364/aop.583552",
+    "10.1126/science.aep1974",
+    "10.1126/science.aep1973",
+    "10.1126/science.aep0985",
+    "10.1126/science.aeo9981",
+    "10.1126/science.aeo5076",
+    "10.1126/science.ael6556",
+    "10.1126/science.aej9605",
+    "10.1126/science.aej3009",
+    "10.1126/science.aei7982",
+    "10.1126/science.aeh5191",
+    "10.1126/science.aeh3926",
+    "10.1126/science.aeg3532",
+    "10.1126/science.aef4193",
+    "10.1126/science.aef2946",
+    "10.1126/science.aee0655",
+    "10.1039/d6sc06689e",
+    "10.1021/jacs.6c23892",
+    "10.1021/jacs.6c23013",
+    "10.1021/jacs.6c22147",
+    "10.1021/jacs.6c20822",
+    "10.1021/jacs.6c19967",
+    "10.1021/jacs.6c19489",
+    "10.1021/jacs.6c16845",
+    "10.1021/jacs.6c14063",
+    "10.1021/jacs.6c13022",
+    "10.1021/acs.jpclett.6c03867",
+    "10.1021/acs.jpclett.6c03865",
+    "10.1021/acs.jpclett.6c03746",
+    "10.1021/acs.jctc.6c02112",
+    "10.1021/acs.jcim.6c04415",
+    "10.1021/acs.jcim.6c04098",
+    "10.1021/acs.jcim.6c03121",
+    "10.1002/jcc.70603",
+    "10.1002/adma.76250",
+    "10.1002/adma.76239",
+    "10.1002/adma.76210",
+    "10.1002/adma.76198",
+    "10.1002/adma.202521337",
+    "10.1039/d6sc08440k",
+    "10.1039/d6sc07988a",
+    "10.1039/d6sc07612b",
+    "10.1039/d6sc06777h",
+    "10.1039/d6sc05892b"
   ]
 }
