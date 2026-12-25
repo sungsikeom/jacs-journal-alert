@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-25T20:12:21+09:00",
+  "checked_at": "2026-12-26T05:08:32+09:00",
   "journal_count": 39,
-  "new_count": 55,
-  "total_count": 45610,
+  "new_count": 31,
+  "total_count": 45650,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-25",
+  "scope_end": "2026-12-26",
   "source_mode": "publisher-with-expansion",
   "journal_groups": {
     "ACM Computing Surveys": {
@@ -171,12 +171,362 @@
   },
   "articles": [
     {
+      "doi": "10.1039/d6sc05928g",
+      "title": "Electrochemical Upgrading of Biomass-derived Furans: Principles for Catalyst Design",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc05928g",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-25",
+      "issue_date": null,
+      "first_collected_at": "2026-12-25T20:08:04.615Z"
+    },
+    {
+      "doi": "10.1021/jacs.6c25011",
+      "title": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c25011",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c21967",
+      "title": "Direct Transamidation of Aromatic Amides for Dynamic Covalent Polymer Networks",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c21967",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c21640",
+      "title": "Directed Benzene Ring-Opening for Skeletal Reconstruction",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c21640",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c19821",
+      "title": "A Supramolecular Photosensitizer Enables Generation of Hydroxyl Radicals for Ferroptosis-Mediated Cancer Therapy",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c19821",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c18971",
+      "title": "Contact-Electro-Catalysis of CaF2 Regulated by Surface Fluorine",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c18971",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c17593",
+      "title": "Unveiling a Century of Fischer–Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c17593",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c16395",
+      "title": "The Chemical Mechanism of the Twister-Sister Ribozyme",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c16395",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c16202",
+      "title": "Anion-Mediated Proton Delivery Governs Interfacial Charge Accumulation in Sulfate Electrolytes",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c16202",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c04059",
+      "title": "Strain-Controlled Magnetic Ordering in a Two-Dimensional t-MnN Monolayer",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c04059",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03906",
+      "title": "Negative Kinetic Cooperativity in the Stepwise Thermal Back-Reactions of Chiral Ionic Macrocyclic Photoswitches",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03906",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03890",
+      "title": "pH-Responsive Swelling of a Poly(acrylic acid) Corona on TiO2 Nanoparticles",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03890",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03375",
+      "title": "Wavelength-Controlled Conductance-Update Linearity and Relaxation Dynamics in an Organic Heterojunction Phototransistor for Reservoir and Readout Computing",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03375",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c02981",
+      "title": "Molecular Interface Engineering Reveals Discrete Excitonic Emission in Twisted WSe2 Homobilayers",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c02981",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01879",
+      "title": "Jacobian-Sorted Fundamental Invariants as a Compact Set of Neural Network Descriptors in Representing Accurate Potential Energy Surfaces",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c01879",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01814",
+      "title": "Subspace Fokker–Planck Transformer: An Ensemble-Based Framework for Accelerated Free-Energy Sampling",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c01814",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76273",
+      "title": "Redox‐Activating Hydrogel for Four‐Electron Zinc‐Iodine Batteries",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76273",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76249",
+      "title": "Ultrasound‐Programmed Cyanine Polymeric Nanomodulators for Deep Tumor Penetration and Immunometabolic Therapy",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76249",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76242",
+      "title": "Multifunctional Molecular‐Mediated Crystallization Regulation and Dynamic Grain Boundary for Efficient and Stable Perovskite Solar Cells",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76242",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76226",
+      "title": "Peroxide‐Mediated Oxygen Evolution Pathway of Low‐Iridium Catalyst for Proton Exchange Membrane Water Electrolysis",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76226",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76223",
+      "title": "Multifunctional Interfacial Polymerization Enables Champion Efficiency Over 27% in Inverted Perovskite Solar Cells",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76223",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76222",
+      "title": "Intercalation‐Engineered Ferroelectric Nanocatalysts Enable Polarization‐Coupled Catalytic Dehydrogenation for Electrically Activated Local Tumor Therapy",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76222",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76221",
+      "title": "Water‐in‐Water 3D Printing Enables Scalable High‐Performance Biofilaments",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76221",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76166",
+      "title": "Autonomous Ion‐Transport Screening Reveals That Membrane Selectivity Is Set by the Whole Feed, Not the Ion Pair",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76166",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76023",
+      "title": "The Plant's Sixth Sense: A Robust Wearable Organic Electrochemical Transistor for Real‐Time Precise Detection of Chemical Stresses",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/adma.76023",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1364/aop.583552",
       "title": "Midinfrared semiconductor photonics: roadmap",
       "journal": "Advances in Optics and Photonics",
       "journal_short": "Advances in Optics and Photonics",
       "published_date": "2026-12-24",
       "url": "https://doi.org/10.1364/aop.583552",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1145/3863974",
+      "title": "A 360° Survey on Reconfigurability of HPC Storage Systems for Efficient I/O",
+      "journal": "ACM Computing Surveys",
+      "journal_short": "ACM Computing Surveys",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1145/3863974",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1145/3861333",
+      "title": "The Expanding Battlefield of Microarchitectural Vulnerabilities: A Survey on Defining and Reducing the Timing Side-Channel Attack Surface through Vulnerability Assessment and Simulation",
+      "journal": "ACM Computing Surveys",
+      "journal_short": "ACM Computing Surveys",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1145/3861333",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1145/3861038",
+      "title": "Blockchain-Based Ecosystems for Digital Art: A Survey of NFT Technologies, Adoption Barriers, and Implementation Challenges",
+      "journal": "ACM Computing Surveys",
+      "journal_short": "ACM Computing Surveys",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1145/3861038",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1145/3859365",
+      "title": "Evaluating the Performance of Static Code Analysers: The Gaps between Academia and Industry",
+      "journal": "ACM Computing Surveys",
+      "journal_short": "ACM Computing Surveys",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1145/3859365",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1145/3859364",
+      "title": "A Survey on LLMs from a Human-Centric Perspective",
+      "journal": "ACM Computing Surveys",
+      "journal_short": "ACM Computing Surveys",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1145/3859364",
       "sources": [
         "publisher-expansion"
       ]
@@ -429,6 +779,18 @@
       ]
     },
     {
+      "doi": "10.1021/jacs.6c21288",
+      "title": "β-Barrel Nanopores Designed for Insertion into Thick Block Copolymer Membranes",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c21288",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
       "doi": "10.1021/jacs.6c20822",
       "title": "Substituent Effects on the Photochemistry of Aqueous Phenolate-Based Anions Revealed by Extreme Ultraviolet Time-Resolved Photoelectron Spectroscopy",
       "journal": "Journal of the American Chemical Society",
@@ -436,6 +798,18 @@
       "published_date": "2026-12-24",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/jacs.6c20822",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20539",
+      "title": "Strain-Driven Cyclization/Triatropic Rearrangement Cascade for Polycycle Construction and Total Synthesis of Dysiherbol A",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20539",
       "sources": [
         "acs"
       ]
@@ -460,6 +834,18 @@
       "published_date": "2026-12-24",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/jacs.6c19489",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c18091",
+      "title": "High-Entropy Strategy Regulating Plasmonic Properties of Alloy Nanoparticles",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c18091",
       "sources": [
         "acs"
       ]
@@ -549,6 +935,30 @@
       ]
     },
     {
+      "doi": "10.1021/acs.jctc.6c01979",
+      "title": "Tau Phosphorylation and Acetylation Shift the Balance between Intramolecular and Intermolecular Interactions in Condensates",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c01979",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01511",
+      "title": "MCSwell: Thermodynamic Characterization of Binding Site Hydration",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c01511",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
       "doi": "10.1021/acs.jcim.6c04415",
       "title": "Benchmarking Antibody-Agnostic Conformational B-Cell Epitope Prediction Methods",
       "journal": "Journal of Chemical Information and Modeling",
@@ -582,6 +992,29 @@
       "url": "https://doi.org/10.1021/acs.jcim.6c03121",
       "sources": [
         "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02724",
+      "title": "SpecMol: Spectroscopy-Grounded Molecular Modeling and Evaluation via Large Language Models",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-24",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c02724",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.chemrev.6c00414",
+      "title": "Technical Advances\nin Multidimensional Electronic\nSpectroscopy and Microspectroscopy",
+      "journal": "Chemical Reviews",
+      "journal_short": "Chemical Reviews",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1021/acs.chemrev.6c00414",
+      "sources": [
+        "publisher-expansion"
       ]
     },
     {
@@ -729,6 +1162,17 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76269",
+      "title": "Scalable Ultrathin Alkoxide‐Derived Glass Membranes for Light Naphtha Purification",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76269",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/adma.76250",
       "title": "Halogen‐Functionalized COF‐Based Gel Polymer Electrolytes for Quasi‐Solid‐State Lithium Metal Batteries",
       "journal": "Advanced Materials",
@@ -740,12 +1184,67 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76241",
+      "title": "pKa‐Dependent Ionic Hydrogen‐Bonded Organic Frameworks Improve Diabetic Wound Healing",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76241",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76240",
+      "title": "Multidimensional Design and Mechanistic Insights Into Electromagnetic Wave‐Absorbing Composites",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76240",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/adma.76239",
       "title": "Quantitative Cryogenic Orbitrap Secondary Ion Mass Spectrometry for Structural Characterization of Lipid Nanoparticles",
       "journal": "Advanced Materials",
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-24",
       "url": "https://doi.org/10.1002/adma.76239",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76234",
+      "title": "Self‐Powered In Situ Current Monitoring for Smart Grids via Magnetless Induction Drive Mechanism",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76234",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76218",
+      "title": "Humidity‐Engineered Hydrogel Lacrimal Intracanalicular Plugs With Antibacterial Protection and on‐Demand Degradation for Dry Eye Disease",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76218",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76215",
+      "title": "Large Nernst Effects in Weyl Semimetal WP2 Driven by Possible Lifshitz Transitions",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76215",
       "sources": [
         "publisher-expansion"
       ]
@@ -768,6 +1267,28 @@
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-24",
       "url": "https://doi.org/10.1002/adma.76198",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76193",
+      "title": "Integrating Theory‐Experiment Active Learning and Mechanistic Insights for High‐Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.76193",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75728",
+      "title": "Zinc Vacancies Promote Efficient Water Disinfection Over ZnIn2S4 Under Visible Light",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1002/adma.75728",
       "sources": [
         "publisher-expansion"
       ]
@@ -53172,18 +53693,6 @@
       ]
     },
     {
-      "doi": "10.1145/3863974",
-      "title": "A 360° Survey on Reconfigurability of HPC Storage Systems for Efficient I/O",
-      "journal": "ACM Computing Surveys",
-      "journal_short": "ACM Computing Surveys",
-      "published_date": "2026-11-14",
-      "indexed_at": "2026-11-14T10:22:26Z",
-      "url": "https://doi.org/10.1145/3863974",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
       "doi": "10.1038/s41467-026-79788-9",
       "title": "Tuning methanol-CO selectivity in CO2 hydrogenation by Ga coordination engineering in ZnGa2O4",
       "journal": "Nature Communications",
@@ -55197,18 +55706,6 @@
       "published_date": "2026-11-12",
       "indexed_at": "2026-11-20T13:25:20Z",
       "url": "https://doi.org/10.1038/s41928-026-01743-9",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1145/3859364",
-      "title": "A Survey on LLMs from a Human-Centric Perspective",
-      "journal": "ACM Computing Surveys",
-      "journal_short": "ACM Computing Surveys",
-      "published_date": "2026-11-12",
-      "indexed_at": "2026-11-18T07:19:47Z",
-      "url": "https://doi.org/10.1145/3859364",
       "sources": [
         "crossref-expansion"
       ]
@@ -58702,18 +59199,6 @@
       "published_date": "2026-11-09",
       "indexed_at": "2026-11-09T17:27:07Z",
       "url": "https://doi.org/10.1103/bz9z-ktff",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1145/3861333",
-      "title": "The Expanding Battlefield of Microarchitectural Vulnerabilities: A Survey on Defining and Reducing the Timing Side-Channel Attack Surface through Vulnerability Assessment and Simulation",
-      "journal": "ACM Computing Surveys",
-      "journal_short": "ACM Computing Surveys",
-      "published_date": "2026-11-09",
-      "indexed_at": "2026-11-09T11:21:54Z",
-      "url": "https://doi.org/10.1145/3861333",
       "sources": [
         "crossref-expansion"
       ]
@@ -62897,18 +63382,6 @@
         "crossref-fallback"
       ],
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
-    },
-    {
-      "doi": "10.1145/3861038",
-      "title": "Blockchain-Based Ecosystems for Digital Art: A Survey of NFT Technologies, Adoption Barriers, and Implementation Challenges",
-      "journal": "ACM Computing Surveys",
-      "journal_short": "ACM Computing Surveys",
-      "published_date": "2026-11-04",
-      "indexed_at": "2026-11-04T10:30:29Z",
-      "url": "https://doi.org/10.1145/3861038",
-      "sources": [
-        "crossref-expansion"
-      ]
     },
     {
       "doi": "10.1039/d6sc90190e",
@@ -79801,18 +80274,6 @@
       "published_date": "2026-10-21",
       "indexed_at": "2026-10-21T11:46:11Z",
       "url": "https://doi.org/10.1002/adma.75449",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1145/3859365",
-      "title": "Evaluating the Performance of Static Code Analysers: The Gaps between Academia and Industry",
-      "journal": "ACM Computing Surveys",
-      "journal_short": "ACM Computing Surveys",
-      "published_date": "2026-10-21",
-      "indexed_at": "2026-10-21T11:43:11Z",
-      "url": "https://doi.org/10.1145/3859365",
       "sources": [
         "crossref-expansion"
       ]
@@ -565406,56 +565867,32 @@
     }
   ],
   "new_dois": [
-    "10.1364/aop.583552",
-    "10.1126/science.aep1974",
-    "10.1126/science.aep1973",
-    "10.1126/science.aep0985",
-    "10.1126/science.aeo9981",
-    "10.1126/science.aeo5076",
-    "10.1126/science.ael6556",
-    "10.1126/science.aej9605",
-    "10.1126/science.aej3009",
-    "10.1126/science.aei7982",
-    "10.1126/science.aeh5191",
-    "10.1126/science.aeh3926",
-    "10.1126/science.aeg3532",
-    "10.1126/science.aef4193",
-    "10.1126/science.aef2946",
-    "10.1126/science.aee0655",
+    "10.1039/d6sc05928g",
+    "10.1021/jacs.6c25011",
+    "10.1021/jacs.6c21967",
+    "10.1021/jacs.6c21640",
+    "10.1021/jacs.6c19821",
+    "10.1021/jacs.6c18971",
+    "10.1021/jacs.6c17593",
+    "10.1021/jacs.6c16395",
+    "10.1021/jacs.6c16202",
+    "10.1021/acs.jpclett.6c04059",
+    "10.1021/acs.jpclett.6c03906",
+    "10.1021/acs.jpclett.6c03890",
+    "10.1021/acs.jpclett.6c03375",
+    "10.1021/acs.jpclett.6c02981",
+    "10.1021/acs.jctc.6c01879",
+    "10.1021/acs.jctc.6c01814",
+    "10.1002/adma.76273",
+    "10.1002/adma.76249",
+    "10.1002/adma.76242",
+    "10.1002/adma.76226",
+    "10.1002/adma.76223",
+    "10.1002/adma.76222",
+    "10.1002/adma.76221",
+    "10.1002/adma.76166",
+    "10.1002/adma.76023",
     "10.1039/d6sc06689e",
-    "10.1021/jacs.6c23892",
-    "10.1021/jacs.6c23013",
-    "10.1021/jacs.6c22147",
-    "10.1021/jacs.6c20822",
-    "10.1021/jacs.6c19967",
-    "10.1021/jacs.6c19489",
-    "10.1021/jacs.6c16845",
-    "10.1021/jacs.6c14063",
-    "10.1021/jacs.6c13022",
-    "10.1021/acs.jpclett.6c03867",
-    "10.1021/acs.jpclett.6c03865",
-    "10.1021/acs.jpclett.6c03746",
-    "10.1021/acs.jctc.6c02112",
-    "10.1021/acs.jcim.6c04415",
-    "10.1021/acs.jcim.6c04098",
-    "10.1021/acs.jcim.6c03121",
-    "10.1002/jcc.70603",
-    "10.1002/anie.9732460",
-    "10.1002/anie.9721466",
-    "10.1002/anie.9510340",
-    "10.1002/anie.8874744",
-    "10.1002/anie.7799471",
-    "10.1002/anie.7730646",
-    "10.1002/anie.5887846",
-    "10.1002/anie.5103388",
-    "10.1002/anie.4794738",
-    "10.1002/anie.4770554",
-    "10.1002/anie.3505402",
-    "10.1002/adma.76250",
-    "10.1002/adma.76239",
-    "10.1002/adma.76210",
-    "10.1002/adma.76198",
-    "10.1002/adma.202521337",
     "10.1039/d6sc08440k",
     "10.1039/d6sc07988a",
     "10.1039/d6sc07612b",
