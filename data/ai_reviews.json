@@ -137284,21 +137284,912 @@
       "abstract_sha256": "688f001e69201de331c5154695ce7cd9f893b3ce6ed1e6afcc9d76c4aacce8ff",
       "reviewed_at": "2026-12-25T06:00:58+09:00",
       "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1038/s41467-026-80488-7": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "갈색지방조직은 에너지를 열로 소모하여 대사질환의 치료 표적으로 주목받습니다. 이 연구는 추위에 대응하는 추가 열 생산이 필요하지 않은 열중성 조건에서 SETDB1이 유전자 발현을 조절하여 갈색지방의 미토콘드리아 기능을 유지한다고 보고합니다.",
+        "문제, 그게 왜 문제인지": "추위에 대한 반응과 달리, 일상생활과 관련된 열중성 조건에서 갈색지방의 열 생산 능력이 어떻게 유지되는지는 충분히 알려지지 않았습니다. 이 조절 원리를 이해하는 것은 갈색지방의 에너지 소모 능력과 전신 대사 건강의 관계를 밝히는 데 중요합니다.",
+        "해결방안": "지방조직에서 선택적으로 Setdb1을 제거한 생쥐를 이용하여 추위 및 고지방 식이에 대한 반응을 조사했습니다. 또한 매우 긴 사슬 지방산을 만드는 데 관여하는 효소 Elovl3의 발현과 지방산 축적, 미토콘드리아 막 및 호흡 복합체의 변화를 연결하여 기전을 분석했습니다.",
+        "결과": "Setdb1 제거는 암수 생쥐 모두에서 추위에 대한 내성을 낮추었고, 수컷에서는 고지방 식이로 유발된 포도당 불내성을 악화시켰습니다. SETDB1 소실로 Elovl3 발현과 포화 초장쇄 지방산 축적이 증가했으며, 이 지방산들이 미토콘드리아 막에 편입되어 막 유동성을 낮추고 내부 막 주름과 호흡 복합체 조립을 손상시켰습니다.",
+        "결과에 대한 해석": "결과는 SETDB1의 Elovl3 발현 억제가 미토콘드리아 막의 기능과 갈색지방의 대사 준비 상태를 유지하는 데 중요함을 뒷받침합니다. 다만 제공된 초록만으로는 사람에서의 동일한 작용이나 이 경로를 표적으로 한 치료 효과를 평가할 수 없습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-80488-7",
+      "source_kind": "openalex",
+      "abstract_sha256": "9a0c1ed65e58cdfa1cc20e7359e2861b462ecbf05ad3e75c1f907a4282641823",
+      "reviewed_at": "2026-12-25T20:04:37+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "d31cd697-71d2-57e6-8817-e23534a6b632",
+      "comment_sha256": "2fadbf8d5035d5a2e55e8d3a1bb53fc495ae4aa6e868964a5263decec4349a9f",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:04:42.340Z",
+      "verified_at": "2026-12-25T20:04:39+09:00"
+    },
+    "10.1038/s41467-026-79661-9": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": {
+        "요약 및 설명": "단일층 반도체에서 빛과 엑시톤이 강하게 결합한 준입자인 엑시톤–폴라리톤의 상온 레이저 발진을 구현한 연구입니다. 연속체 속에서도 국소적으로 유지되는 광학 상태인 BIC를 이용했습니다.",
+        "문제, 그게 왜 문제인지": "기존 미세공진기에서는 단일층 폴라리톤 발진이 구현됐지만, BIC를 이용해 수명이 길고 동적으로 조절 가능한 강결합 상태를 만드는 연구는 충분히 이루어지지 않았습니다. 이는 재구성 가능한 광학 플랫폼을 개발하는 데 중요한 과제입니다.",
+        "해결방안": "이황화텅스텐 단일층에 BIC 기반 강결합 상태를 형성했습니다. 여기된 입자 저장소가 유도하는 자기 포획으로 발진 상태를 만들고, 포획 환경의 공간적 제어로 상태를 재구성했습니다.",
+        "결과": "발진 문턱 전후에서 약 60 meV의 라비 분열이 유지되어 강결합을 뒷받침했습니다. 문턱 위에서는 펌프에 따른 에너지 재규격화가 28 meV를 초과했으며, 발진 상태의 동적 재구성을 보였습니다.",
+        "결과에 대한 해석": "발진광이 BIC의 편광 위상을 계승한다는 결과는 구조화된 빛과 조절 가능한 결맞음 상태를 연결합니다. 다만 공급된 초록에는 방사 효율이나 비방사 재결합 손실의 정량 평가가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-79661-9",
+      "source_kind": "openalex",
+      "abstract_sha256": "5b70eff6d509261b9cc5694d2bcc3ab85b5f94517b495f1814e079befcd138ef",
+      "reviewed_at": "2026-12-25T20:05:49+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "ea072121-5e0f-5def-a96c-dc44f845a8d0",
+      "comment_sha256": "d5e681b45890fd2d3e3c74b38fe1f3112e6a091448007530c82734d2f8b3db7a",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:05:55.697Z",
+      "verified_at": "2026-12-25T20:05:52+09:00"
+    },
+    "10.1002/anie.1084354": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.1084354",
+      "source_kind": "crossref",
+      "abstract_sha256": "8092f3a60e58702d796357b17f14419fb2314589db427a5464843831b1b3cf5f",
+      "reviewed_at": "2026-12-25T20:05:49+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.1091528": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.1091528",
+      "source_kind": "crossref",
+      "abstract_sha256": "0d7a6e085d97d55a28f4c4cd1c719bd9ad5960176c55ceeac1f3a7359afee992",
+      "reviewed_at": "2026-12-25T20:05:49+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.1271835": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "dispersion‐corrected density functional theory (DFT‐D) calculations"
+      },
+      "review": {
+        "요약 및 설명": "금속 이온과 유기 연결체로 이루어진 다공성 물질인 금속–유기 골격체에서, 크기가 다른 미세기공을 결합해 제논과 크립톤의 분리 성능을 높인 연구입니다. 선택성과 흡착 용량을 함께 개선하는 것이 목표입니다.",
+        "문제, 그게 왜 문제인지": "극저온 공기 증류는 에너지 부담이 크지만, 대안인 기존 다공성 흡착재는 선택성과 용량 사이의 상충관계에 제약을 받습니다. 특정 기체를 잘 골라 흡착하면서도 충분한 양을 수용하기 어렵다는 점이 문제입니다.",
+        "해결방안": "용매에 따른 배위 결합 형성 속도를 조절해 서로 다른 기공 환경이 공존하는 Ni‐ndc‐III를 제작했습니다. 결정학 분석과 분산력을 보정한 밀도범함수 이론 계산을 결합해 기공 구조와 제논 결합의 관계를 해석했습니다.",
+        "결과": "298 K와 1 bar에서 제논 흡착 용량은 4.58 mmol/g였으며, 이상 흡착 용액 이론으로 평가한 선택성은 12.4였습니다. 초록은 기존 이차원 구조 대비 성능이 거의 두 배라고 보고하며, 작은 기공 입구는 선택적 결합을, 큰 공동은 용량 확보를 담당한다고 설명합니다.",
+        "결과에 대한 해석": "선택성과 용량에 기여하는 공간을 함께 설계하면 두 특성의 상충관계를 완화할 수 있음을 보여줍니다. 다만 공급된 초록만으로는 실제 혼합기체의 동적 분리 성능이나 장기 반복 사용 안정성을 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.1271835",
+      "source_kind": "crossref",
+      "abstract_sha256": "b49f44a396f78e92cbee40eae88bfb02c196dd27ebb7cd222ee54ecb80929499",
+      "reviewed_at": "2026-12-25T20:05:50+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "3d4d130a-cb85-54c6-9d80-b1538c094c7f",
+      "comment_sha256": "cf9fe116c8ab015e8e23382ec136baa93e5c8afd8ed4b6489b86646c00a6de9c",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:05:59.320Z",
+      "verified_at": "2026-12-25T20:05:56+09:00"
+    },
+    "10.1002/anie.1406701": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.1406701",
+      "source_kind": "crossref",
+      "abstract_sha256": "362c0aa732ff3efd9db1675973c2c08e1214a23fc8d01a7a9c7d8985fc37db59",
+      "reviewed_at": "2026-12-25T20:05:50+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.1910911": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.1910911",
+      "source_kind": "crossref",
+      "abstract_sha256": "e3e79ad05c738acc9905ff295b96616e8cd4a5489d09c4cb1ec77bc8d35014ba",
+      "reviewed_at": "2026-12-25T20:06:22+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.2424345": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2424345",
+      "source_kind": "crossref",
+      "abstract_sha256": "7a81d276ccff5a0edb4e4629163da0abad8271c11e0cd485470877226bd2f6fa",
+      "reviewed_at": "2026-12-25T20:06:22+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.2866318": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "time‐dependent density functional theory"
+      },
+      "review": {
+        "요약 및 설명": "단순하고 저렴한 니트로방향족 분자를 가시광 광촉매로 사용하여 과산화수소 생산과 알코올의 선택적 산화를 동시에 수행한 연구입니다. 시간 의존 밀도범함수이론은 전자구조와 여기 상태를 계산하는 양자화학 방법으로, 구조 변화가 반응 경로에 미치는 영향을 해석하는 데 사용했습니다.",
+        "문제, 그게 왜 문제인지": "화학 산업의 탈탄소화를 위해서는 저렴하고 가시광을 폭넓게 활용하는 광촉매가 필요합니다. 복잡한 금속계·골격형 광촉매에 의존하는 접근을 개선하고, 생성된 과산화수소의 광분해도 억제해야 합니다.",
+        "해결방안": "무거운 원자 치환, 전자 주개 도입, π 공액 확장으로 분자 구조를 조절하고, 분광학·전기화학·전자상자성공명 분석과 양자화학 계산을 결합해 라디칼 반응 경로를 조사했습니다. 서로 분리되는 액체상을 사용하는 이상계 반응으로 과산화수소를 추출하여 광분해를 억제하고 촉매 재사용을 용이하게 했습니다.",
+        "결과": "입사 광자 대비 반응 생성 정도를 나타내는 겉보기 양자수율이 최대 ∼90%에 도달했으며, 높은 촉매 회전수도 보고했습니다. 동위원소 표지 실험으로 기체 산소가 과산화수소 생성에 필요한 산소의 유일한 공급원임을 확인했습니다.",
+        "결과에 대한 해석": "단순한 니트로방향족 분자에서도 구조 조절을 통해 촉매 반응성을 확보할 수 있음을 보여줍니다. 다만 전자 상태 사이의 전이를 다루는 표면 도약 궤적 모사는 실험보다 높은 여기 에너지에서 시작했으므로, 초록에서 명시하듯 실제 촉매 조건을 정량적으로 재현하기보다 여기 상태 동역학의 정성적 경향을 해석하는 근거입니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2866318",
+      "source_kind": "crossref",
+      "abstract_sha256": "72b2f342a6762fc5755192f87388ceb274f1c835247f42f658d55d400740beb1",
+      "reviewed_at": "2026-12-25T20:06:22+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "0f765330-088a-5b14-9c66-15ed6c30e72b",
+      "comment_sha256": "6b781c0ed302684e1c1e2bd4df65510f036a28590165c5547bc2f7f0d16b2d3e",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:06:29.590Z",
+      "verified_at": "2026-12-25T20:06:26+09:00"
+    },
+    "10.1002/anie.3184384": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.3184384",
+      "source_kind": "crossref",
+      "abstract_sha256": "dcb4ea8380782c84d6e1c2f31a3abb8283c041a928f652ba2f1ae7c3799383cd",
+      "reviewed_at": "2026-12-25T20:06:23+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.3505402": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.3505402",
+      "source_kind": "crossref",
+      "abstract_sha256": "0e9dc322cfaa65936b7dde2bfcc009c323b9ada51da28166e456f6f446c8c902",
+      "reviewed_at": "2026-12-25T20:06:23+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.4277642": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4277642",
+      "source_kind": "crossref",
+      "abstract_sha256": "4e1cf9323526a62c7b8d82be3d20d89e8c44ad03c7c05836a00dbec0dcf4ed98",
+      "reviewed_at": "2026-12-25T20:06:42+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.4770554": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4770554",
+      "source_kind": "crossref",
+      "abstract_sha256": "35c022a8402616ab6636953d5b75c4bd162ea74ab79fbf6b82dde5c2ed42c283",
+      "reviewed_at": "2026-12-25T20:06:42+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.4794738": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4794738",
+      "source_kind": "crossref",
+      "abstract_sha256": "8318cec9f12c38f3e232bdbf8e58d6dfe9ae78fc13d15808575d2b60c20c88b4",
+      "reviewed_at": "2026-12-25T20:06:42+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.4847684": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4847684",
+      "source_kind": "crossref",
+      "abstract_sha256": "c25d62a76251bf14a8f443f41bc1ebca1103503a24afe5724fd89302fb877743",
+      "reviewed_at": "2026-12-25T20:06:42+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.5103388": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.5103388",
+      "source_kind": "crossref",
+      "abstract_sha256": "5906667c9861e7840b1dbcdd71125dad8a161eaa2c5f67b57d8308eb796ebd48",
+      "reviewed_at": "2026-12-25T20:06:43+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.5250407": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.5250407",
+      "source_kind": "crossref",
+      "abstract_sha256": "1b24ffc02470a6ec19ab78020cea6a24cbb8bc84eabeb508032ca791e0b3738a",
+      "reviewed_at": "2026-12-25T20:07:20+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.5357450": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Radiative Efficiency"
+      ],
+      "evidence": {
+        "Radiative Efficiency": "effectively suppressing non‐radiative relaxation (PLQY: from 58% to 98%)"
+      },
+      "review": {
+        "요약 및 설명": "원자 수준의 구조 변화가 원편광 발광(CPL, 좌우 원형 편광의 세기가 다른 발광)에 미치는 영향을 연구했습니다. 빛으로 유도한 비대칭 광이량화, 즉 분자들이 빛을 받아 짝을 이루는 반응으로 구조와 발광 특성을 조절했습니다.",
+        "문제, 그게 왜 문제인지": "기존 화학적 조절은 조성·대칭성·여러 구조 변수를 동시에 바꾸므로 어떤 구조 변화가 발광 성능을 결정하는지 구분하기 어려웠습니다. 이는 키랄 발광 소재의 합리적 설계를 제한합니다.",
+        "해결방안": "유기 양이온들을 수소 결합으로 미리 배열하고 자외선을 조사하여, 단결정 상태를 유지하면서 새로운 키랄 중심을 가진 이량체를 형성했습니다. 생성된 다리 구조와 수소 결합이 무기 팔면체들을 연결하여 구조를 단단하게 하고 키랄 환경을 강화했습니다.",
+        "결과": "비복사 이완, 즉 빛을 내지 않고 들뜬 에너지를 잃는 과정이 억제되면서 광발광 양자수율(PLQY, 흡수한 광자 대비 방출한 광자의 비율)이 58%에서 98%로 증가했습니다. 좌우 원편광 발광의 불균형을 나타내는 비대칭 인자도 증가했습니다.",
+        "결과에 대한 해석": "결과는 유기 성분의 이량화와 무기 구조의 정렬을 함께 조절하여 발광 손실을 줄이고 원편광 특성을 높일 수 있음을 보여줍니다. 다른 조성에서도 같은 효과가 나타나는지는 제공된 초록만으로는 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.5357450",
+      "source_kind": "crossref",
+      "abstract_sha256": "445f975a219009673e224d1f4cceb40ed37478f9fc228c92e2d75ae3efdd09b3",
+      "reviewed_at": "2026-12-25T20:07:20+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "0ca710b1-008f-5f32-89e8-ab1d120eef2a",
+      "comment_sha256": "beb2d21adec294bac570e82de1d1a23c510fb51a5fcdb07a4f6d971f35bd4904",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:07:27.326Z",
+      "verified_at": "2026-12-25T20:07:24+09:00"
+    },
+    "10.1002/anie.5887846": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.5887846",
+      "source_kind": "crossref",
+      "abstract_sha256": "237410608a6d5bc7116569ff361763f64ca6da1ccb9f27e6e3c1d829dc6ea700",
+      "reviewed_at": "2026-12-25T20:07:20+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.6595575": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.6595575",
+      "source_kind": "crossref",
+      "abstract_sha256": "52d4eecb72894ce859593c336005678382e3b7c17de6a6441197d12f2ddcaa4e",
+      "reviewed_at": "2026-12-25T20:07:21+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.6720005": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Radiative Efficiency"
+      ],
+      "evidence": {
+        "Radiative Efficiency": "suppress nonradiative triplet decay"
+      },
+      "review": {
+        "요약 및 설명": "상온 인광(RTP, 상온에서 삼중항 들뜬 상태의 에너지가 빛으로 방출되는 현상)을 오래 유지하면서 잘 늘어나는 탄성체를 개발했습니다. 단단한 나노영역이 발광체 주변을 고정하고 부드러운 고분자 바탕이 큰 변형을 수용하도록 설계했습니다.",
+        "문제, 그게 왜 문제인지": "긴 잔광에는 빛을 내지 않는 삼중항 소멸을 억제하는 단단한 분자 환경이 필요하지만, 탄성 변형에는 고분자 사슬의 빠른 움직임이 필요합니다. 이 상충 관계 때문에 잔광 지속성과 신축성을 함께 확보하기 어려웠습니다.",
+        "해결방안": "발광체를 넣은 유리상 폴리메틸메타크릴레이트 나노입자를 고무상 폴리에틸아크릴레이트 바탕에 분산하고, 실록산 결합으로 계면을 강화했습니다. 두 라텍스 성분을 별도로 제조하여 고분자 망을 다시 만들지 않고도 발광체 종류와 나노영역 비율을 조절했습니다.",
+        "결과": "최적화된 복합체는 인광 수명 1.38 s, 인장 강도 11.4 MPa, 파단 신율 1086%를 보였습니다. 900% 변형과 60일간의 물 침지 후에도 지속 발광이 관찰되었으며, 다양한 색과 수명을 활용하는 변형 가능한 표시 구조도 구현했습니다.",
+        "결과에 대한 해석": "국소적인 삼중항 상태의 구속과 재료 전체의 변형을 서로 다른 영역에 맡기는 설계가 잔광과 기계적 성능의 양립을 뒷받침합니다. 다만 제공된 초록에는 발광 양자수율이나 비복사 소멸 속도의 정량값이 없어, 발광 효율 개선의 크기는 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.6720005",
+      "source_kind": "crossref",
+      "abstract_sha256": "83f3c61dddd8d00ac451ca0e1ac4be8dc96e72d11e0ff7ade794a2602979ac65",
+      "reviewed_at": "2026-12-25T20:07:21+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "4770f6da-e9a3-57af-a3ff-583809bab65d",
+      "comment_sha256": "6ce7f573a620b76a98315467ec6d20af5828a6b295cce1ffabb7d15ed58cb629",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:07:30.825Z",
+      "verified_at": "2026-12-25T20:07:28+09:00"
+    },
+    "10.1002/anie.6771797": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.6771797",
+      "source_kind": "crossref",
+      "abstract_sha256": "8c77e5caecb32d862171597bb6ffe38cf48b8b45f1b47681b991eb948b3bb20b",
+      "reviewed_at": "2026-12-25T20:08:11+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.6833307": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.6833307",
+      "source_kind": "crossref",
+      "abstract_sha256": "af50b5c34461eb7a99463299cb36735c128d96d062bb4edabeb2d9156a8fc076",
+      "reviewed_at": "2026-12-25T20:08:12+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.6921386": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "studied by density functional theory (DFT)"
+      },
+      "review": {
+        "요약 및 설명": "양자정보의 기본 단위인 큐비트 설계에 필요한 배위자 효과를 알아보기 위해, 스칸듐 카벤 및 카벤 카보닐 착물을 합성했습니다. 밀도범함수이론(DFT, 전자구조를 계산하는 양자화학 방법)으로 두 착물의 초미세 결합 차이를 조사했습니다.",
+        "문제, 그게 왜 문제인지": "전자 스핀과 원자핵 스핀 사이의 상호작용인 초미세 결합이 배위자에 따라 어떻게 달라지는지에 대한 정보가 필요했습니다. 이러한 관계를 이해하는 것은 큐비트용 착물의 배위자를 설계하는 데 중요합니다.",
+        "해결방안": "질소 헤테로고리 카벤이 있는 조건에서 칼륨 흑연으로 전구체를 환원해 카벤 착물을 합성하고, 일산화탄소와 반응시켜 카벤 카보닐 착물을 얻었습니다. 전자상자성공명(EPR, 홀전자의 스핀 상태를 조사하는 분광법) 스펙트럼의 결합상수 차이를 DFT로 탐구했습니다.",
+        "결과": "최초의 해당 스칸듐 카벤 착물을 합성했으며, 이 착물이 일산화탄소와 반응해 카벤 카보닐 착물을 형성했습니다. 초미세 결합상수는 카벤 착물에서 263.4 MHz, 카벤 카보닐 착물에서 53.1 MHz로 나타났습니다.",
+        "결과에 대한 해석": "배위자 구성이 다른 두 착물에서 초미세 결합이 크게 달라짐을 확인했습니다. 다만 제공된 초록에는 DFT가 제시한 구체적인 전자구조 설명이나 큐비트 성능 검증 결과는 제시되지 않아, 실제 소자 적합성까지 판단할 수는 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.6921386",
+      "source_kind": "crossref",
+      "abstract_sha256": "4bd5e3edb685e99469cf5d582f22868683e2175d672acb4dfc4490941c2782f9",
+      "reviewed_at": "2026-12-25T20:08:12+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "fe115557-1e8a-531b-afb1-12e2663137c1",
+      "comment_sha256": "2b3bc2945db813e49801586bf246bcff3a81f2d53178f0a3ff9b5a4cd0254db3",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:08:19.355Z",
+      "verified_at": "2026-12-25T20:08:16+09:00"
+    },
+    "10.1002/anie.7096234": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Density functional theory calculations on selected Cu/Fe configurations"
+      },
+      "review": {
+        "요약 및 설명": "효소처럼 반응을 촉진하는 나노소재인 나노자임에서, 구리 도입으로 한 촉매 활성을 높이면서 다른 활성도 유지하는 전략을 연구했습니다. 전구체의 배위 환경을 조절하고 밀도범함수이론(DFT, 전자구조를 계산하는 양자화학 방법)으로 국소 구조의 영향을 살폈습니다.",
+        "문제, 그게 왜 문제인지": "두 번째 금속을 도입할 때 특정 촉매 활성을 높이면서 다른 활성을 보존하기 어렵다는 문제가 있습니다. 여러 촉매 기능을 함께 활용하려면 이러한 활성 간 균형을 조절해야 합니다.",
+        "해결방안": "철과 카르베니실린으로 만든 입자를 철 결합 리간드인 데페록사민으로 먼저 처리한 뒤 구리를 도입하고 탄화했습니다. 황으로 금속 주변 환경을 조절하고, 선택한 구리·철 구조의 DFT 계산으로 전하 분포와 반응 중간체 결합에 미치는 영향을 조사했습니다.",
+        "결과": "pH 7.4에서 초과산화물 불균등화효소 유사 반응을 높이면서, 별도 분석의 pH 4.2 조건에서 상당한 과산화효소 유사 활성을 유지하는 구리 투입 조건을 확인했습니다. 포도당 산화효소를 탑재한 제형은 시험관에서 포도당 반응성 촉매 작용을 보였으며, 내성균에 감염된 당뇨병성 화상 생쥐 모델에서 세균 부담을 줄이고 회복 결과를 개선했습니다.",
+        "결과에 대한 해석": "전구체 처리 순서와 배위 환경 조절이 복수의 촉매 기능을 조율하는 전략임을 보여줍니다. DFT 결과는 황의 역할을 시사하지만, 제공된 초록에는 활성 및 회복 개선의 정량적 크기나 사람에서의 검증 결과는 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7096234",
+      "source_kind": "crossref",
+      "abstract_sha256": "deffeae34f8c1d488d08bc76f08b2a981e4480d43458184f0bec45d2bdfeaba4",
+      "reviewed_at": "2026-12-25T20:08:12+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "09543997-2a9c-5873-8098-3ff8cf021dd2",
+      "comment_sha256": "7ff77fd1b24389c5a596974efb6b058d92f53f636fc8336dee08e5780d8d4ade",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:08:21.743Z",
+      "verified_at": "2026-12-25T20:08:18+09:00"
+    },
+    "10.1002/anie.7144780": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Triplet energy calculations indicate energetically accessible sensitization of both precursors"
+      },
+      "review": {
+        "요약 및 설명": "삼중항 상태라는 들뜬 전자 상태를 이용한 광중합 개시에서, 옥심 에스터와 옥심 옥살레이트의 반응성 차이를 연구했습니다. 들뜬 상태가 소멸하는 소광의 속도와 실제 중합 성능 사이의 관계를 조사했습니다.",
+        "문제, 그게 왜 문제인지": "옥심 옥살레이트는 감광제의 삼중항을 더 빠르게 소광하지만, 그만큼 중합 성능을 높이지 못했습니다. 따라서 소광 속도만으로 유효한 광개시제의 성능을 판단하기 어렵습니다.",
+        "해결방안": "특정 치환기만 다른 유도체를 비교하고, 삼중항 에너지 계산으로 두 전구체의 에너지 전달 가능성을 조사했습니다. 전자스핀공명 기반 라디칼 포착, 이산화탄소 모니터링, 전기화학 및 계산 분석으로 소광 이후의 반응 경로를 살폈습니다.",
+        "결과": "405 nm 조사에서 옥심 에스터계의 아크릴레이트 전환율은 87.8%로, 옥심 옥살레이트계의 72.1%보다 높았습니다. 옥살레이트의 삼중항 소광은 2.4배 빨랐지만 에스터에서 라디칼 관련 반응이 더 뚜렷했으며, 에스터계는 깊은 경화와 입체 인쇄도 가능하게 했습니다.",
+        "결과에 대한 해석": "빠른 소광 자체보다 소광된 들뜬 상태가 생산적인 개시 반응으로 이어지는지가 중요함을 보여줍니다. 경쟁적인 전자 전달과 후속 분해의 차이는 옥살레이트의 낮은 개시 활성을 설명할 가능성으로 제시되었으며, 제공된 초록만으로 각 경로의 기여도를 확정할 수는 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7144780",
+      "source_kind": "crossref",
+      "abstract_sha256": "b7205b19e7a8d584d217be0431ba837427734256572fec673ad01779f6f6484d",
+      "reviewed_at": "2026-12-25T20:08:13+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "38e3ffea-5ecc-541b-a858-142872a1ea65",
+      "comment_sha256": "0aef458eb867a35c1252bcb0c04d6ff8987c1a4e796874378fdc86680e1d8386",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:08:24.288Z",
+      "verified_at": "2026-12-25T20:08:21+09:00"
+    },
+    "10.1002/anie.7484503": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7484503",
+      "source_kind": "crossref",
+      "abstract_sha256": "c6819e324f78c4b6c15af11f74c6be466038d292d9d7e92b1e4ea2358ff040bf",
+      "reviewed_at": "2026-12-25T20:08:46+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.7591895": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "IR"
+      ],
+      "evidence": {
+        "IR": "circularly polarized luminescence extending to near‐infrared"
+      },
+      "review": {
+        "요약 및 설명": "물속에서 분자를 접은 뒤 빛으로 고정하여 비대칭 키랄 거대고리를 합성한 연구입니다. 키랄은 거울상과 겹쳐지지 않는 성질이며, 생성된 거대고리는 근적외선까지 이어지는 원편광 발광, 즉 빛의 전기장 방향이 회전하는 발광을 유도했습니다.",
+        "문제, 그게 왜 문제인지": "기존 거대고리 합성은 결합 위치와 입체배치를 제어하기 위해 분자 대칭성에 의존하는 경우가 많았습니다. 이는 공간적으로 구별되는 내부 환경을 갖춰 정밀한 분자 인식에 유용한 비대칭 키랄 거대고리의 합성을 어렵게 합니다.",
+        "해결방안": "물속의 비공유결합 상호작용으로 열린 사슬 전구체를 고리화에 적합하게 접고, 365 nm 빛을 이용한 분자 내 광고리첨가로 구조를 고정했습니다. 기전 연구는 소수성 상호작용과 방향족 고리 사이의 π‐π 상호작용이 이러한 사전 배열에 함께 기여함을 시사합니다.",
+        "결과": "완전히 비대칭화된 거대고리를 수분 이내에 96% 분리 수율과 19:1 부분입체선택성으로 얻었습니다. 반응은 상온의 물에서 진행되었고 크로마토그래피 정제 없이 그램 규모로 확대되었으며, 생성물은 비키랄 포르피린에 근적외선까지 이어지는 원편광 발광을 유도했습니다.",
+        "결과에 대한 해석": "물속에서의 분자 접힘을 활용하면 별도 주형과 촉매 없이 비대칭 키랄 거대고리에 접근할 수 있음을 보여줍니다. 키랄 광학 소재로의 활용 가능성을 제시하지만, 제공된 초록에는 발광 효율이나 구체적인 근적외선 파장 범위가 제시되지 않아 해당 성능은 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7591895",
+      "source_kind": "crossref",
+      "abstract_sha256": "65590ddcab976f9bc4bce9f1bfb1d0d0758c3754189c1acd3c83dd4fd1592615",
+      "reviewed_at": "2026-12-25T20:08:46+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "ce461586-26b2-5906-a011-fa1924d4bde8",
+      "comment_sha256": "453a131313c9dd81767ab6a0532a0a398d7d04cf41f016658d5c1b57d889ea32",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:08:52.932Z",
+      "verified_at": "2026-12-25T20:08:49+09:00"
+    },
+    "10.1002/anie.7730646": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7730646",
+      "source_kind": "crossref",
+      "abstract_sha256": "4a45471232d512bb109ea06c8d6ba525ce3d2805347e08560a9bbd615f57749a",
+      "reviewed_at": "2026-12-25T20:08:46+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.7799471": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7799471",
+      "source_kind": "crossref",
+      "abstract_sha256": "2400b63879b28a95c6de37846ced97c2ef5d864d21c108a4f9321b86ac7986fb",
+      "reviewed_at": "2026-12-25T20:08:46+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.7927499": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7927499",
+      "source_kind": "crossref",
+      "abstract_sha256": "f4def3b578225fb207dfe3368e70b9f8ad5aca99a084f9b5cdf4932bc409aeb5",
+      "reviewed_at": "2026-12-25T20:08:47+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.8874744": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.8874744",
+      "source_kind": "crossref",
+      "abstract_sha256": "842d10c8cf393adb2d66b4484cbf630358d3708269e12b2481f747bd65c21a4a",
+      "reviewed_at": "2026-12-25T20:09:14+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.9311051": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.9311051",
+      "source_kind": "crossref",
+      "abstract_sha256": "461f1938e27f0f40ae114ff11615246637c611550d99a5793ab0f3c23a5fea58",
+      "reviewed_at": "2026-12-25T20:09:15+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.9510340": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.9510340",
+      "source_kind": "crossref",
+      "abstract_sha256": "a3a0769abb3ff034a73b6ef76869c91d8d0d1a4d3aab089697f0844c660c2937",
+      "reviewed_at": "2026-12-25T20:09:15+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.9721466": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "density functional theory calculations"
+      },
+      "review": {
+        "요약 및 설명": "금속 이온과 유기 연결체로 이루어진 다공성 물질인 금속–유기 골격체에서 전자와 양성자의 이동 경로를 공간적으로 설계하여, 빛을 이용한 선택적 탄소–수소 결합 산화를 구현한 연구입니다.",
+        "문제, 그게 왜 문제인지": "선택적 산화에는 촉매 계면에서 전자와 양성자의 이동이 서로 맞물려야 하지만, 기존 불균일 광촉매에서는 두 과정을 동시에 조절하고 촉진하기 어려웠습니다. 이는 원하는 생성물로 반응을 유도하는 데 제약이 됩니다.",
+        "해결방안": "지르코늄–산소 클러스터에 철–산소–지르코늄 연결 구조와 황산기를 배치하여 각각 전자 전달과 국소 양성자 전달·기질 배향을 담당하도록 했습니다. 분광학, 라디칼 포착, 동위원소 실험과 함께 전자 밀도로 전자구조를 계산하는 밀도범함수이론을 사용하여 각 부위의 역할을 조사했습니다.",
+        "결과": "가시광선 아래에서 3 h 이내에 톨루엔 전환율 98%와 벤즈알데하이드 선택도 99%를 달성했습니다. 실험과 계산은 철–산소–지르코늄 구조가 전자 이동 경로를, 황산기가 국소 양성자 전달과 탄소–수소 결합의 배향을 조절한다는 해석을 뒷받침합니다.",
+        "결과에 대한 해석": "결과는 전자와 양성자의 전달 부위를 가까이 배치하는 설계가 선택적 광산화를 촉진할 수 있음을 보여줍니다. 다만 공급된 초록만으로는 다른 기질에 대한 적용 범위나 장기 촉매 안정성을 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.9721466",
+      "source_kind": "crossref",
+      "abstract_sha256": "4c0fbfe26364172976d85451f495e16c99bc2a992c72bc4e4e917b1a71ef409c",
+      "reviewed_at": "2026-12-25T20:09:15+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "771e4fa5-3263-5a8d-a3ec-36c0b5c430ef",
+      "comment_sha256": "af5afe65c5815b4c773bb25c91ed1ef93d2da29a8ad561deccee16a0a605572a",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-25T11:09:22.781Z",
+      "verified_at": "2026-12-25T20:09:19+09:00"
+    },
+    "10.1002/anie.9732460": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.9732460",
+      "source_kind": "crossref",
+      "abstract_sha256": "25394afbee0cd4d1ddc8504fffd2cc164be8e5aa663e395a72652962c6f11e17",
+      "reviewed_at": "2026-12-25T20:09:15+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c13022": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c13022",
+      "source_kind": "crossref",
+      "abstract_sha256": "0ee381be441bf45626f8f6b3962abd0e91d4c9f8ba99ce0e61988c0370da4159",
+      "reviewed_at": "2026-12-25T20:09:37+09:00",
+      "generated_by": "journal-pulse-ai-v2"
     }
   },
   "last_run": {
-    "at": "2026-12-25T06:30:08+09:00",
-    "checked": 0,
-    "abstract_successes": 0,
-    "interesting": [],
-    "not_interesting": 0,
-    "reviews": 0,
-    "verified_published": 0,
+    "at": "2026-12-25T20:03:55+09:00",
+    "checked": 84,
+    "abstract_successes": 37,
+    "interesting": [
+      {
+        "doi": "10.1002/anie.1271835",
+        "title": "Hierarchical Micropore Engineering in Metal–Organic Frameworks Breaks the Selectivity–Capacity Trade-Off for Xe/Kr Separation"
+      },
+      {
+        "doi": "10.1002/anie.2866318",
+        "title": "Harnessing Structurally Simple Nitroaromatics as Dual-Functional Photocatalysts for Visible-Light-Driven Coupled Alcohol Oxidation and H2O2 Production"
+      },
+      {
+        "doi": "10.1002/anie.5357450",
+        "title": "Single-Crystal-to-Single-Crystal Asymmetric Photodimerization in Zero-Dimensional Hybrid Metal Halides With Enhanced Circularly Polarized Luminescence"
+      },
+      {
+        "doi": "10.1002/anie.6720005",
+        "title": "Modular Hard-in-Soft Latex Assembly Decouples Local Triplet Confinement From Macroscopic Deformation in Room-Temperature Phosphorescent Elastomers"
+      },
+      {
+        "doi": "10.1002/anie.6921386",
+        "title": "Synthesis and Structure of Sc(II) N-Heterocyclic Carbene and Carbene Carbonyl Complexes"
+      },
+      {
+        "doi": "10.1002/anie.7096234",
+        "title": "Ligand-Assisted Precursor Remodeling to Tune the Catalytic Profile of a Cu/Fe-N -C Nanozyme"
+      },
+      {
+        "doi": "10.1002/anie.7144780",
+        "title": "Triplet-Sensitized Photoinitiation by Oxime Esters and Oxime Oxalates: The Critical Role of Energy- Versus Electron-Transfer Pathways"
+      },
+      {
+        "doi": "10.1002/anie.7591895",
+        "title": "Photochemical Synthesis of Desymmetrized Chiral Macrocycles via Aqueous Folding-to-Locking Preorganization"
+      },
+      {
+        "doi": "10.1002/anie.9721466",
+        "title": "Spatial Programming of Electron and Proton Transfer on Zr-Oxo Nodes for Selective Photocatalytic C(sp3)─H Oxidation"
+      }
+    ],
+    "not_interesting": 28,
+    "reviews": 11,
+    "verified_published": 11,
     "verified_recovered": 0,
     "skipped_comments": 0,
-    "failed": [],
-    "per_journal": {},
-    "pending": 483
+    "failed": [
+      {
+        "doi": "10.1038/s41560-026-02140-4",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s41928-026-01741-x",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s41928-026-01744-8",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s41928-026-01747-5",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s41928-026-01763-5",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s41929-026-01650-4",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s42254-026-01014-8",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s42254-026-01016-6",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s42256-026-01337-2",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1038/s42256-026-01346-1",
+        "reason": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s44286-026-00470-4",
+        "reason": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s44286-026-00478-w",
+        "reason": "No verified complete abstract: publisher: HTTP 503; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 503; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06689e",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc06777h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc07988a",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc08440k",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1126/science.aeo5076",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1126/science.aeo9981",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1126/science.aep0985",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1126/science.aep1973",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: abstract below short-complete threshold; openalex: abstract completeness not established; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1126/science.aep1974",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: abstract below short-complete threshold; openalex: abstract completeness not established; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1002/adma.76208",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1002/adma.76228",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1021/acs.jcim.6c04783",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1021/acs.jpclett.6c04035",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1021/acs.jpclett.6c04037",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1021/acs.jpclett.6c04146",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1021/jacs.6c23505",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1021/jacs.6c24536",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc02804g",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc05551f",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06065j",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06679h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07323a",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07342e",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07364f",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07483a",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07504e",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07549e",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07748j",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07815j",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07820f",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07884b",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo5063",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo7199",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep0512",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+      },
+      {
+        "doi": "10.1126/science.aep0513",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+      }
+    ],
+    "per_journal": {
+      "Nat Commun": {
+        "checked": 2,
+        "abstract_success": 2,
+        "not_interesting": 2,
+        "verified_published": 2
+      },
+      "Nature Energy": {
+        "checked": 1,
+        "failed": 1
+      },
+      "Nature Electronics": {
+        "checked": 4,
+        "failed": 4
+      },
+      "Nature Catalysis": {
+        "checked": 1,
+        "failed": 1
+      },
+      "Nature Reviews Physics": {
+        "checked": 2,
+        "failed": 2
+      },
+      "Nat Mach Intell": {
+        "checked": 2,
+        "failed": 2
+      },
+      "Nature Chemical Engineering": {
+        "checked": 2,
+        "failed": 2
+      },
+      "Angew. Chem. Int. Ed.": {
+        "checked": 34,
+        "abstract_success": 34,
+        "not_interesting": 25,
+        "interesting": 9,
+        "verified_published": 9
+      },
+      "JACS": {
+        "checked": 3,
+        "abstract_success": 1,
+        "not_interesting": 1,
+        "failed": 2
+      },
+      "Chem. Sci.": {
+        "checked": 18,
+        "failed": 18
+      },
+      "Science": {
+        "checked": 9,
+        "failed": 9
+      },
+      "Advanced Materials": {
+        "checked": 2,
+        "failed": 2
+      },
+      "JCIM": {
+        "checked": 1,
+        "failed": 1
+      },
+      "JPCL": {
+        "checked": 3,
+        "failed": 3
+      }
+    },
+    "pending": 480
   },
   "legacy_comment_ids": [
     "0002647f-c2ab-58ea-9021-a90a42808a17",
