@@ -1,9 +1,19 @@
 {
   "source": "RSC Chemical Science latest articles and issue inventory",
-  "collected_at": "2026-12-24T20:11:44.610Z",
+  "collected_at": "2026-12-25T20:08:04.615Z",
   "scope_start": "2026-01-01",
-  "article_count": 2207,
+  "article_count": 2208,
   "articles": [
+    {
+      "doi": "10.1039/d6sc05928g",
+      "title": "Electrochemical Upgrading of Biomass-derived Furans: Principles for Catalyst Design",
+      "published_date": "2026-12-25",
+      "online_published_date": "2026-12-25",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc05928g",
+      "first_collected_at": "2026-12-25T20:08:04.615Z"
+    },
     {
       "doi": "10.1039/d6sc06689e",
       "title": "Red-Light Photocatalytic Labeling for Spatiotemporal Interactome Mapping in Living Systems",
@@ -17005,21 +17015,21 @@
     }
   ],
   "last_issue_audit": {
-    "merged_at": "2026-12-24T20:11:44.610Z",
-    "report": "rsc-issue-audit-1798143060151.json",
-    "boundary": "2026-12-22",
+    "merged_at": "2026-12-25T20:08:04.615Z",
+    "report": "rsc-issue-audit-1798229238698.json",
+    "boundary": "2026-12-24",
     "online_date_coverage_certified": false,
     "full_year_coverage_certified": false,
-    "before": 2201,
-    "candidates": 6,
+    "before": 2207,
+    "candidates": 1,
     "detail_exact": 0,
-    "new_online": 6,
+    "new_online": 1,
     "new_issue": 0,
     "updated_online": 0,
     "updated_issue": 0,
     "unchanged": 0,
     "outside_scope": 0,
     "undated": 0,
-    "after": 2207
+    "after": 2208
   }
 }
