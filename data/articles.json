@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-26T20:03:45+09:00",
+  "checked_at": "2026-12-27T05:07:39+09:00",
   "journal_count": 39,
-  "new_count": 32,
-  "total_count": 45651,
+  "new_count": 25,
+  "total_count": 45675,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-26",
+  "scope_end": "2026-12-27",
   "source_mode": "publisher-with-expansion",
   "journal_groups": {
     "ACM Computing Surveys": {
@@ -171,15 +171,285 @@
   },
   "articles": [
     {
-      "doi": "10.1002/jcc.70593",
-      "title": "Cooperative Effects and Proton Solvation Energies in Protonated Dimethyl Sulfoxide Clusters: A DFT Study",
-      "journal": "Journal of Computational Chemistry",
-      "journal_short": "J. Comput. Chem.",
-      "published_date": "2026-12-25",
-      "indexed_at": "2026-12-26T05:59:54Z",
-      "url": "https://doi.org/10.1002/jcc.70593",
+      "doi": "10.1021/jacs.6c23255",
+      "title": "Near-Unity CO2-to-CO Electrocatalysis through Enhanced π-Electron Delocalization for Precision Immunomodulation of Inflammation",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c23255",
       "sources": [
-        "crossref-fallback"
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c22224",
+      "title": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c22224",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c22089",
+      "title": "A Reactive Preceramic Precursor Route to High-Temperature Ceramics of B4C–ZrB2–SiC via an Ultra-Fast Heating",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c22089",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c21133",
+      "title": "Chiral Organic Semiconductor Single Crystals as a Platform for Chirality-Induced Spin Selectivity Studies",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c21133",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20867",
+      "title": "Controlled Growth of Two-Dimensional Covalent Organic Framework Single Crystals through Oligo(ethylene glycol) Side-Chain Engineering",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20867",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20799",
+      "title": "Reversibly Delocalized Single-Atom Catalysts",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20799",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20475",
+      "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20475",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20437",
+      "title": "Unexpected [4 + 2] Selectivity in Gold-Mediated Dearomative Pyrrole–Alkene Cycloaddition to Access 7-Azanorbornenes",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20437",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20046",
+      "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20046",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c19176",
+      "title": "Coordination-engineered Non-bonding States for Stable Lattice Oxygen Oxidation in Water Electrolysis",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c19176",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c19084",
+      "title": "Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Efficient and Ultrastable Methanol Electrooxidation",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c19084",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c18968",
+      "title": "Asymmetric Synthesis of Stelliferin D, Globostelletins C and D",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c18968",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c17511",
+      "title": "Electrode Potential Selects Catalytic Identity in Fluxional Cluster Electrocatalysts",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c17511",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c17087",
+      "title": "Functional Decoupling of Kinetic and Selectivity Responses in Metal-Free Photocatalytic Nitroarene Reduction",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c17087",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02033",
+      "title": "Efficient Spin–Orbit Coupling in Algebraic Diagrammatic Construction Theory: A State-Interaction Approach",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c02033",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c01983",
+      "title": "Thermodynamic Information under Model Reduction in Nonequilibrium Molecular Networks",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c01983",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03592",
+      "title": "CrystalStacker: Automated Generation of Two-Dimensional Layer Stackings in Covalent Organic Frameworks",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c03592",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02299",
+      "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-26",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c02299",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76276",
+      "title": "Thermally Programmed Nanoscale Hetero‐Assembly Enables Ultralow‐Friction, Wear‐Resistant Nanocomposite Coatings",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/adma.76276",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76254",
+      "title": "Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/adma.76254",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76243",
+      "title": "Template‐Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/adma.76243",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76185",
+      "title": "Selective Surface Passivation Enables Stable Yet Adaptive Covalent Network Polymers",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/adma.76185",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75932",
+      "title": "Rational Design of Self‐Supported Catalytic Electrodes for Alkaline Water Electrolysis Towards Industrial Applications: A Multiscale Framework from Active‐Site Regulation to Scalable Manufacturing",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/adma.75932",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.202508165",
+      "title": "Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/adma.202508165",
+      "sources": [
+        "publisher-expansion"
       ]
     },
     {
@@ -374,6 +644,18 @@
       "published_date": "2026-12-25",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/acs.jctc.6c01814",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/jcc.70593",
+      "title": "Cooperative Effects and Proton Solvation Energies in Protonated Dimethyl Sulfoxide Clusters: A DFT Study",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-25",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/jcc.70593",
       "sources": [
         "publisher"
       ]
@@ -565879,37 +566161,30 @@
     }
   ],
   "new_dois": [
-    "10.1002/jcc.70593",
-    "10.1039/d6sc05928g",
-    "10.1021/jacs.6c25011",
-    "10.1021/jacs.6c21967",
-    "10.1021/jacs.6c21640",
-    "10.1021/jacs.6c19821",
-    "10.1021/jacs.6c18971",
-    "10.1021/jacs.6c17593",
-    "10.1021/jacs.6c16395",
-    "10.1021/jacs.6c16202",
-    "10.1021/acs.jpclett.6c04059",
-    "10.1021/acs.jpclett.6c03906",
-    "10.1021/acs.jpclett.6c03890",
-    "10.1021/acs.jpclett.6c03375",
-    "10.1021/acs.jpclett.6c02981",
-    "10.1021/acs.jctc.6c01879",
-    "10.1021/acs.jctc.6c01814",
-    "10.1002/adma.76273",
-    "10.1002/adma.76249",
-    "10.1002/adma.76242",
-    "10.1002/adma.76226",
-    "10.1002/adma.76223",
-    "10.1002/adma.76222",
-    "10.1002/adma.76221",
-    "10.1002/adma.76166",
-    "10.1002/adma.76023",
-    "10.1039/d6sc06689e",
-    "10.1039/d6sc08440k",
-    "10.1039/d6sc07988a",
-    "10.1039/d6sc07612b",
-    "10.1039/d6sc06777h",
-    "10.1039/d6sc05892b"
+    "10.1021/jacs.6c23255",
+    "10.1021/jacs.6c22224",
+    "10.1021/jacs.6c22089",
+    "10.1021/jacs.6c21133",
+    "10.1021/jacs.6c20867",
+    "10.1021/jacs.6c20799",
+    "10.1021/jacs.6c20475",
+    "10.1021/jacs.6c20437",
+    "10.1021/jacs.6c20046",
+    "10.1021/jacs.6c19176",
+    "10.1021/jacs.6c19084",
+    "10.1021/jacs.6c18968",
+    "10.1021/jacs.6c17511",
+    "10.1021/jacs.6c17087",
+    "10.1021/acs.jctc.6c02033",
+    "10.1021/acs.jctc.6c01983",
+    "10.1021/acs.jcim.6c03592",
+    "10.1021/acs.jcim.6c02299",
+    "10.1002/adma.76276",
+    "10.1002/adma.76254",
+    "10.1002/adma.76243",
+    "10.1002/adma.76185",
+    "10.1002/adma.75932",
+    "10.1002/adma.202508165",
+    "10.1039/d6sc05928g"
   ]
 }
