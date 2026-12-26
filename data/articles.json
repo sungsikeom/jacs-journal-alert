@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-26T09:19:52+09:00",
+  "checked_at": "2026-12-26T20:01:08+09:00",
   "journal_count": 39,
-  "new_count": 31,
-  "total_count": 45650,
+  "new_count": 32,
+  "total_count": 45651,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -170,6 +170,18 @@
     }
   },
   "articles": [
+    {
+      "doi": "10.1002/jcc.70593",
+      "title": "Cooperative Effects and Proton Solvation Energies in Protonated Dimethyl Sulfoxide Clusters: A DFT Study",
+      "journal": "Journal of Computational Chemistry",
+      "journal_short": "J. Comput. Chem.",
+      "published_date": "2026-12-25",
+      "indexed_at": "2026-12-26T05:59:54Z",
+      "url": "https://doi.org/10.1002/jcc.70593",
+      "sources": [
+        "crossref-fallback"
+      ]
+    },
     {
       "doi": "10.1039/d6sc05928g",
       "title": "Electrochemical Upgrading of Biomass-derived Furans: Principles for Catalyst Design",
@@ -565867,6 +565879,7 @@
     }
   ],
   "new_dois": [
+    "10.1002/jcc.70593",
     "10.1039/d6sc05928g",
     "10.1021/jacs.6c25011",
     "10.1021/jacs.6c21967",
