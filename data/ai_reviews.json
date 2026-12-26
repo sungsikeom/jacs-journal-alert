@@ -138569,20 +138569,108 @@
       "abstract_sha256": "a8435b684cd779d6e25c2646dc25d486f88396fad1c4df3337b42576c125cdbe",
       "reviewed_at": "2026-12-26T05:29:30+09:00",
       "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/jcc.70593": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "using density functional theory (DFT)"
+      },
+      "review": {
+        "요약 및 설명": "양성자화된 디메틸설폭사이드(DMSO) 분자 집합체에서 양성자가 안정화되는 구조와 용매화 에너지를 조사한 연구입니다. 전자 밀도로 전자 구조와 에너지를 계산하는 밀도범함수 이론(DFT)을 사용했습니다.",
+        "문제, 그게 왜 문제인지": "DMSO 같은 비양성자성 용매에서 양성자의 안정화를 이해하는 것은 용액 반응성과 유기 화합물의 산 해리 성향을 예측하는 데 필요합니다. 초록에 제시된 기존 계산값에는 차이가 있어, 구조와 계산 방법에 따른 영향을 살펴보는 것이 중요합니다.",
+        "해결방안": "다섯 종류의 DFT 범함수와 공통 기저함수를 사용하고, 주변 용매의 효과를 연속적인 매질로 나타내는 SMD 모형을 적용했습니다. ABCluster 알고리즘으로 가능한 구조를 탐색하고, 볼츠만 통계로 온도에 따른 각 구조의 존재 비율을 평가했습니다.",
+        "결과": "모든 범함수에서 하나의 고리형 구조가 조사한 온도 범위 전체에 걸쳐 99.9%를 넘는 존재 비율을 보였습니다. 최저 에너지 구조에는 양성자를 안정화하는 강한 수소 결합망이 나타났으며, 용매 보정 후 용매화 자유 에너지가 수렴한다고 보고했습니다. 다만 제공된 초록에는 수렴 에너지의 수치가 누락되어 정량적 비교를 확인할 수 없습니다.",
+        "결과에 대한 해석": "여러 계산 방법에서 같은 고리형 구조가 우세하다는 결과는 해당 구조의 안정성을 뒷받침합니다. 초록에서는 구조 다양성에 따른 엔트로피 기여가 미미하다고 해석하지만, 제공된 초록만으로 실험과의 일치 수준은 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/jcc.70593",
+      "source_kind": "crossref",
+      "abstract_sha256": "25e9eb6f7737825079f37fe2905cbcb208e259d61557ddca16f63b72c1ceaadb",
+      "reviewed_at": "2026-12-26T20:02:53+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "e8606281-0772-5ca4-ad9c-c0208588247a",
+      "comment_sha256": "a86b65063061d74dcffbae55e5a19483561fbb7efeb51d01b72fd2920e718df9",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-26T11:02:57.846Z",
+      "verified_at": "2026-12-26T20:02:56+09:00"
     }
   },
   "last_run": {
-    "at": "2026-12-26T06:30:08+09:00",
-    "checked": 0,
-    "abstract_successes": 0,
-    "interesting": [],
+    "at": "2026-12-26T20:02:22+09:00",
+    "checked": 11,
+    "abstract_successes": 1,
+    "interesting": [
+      {
+        "doi": "10.1002/jcc.70593",
+        "title": "Cooperative Effects and Proton Solvation Energies in Protonated Dimethyl Sulfoxide Clusters: A DFT Study"
+      }
+    ],
     "not_interesting": 0,
-    "reviews": 0,
-    "verified_published": 0,
+    "reviews": 1,
+    "verified_published": 1,
     "verified_recovered": 0,
     "skipped_comments": 0,
-    "failed": [],
-    "per_journal": {},
+    "failed": [
+      {
+        "doi": "10.1039/d6sc05928g",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc06689e",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc06777h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07988a",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc08440k",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo5076",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo9981",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep0985",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep1973",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep1974",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract missing, truncated or challenge content"
+      }
+    ],
+    "per_journal": {
+      "J. Comput. Chem.": {
+        "checked": 1,
+        "abstract_success": 1,
+        "interesting": 1,
+        "verified_published": 1
+      },
+      "Chem. Sci.": {
+        "checked": 5,
+        "failed": 5
+      },
+      "Science": {
+        "checked": 5,
+        "failed": 5
+      }
+    },
     "pending": 481
   },
   "legacy_comment_ids": [
