@@ -138991,20 +138991,484 @@
       "abstract_sha256": "73df4e89d943b301e7fa6ce631980db9413f730a288aa2c19a012318f7777e6b",
       "reviewed_at": "2026-12-27T05:26:19+09:00",
       "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.1618145": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "Cross‐parameter analysis of 188 experiments, combined with machine learning"
+      },
+      "review": {
+        "요약 및 설명": "재생 가능한 지방산에서 긴 사슬 올레핀을 만드는 펄스 전기합성 연구입니다. 머신러닝, 즉 데이터에서 예측 관계를 학습하는 분석법을 이용해 반응 수율을 좌우하는 조건을 찾았습니다.",
+        "문제, 그게 왜 문제인지": "전극의 극성이 바뀌는 동적 조건에서는 탈탄산 올레핀화의 선택성을 제어하기 어렵습니다. 반주기 사이의 전하 불균형은 계면의 산·염기 변동과 양성자 축적을 키워 원하는 반응을 방해합니다.",
+        "해결방안": "188개 실험의 교차 조건 분석과 머신러닝으로 양극·음극 반주기 전하량 비의 역할을 평가했습니다. 불소 음이온을 포함한 전해질의 조성을 바꾸고 실시간 라만 분광법으로 계면 물의 구조를 조사해 전하 공급과 양성자 거동을 함께 제어했습니다.",
+        "결과": "높은 수율은 전하량 비가 1에 가까운 조건에 모였습니다. 최적 조건에서 라우르산으로부터 C11 알켄을 수율 74.9%, 선택도 90.1%로 얻었고, 10 g 규모에서도 공정의 유효성을 유지했습니다.",
+        "결과에 대한 해석": "전하 균형과 계면 양성자 제어를 함께 설계하는 것이 탈탄산 전기합성에 유용함을 보여줍니다. 라만 관찰은 양성자의 협동적 전파 제한과 극성 반전 시 제거 촉진이라는 해석에 부합하지만, 관찰 자체와 기전 해석은 구분할 필요가 있습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.1618145",
+      "source_kind": "crossref",
+      "abstract_sha256": "2c0c17b35a6c81299cade0fcb8b0b8dbe78f1d74d2a747bc15af920cbcc6a769",
+      "reviewed_at": "2026-12-27T20:03:22+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "dcd817be-05db-52ac-ab87-8fb035eb16f3",
+      "comment_sha256": "92fc68b531ffe05a3cac57347c00bc02b8ed0ffa6077a1aa4d1e71228beb3bdd",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:03:28.303Z",
+      "verified_at": "2026-12-27T20:03:25+09:00"
+    },
+    "10.1002/anie.2083806": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "IR"
+      ],
+      "evidence": {
+        "IR": "strain‐dependent Fourier‐transform infrared spectroscopy"
+      },
+      "review": {
+        "요약 및 설명": "충격과 찔림에 견디는 폴리비닐알코올 하이드로겔을 개발한 연구입니다. 하이드로겔은 물을 함유한 고분자 망상 재료이며, 이 연구는 변형 중 서로 다른 결합 상태 사이의 전환에 주목했습니다.",
+        "문제, 그게 왜 문제인지": "기존의 병렬 역학 모델은 여러 동적 결합 사이의 복잡한 협동 작용을 지나치게 단순화합니다. 이 때문에 강도와 변형 능력의 상충 관계를 이해하고 보호 소재를 합리적으로 설계하는 데 한계가 있습니다.",
+        "해결방안": "철 이온–카테콜 배위결합과 수소결합을 포함하는 단일 고분자 네트워크를 구성했습니다. 실시간 인장 라만 분광법으로 배위결합의 변화를, 푸리에 변환 적외선 분광법으로 변형에 따른 일시적 수소결합 형성의 징후를 조사하고, 글리세롤로 수소결합을 차단해 역할을 비교했습니다.",
+        "결과": "수소결합을 차단하면 배위결합에서 오는 강도는 상당 부분 유지되었지만 파단 변형률은 ∼1,000%에서 ∼500%로 감소했습니다. 개발한 하이드로겔은 높은 인성과 충격·찔림 저항성, 반복 변형 내구성을 보였습니다.",
+        "결과에 대한 해석": "결과는 일시적인 수소결합 상태가 큰 변형에서 배위결합 재조직화를 뒷받침한다는 해석을 지지합니다. 보호 성능을 위한 결합 상태 전환 설계의 가능성을 보여주지만, 제공된 초록에는 충격·찔림 저항성과 반복 내구성의 정량 비교가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2083806",
+      "source_kind": "crossref",
+      "abstract_sha256": "0558bd0646681f251acf4f9d2fff71a314472d985319913c8096a4e7bb81fdc6",
+      "reviewed_at": "2026-12-27T20:03:22+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "378b545c-176e-5c53-899d-6b5ec5b444ea",
+      "comment_sha256": "eacc257e74d2a7328fa70c7d9cdb5c1351677fdc1422bbb0c39163a4fdbac16f",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:03:30.861Z",
+      "verified_at": "2026-12-27T20:03:27+09:00"
+    },
+    "10.1002/anie.2430368": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2430368",
+      "source_kind": "crossref",
+      "abstract_sha256": "2e209910476fafa624a081de73ee54cbdd02c9f85f3d177c07127babee1ee714",
+      "reviewed_at": "2026-12-27T20:03:22+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.2561054": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2561054",
+      "source_kind": "crossref",
+      "abstract_sha256": "21ba403296436438dd9dc5e452553e2c24af5c747d2284507d9efeea9f9a42d6",
+      "reviewed_at": "2026-12-27T20:03:23+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.2703683": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "DFT computation"
+      },
+      "review": {
+        "요약 및 설명": "폐폴리에스터 혼합물에서 원료 단량체를 회수하는 아연 촉매 공정입니다. 밀도범함수이론(DFT), 즉 전자구조를 계산하는 양자화학 방법을 실험과 함께 사용해 분해 경로를 검토했습니다.",
+        "문제, 그게 왜 문제인지": "폐폴리에스터와 다른 고분자가 섞인 폐기물의 촉매 분해는 선택성, 용매 사용, 생성물 분리의 제약을 받습니다. 이러한 제약은 실제 폐기물에서 순도 높은 단량체를 회수하는 데 걸림돌이 됩니다.",
+        "해결방안": "용매와 사전 선별 없이 아연 트리플레이트 촉매로 폴리에스터를 대응하는 다이카복실산과 아세트알데하이드로 전환했습니다. 휘발성 생성물 분리를 반응과 결합하고, 반응속도·동위원소 효과·대조 실험 및 DFT 계산으로 반응 기전을 조사했습니다.",
+        "결과": "여러 폴리에스터와 소비 후 플라스틱 혼합물, 혼방 섬유 등에서 화학선택성을 유지하며 고순도 생성물을 회수했습니다. 실험과 계산은 비닐 에스터 중간체를 거치는 수소 보조 분해 경로를 지지했으며, 순차 투입과 연속 공정 모사 실험은 촉매 재사용성과 통합 단량체 회수를 확인했습니다.",
+        "결과에 대한 해석": "반응과 분리를 결합해 실제 혼합 폐기물의 폐쇄 순환 재활용으로 이어질 가능성을 보여줍니다. 다만 제공된 초록에는 회수율, 순도, 촉매 재사용 횟수의 구체적인 수치가 없어 산업 규모 성능을 정량적으로 판단하기는 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2703683",
+      "source_kind": "crossref",
+      "abstract_sha256": "f89f19b79fd2f49c283770d588cf3e1d69df3e37878f38fe6da19e30a3291db2",
+      "reviewed_at": "2026-12-27T20:03:23+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "27308a7d-e4f7-5f25-a533-c78b372141b1",
+      "comment_sha256": "206916b9658d386e30be760a3ab55e894509fc3d05dad1280491d98d16d04907",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:03:34.780Z",
+      "verified_at": "2026-12-27T20:03:32+09:00"
+    },
+    "10.1002/anie.2738484": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2738484",
+      "source_kind": "crossref",
+      "abstract_sha256": "30285d9f2004eee457d90b54ac1230e5483733cba2fe12dfab794fb153d666d9",
+      "reviewed_at": "2026-12-27T20:03:56+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.2965513": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2965513",
+      "source_kind": "crossref",
+      "abstract_sha256": "8b93d2ef1ea3834dd836388f9983fca881b7907318e74c57334920931c60d6e7",
+      "reviewed_at": "2026-12-27T20:03:56+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.3143794": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.3143794",
+      "source_kind": "crossref",
+      "abstract_sha256": "df696f54606f9801429c5b905b6f46bc806d2617ecb2556a4fb85cd72619370e",
+      "reviewed_at": "2026-12-27T20:03:57+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.3195763": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.3195763",
+      "source_kind": "crossref",
+      "abstract_sha256": "45d27bbb5ed53ba1cc09eca7c2096c66e476d1a09ec1bae6dbb1a3ab485da763",
+      "reviewed_at": "2026-12-27T20:03:57+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.3614045": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Mechanistic and DFT studies establish distinct roles for the two metals"
+      },
+      "review": {
+        "요약 및 설명": "구리와 팔라듐의 협동 촉매작용으로 프로파길 치환 반응의 위치선택성, 즉 반응이 일어나는 위치에 대한 선호를 바꾸는 연구입니다. 기작 연구와 밀도범함수이론(DFT, 전자구조와 에너지를 계산하는 양자화학 방법)을 통해 두 금속의 역할을 설명했습니다.",
+        "문제, 그게 왜 문제인지": "프로파길 치환은 한쪽 거울상 이성질체가 풍부한 불포화 분자를 만드는 데 유용하지만, 금속 중간체의 중앙 탄소를 공격하여 다이엔을 만드는 경로는 구현하기 어려웠습니다. 이러한 본래의 반응 위치 선호는 원하는 구조를 선택적으로 합성하는 데 제약이 됩니다.",
+        "해결방안": "팔라듐이 반응 위치를 제어하고 키랄 구리 착물이 거울상 이성질체 선택성을 담당하도록 촉매를 조합했습니다. 기작 및 DFT 연구는 팔라듐과 말단 탄소의 강한 상호작용이 말단 공격의 에너지 비용을 높여 중앙 탄소에서의 반응을 유도한다는 설명을 뒷받침했습니다.",
+        "결과": "다양한 탄소 친핵체로 다이엔 생성물을 얻었으며, 위치선택성과 기하선택성은 각각 >20:1, 거울상 이성질체 비율은 최대 99.5:0.5 er로 보고되었습니다. 생성물을 다양하게 변환하여 복잡한 분자 구조를 조립하는 합성 활용성도 제시했습니다.",
+        "결과에 대한 해석": "두 금속이 서로 다른 선택성을 분담하면 기존 반응의 위치 선호를 바꿀 수 있음을 보여줍니다. 다른 비대칭 합성 문제에도 적용할 가능성을 제시하지만, 공급된 초록만으로는 기질별 한계나 계산 조건의 영향을 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.3614045",
+      "source_kind": "crossref",
+      "abstract_sha256": "4274756ec2bb7791ee9df47697662393aaf55b2e8714c707480063858331ea84",
+      "reviewed_at": "2026-12-27T20:03:57+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "204fb68c-bf7f-5a6d-a691-bdbe03cd6d1e",
+      "comment_sha256": "9549b0fe7836c2854303a90dd41631ebeb130287ae583472d355004946c78b9d",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:04:05.173Z",
+      "verified_at": "2026-12-27T20:04:02+09:00"
+    },
+    "10.1002/anie.3814016": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "periodic density functional theory calculations"
+      },
+      "review": {
+        "요약 및 설명": "나이오븀과 피라진으로 이루어진 층상 배위 골격의 금속성 전자 바닥상태를 보고합니다. 밀도범함수이론(DFT: 전자밀도로 전자구조를 계산하는 방법)과 실험을 함께 사용했습니다.",
+        "문제, 그게 왜 문제인지": "낮은 산화수의 무거운 전이금속 기반 금속유기골격은 충분히 탐구되지 않았습니다. 전자가 골격 전체에 퍼지는 전도성 소재를 개발하는 데 중요한 공백입니다.",
+        "해결방안": "배위 골격을 합성하고 전도도, 자기감수율, 열적 특성 및 X선 흡수 분광법을 DFT 계산과 종합했습니다.",
+        "결과": "상온 전도도는 1.2 S cm −1 이며, 여러 측정과 계산이 페르미 준위에서 유한한 전자 상태 밀도를 지지합니다. 다만 압축 펠릿의 전하 수송은 입자 경계에서 열에 의해 활성화되는 이동에 제한됩니다.",
+        "결과에 대한 해석": "금속성 전자구조와 시료의 실제 전하 수송 특성을 구분할 필요가 있습니다. 결과는 전자가 넓게 퍼지는 배위 고체의 구성 원소 범위를 확장할 가능성을 보여줍니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.3814016",
+      "source_kind": "crossref",
+      "abstract_sha256": "98a623e930a200f48ca2fd55e6f1a217c7d58645e1514013d0e7611693480afb",
+      "reviewed_at": "2026-12-27T20:04:38+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "2d91f66b-68a9-528d-828c-21392a94528e",
+      "comment_sha256": "fd2ceea0a526cad38a9df005cf78659c97c4b934a2f3a6e48ac24b55626a9247",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:04:44.307Z",
+      "verified_at": "2026-12-27T20:04:41+09:00"
+    },
+    "10.1002/anie.4040281": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Radiative Efficiency"
+      ],
+      "evidence": {
+        "Radiative Efficiency": "suppressing trap‐induced recombination"
+      },
+      "review": {
+        "요약 및 설명": "페로브스카이트–실리콘 탠덤 태양전지의 매몰 계면 접촉을 개선한 연구입니다. 자기조립 단분자층(SAM: 분자가 스스로 정렬해 형성하는 얇은 층)의 구조를 설계했습니다.",
+        "문제, 그게 왜 문제인지": "기존 평면형 SAM은 표면 요철이 있는 실리콘에 약하게 결합합니다. 이는 균일한 박막 형성과 산업 공정 적용을 제한합니다.",
+        "해결방안": "카바졸 양 끝에 비평면 페닐기를 도입해 쌍극자 모멘트와 계면 결합을 강화했습니다. 슬롯다이 코팅으로 균일한 페로브스카이트 막을 형성하고 전하 추출을 개선했습니다.",
+        "결과": "트랩, 즉 전하가 포획되는 결함에 의한 재결합을 억제했습니다. 광전변환효율은 33.86%, 인증값은 33.42%였으며, 대면적 소자에서는 29.52%를 달성했습니다.",
+        "결과에 대한 해석": "분자 구조 설계가 요철 계면의 접촉과 소자 효율 개선으로 이어졌습니다. 초록에는 방사·비방사 재결합의 개별 정량값이나 장기 안정성 결과가 제시되지 않아 해당 성능은 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4040281",
+      "source_kind": "crossref",
+      "abstract_sha256": "8dcc7ed70da0e56ebe4af13ea5f4009495fa871c1162b61016b8302c8ec1133c",
+      "reviewed_at": "2026-12-27T20:04:38+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "d9145e29-4f50-5e15-8818-6d09e74fb686",
+      "comment_sha256": "1a57cbe5454a4e2fb3d7f891400d8c7ece85f0e2e79bec094dc76d20bd7a9a9a",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:04:46.588Z",
+      "verified_at": "2026-12-27T20:04:43+09:00"
+    },
+    "10.1002/anie.4153690": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4153690",
+      "source_kind": "crossref",
+      "abstract_sha256": "b43ef3b5d89eca85f8c9f80da3d7e9a4c646cdbfa7bb64b175c82f27914f817c",
+      "reviewed_at": "2026-12-27T20:04:38+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.4616235": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Mechanistic experiments and DFT calculations"
+      },
+      "review": {
+        "요약 및 설명": "탄소 담지 수소화칼륨으로 폴리스타이렌을 수소화 해중합하여 주로 에틸벤젠으로 전환했습니다. 해중합은 고분자 사슬을 작은 분자로 분해하는 과정입니다.",
+        "문제, 그게 왜 문제인지": "폐폴리스타이렌을 비교적 온화한 조건에서 유용한 화학물질로 선택적으로 전환하기 어렵습니다. 이는 화학적 재활용의 활용성을 제한합니다.",
+        "해결방안": "재사용 가능한 담지 시약을 사용하고, 기작 실험과 밀도범함수이론(DFT: 전자밀도로 전자구조를 계산하는 방법)으로 반응 경로를 조사했습니다. 질량분석으로 짧은 올리고머의 분해 경로도 확인했습니다.",
+        "결과": "160°C–250°C에서 수소 압력을 2 bar까지, 수소화칼륨 사용량을 2.5 mol%까지 낮춘 조건에서 전환을 보고했습니다. 실험과 계산은 라디칼에 의한 사슬 절단 및 말단에서의 순차적 분해 경로를 지지합니다.",
+        "결과에 대한 해석": "짧은 올리고머가 생성물 형성에 관여한다는 근거를 제시합니다. 톨루엔과 쿠멘의 생성 경로는 제안된 해석이며, 초록에는 정량 수율이나 재사용 횟수가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4616235",
+      "source_kind": "crossref",
+      "abstract_sha256": "b3bed478f942dc44474e28d576b237e29794d661ececd9a83a344f1866d24398",
+      "reviewed_at": "2026-12-27T20:04:39+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "377423e1-b8d8-5dc0-b02a-56398d6552d6",
+      "comment_sha256": "c827396e21952cbe1b6fd56c5f71276aec8bc0448d70593fda12bf790762194d",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:04:49.541Z",
+      "verified_at": "2026-12-27T20:04:46+09:00"
+    },
+    "10.1002/anie.6098938": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.6098938",
+      "source_kind": "crossref",
+      "abstract_sha256": "3807e365e6509b3175113eef8621fc0aaf7d62f60a83841fce24697f49dcce6a",
+      "reviewed_at": "2026-12-27T20:04:39+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.6467861": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "density functional theory calculations"
+      },
+      "review": {
+        "요약 및 설명": "항종양 물질 알키베마이신 A의 핵심 고리 구조를 만드는 효소 AvmO1의 구조와 반응 원리를 연구했습니다. 이 효소는 아마이드 결합에 산소를 삽입하는 독특한 반응을 촉매합니다.",
+        "문제, 그게 왜 문제인지": "AvmO1의 독특한 반응을 가능하게 하는 구조적 기반과 촉매 메커니즘은 충분히 밝혀지지 않았습니다. 이를 이해해야 특이한 헤테로고리 구조를 만드는 생촉매 설계에 활용할 수 있습니다.",
+        "해결방안": "변이 효소의 생성물 결합 및 비결합 결정구조를 분석하고, 구조에 근거한 아미노산 치환 실험으로 핵심 잔기를 확인했습니다. 전자 밀도로 전자구조를 계산하는 밀도범함수이론, 분자 운동을 모사하는 분자동역학, 양자역학과 분자역학을 결합한 계산으로 반응 중간체와 활성 부위의 역할을 조사했습니다.",
+        "결과": "H79 잔기가 기질의 카보닐 산소와 수소결합을 형성하여 핵심 크리기 중간체의 형성을 촉진하는 것으로 제시됐습니다. 계산 분석은 활성 부위가 중간체를 특정 반평면 배열로 제한하여 C─N 결합에 선택적으로 산소가 삽입되도록 한다고 설명했습니다.",
+        "결과에 대한 해석": "효소 내부 환경이 반응 중간체의 배치를 제어한다는 메커니즘을 제안한 연구입니다. 독특한 고리 구조를 합성하는 생촉매 개발에 활용될 가능성이 있지만, 실제 개발 성과는 제공된 초록에서 보고되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.6467861",
+      "source_kind": "crossref",
+      "abstract_sha256": "d6f796805fd5cdad8d55d7627fa3d1bc942fa7a480d389c9debf62eaf6886395",
+      "reviewed_at": "2026-12-27T20:05:30+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "41a168bb-6ddc-591d-b207-f3abe377f218",
+      "comment_sha256": "7571691981ccfb21db062cabc2636116ca576aaf5796363b4c05ec3c0b783116",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:05:36.306Z",
+      "verified_at": "2026-12-27T20:05:33+09:00"
+    },
+    "10.1002/anie.7408532": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "IR"
+      ],
+      "evidence": {
+        "IR": "near infrared (NIR) light‐initiated emulsion (co)polymerization"
+      },
+      "review": {
+        "요약 및 설명": "근적외선(NIR), 즉 가시광선보다 파장이 긴 적외선 영역의 빛으로 (메트)아크릴레이트의 유화중합을 개시한 연구입니다. 유화중합은 액체에 분산된 단량체를 고분자 입자로 만드는 방법입니다.",
+        "문제, 그게 왜 문제인지": "연구의 과제는 온화한 조건에서 단량체를 빠르게 전환하면서 안정적인 고분자 분산액을 얻는 것입니다. 응집 여부와 단량체 추가 후 반응 재개 가능성은 공정의 안정성과 순차 중합 활용에 중요하지만, 초록에는 기존 방법의 구체적 한계나 비교 결과가 제시되지 않았습니다.",
+        "해결방안": "근적외선을 흡수해 열로 바꾸는 광열 염료에 소듐 파라톨루엔설피네이트와 과황산칼륨을 조합하여 중합을 개시했습니다. 단량체가 전환된 뒤 추가 단량체와 빛을 공급하여 중합을 다시 시작할 수 있는지도 조사했습니다.",
+        "결과": "온화한 조건에서 빠른 단량체 전환과 안정적인 폴리메틸메타크릴레이트 라텍스를 얻었으며, 평균 입자 직경은 84~102 nm이고 응집물은 형성되지 않았습니다. MMA가 완전히 전환된 뒤에도 단량체를 추가하고 다시 조사하면 중합을 재개할 수 있었습니다.",
+        "결과에 대한 해석": "광열 효과를 이용한 근적외선 유화중합과 순차 중합의 가능성을 보여줍니다. 제공된 초록에는 전환 속도의 구체적 수치나 순차 중합 생성물의 상세 특성이 없어 그 성능까지 평가하기는 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7408532",
+      "source_kind": "crossref",
+      "abstract_sha256": "c56a7e7807fb4cc3a39bb42a7f0af8ad5b2ce6f422e823603a531d73d38c8a74",
+      "reviewed_at": "2026-12-27T20:05:31+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "3e43d1a1-9428-551a-906c-7c426c63edb5",
+      "comment_sha256": "090f253affe11dfd6f33d2cf17547f40ece0ce355a5094f487c3bda1a5862744",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:05:38.677Z",
+      "verified_at": "2026-12-27T20:05:35+09:00"
+    },
+    "10.1002/anie.7411477": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "Density functional theory calculations"
+      },
+      "review": {
+        "요약 및 설명": "여러 금속을 함께 섞은 고엔트로피 합금 촉매에서 금속의 d 전자 상태 간 결합이 산화 반응 경로를 어떻게 제어하는지 연구했습니다. 핵심 대상은 여기된 산소인 일중항 산소의 생성이며, 이는 일중항 분열과는 다른 현상입니다.",
+        "문제, 그게 왜 문제인지": "조성 평균에 기반한 지표는 서로 다른 금속 중심의 전자적 협력을 드러내기 어렵습니다. 이 협력을 이해하지 못하면 원하는 활성종을 선택적으로 만드는 촉매 설계가 제한됩니다.",
+        "해결방안": "질소 도핑 탄소에 지지된 FeCoNiCuMn 합금을 분석하고, 전자 밀도로 전자구조를 계산하는 밀도범함수이론으로 금속 간 결합과 과황산염 활성화를 조사했습니다. 전자스핀공명, 분자 탐침, 동위원소 실험 및 반응속도 분석을 함께 사용해 주요 활성종을 검증했습니다.",
+        "결과": "계산에서는 금속 간 전자적 결합이 촉매에서 과황산염으로의 전하 이동을 강화하고, 일중항 산소 방출의 자유에너지 장벽을 탄소 지지체의 0.99 eV에서 합금의 0.32 eV로 낮췄습니다. 반응속도 분석은 테트라사이클린 염산염 분해의 80% 초과를 일중항 산소의 기여로 설명했으며, 촉매는 복잡한 수질 조건과 240 h 연속 흐름 운전에서도 높은 활성을 유지했습니다.",
+        "결과에 대한 해석": "계산과 여러 실험 결과는 금속 간 전자적 협력이 일중항 산소 중심의 반응 경로를 유도한다는 설명을 뒷받침합니다. 복합 조성 촉매의 선택적 산화 설계에 활용할 원리를 제시하지만, 다른 합금에도 적용되는지는 제공된 초록만으로 판단할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.7411477",
+      "source_kind": "crossref",
+      "abstract_sha256": "08bd5370f7ae5ebbd614d3614f0ed0f4b6e6d27743b1b10ca14b7c70ba052d92",
+      "reviewed_at": "2026-12-27T20:05:31+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "034b4054-90a7-564c-b9cf-2ce6ebb7bdb6",
+      "comment_sha256": "013cb0cd92bb330769a0580c622fd60edd69aa6a2cc85a63ba86dc353fccdac3",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-27T11:05:41.048Z",
+      "verified_at": "2026-12-27T20:05:38+09:00"
     }
   },
   "last_run": {
-    "at": "2026-12-27T06:30:08+09:00",
-    "checked": 0,
-    "abstract_successes": 0,
-    "interesting": [],
-    "not_interesting": 0,
-    "reviews": 0,
-    "verified_published": 0,
+    "at": "2026-12-27T20:02:31+09:00",
+    "checked": 28,
+    "abstract_successes": 18,
+    "interesting": [
+      {
+        "doi": "10.1002/anie.1618145",
+        "title": "Charge Balance and Fluoride-Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids"
+      },
+      {
+        "doi": "10.1002/anie.2083806",
+        "title": "Interbond Transition Enables Strong and Tough Poly(Vinyl Alcohol)-Based Hydrogels for Puncture and Impact Protection"
+      },
+      {
+        "doi": "10.1002/anie.2703683",
+        "title": "Versatile Zinc Catalyst for Solvent-Free Selective Polyester Mixture Depolymerization"
+      },
+      {
+        "doi": "10.1002/anie.3614045",
+        "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation"
+      },
+      {
+        "doi": "10.1002/anie.3814016",
+        "title": "A Metallic Ground State in a Niobium-Pyrazine Coordination Framework"
+      },
+      {
+        "doi": "10.1002/anie.4040281",
+        "title": "Molecule Engineering Reinforced Buried Interfacial Contact for Fully Textured Monolithic Perovskite–Silicon Tandem Solar Cells"
+      },
+      {
+        "doi": "10.1002/anie.4616235",
+        "title": "Hydrogenative Depolymerization of Styrenic Polymers Using Supported Potassium Hydride"
+      },
+      {
+        "doi": "10.1002/anie.6467861",
+        "title": "Structural and Mechanistic Basis for a Noncanonical Baeyer–Villiger Monooxygenase in Alchivemycin Biosynthesis"
+      },
+      {
+        "doi": "10.1002/anie.7408532",
+        "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers"
+      },
+      {
+        "doi": "10.1002/anie.7411477",
+        "title": "Multimetal d-State Coupling Gates Singlet-Oxygen Formation in High-Entropy Alloy Catalysis"
+      }
+    ],
+    "not_interesting": 8,
+    "reviews": 10,
+    "verified_published": 10,
     "verified_recovered": 0,
     "skipped_comments": 0,
-    "failed": [],
-    "per_journal": {},
+    "failed": [
+      {
+        "doi": "10.1039/d6sc05928g",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc06689e",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06777h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07988a",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc08440k",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo5076",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo9981",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep0985",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep1973",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+      },
+      {
+        "doi": "10.1126/science.aep1974",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+      }
+    ],
+    "per_journal": {
+      "Angew. Chem. Int. Ed.": {
+        "checked": 18,
+        "abstract_success": 18,
+        "interesting": 10,
+        "verified_published": 10,
+        "not_interesting": 8
+      },
+      "Chem. Sci.": {
+        "checked": 5,
+        "failed": 5
+      },
+      "Science": {
+        "checked": 5,
+        "failed": 5
+      }
+    },
     "pending": 481
   },
   "legacy_comment_ids": [
