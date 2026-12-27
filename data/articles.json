@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-27T20:06:39+09:00",
+  "checked_at": "2026-12-28T05:07:10+09:00",
   "journal_count": 39,
-  "new_count": 43,
-  "total_count": 45693,
+  "new_count": 1,
+  "total_count": 45696,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-27",
+  "scope_end": "2026-12-28",
   "source_mode": "publisher-with-expansion",
   "journal_groups": {
     "ACM Computing Surveys": {
@@ -170,6 +170,18 @@
     }
   },
   "articles": [
+    {
+      "doi": "10.1021/acs.jcim.6c02805",
+      "title": "Cooperative Regulation of Membrane Domain Registration by Lipid Headgroup Properties and Cholesterol Dynamics",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-27",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c02805",
+      "sources": [
+        "publisher"
+      ]
+    },
     {
       "doi": "10.1021/jacs.6c23255",
       "title": "Near-Unity CO2-to-CO Electrocatalysis through Enhanced π-Electron Delocalization for Precision Immunomodulation of Inflammation",
@@ -614,6 +626,17 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76255",
+      "title": "Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/adma.76255",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/adma.76254",
       "title": "Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors",
       "journal": "Advanced Materials",
@@ -642,6 +665,17 @@
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-26",
       "url": "https://doi.org/10.1002/adma.76185",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.75979",
+      "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/adma.75979",
       "sources": [
         "publisher-expansion"
       ]
@@ -4784,6 +4818,18 @@
       "sources": [
         "publisher-expansion"
       ]
+    },
+    {
+      "doi": "10.1103/h7xp-2h5l",
+      "title": "Naturalness and the hierarchy problems",
+      "journal": "Reviews of Modern Physics",
+      "journal_short": "Reviews of Modern Physics",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1103/h7xp-2h5l",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Review"
     },
     {
       "doi": "10.1039/d6sc08209b",
@@ -230106,18 +230152,6 @@
       "published_date": "2026-07-06",
       "indexed_at": "2026-07-17T19:04:33Z",
       "url": "https://doi.org/10.1038/s41565-026-02205-1",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1103/h7xp-2h5l",
-      "title": "Naturalness and the hierarchy problems",
-      "journal": "Reviews of Modern Physics",
-      "journal_short": "Reviews of Modern Physics",
-      "published_date": "2026-07-06",
-      "indexed_at": "2026-07-06T13:21:27Z",
-      "url": "https://doi.org/10.1103/h7xp-2h5l",
       "sources": [
         "crossref-expansion"
       ]
@@ -566377,48 +566411,6 @@
     }
   ],
   "new_dois": [
-    "10.1021/jacs.6c23255",
-    "10.1021/jacs.6c22224",
-    "10.1021/jacs.6c22089",
-    "10.1021/jacs.6c21133",
-    "10.1021/jacs.6c20867",
-    "10.1021/jacs.6c20799",
-    "10.1021/jacs.6c20475",
-    "10.1021/jacs.6c20437",
-    "10.1021/jacs.6c20046",
-    "10.1021/jacs.6c19176",
-    "10.1021/jacs.6c19084",
-    "10.1021/jacs.6c18968",
-    "10.1021/jacs.6c17511",
-    "10.1021/jacs.6c17087",
-    "10.1021/acs.jctc.6c02033",
-    "10.1021/acs.jctc.6c01983",
-    "10.1021/acs.jcim.6c03592",
-    "10.1021/acs.jcim.6c02299",
-    "10.1002/anie.7411477",
-    "10.1002/anie.7408532",
-    "10.1002/anie.6467861",
-    "10.1002/anie.6098938",
-    "10.1002/anie.4616235",
-    "10.1002/anie.4153690",
-    "10.1002/anie.4040281",
-    "10.1002/anie.3814016",
-    "10.1002/anie.3614045",
-    "10.1002/anie.3195763",
-    "10.1002/anie.3143794",
-    "10.1002/anie.2965513",
-    "10.1002/anie.2738484",
-    "10.1002/anie.2703683",
-    "10.1002/anie.2561054",
-    "10.1002/anie.2430368",
-    "10.1002/anie.2083806",
-    "10.1002/anie.1618145",
-    "10.1002/adma.76276",
-    "10.1002/adma.76254",
-    "10.1002/adma.76243",
-    "10.1002/adma.76185",
-    "10.1002/adma.75932",
-    "10.1002/adma.202508165",
-    "10.1039/d6sc05928g"
+    "10.1021/acs.jcim.6c02805"
   ]
 }
