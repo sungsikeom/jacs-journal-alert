@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-28T09:04:58+09:00",
+  "checked_at": "2026-12-28T20:03:54+09:00",
   "journal_count": 39,
-  "new_count": 1,
-  "total_count": 45696,
+  "new_count": 7,
+  "total_count": 45702,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -171,6 +171,54 @@
   },
   "articles": [
     {
+      "doi": "10.1002/anie.7231787",
+      "title": "Breaking Scaling Relations by UV Photons for Efficient Ammonia Synthesis Under Mild Conditions",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-28",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.7231787",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.5688962",
+      "title": "Redox-Triggered Regioselective Remodeling of a Macrocycle Into a Photocatalytically Active Heterocycles-Based Radical Dication",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-28",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.5688962",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.3593858",
+      "title": "Tuning Electronic Effects in Inverse CeO2/Ni3Zn Catalysts for Efficient Low-Temperature Dry Reforming of Methane",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-28",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.3593858",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.2034927",
+      "title": "Self-Limiting Interfacial Chemistry Balances Anion Decomposition and Parasitic Reactions Enabling Ultrathin Inorganic-Rich SEI for High-Rate Hard Carbon Anodes",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-28",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.2034927",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
       "doi": "10.1021/acs.jcim.6c02805",
       "title": "Cooperative Regulation of Membrane Domain Registration by Lipid Headgroup Properties and Cholesterol Dynamics",
       "journal": "Journal of Chemical Information and Modeling",
@@ -178,6 +226,30 @@
       "published_date": "2026-12-27",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/acs.jcim.6c02805",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.9724953",
+      "title": "Ultrahigh Proton Conduction in Highly Defective Homo-Nickel Prussian Blue Analogs",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-27",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.9724953",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.6230443",
+      "title": "Topology-Gated CRISPR-Cas12a for Real-Time Topoisomerase Activity Monitoring",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-27",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.6230443",
       "sources": [
         "publisher"
       ]
@@ -566411,6 +566483,12 @@
     }
   ],
   "new_dois": [
-    "10.1021/acs.jcim.6c02805"
+    "10.1002/anie.7231787",
+    "10.1002/anie.5688962",
+    "10.1002/anie.3593858",
+    "10.1002/anie.2034927",
+    "10.1021/acs.jcim.6c02805",
+    "10.1002/anie.9724953",
+    "10.1002/anie.6230443"
   ]
 }
