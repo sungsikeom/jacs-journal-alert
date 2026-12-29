@@ -1,9 +1,29 @@
 {
   "source": "RSC Chemical Science latest articles and issue inventory",
-  "collected_at": "2026-12-28T20:07:12.528Z",
+  "collected_at": "2026-12-29T20:10:57.147Z",
   "scope_start": "2026-01-01",
-  "article_count": 2211,
+  "article_count": 2213,
   "articles": [
+    {
+      "doi": "10.1039/d6sc05115d",
+      "title": "Biomolecular condensates impose diffusion limitations on protein phosphorylation",
+      "published_date": "2026-12-29",
+      "online_published_date": "2026-12-29",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc05115d",
+      "first_collected_at": "2026-12-29T20:10:57.147Z"
+    },
+    {
+      "doi": "10.1039/d6sc08366h",
+      "title": "Complementary Molecular Representations for Charge-Diverse Quantum-Property Prediction and Physically Informed Molecular Design",
+      "published_date": "2026-12-29",
+      "online_published_date": "2026-12-29",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc08366h",
+      "first_collected_at": "2026-12-29T20:10:57.147Z"
+    },
     {
       "doi": "10.1039/d6sc06812j",
       "title": "Are metal-organic frameworks (MOFs) environmentally biodegradable?",
@@ -17045,21 +17065,21 @@
     }
   ],
   "last_issue_audit": {
-    "merged_at": "2026-12-28T20:07:12.528Z",
-    "report": "rsc-issue-audit-1798488387282.json",
-    "boundary": "2026-12-27",
+    "merged_at": "2026-12-29T20:10:57.147Z",
+    "report": "rsc-issue-audit-1798575007956.json",
+    "boundary": "2026-12-28",
     "online_date_coverage_certified": false,
     "full_year_coverage_certified": false,
-    "before": 2208,
-    "candidates": 3,
+    "before": 2211,
+    "candidates": 2,
     "detail_exact": 0,
-    "new_online": 3,
+    "new_online": 2,
     "new_issue": 0,
     "updated_online": 0,
     "updated_issue": 0,
     "unchanged": 0,
     "outside_scope": 0,
     "undated": 0,
-    "after": 2211
+    "after": 2213
   }
 }
