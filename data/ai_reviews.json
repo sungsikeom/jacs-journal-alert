@@ -140210,21 +140210,213 @@
       "publication_status": "verified_published",
       "published_at": "2026-12-28T20:43:25.269Z",
       "verified_at": "2026-12-29T05:43:25+09:00"
+    },
+    "10.1002/anie.3046108": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.3046108",
+      "source_kind": "crossref",
+      "abstract_sha256": "8b1b758ee2d51606fcb9a380228862439b74747b4d56eda29faead80150f09d6",
+      "reviewed_at": "2026-12-29T20:03:39+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.4342943": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4342943",
+      "source_kind": "crossref",
+      "abstract_sha256": "15cbe92be4c314ba8d9839c8671b165d02278c646271249ab3772495c16b6c28",
+      "reviewed_at": "2026-12-29T20:03:39+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.5145111": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.5145111",
+      "source_kind": "crossref",
+      "abstract_sha256": "7c47612c1aa37af5bfb62952d22a65c9dca96cc3a1e6bb3dd91f14ae1f4b5608",
+      "reviewed_at": "2026-12-29T20:03:40+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.6805525": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.6805525",
+      "source_kind": "crossref",
+      "abstract_sha256": "4941d0d6954fdce3b81adb36d766f576ec7e9b9236c2f88780b4d891171095b4",
+      "reviewed_at": "2026-12-29T20:03:40+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.9388943": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "DFT / Quantum Chemistry"
+      ],
+      "evidence": {
+        "DFT / Quantum Chemistry": "First‐principles calculations reveal that thiol grafting passivates sulfur vacancies while modulating interfacial water adsorption"
+      },
+      "review": {
+        "요약 및 설명": "액상 박리로 얻은 철·인·황 나노시트의 결함에 분자를 공유결합으로 붙여 습도 감지 특성을 조절한 연구입니다. 액상 박리는 액체 속에서 층상 물질을 얇은 시트로 분리하는 방법입니다.",
+        "문제, 그게 왜 문제인지": "액상 박리 과정에서 생기는 결함은 소자 성능을 저하시킬 수 있습니다. 박리된 나노시트의 결함과 표면 분자를 제어하는 방법은 충분히 탐구되지 않아, 원하는 수분 반응성을 설계하는 데 한계가 있었습니다.",
+        "해결방안": "황 원자가 빠진 자리인 황 공공을 반응 지점으로 활용하여, 친수성 또는 소수성을 부여하는 다이싸이올 분자를 결합했습니다. 원자·전자 구조를 기본 물리 법칙으로 계산하는 제일원리 계산으로 결함의 반응성 억제와 계면 물 흡착 변화를 분석했습니다.",
+        "결과": "친수성 HEG를 결합한 필름은 뚜렷하고 재현성 있는 습도 응답을 보였으며, 정규화된 응답·회복 시간은 각각 0.01 및 0.03 s %RH − 1로 보고되었습니다. 소수성 HEX를 결합한 필름은 습도 민감도가 낮아졌고, 계산에서는 싸이올 결합이 황 공공을 안정화하면서 물 흡착을 조절하는 것으로 나타났습니다.",
+        "결과에 대한 해석": "결함을 분자 결합의 발판으로 활용하면 표면의 물 친화성과 습도 감지 특성을 조절할 수 있음을 보여줍니다. 다만 공급된 초록에는 장기 안정성이나 다른 물질에 대한 적용 검증 결과가 제시되지 않아, 활용 범위는 초록만으로 판단하기 어렵습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1002/anie.9388943",
+      "source_kind": "crossref",
+      "abstract_sha256": "98a354754494ebbf8567e4b561388548c369fa35de538dbf5dbf1e72ce8188fb",
+      "reviewed_at": "2026-12-29T20:04:30+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "88afc066-d2df-55bd-bd5a-8d315e9d82da",
+      "comment_sha256": "5fd194f702441617406e7f43560ec2cb69e876004fb89c5c57370f598480a44b",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-29T11:04:35.567Z",
+      "verified_at": "2026-12-29T20:04:32+09:00"
+    },
+    "10.1002/adma.76292": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.openalex.org/works/https://doi.org/10.1002/adma.76292",
+      "source_kind": "openalex",
+      "abstract_sha256": "07a6f2a87a93d640b4505dde6e0db64665b4608885e3c26c9844b161450f2098",
+      "reviewed_at": "2026-12-29T20:04:30+09:00",
+      "generated_by": "journal-pulse-ai-v2"
     }
   },
   "last_run": {
-    "at": "2026-12-29T06:30:08+09:00",
-    "checked": 0,
-    "abstract_successes": 0,
-    "interesting": [],
-    "not_interesting": 0,
-    "reviews": 0,
-    "verified_published": 0,
+    "at": "2026-12-29T20:03:05+09:00",
+    "checked": 25,
+    "abstract_successes": 6,
+    "interesting": [
+      {
+        "doi": "10.1002/anie.9388943",
+        "title": "Defect-Engineered Covalent Functionalization of Liquid-Phase-Exfoliated FePS3 for Molecularly Programmable Humidity Sensing"
+      }
+    ],
+    "not_interesting": 5,
+    "reviews": 1,
+    "verified_published": 1,
     "verified_recovered": 0,
     "skipped_comments": 0,
-    "failed": [],
-    "per_journal": {},
-    "pending": 487
+    "failed": [
+      {
+        "doi": "10.1002/anie.7133421",
+        "reason": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1002/anie.8119849",
+        "reason": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1002/anie.8259710",
+        "reason": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1002/anie.8581177",
+        "reason": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1002/adma.76251",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1002/adma.76266",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: HTTP 429; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06812j",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc07203h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc07481b",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc05928g",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06689e",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06777h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07988a",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc08440k",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo5076",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo9981",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep0985",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep1973",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+      },
+      {
+        "doi": "10.1126/science.aep1974",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+      }
+    ],
+    "per_journal": {
+      "Angew. Chem. Int. Ed.": {
+        "checked": 9,
+        "abstract_success": 5,
+        "failed": 4,
+        "not_interesting": 4,
+        "interesting": 1,
+        "verified_published": 1
+      },
+      "Advanced Materials": {
+        "checked": 3,
+        "failed": 2,
+        "abstract_success": 1,
+        "not_interesting": 1
+      },
+      "Chem. Sci.": {
+        "checked": 8,
+        "failed": 8
+      },
+      "Science": {
+        "checked": 5,
+        "failed": 5
+      }
+    },
+    "pending": 490
   },
   "legacy_comment_ids": [
     "0002647f-c2ab-58ea-9021-a90a42808a17",
