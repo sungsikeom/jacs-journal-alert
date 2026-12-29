@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-29T20:05:54+09:00",
+  "checked_at": "2026-12-30T05:12:33+09:00",
   "journal_count": 39,
-  "new_count": 58,
-  "total_count": 45756,
+  "new_count": 32,
+  "total_count": 45786,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2026-12-29",
+  "scope_end": "2026-12-30",
   "source_mode": "publisher-with-expansion",
   "journal_groups": {
     "ACM Computing Surveys": {
@@ -171,6 +171,314 @@
   },
   "articles": [
     {
+      "doi": "10.1039/d6sc08366h",
+      "title": "Complementary Molecular Representations for Charge-Diverse Quantum-Property Prediction and Physically Informed Molecular Design",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc08366h",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-29",
+      "issue_date": null,
+      "first_collected_at": "2026-12-29T20:10:57.147Z"
+    },
+    {
+      "doi": "10.1039/d6sc05115d",
+      "title": "Biomolecular condensates impose diffusion limitations on protein phosphorylation",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1039/d6sc05115d",
+      "sources": [
+        "publisher"
+      ],
+      "date_source": "rsc-online",
+      "online_published_date": "2026-12-29",
+      "issue_date": null,
+      "first_collected_at": "2026-12-29T20:10:57.147Z"
+    },
+    {
+      "doi": "10.1021/jacs.6c24554",
+      "title": "A Distinct Dehydratase Domain Underlies 4-Amino-2,4-pentadienoate Warhead Biosynthesis",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c24554",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c23606",
+      "title": "Unlocking Polyamide Chemical Space via Palladium-Catalyzed anti-Markovnikov Hydroaminocarbonylative Polymerization",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c23606",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c22597",
+      "title": "Spin-State-Engineered Hofmann MOFs for Efficient, Stable, and Fenton-Inert H2O2 Electrosynthesis in Acidic Media",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c22597",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c21957",
+      "title": "Discovery of a Mechanistic Regime Governed by Oxide–Metal Interfacial Density",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c21957",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c21877",
+      "title": "Machine-Learning-Guided Design of Host–Guest Nanotherapeutics for Ultrasound-Programmable Drug Delivery in Pain Management",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c21877",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c21425",
+      "title": "Atomically Dispersed Single-Site Bifunctional Covalent Organic Framework Separators for High-Performance Copper-Free Magnesium–Sulfur Batteries",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c21425",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c21395",
+      "title": "Divergent Electrochemical Contiguous C–H Multifunctionalization of Pyrrolidines",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c21395",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20979",
+      "title": "Mechanistic Investigation of a Cu-Catalyzed Cross-Coupling of Alcohols with Diaryliodonium Salts: Correlating Electronic Effects with Ligand Field Inversion",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20979",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20659",
+      "title": "Proximal Ru Ensembles on Electron-Buffered Metal Oxides Enable Ammonia Decomposition beyond the B5-Site Paradigm",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20659",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20512",
+      "title": "Electrocatalytic Hydrodeoxygenation of Benzylic Aldehydes Enabled by Pd@CNT-Stabilized Pickering Emulsions",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20512",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20173",
+      "title": "Active Hydrogen Tuning via Arginine Functionalization Enables Wide-Potential CO2-to-C2+ Reduction in Acidic Electrolyte",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20173",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c19964",
+      "title": "Electronic Structure of Cobalamins Defined by High-Energy-Resolution Fluorescence-Detected X-ray Absorption Spectroscopy: Insights into Photochemical Axial Bond Cleavage in the CarH Photoreceptor",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c19964",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c19566",
+      "title": "The Dynamic Fate of Oxygen in Polycrystalline Copper during Electrochemical Reduction",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c19566",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c19035",
+      "title": "Nitrate Microdroplet Air–Water Interfaces Accelerate Photochemical Aging of Polyethylene Microplastics and Increase Cytotoxicity",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c19035",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c18057",
+      "title": "Sensitivity of Valence-to-Core Resonant Inelastic X-ray Scattering to 6d Electron Occupation Reveals Valence Delocalization in Trithorium Clusters",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c18057",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c15799",
+      "title": "A Bacterial Natural Product Reshapes Phyllosphere Microbiome Composition by Blocking Carotenoid Biosynthesis",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c15799",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c15056",
+      "title": "Reversible trans-S-Nitrosylation Enabled by Designed Cu Proteins",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c15056",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03642",
+      "title": "Mg2+ Couples Polyanionic Ligand Recognition to Conformational Switching in a Transcriptional ppGpp Riboswitch",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03642",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03553",
+      "title": "Two Critical Droplet Tilt Angles",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03553",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03314",
+      "title": "Direct Z-Scheme α-MX@Pt/WS2@Pt (M = Ge or Sn; X = S or Se) Heterojunctions with Spatially Separated Dual Pt Single-Atom Sites for Highly Efficient Photocatalytic Overall Water Splitting",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03314",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03086",
+      "title": "Molecular Simulation of Doravirine Resistance in HIV-1 Reverse Transcriptase",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c03086",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03050",
+      "title": "AnewDPSA: Solvent-Conditioned Ensemble Representations for Regime-Aware Cyclic Peptide Permeability Prediction",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c03050",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02905",
+      "title": "Evolutionary Exploration of Drug-like Chemical Space Utilizing Generative AI and Virtual Screening",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-29",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c02905",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
       "doi": "10.1002/anie.8581177",
       "title": "Light-Unlocked Coupling of Two Suppressed Nonequilibrium Self-Assembly Cycles via Transient Heteroradical Interactions",
       "journal": "Angewandte Chemie International Edition",
@@ -217,6 +525,18 @@
       "sources": [
         "publisher"
       ]
+    },
+    {
+      "doi": "10.1103/6rzr-tv7w",
+      "title": "Boson sampling: From theory to postclassical computation",
+      "journal": "Reviews of Modern Physics",
+      "journal_short": "Reviews of Modern Physics",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1103/6rzr-tv7w",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Review"
     },
     {
       "doi": "10.1039/d6sc07481b",
@@ -394,6 +714,18 @@
       "published_date": "2026-12-28",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/jacs.6c17847",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c17280",
+      "title": "Photocatalytic De Mayo Reaction and Beyond: Elusive Cyclobutanols Enable Readout of Excited State Assembly",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-28",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c17280",
       "sources": [
         "acs"
       ]
@@ -603,6 +935,17 @@
       ]
     },
     {
+      "doi": "10.1021/acs.chemrev.6c00506",
+      "title": "Untethered Sustained\nSoft Robots: From Stimuli-Responsive\nPolymers to Systems",
+      "journal": "Chemical Reviews",
+      "journal_short": "Chemical Reviews",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1021/acs.chemrev.6c00506",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/anie.9388943",
       "title": "Defect-Engineered Covalent Functionalization of Liquid-Phase-Exfoliated FePS3 for Molecularly Programmable Humidity Sensing",
       "journal": "Angewandte Chemie International Edition",
@@ -708,6 +1051,17 @@
       "url": "https://doi.org/10.1002/anie.2034927",
       "sources": [
         "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76305",
+      "title": "Ink‐State Coordination Regulates Film Formation for High‐Efficiency Inverted Perovskite Solar Cells",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1002/adma.76305",
+      "sources": [
+        "publisher-expansion"
       ]
     },
     {
@@ -2015,6 +2369,30 @@
       "online_published_date": "2026-12-24",
       "issue_date": null,
       "first_collected_at": "2026-12-24T20:11:44.610Z"
+    },
+    {
+      "doi": "10.1038/s41565-026-02353-4",
+      "title": "Geometric design of DNA nanostructures with non-planar curved helices",
+      "journal": "Nature Nanotechnology",
+      "journal_short": "Nature Nanotechnology",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1038/s41565-026-02353-4",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
+    },
+    {
+      "doi": "10.1038/s41565-026-02351-6",
+      "title": "Local vehicular transport in sliding-lock polymer electrolytes enables high-energy lithium metal batteries",
+      "journal": "Nature Nanotechnology",
+      "journal_short": "Nature Nanotechnology",
+      "published_date": "2026-12-24",
+      "url": "https://doi.org/10.1038/s41565-026-02351-6",
+      "sources": [
+        "publisher-expansion"
+      ],
+      "article_type": "Article"
     },
     {
       "doi": "10.1021/jacs.6c23892",
@@ -153870,18 +154248,6 @@
       "published_date": "2026-08-26",
       "indexed_at": "2026-08-26T15:26:33Z",
       "url": "https://doi.org/10.1038/s41563-026-02743-y",
-      "sources": [
-        "crossref-expansion"
-      ]
-    },
-    {
-      "doi": "10.1103/6rzr-tv7w",
-      "title": "Boson-sampling: From theory to postclassical computation",
-      "journal": "Reviews of Modern Physics",
-      "journal_short": "Reviews of Modern Physics",
-      "published_date": "2026-08-26",
-      "indexed_at": "2026-08-26T13:21:07Z",
-      "url": "https://doi.org/10.1103/6rzr-tv7w",
       "sources": [
         "crossref-expansion"
       ]
@@ -567129,63 +567495,37 @@
     }
   ],
   "new_dois": [
+    "10.1039/d6sc08366h",
+    "10.1039/d6sc05115d",
+    "10.1021/jacs.6c24554",
+    "10.1021/jacs.6c23606",
+    "10.1021/jacs.6c22597",
+    "10.1021/jacs.6c21957",
+    "10.1021/jacs.6c21877",
+    "10.1021/jacs.6c21425",
+    "10.1021/jacs.6c21395",
+    "10.1021/jacs.6c20979",
+    "10.1021/jacs.6c20659",
+    "10.1021/jacs.6c20512",
+    "10.1021/jacs.6c20173",
+    "10.1021/jacs.6c19964",
+    "10.1021/jacs.6c19566",
+    "10.1021/jacs.6c19035",
+    "10.1021/jacs.6c18057",
+    "10.1021/jacs.6c15799",
+    "10.1021/jacs.6c15056",
+    "10.1021/acs.jpclett.6c03642",
+    "10.1021/acs.jpclett.6c03553",
+    "10.1021/acs.jpclett.6c03314",
+    "10.1021/acs.jcim.6c03086",
+    "10.1021/acs.jcim.6c03050",
+    "10.1021/acs.jcim.6c02905",
     "10.1002/anie.8581177",
     "10.1002/anie.8259710",
     "10.1002/anie.8119849",
     "10.1002/anie.7133421",
     "10.1039/d6sc07481b",
     "10.1039/d6sc07203h",
-    "10.1039/d6sc06812j",
-    "10.1021/jacs.6c23453",
-    "10.1021/jacs.6c21367",
-    "10.1021/jacs.6c20953",
-    "10.1021/jacs.6c20881",
-    "10.1021/jacs.6c20141",
-    "10.1021/jacs.6c19893",
-    "10.1021/jacs.6c19556",
-    "10.1021/jacs.6c19542",
-    "10.1021/jacs.6c18979",
-    "10.1021/jacs.6c18852",
-    "10.1021/jacs.6c17847",
-    "10.1021/jacs.6c16185",
-    "10.1021/jacs.6c16030",
-    "10.1021/jacs.6c12742",
-    "10.1021/jacs.6c07531",
-    "10.1021/acs.jpclett.6c03795",
-    "10.1021/acs.jpclett.6c03679",
-    "10.1021/acs.jpclett.6c03317",
-    "10.1021/acs.jpclett.6c03193",
-    "10.1021/acs.jctc.6c02042",
-    "10.1021/acs.jcim.6c03857",
-    "10.1021/acs.jcim.6c03759",
-    "10.1021/acs.jcim.6c03600",
-    "10.1021/acs.jcim.6c03439",
-    "10.1021/acs.jcim.6c03354",
-    "10.1021/acs.jcim.6c03281",
-    "10.1021/acs.jcim.6c03280",
-    "10.1021/acs.jcim.6c03227",
-    "10.1002/anie.9388943",
-    "10.1002/anie.7231787",
-    "10.1002/anie.6805525",
-    "10.1002/anie.5688962",
-    "10.1002/anie.5145111",
-    "10.1002/anie.4342943",
-    "10.1002/anie.3593858",
-    "10.1002/anie.3046108",
-    "10.1002/anie.2034927",
-    "10.1002/adma.76292",
-    "10.1002/adma.76274",
-    "10.1002/adma.76272",
-    "10.1002/adma.76268",
-    "10.1002/adma.76266",
-    "10.1002/adma.76264",
-    "10.1002/adma.76262",
-    "10.1002/adma.76261",
-    "10.1002/adma.76258",
-    "10.1002/adma.76256",
-    "10.1002/adma.76251",
-    "10.1002/adma.76237",
-    "10.1002/adma.76213",
-    "10.1002/adma.76124"
+    "10.1039/d6sc06812j"
   ]
 }
