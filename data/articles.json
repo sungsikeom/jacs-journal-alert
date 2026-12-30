@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-30T10:25:18+09:00",
+  "checked_at": "2026-12-30T20:01:27+09:00",
   "journal_count": 39,
-  "new_count": 32,
-  "total_count": 45784,
+  "new_count": 34,
+  "total_count": 45788,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
@@ -170,6 +170,30 @@
     }
   },
   "articles": [
+    {
+      "doi": "10.1002/anie.4888075",
+      "title": "CD38 Receptor Stoichiometry and Density Control Complement Activation by Therapeutic Antibodies",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-30",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.4888075",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.2056224",
+      "title": "9, 10-Phenanthrenequinone-Electron Rich Alkenes Photoclick Reactions: From Design to Applications",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_short": "Angew. Chem. Int. Ed.",
+      "published_date": "2026-12-30",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1002/anie.2056224",
+      "sources": [
+        "publisher"
+      ]
+    },
     {
       "doi": "10.1039/d6sc08366h",
       "title": "Complementary Molecular Representations for Charge-Diverse Quantum-Property Prediction and Physically Informed Molecular Design",
@@ -23747,6 +23771,19 @@
       "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
+      "doi": "10.1039/d6sc90237e",
+      "title": "Front cover",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-12-09T16:06:34Z",
+      "url": "https://doi.org/10.1039/d6sc90237e",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
+    },
+    {
       "doi": "10.1039/d5sc09264g",
       "title": "Ligand assisted Co( ii ) catalyzed direct C–H alkylation of aryl ketones with diverse alkyl halides",
       "journal": "Chemical Science",
@@ -44520,6 +44557,19 @@
       "sources": [
         "crossref-expansion"
       ]
+    },
+    {
+      "doi": "10.1039/d6sc90222g",
+      "title": "Contents list",
+      "journal": "Chemical Science",
+      "journal_short": "Chem. Sci.",
+      "published_date": "2026-01-01",
+      "indexed_at": "2026-11-24T15:10:39Z",
+      "url": "https://doi.org/10.1039/d6sc90222g",
+      "sources": [
+        "crossref-fallback"
+      ],
+      "date_note": "Crossref 등록 연도(정확한 날짜 미등록)"
     },
     {
       "doi": "10.1002/adma.75812",
@@ -567469,6 +567519,8 @@
     }
   ],
   "new_dois": [
+    "10.1002/anie.4888075",
+    "10.1002/anie.2056224",
     "10.1039/d6sc08366h",
     "10.1039/d6sc05115d",
     "10.1021/jacs.6c24554",
