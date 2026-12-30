@@ -4786,6 +4786,7 @@
     "10.1002/anie.2052091",
     "10.1002/anie.2052342",
     "10.1002/anie.2053453",
+    "10.1002/anie.2056224",
     "10.1002/anie.2059566",
     "10.1002/anie.2059821",
     "10.1002/anie.2060850",
@@ -5998,6 +5999,7 @@
     "10.1002/anie.4883627",
     "10.1002/anie.4885694",
     "10.1002/anie.4887237",
+    "10.1002/anie.4888075",
     "10.1002/anie.4889049",
     "10.1002/anie.4892726",
     "10.1002/anie.4892943",
@@ -61389,12 +61391,12 @@
       ]
     },
     "10.1039/d6sc06689e": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-29T20:04:49+09:00",
-      "next_retry_at": "2026-12-30T12:04:49+09:00",
+      "last_attempt_at": "2026-12-30T20:04:52+09:00",
+      "next_retry_at": "2026-12-31T12:04:52+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61427,12 +61429,12 @@
       ]
     },
     "10.1126/science.aep1974": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold",
-      "last_attempt_at": "2026-12-29T20:05:26+09:00",
-      "next_retry_at": "2026-12-30T12:05:26+09:00",
+      "last_attempt_at": "2026-12-30T20:05:24+09:00",
+      "next_retry_at": "2026-12-31T12:05:24+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61465,12 +61467,12 @@
       ]
     },
     "10.1126/science.aep1973": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold",
-      "last_attempt_at": "2026-12-29T20:05:21+09:00",
-      "next_retry_at": "2026-12-30T12:05:21+09:00",
+      "last_attempt_at": "2026-12-30T20:05:20+09:00",
+      "next_retry_at": "2026-12-31T12:05:20+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61503,12 +61505,12 @@
       ]
     },
     "10.1039/d6sc08440k": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-29T20:05:04+09:00",
-      "next_retry_at": "2026-12-30T12:05:04+09:00",
+      "last_attempt_at": "2026-12-30T20:05:02+09:00",
+      "next_retry_at": "2026-12-31T12:05:02+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61541,12 +61543,12 @@
       ]
     },
     "10.1126/science.aeo9981": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-29T20:05:13+09:00",
-      "next_retry_at": "2026-12-30T12:05:13+09:00",
+      "last_attempt_at": "2026-12-30T20:05:11+09:00",
+      "next_retry_at": "2026-12-31T12:05:11+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61579,12 +61581,12 @@
       ]
     },
     "10.1126/science.aeo5076": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-29T20:05:08+09:00",
-      "next_retry_at": "2026-12-30T12:05:08+09:00",
+      "last_attempt_at": "2026-12-30T20:05:07+09:00",
+      "next_retry_at": "2026-12-31T12:05:07+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61617,12 +61619,12 @@
       ]
     },
     "10.1039/d6sc06777h": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-29T20:04:54+09:00",
-      "next_retry_at": "2026-12-30T12:04:54+09:00",
+      "last_attempt_at": "2026-12-30T20:04:55+09:00",
+      "next_retry_at": "2026-12-31T12:04:55+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61655,12 +61657,12 @@
       ]
     },
     "10.1126/science.aep0985": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-29T20:05:17+09:00",
-      "next_retry_at": "2026-12-30T12:05:17+09:00",
+      "last_attempt_at": "2026-12-30T20:05:16+09:00",
+      "next_retry_at": "2026-12-31T12:05:16+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61693,12 +61695,12 @@
       ]
     },
     "10.1039/d6sc07988a": {
-      "attempts": 7,
+      "attempts": 8,
       "stage": "pending",
       "first_seen": "2026-12-25T05:13:29+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-29T20:04:58+09:00",
-      "next_retry_at": "2026-12-30T12:04:58+09:00",
+      "last_attempt_at": "2026-12-30T20:04:59+09:00",
+      "next_retry_at": "2026-12-31T12:04:59+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61731,12 +61733,12 @@
       ]
     },
     "10.1039/d6sc05928g": {
-      "attempts": 6,
+      "attempts": 7,
       "stage": "pending",
       "first_seen": "2026-12-26T05:09:36+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-29T20:04:45+09:00",
-      "next_retry_at": "2026-12-30T12:04:45+09:00",
+      "last_attempt_at": "2026-12-30T20:04:47+09:00",
+      "next_retry_at": "2026-12-31T12:04:47+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61769,12 +61771,12 @@
       ]
     },
     "10.1039/d6sc06812j": {
-      "attempts": 3,
+      "attempts": 4,
       "stage": "pending",
       "first_seen": "2026-12-29T05:09:13+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:35:06+09:00",
-      "next_retry_at": "2026-12-30T13:35:06+09:00",
+      "last_attempt_at": "2026-12-30T20:04:34+09:00",
+      "next_retry_at": "2026-12-31T12:04:34+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61807,12 +61809,12 @@
       ]
     },
     "10.1002/adma.76266": {
-      "attempts": 3,
+      "attempts": 4,
       "stage": "pending",
       "first_seen": "2026-12-29T05:09:13+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-30T05:35:03+09:00",
-      "next_retry_at": "2026-12-30T13:35:03+09:00",
+      "last_attempt_at": "2026-12-30T20:04:30+09:00",
+      "next_retry_at": "2026-12-31T12:04:30+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61845,12 +61847,12 @@
       ]
     },
     "10.1002/adma.76251": {
-      "attempts": 3,
+      "attempts": 4,
       "stage": "pending",
       "first_seen": "2026-12-29T05:09:13+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content",
-      "last_attempt_at": "2026-12-30T05:34:43+09:00",
-      "next_retry_at": "2026-12-30T13:34:43+09:00",
+      "last_attempt_at": "2026-12-30T20:04:15+09:00",
+      "next_retry_at": "2026-12-31T12:04:15+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61883,12 +61885,12 @@
       ]
     },
     "10.1039/d6sc07481b": {
-      "attempts": 3,
+      "attempts": 4,
       "stage": "pending",
       "first_seen": "2026-12-29T05:09:13+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:35:14+09:00",
-      "next_retry_at": "2026-12-30T13:35:14+09:00",
+      "last_attempt_at": "2026-12-30T20:04:43+09:00",
+      "next_retry_at": "2026-12-31T12:04:43+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61921,12 +61923,12 @@
       ]
     },
     "10.1039/d6sc07203h": {
-      "attempts": 3,
+      "attempts": 4,
       "stage": "pending",
       "first_seen": "2026-12-29T05:09:13+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:35:10+09:00",
-      "next_retry_at": "2026-12-30T13:35:10+09:00",
+      "last_attempt_at": "2026-12-30T20:04:38+09:00",
+      "next_retry_at": "2026-12-31T12:04:38+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61959,12 +61961,12 @@
       ]
     },
     "10.1039/d6sc05115d": {
-      "attempts": 1,
+      "attempts": 2,
       "stage": "pending",
       "first_seen": "2026-12-30T05:13:43+09:00",
-      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:34:30+09:00",
-      "next_retry_at": "2026-12-30T07:34:30+09:00",
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
+      "last_attempt_at": "2026-12-30T20:04:11+09:00",
+      "next_retry_at": "2026-12-31T00:04:11+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -61988,7 +61990,7 @@
         },
         {
           "source": "openalex",
-          "reason": "HTTP 404"
+          "reason": "abstract missing, truncated or challenge content"
         },
         {
           "source": "semantic-scholar",
@@ -61997,12 +61999,12 @@
       ]
     },
     "10.1038/s41565-026-02353-4": {
-      "attempts": 1,
+      "attempts": 2,
       "stage": "pending",
       "first_seen": "2026-12-30T05:13:43+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:13:56+09:00",
-      "next_retry_at": "2026-12-30T07:13:56+09:00",
+      "last_attempt_at": "2026-12-30T20:03:24+09:00",
+      "next_retry_at": "2026-12-31T00:03:24+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -62031,80 +62033,12 @@
       ]
     },
     "10.1038/s41565-026-02351-6": {
-      "attempts": 1,
+      "attempts": 2,
       "stage": "pending",
       "first_seen": "2026-12-30T05:13:43+09:00",
       "last_error": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:13:51+09:00",
-      "next_retry_at": "2026-12-30T07:13:51+09:00",
-      "source_attempts": [
-        {
-          "source": "publisher",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "crossref",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "europe-pmc",
-          "reason": "no DOI/title matched complete Europe PMC abstract"
-        },
-        {
-          "source": "pubmed",
-          "reason": "DOI not indexed in PubMed"
-        },
-        {
-          "source": "openalex",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "semantic-scholar",
-          "reason": "HTTP 404"
-        }
-      ]
-    },
-    "10.1021/acs.jcim.6c03050": {
-      "attempts": 1,
-      "stage": "pending",
-      "first_seen": "2026-12-30T05:13:43+09:00",
-      "last_error": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:30:45+09:00",
-      "next_retry_at": "2026-12-30T07:30:45+09:00",
-      "source_attempts": [
-        {
-          "source": "publisher",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "crossref",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "europe-pmc",
-          "reason": "no DOI/title matched complete Europe PMC abstract"
-        },
-        {
-          "source": "pubmed",
-          "reason": "DOI not indexed in PubMed"
-        },
-        {
-          "source": "openalex",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "semantic-scholar",
-          "reason": "HTTP 404"
-        }
-      ]
-    },
-    "10.1021/jacs.6c15799": {
-      "attempts": 1,
-      "stage": "pending",
-      "first_seen": "2026-12-30T05:13:43+09:00",
-      "last_error": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:31:30+09:00",
-      "next_retry_at": "2026-12-30T07:31:30+09:00",
+      "last_attempt_at": "2026-12-30T20:03:20+09:00",
+      "next_retry_at": "2026-12-31T00:03:20+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -62133,12 +62067,12 @@
       ]
     },
     "10.1039/d6sc08366h": {
-      "attempts": 1,
+      "attempts": 2,
       "stage": "pending",
       "first_seen": "2026-12-30T05:13:43+09:00",
-      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:34:35+09:00",
-      "next_retry_at": "2026-12-30T07:34:35+09:00",
+      "last_error": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404",
+      "last_attempt_at": "2026-12-30T20:04:12+09:00",
+      "next_retry_at": "2026-12-31T00:04:12+09:00",
       "source_attempts": [
         {
           "source": "publisher",
@@ -62162,109 +62096,7 @@
         },
         {
           "source": "openalex",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "semantic-scholar",
-          "reason": "HTTP 404"
-        }
-      ]
-    },
-    "10.1021/jacs.6c20173": {
-      "attempts": 1,
-      "stage": "pending",
-      "first_seen": "2026-12-30T05:13:43+09:00",
-      "last_error": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:33:09+09:00",
-      "next_retry_at": "2026-12-30T07:33:09+09:00",
-      "source_attempts": [
-        {
-          "source": "publisher",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "crossref",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "europe-pmc",
-          "reason": "no DOI/title matched complete Europe PMC abstract"
-        },
-        {
-          "source": "pubmed",
-          "reason": "DOI not indexed in PubMed"
-        },
-        {
-          "source": "openalex",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "semantic-scholar",
-          "reason": "HTTP 404"
-        }
-      ]
-    },
-    "10.1021/jacs.6c21395": {
-      "attempts": 1,
-      "stage": "pending",
-      "first_seen": "2026-12-30T05:13:43+09:00",
-      "last_error": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:33:16+09:00",
-      "next_retry_at": "2026-12-30T07:33:16+09:00",
-      "source_attempts": [
-        {
-          "source": "publisher",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "crossref",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "europe-pmc",
-          "reason": "no DOI/title matched complete Europe PMC abstract"
-        },
-        {
-          "source": "pubmed",
-          "reason": "DOI not indexed in PubMed"
-        },
-        {
-          "source": "openalex",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "semantic-scholar",
-          "reason": "HTTP 404"
-        }
-      ]
-    },
-    "10.1021/acs.jcim.6c02905": {
-      "attempts": 1,
-      "stage": "pending",
-      "first_seen": "2026-12-30T05:13:43+09:00",
-      "last_error": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404",
-      "last_attempt_at": "2026-12-30T05:30:44+09:00",
-      "next_retry_at": "2026-12-30T07:30:44+09:00",
-      "source_attempts": [
-        {
-          "source": "publisher",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "crossref",
-          "reason": "HTTP 404"
-        },
-        {
-          "source": "europe-pmc",
-          "reason": "no DOI/title matched complete Europe PMC abstract"
-        },
-        {
-          "source": "pubmed",
-          "reason": "DOI not indexed in PubMed"
-        },
-        {
-          "source": "openalex",
-          "reason": "HTTP 404"
+          "reason": "abstract missing, truncated or challenge content"
         },
         {
           "source": "semantic-scholar",
@@ -156270,6 +156102,57 @@
       "status": "classified_not_eligible",
       "at": "2026-12-30T05:34:58+09:00",
       "journal": "Angew. Chem. Int. Ed.",
+      "processing_reason": "new_or_retry",
+      "interesting": false
+    },
+    "10.1002/anie.2056224": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-30T20:03:58+09:00",
+      "journal": "Angew. Chem. Int. Ed.",
+      "processing_reason": "new_or_retry",
+      "interesting": false
+    },
+    "10.1002/anie.4888075": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-30T20:03:59+09:00",
+      "journal": "Angew. Chem. Int. Ed.",
+      "processing_reason": "new_or_retry",
+      "interesting": false
+    },
+    "10.1021/acs.jcim.6c02905": {
+      "status": "verified_published",
+      "at": "2026-12-30T20:04:02+09:00",
+      "journal": "JCIM",
+      "processing_reason": "new_or_retry",
+      "comment_id": "adff0395-9fe3-5415-bb10-5c936f31d76d",
+      "comment_sha256": "f6494f969cf0523a05bfe1a2603a07309a0a060dc62123859448ce2c48f23998"
+    },
+    "10.1021/acs.jcim.6c03050": {
+      "status": "verified_published",
+      "at": "2026-12-30T20:04:05+09:00",
+      "journal": "JCIM",
+      "processing_reason": "new_or_retry",
+      "comment_id": "1daee4b7-e5f7-53cc-85cf-684f07c92b19",
+      "comment_sha256": "e632f3133f4dd789e19e81939ef55a3b4f901d93b62821efc71f5f8f7c89ba5c"
+    },
+    "10.1021/jacs.6c15799": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-30T20:04:05+09:00",
+      "journal": "JACS",
+      "processing_reason": "new_or_retry",
+      "interesting": false
+    },
+    "10.1021/jacs.6c20173": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-30T20:04:25+09:00",
+      "journal": "JACS",
+      "processing_reason": "new_or_retry",
+      "interesting": false
+    },
+    "10.1021/jacs.6c21395": {
+      "status": "classified_not_eligible",
+      "at": "2026-12-30T20:04:26+09:00",
+      "journal": "JACS",
       "processing_reason": "new_or_retry",
       "interesting": false
     }

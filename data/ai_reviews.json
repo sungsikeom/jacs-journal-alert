@@ -140713,21 +140713,254 @@
       "abstract_sha256": "7ddf70dba006a49dfbc424b61a1fb18be59d651c03e793679ff093d7b9278131",
       "reviewed_at": "2026-12-30T05:34:55+09:00",
       "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.2056224": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.2056224",
+      "source_kind": "crossref",
+      "abstract_sha256": "d2052fc2a86f1c71018bb9c42044cc0bbf09cf8af7de48e2df98ee79ac03fde8",
+      "reviewed_at": "2026-12-30T20:03:57+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1002/anie.4888075": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1002/anie.4888075",
+      "source_kind": "crossref",
+      "abstract_sha256": "8ca9ebbabbd7106ec424f4dff1408b431d28da30f1fed565398b8e79568355dc",
+      "reviewed_at": "2026-12-30T20:03:57+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/acs.jcim.6c02905": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "molecular generative AI"
+      },
+      "review": {
+        "요약 및 설명": "생성형 인공지능으로 분자 후보를 만들고 진화 알고리즘으로 탐색하는 신약 선도물질 발굴 연구입니다. 가상 스크리닝은 계산으로 후보 분자를 평가하는 방법이며, 이를 결합해 표적에 맞는 화학 공간을 탐색했습니다.",
+        "문제, 그게 왜 문제인지": "방대한 가상 화합물 라이브러리를 모두 나열하고 평가하는 데는 감당하기 어려운 계산량이 필요합니다. 따라서 후보 수가 늘어도 유망한 분자를 효율적으로 찾기 어렵습니다.",
+        "해결방안": "분자 생성형 인공지능, 반응 기반 부분구조 검색, 반복적인 모델 미세조정을 진화 알고리즘에 통합했습니다. 주문 합성 화학 공간의 빌딩 블록을 활용하고 대규모 가상 스크리닝을 결합해 표적별 후보를 선정했습니다.",
+        "결과": "μ-오피오이드 수용체에 대해 pH 특이적 리간드, 즉 수용체에 결합하는 분자를 찾아 생화학적으로 검증했습니다. 공급된 초록에는 결합력이나 약리학적 효력·효능의 수치 및 기존 방법 대비 정량 비교가 제시되지 않았습니다.",
+        "결과에 대한 해석": "생성형 인공지능과 진화 알고리즘의 결합이 합성 가능한 선도물질 탐색에 유망함을 보여줍니다. 다만 초록만으로는 다른 표적에서의 일반화 성능이나 계산 비용 절감 규모를 평가할 수 없습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c02905",
+      "source_kind": "crossref",
+      "abstract_sha256": "837ca801db785f55798ff54c10c923b11bc58af2af6bfc832022be3e5edb21d2",
+      "reviewed_at": "2026-12-30T20:03:57+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "adff0395-9fe3-5415-bb10-5c936f31d76d",
+      "comment_sha256": "f6494f969cf0523a05bfe1a2603a07309a0a060dc62123859448ce2c48f23998",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-30T11:04:05.504Z",
+      "verified_at": "2026-12-30T20:04:02+09:00"
+    },
+    "10.1021/acs.jcim.6c03050": {
+      "interesting": true,
+      "abstract_quality": "standard_complete",
+      "categories": [
+        "Machine Learning / AI"
+      ],
+      "evidence": {
+        "Machine Learning / AI": "Extremely randomized trees (ExtraTrees, ET)"
+      },
+      "review": {
+        "요약 및 설명": "고리형 펩타이드의 투과성을 예측하는 AnewDPSA를 제안한 연구입니다. 용매에 따라 달라지는 분자 형태의 집합과 극성 표면적 변화인 ΔPSA를 활용해 환경에 따른 극성 노출을 표현했습니다.",
+        "문제, 그게 왜 문제인지": "고리형 펩타이드는 환경에 따라 형태와 극성 노출이 달라져 투과성 예측이 어렵습니다. 또한 극성 변화의 범위에 따라 분자 특성과 투과성의 관계가 달라질 수 있어 이를 반영할 필요가 있습니다.",
+        "해결방안": "분자 구조, 용매별 분자동역학으로 얻은 형태 집합, 용매 간 차이를 나타내는 특성값을 결합했습니다. 여러 결정 트리를 결합하는 기계학습인 ExtraTrees로 예측하고 랜덤 포레스트로 특성의 역할을 해석했으며, 극성 변화 범위별 모델을 연속 가중치로 조합했습니다.",
+        "결과": "2,461개 거대고리 분자에서 통합 예측기의 평균제곱오차는 무작위 분할에서 0.185, 골격 분할에서 0.309였습니다. 주요 데이터셋에서 연속 가중치를 적용하면 골격 분할 오차가 0.296으로 낮아졌으며, 특성 분석에서는 용매에 노출된 극성과 형태 변동성이 부각됐습니다.",
+        "결과에 대한 해석": "결과는 용매에 따른 형태 재조직화와 극성 노출을 함께 고려하는 예측 접근을 뒷받침합니다. 다만 특성과 투과성의 연관성이 직접적인 인과관계를 확정하지는 않으며, 공급된 초록에는 외부 전향적 검증 결과가 제시되지 않았습니다."
+      },
+      "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c03050",
+      "source_kind": "crossref",
+      "abstract_sha256": "4e780fa372337afc37a3cc85e335c16dd4e5afb2ab90f5936bc383d38cda61e3",
+      "reviewed_at": "2026-12-30T20:03:58+09:00",
+      "generated_by": "journal-pulse-ai-v2",
+      "comment_id": "1daee4b7-e5f7-53cc-85cf-684f07c92b19",
+      "comment_sha256": "e632f3133f4dd789e19e81939ef55a3b4f901d93b62821efc71f5f8f7c89ba5c",
+      "publication_status": "verified_published",
+      "published_at": "2026-12-30T11:04:08.540Z",
+      "verified_at": "2026-12-30T20:04:05+09:00"
+    },
+    "10.1021/jacs.6c15799": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c15799",
+      "source_kind": "crossref",
+      "abstract_sha256": "506efa6f00764df3d56977279d0c4706816fce18b545b3a8be2935c71f0c6ff3",
+      "reviewed_at": "2026-12-30T20:03:58+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c20173": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c20173",
+      "source_kind": "crossref",
+      "abstract_sha256": "9e7a1b4a6be216192c774a55a38f9645bc58d926503fa86b8b9f78f7b7af5bf1",
+      "reviewed_at": "2026-12-30T20:04:24+09:00",
+      "generated_by": "journal-pulse-ai-v2"
+    },
+    "10.1021/jacs.6c21395": {
+      "interesting": false,
+      "abstract_quality": "standard_complete",
+      "categories": [],
+      "evidence": {},
+      "review": null,
+      "source_url": "https://api.crossref.org/works/10.1021/jacs.6c21395",
+      "source_kind": "crossref",
+      "abstract_sha256": "24d93ceb43f357fe61204f2791715846db4c8ec2c131cd586536fee8ecfa2f94",
+      "reviewed_at": "2026-12-30T20:04:25+09:00",
+      "generated_by": "journal-pulse-ai-v2"
     }
   },
   "last_run": {
-    "at": "2026-12-30T06:30:09+09:00",
-    "checked": 0,
-    "abstract_successes": 0,
-    "interesting": [],
-    "not_interesting": 0,
-    "reviews": 0,
-    "verified_published": 0,
+    "at": "2026-12-30T20:03:11+09:00",
+    "checked": 26,
+    "abstract_successes": 7,
+    "interesting": [
+      {
+        "doi": "10.1021/acs.jcim.6c02905",
+        "title": "Evolutionary Exploration of Drug-like Chemical Space Utilizing Generative AI and Virtual Screening"
+      },
+      {
+        "doi": "10.1021/acs.jcim.6c03050",
+        "title": "AnewDPSA: Solvent-Conditioned Ensemble Representations for Regime-Aware Cyclic Peptide Permeability Prediction"
+      }
+    ],
+    "not_interesting": 5,
+    "reviews": 2,
+    "verified_published": 2,
     "verified_recovered": 0,
     "skipped_comments": 0,
-    "failed": [],
-    "per_journal": {},
-    "pending": 495
+    "failed": [
+      {
+        "doi": "10.1038/s41565-026-02351-6",
+        "reason": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1038/s41565-026-02353-4",
+        "reason": "No verified complete abstract: publisher: HTTP 404; crossref: HTTP 404; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: HTTP 404; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc05115d",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc08366h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1002/adma.76251",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1002/adma.76266",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06812j",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc07203h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc07481b",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: HTTP 404"
+      },
+      {
+        "doi": "10.1039/d6sc05928g",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06689e",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc06777h",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc07988a",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1039/d6sc08440k",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: no DOI/title matched complete Europe PMC abstract; pubmed: DOI not indexed in PubMed; openalex: abstract missing, truncated or challenge content; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo5076",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aeo9981",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep0985",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract missing, truncated or challenge content; publisher-resource: HTTP 403; europe-pmc: abstract missing, truncated or challenge content; pubmed: abstract missing, truncated or challenge content; openalex: OpenAlex incomplete inverted abstract; semantic-scholar: abstract missing, truncated or challenge content"
+      },
+      {
+        "doi": "10.1126/science.aep1973",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+      },
+      {
+        "doi": "10.1126/science.aep1974",
+        "reason": "No verified complete abstract: publisher: HTTP 403; crossref: abstract completeness not established; publisher-resource: HTTP 403; europe-pmc: abstract below short-complete threshold; pubmed: abstract below short-complete threshold; openalex: abstract below short-complete threshold; semantic-scholar: abstract below short-complete threshold"
+      }
+    ],
+    "per_journal": {
+      "Nature Nanotechnology": {
+        "checked": 2,
+        "failed": 2
+      },
+      "Angew. Chem. Int. Ed.": {
+        "checked": 2,
+        "abstract_success": 2,
+        "not_interesting": 2
+      },
+      "JCIM": {
+        "checked": 2,
+        "abstract_success": 2,
+        "interesting": 2,
+        "verified_published": 2
+      },
+      "JACS": {
+        "checked": 3,
+        "abstract_success": 3,
+        "not_interesting": 3
+      },
+      "Chem. Sci.": {
+        "checked": 10,
+        "failed": 10
+      },
+      "Advanced Materials": {
+        "checked": 2,
+        "failed": 2
+      },
+      "Science": {
+        "checked": 5,
+        "failed": 5
+      }
+    },
+    "pending": 490
   },
   "legacy_comment_ids": [
     "0002647f-c2ab-58ea-9021-a90a42808a17",
