@@ -1,9 +1,39 @@
 {
   "source": "RSC Chemical Science latest articles and issue inventory",
-  "collected_at": "2026-12-29T20:10:57.147Z",
+  "collected_at": "2026-12-30T20:07:39.344Z",
   "scope_start": "2026-01-01",
-  "article_count": 2213,
+  "article_count": 2216,
   "articles": [
+    {
+      "doi": "10.1039/d6sc05903a",
+      "title": "Revisiting polythiazole bathiapeptide biosynthesis via an improved transformation-associated recombination cloning system",
+      "published_date": "2026-12-30",
+      "online_published_date": "2026-12-30",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc05903a",
+      "first_collected_at": "2026-12-30T20:07:39.344Z"
+    },
+    {
+      "doi": "10.1039/d6sc06951g",
+      "title": "An Iron Catalyst for the Reductive Cyclopropanation of Alkenes Using gem-Dihaloalkanes",
+      "published_date": "2026-12-30",
+      "online_published_date": "2026-12-30",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc06951g",
+      "first_collected_at": "2026-12-30T20:07:39.344Z"
+    },
+    {
+      "doi": "10.1039/d6sc07214c",
+      "title": "De novo design of acid-activated HOCl-responsive selfimmobilizing fluorescent probe for imaging lysosomal HOCl during hepatic ischemia-reperfusion injury",
+      "published_date": "2026-12-30",
+      "online_published_date": "2026-12-30",
+      "issue_date": null,
+      "date_source": "rsc-online",
+      "url": "https://doi.org/10.1039/d6sc07214c",
+      "first_collected_at": "2026-12-30T20:07:39.344Z"
+    },
     {
       "doi": "10.1039/d6sc05115d",
       "title": "Biomolecular condensates impose diffusion limitations on protein phosphorylation",
@@ -17065,21 +17095,21 @@
     }
   ],
   "last_issue_audit": {
-    "merged_at": "2026-12-29T20:10:57.147Z",
-    "report": "rsc-issue-audit-1798575007956.json",
-    "boundary": "2026-12-28",
+    "merged_at": "2026-12-30T20:07:39.344Z",
+    "report": "rsc-issue-audit-1798661215331.json",
+    "boundary": "2026-12-29",
     "online_date_coverage_certified": false,
     "full_year_coverage_certified": false,
-    "before": 2211,
-    "candidates": 2,
+    "before": 2213,
+    "candidates": 3,
     "detail_exact": 0,
-    "new_online": 2,
+    "new_online": 3,
     "new_issue": 0,
     "updated_online": 0,
     "updated_issue": 0,
     "unchanged": 0,
     "outside_scope": 0,
     "undated": 0,
-    "after": 2213
+    "after": 2216
   }
 }
