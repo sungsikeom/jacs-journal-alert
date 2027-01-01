@@ -1,15 +1,15 @@
 {
-  "checked_at": "2027-01-01T20:11:30+09:00",
+  "checked_at": "2027-01-02T05:08:27+09:00",
   "journal_count": 39,
-  "new_count": 48,
-  "total_count": 46024,
+  "new_count": 7,
+  "total_count": 46048,
   "baseline_initialized": false,
   "scope_start": "2026-01-01",
   "journal_scope_starts": {
     "JACS": "2025-01-01",
     "Nat Chem": "2009-01-01"
   },
-  "scope_end": "2027-01-01",
+  "scope_end": "2027-01-02",
   "source_mode": "publisher-with-expansion",
   "journal_groups": {
     "ACM Computing Surveys": {
@@ -171,6 +171,90 @@
   },
   "articles": [
     {
+      "doi": "10.1021/jacs.6c22416",
+      "title": "Liquid-Jet APXPS Probing Anionic Synergistic–Competitive Interactions in Zn2+ Solvation Shells of Aqueous Zn-Ion Batteries",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2027-01-01",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c22416",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20566",
+      "title": "In Situ Ni(II) to Ni(0) Reduction Enables Catalytic H2 Generation from Fe(II)-Bearing Minerals",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2027-01-01",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20566",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c04036",
+      "title": "Charge-Dependent Limits to Bound-State Protection in Quantum Batteries",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2027-01-01",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c04036",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jpclett.6c03104",
+      "title": "Structure-Agnostic Prediction of the Electronic Density of States with a Chemical Language Model",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "journal_short": "JPCL",
+      "published_date": "2027-01-01",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03104",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02184",
+      "title": "A Hierarchical Latent Architecture of the Chemical Bond Revealed by Machine Learning",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2027-01-01",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c02184",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03228",
+      "title": "VDG-PPIS: Virtual-Node-Enhanced Dual-Space Equivariant Graph Learning for Protein–Protein Interaction Site Prediction",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2027-01-01",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c03228",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02748",
+      "title": "Benchmarking Docking Protocols for GPCR Allosteric Modulators",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2027-01-01",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c02748",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
       "doi": "10.1039/d6sc08140a",
       "title": "Ligand-Enabled C–CF 3 coupling at tetracoordinated Au(III)",
       "journal": "Chemical Science",
@@ -227,6 +311,18 @@
       "published_date": "2026-12-31",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/jacs.6c20818",
+      "sources": [
+        "acs"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c20561",
+      "title": "Hetero-Motif Molecular Junction: An Insight into Heterogeneous Molecular Photocatalysts",
+      "journal": "Journal of the American Chemical Society",
+      "journal_short": "JACS",
+      "published_date": "2026-12-31",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/jacs.6c20561",
       "sources": [
         "acs"
       ]
@@ -364,6 +460,30 @@
       ]
     },
     {
+      "doi": "10.1021/acs.jctc.6c02029",
+      "title": "Chiral Patterning Drives Peptide Coacervate Formation in Coarse-Grained SIRAH Simulations",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-31",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c02029",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c02023",
+      "title": "Hybrid Quantum Dynamics Based on the Augmented Correlated Gaussian Wavepacket",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-31",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c02023",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
       "doi": "10.1021/acs.jctc.6c02003",
       "title": "Benchmarking Higher-ranking Multipoles and Polarizability Tensors for Small Molecular Systems",
       "journal": "Journal of Chemical Theory and Computation",
@@ -412,6 +532,30 @@
       ]
     },
     {
+      "doi": "10.1021/acs.jctc.6c01704",
+      "title": "Memory-Dependent Electronic Friction for Nonadiabatic Dynamics at Metal Surfaces",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-31",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c01704",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jctc.6c00864",
+      "title": "ScaTeLib: A Scalable Tensor Library for Massively Parallel Electronic Structure Theory",
+      "journal": "Journal of Chemical Theory and Computation",
+      "journal_short": "JCTC",
+      "published_date": "2026-12-31",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jctc.6c00864",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
       "doi": "10.1021/acs.jcim.6c04243",
       "title": "Computational Exploration of ActRII-Coupled Conformational Dynamics during Myostatin Signaling-Complex Assembly",
       "journal": "Journal of Chemical Information and Modeling",
@@ -419,6 +563,18 @@
       "published_date": "2026-12-31",
       "indexed_at": null,
       "url": "https://doi.org/10.1021/acs.jcim.6c04243",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c03654",
+      "title": "Structural Hypothesis for the Function of the LanFEG Transporter NisFEG in Lantibiotic Immunity",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-31",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c03654",
       "sources": [
         "publisher"
       ]
@@ -433,6 +589,51 @@
       "url": "https://doi.org/10.1021/acs.jcim.6c03446",
       "sources": [
         "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.jcim.6c02601",
+      "title": "Calibrating Docking Enrichment in Pocket-Conditioned 3D Molecular Generation",
+      "journal": "Journal of Chemical Information and Modeling",
+      "journal_short": "JCIM",
+      "published_date": "2026-12-31",
+      "indexed_at": null,
+      "url": "https://doi.org/10.1021/acs.jcim.6c02601",
+      "sources": [
+        "publisher"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.chemrev.6c00728",
+      "title": "Electrochemical\nCycloadditions and Rearrangements:\nReactive-Intermediate Control, Redox Design, and Skeletal Editing",
+      "journal": "Chemical Reviews",
+      "journal_short": "Chemical Reviews",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1021/acs.chemrev.6c00728",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.chemrev.6c00707",
+      "title": "Polymer-Grafted\nNanoparticles: Connecting Interfacial\nDesign, Assembly Pathways, and Emergent Functions",
+      "journal": "Chemical Reviews",
+      "journal_short": "Chemical Reviews",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1021/acs.chemrev.6c00707",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.chemrev.6c00499",
+      "title": "Applications\nof Multidimensional Infrared Spectroscopy\nto Chemical Catalysis",
+      "journal": "Chemical Reviews",
+      "journal_short": "Chemical Reviews",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1021/acs.chemrev.6c00499",
+      "sources": [
+        "publisher-expansion"
       ]
     },
     {
@@ -664,12 +865,56 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76357",
+      "title": "From AIE‐Pharmacology to Fluoropharmacology (Fluorescence Pharmacology): A Drug–Probe Unity Framework for Intrinsically Luminescent Drugs",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1002/adma.76357",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/adma.76343",
       "title": "Electrically Driven Ionic Redistribution Stabilizes Perovskite/Silicon Tandems",
       "journal": "Advanced Materials",
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-31",
       "url": "https://doi.org/10.1002/adma.76343",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76340",
+      "title": "Lateral Mass Transport and Ni‐Rebromination in the Growth of Two‐Dimensional NiBr2 on Au(111)",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1002/adma.76340",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76338",
+      "title": "Intrinsic and Engineered Ion‐Dependent Response in Organic Electrochemical Transistors",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1002/adma.76338",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76335",
+      "title": "Robust and Versatile Polyolefin Hot‐Melt Adhesives With Near‐Azeotropic Ternary Compositions",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1002/adma.76335",
       "sources": [
         "publisher-expansion"
       ]
@@ -697,12 +942,45 @@
       ]
     },
     {
+      "doi": "10.1002/adma.76328",
+      "title": "Confined Superoxide Chemistry in Conjugated Porous Polymers With Spatially Decoupled Redox Centers for Selective Water‐Driven Methane‐to‐Formic Acid Conversion",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1002/adma.76328",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
       "doi": "10.1002/adma.76321",
       "title": "Rapid Biofabrication of Structured Anisotropic Tissues by Fluid Shear‐Aligned Spinodal Phase Separation",
       "journal": "Advanced Materials",
       "journal_short": "Advanced Materials",
       "published_date": "2026-12-31",
       "url": "https://doi.org/10.1002/adma.76321",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76295",
+      "title": "Progress in AI‐Driven Integrated Additive Manufacturing of Materials, Structures, Processes and Equipment",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1002/adma.76295",
+      "sources": [
+        "publisher-expansion"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.76290",
+      "title": "Facet‐Dependent Chemical Kinetics‐Governed Growth of Twisted Graphene Layers With Predesigned Angles",
+      "journal": "Advanced Materials",
+      "journal_short": "Advanced Materials",
+      "published_date": "2026-12-31",
+      "url": "https://doi.org/10.1002/adma.76290",
       "sources": [
         "publisher-expansion"
       ]
@@ -570471,53 +570749,12 @@
     }
   ],
   "new_dois": [
-    "10.1039/d6sc08140a",
-    "10.1021/jacs.6c26269",
-    "10.1021/jacs.6c25774",
-    "10.1021/jacs.6c20990",
-    "10.1021/jacs.6c20818",
-    "10.1021/jacs.6c20470",
-    "10.1021/jacs.6c20433",
-    "10.1021/jacs.6c19804",
-    "10.1021/jacs.6c18693",
-    "10.1021/jacs.6c18434",
-    "10.1021/jacs.6c18149",
-    "10.1021/jacs.6c17846",
-    "10.1021/jacs.6c17510",
-    "10.1021/jacs.6c16803",
-    "10.1021/acs.jpclett.6c03677",
-    "10.1021/acs.jpclett.6c03657",
-    "10.1021/acs.jctc.6c02003",
-    "10.1021/acs.jctc.6c01959",
-    "10.1021/acs.jctc.6c01804",
-    "10.1021/acs.jctc.6c01719",
-    "10.1021/acs.jcim.6c04243",
-    "10.1021/acs.jcim.6c03446",
-    "10.1002/anie.9707933",
-    "10.1002/anie.9493647",
-    "10.1002/anie.9184299",
-    "10.1002/anie.8456986",
-    "10.1002/anie.7371166",
-    "10.1002/anie.7223053",
-    "10.1002/anie.6473741",
-    "10.1002/anie.6017565",
-    "10.1002/anie.5746755",
-    "10.1002/anie.5380223",
-    "10.1002/anie.4914545",
-    "10.1002/anie.4710270",
-    "10.1002/anie.4681170",
-    "10.1002/anie.4454422",
-    "10.1002/anie.3914708",
-    "10.1002/anie.3374862",
-    "10.1002/anie.2301823",
-    "10.1002/anie.1830054",
-    "10.1002/anie.1650413",
-    "10.1002/adma.76343",
-    "10.1002/adma.76333",
-    "10.1002/adma.76329",
-    "10.1002/adma.76321",
-    "10.1039/d6sc07214c",
-    "10.1039/d6sc06951g",
-    "10.1039/d6sc05903a"
+    "10.1021/jacs.6c22416",
+    "10.1021/jacs.6c20566",
+    "10.1021/acs.jpclett.6c04036",
+    "10.1021/acs.jpclett.6c03104",
+    "10.1021/acs.jctc.6c02184",
+    "10.1021/acs.jcim.6c03228",
+    "10.1021/acs.jcim.6c02748"
   ]
 }
